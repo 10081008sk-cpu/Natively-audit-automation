@@ -44,7 +44,9 @@ def main():
         # Keep historical hashes/statuses as a separate snapshot; never reuse status across changed source commits.
         state = {"schema": 1, "source_commit": commit, "files": {}, "next_index": 0}
     records = state.setdefault("files", {})
-    start = min(int(state.get("next_index", 0)), len(files))
+    previous_complete = bool(state.get("inventory_complete", False))
+    saved_index = int(state.get("next_index", 0))
+    start = 0 if previous_complete and saved_index >= len(files) else min(saved_index, len(files))
     batch = files[start:start+BATCH_SIZE]
     findings = load_json(REPORT, {"schema": 1, "source_commit": commit, "items": []})
     if findings.get("source_commit") != commit:
@@ -79,7 +81,7 @@ def main():
 
     next_index = start + processed
     complete = next_index >= len(files)
-    state.update({"source_commit": commit, "total_files": len(files), "next_index": 0 if complete else next_index,
+    state.update({"source_commit": commit, "total_files": len(files), "next_index": next_index,
                   "last_batch_start": start, "last_batch_end": next_index, "last_run_at": datetime.now(timezone.utc).isoformat(),
                   "inventory_complete": complete, "static_reviewed_count": sum(1 for x in records.values() if x["status"] == "STATIC_REVIEWED"),
                   "blocked_count": sum(1 for x in records.values() if x["status"].startswith("BLOCKED")),
