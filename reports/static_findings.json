@@ -1,5 +1,27 @@
 {
-  "items": [],
+  "items": [
+    {
+      "line": 88,
+      "path": "docs/testing/MODES_PROFILE_INTELLIGENCE_TEST_RESULTS.md",
+      "rule": "DYNAMIC_CODE_EXECUTION",
+      "sha256": "ec04e1fc19246bd5dd38ec6d68881798e42b4720989240f8bb4a59d4ca81ca3c",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 99,
+      "path": "electron/audio/LocalWhisperSTT - backup2.ts",
+      "rule": "SHELL_EXECUTION_API",
+      "sha256": "a9e3a8c76be140c0f4a5835e8f36550d797212df380b6d9d7038b1b7a0262d69",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 135,
+      "path": "electron/audio/LocalWhisperSTT.ts",
+      "rule": "DYNAMIC_CODE_EXECUTION",
+      "sha256": "d4f260bc63965bbb332dc75f8fdf0d3863fa5e7c1a3e32afc60cc15facb3c261",
+      "triage": "UNVERIFIED_HEURISTIC"
+    }
+  ],
   "schema": 1,
   "source_commit": "e547fe26dfdb3571be982fcdf1989a217f0b024b"
 }
