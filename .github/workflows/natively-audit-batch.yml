@@ -1,0 +1,77 @@
+name: Natively Audit Batch
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "Files to read in this run (1-200)"
+        required: false
+        default: "40"
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: natively-audit-batch
+  cancel-in-progress: false
+
+jobs:
+  static-batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout automation repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Checkout Natively source read-only
+        uses: actions/checkout@v4
+        with:
+          repository: 10081008sk-cpu/Natively-source-code-
+          ref: source-audit-NativelyTrial-1
+          path: source
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Record source revision
+        id: source
+        shell: bash
+        run: echo "sha=$(git -C source rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run bounded static batch
+        env:
+          SOURCE_DIR: source/natively-source/Natively Source Code
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || '40' }}
+        run: python scripts/audit_batch.py
+
+      - name: Commit checkpoint and reports
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state reports
+          if git diff --cached --quiet; then
+            echo "No checkpoint changes to commit."
+          else
+            git commit -m "chore(audit): save resumable static checkpoint"
+            git push
+          fi
+
+      - name: Upload batch reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: natively-audit-batch-${{ github.run_number }}
+          path: |
+            state/audit_state.json
+            reports/
+          if-no-files-found: error
+          retention-days: 30
