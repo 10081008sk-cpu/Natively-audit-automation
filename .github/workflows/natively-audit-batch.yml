@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       batch_size:
-        description: "Files to read in this run (1-200)"
+        description: "Files to read in this run (1-200); scheduled runs start every 5 minutes"
         required: false
         default: "200"
   schedule:
-    - cron: "17 * * * *"
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
