@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bounded, resumable static inventory. Never claims semantic audit completion."""
 from __future__ import annotations
-import hashlib, json, os, re
+import csv, hashlib, json, os, re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -9,6 +9,8 @@ SOURCE = Path(os.environ.get("SOURCE_DIR", "source/natively-source/Natively Sour
 STATE = Path("state/audit_state.json")
 REPORT = Path("reports/static_findings.json")
 SUMMARY = Path("reports/LATEST_RUN.md")
+MANIFEST = Path("AUDIT/FILE_AUDIT_MANIFEST.csv")
+TRACKER = Path("AUDIT/MASTER_AUDIT_TRACKER.md")
 BATCH_SIZE = max(1, min(int(os.environ.get("BATCH_SIZE", "40")), 200))
 
 # Indicators only. These are intentionally conservative heuristics, not proof of defects.
@@ -27,6 +29,48 @@ def load_json(path: Path, default):
         try: return json.loads(path.read_text(encoding="utf-8"))
         except Exception: pass
     return default
+
+
+def write_tracker(files, records, commit, state, findings):
+    counts = {}
+    MANIFEST.parent.mkdir(parents=True, exist_ok=True)
+    with MANIFEST.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["source_commit", "path", "sha256", "bytes", "lines", "status", "reviewed_at", "notes"])
+        for p in files:
+            rel = p.relative_to(SOURCE).as_posix()
+            rec = records.get(rel, {})
+            status = rec.get("status", "NOT_STARTED")
+            counts[status] = counts.get(status, 0) + 1
+            writer.writerow([commit, rel, rec.get("sha256", ""), rec.get("bytes", ""),
+                             rec.get("lines", ""), status, rec.get("reviewed_at", ""),
+                             "; ".join(rec.get("notes", []))])
+    static_count = counts.get("STATIC_REVIEWED", 0)
+    blocked_total = sum(v for k, v in counts.items() if k.startswith("BLOCKED"))
+    not_started = counts.get("NOT_STARTED", 0)
+    TRACKER.parent.mkdir(parents=True, exist_ok=True)
+    lines = [
+        "# Natively source-code audit — master tracker", "",
+        "- Source repository: 10081008sk-cpu/Natively-source-code-",
+        "- Branch: source-audit-NativelyTrial-1",
+        f"- Source commit: {commit}",
+        f"- Total inventory paths: {len(files)}",
+        f"- Static-reviewed: {static_count}",
+        f"- Blocked from text scanning: {blocked_total}",
+        f"- Not started: {not_started}",
+        f"- Last batch: {state.get('last_batch_start')}–{state.get('last_batch_end')}",
+        f"- Last run (UTC): {state.get('last_run_at')}",
+        f"- Inventory cycle complete: {state.get('inventory_complete')}",
+        f"- Heuristic indicators: {len(findings.get('items', []))}", "",
+        "## Status counts", ""
+    ]
+    lines.extend([f"- {k}: {v}" for k, v in sorted(counts.items())])
+    lines.extend(["", "## Audit interpretation", "",
+        "STATIC_REVIEWED means deterministic pattern scanning only; it is not semantic review.",
+        "No file is automatically promoted to AI_REVIEWED, HUMAN_VERIFIED, or AUDITED.",
+        "Binary and oversized files are blocked from text scanning and need format-aware review.",
+        "A completed inventory cycle does not mean the full source-code audit is complete.", ""])
+    TRACKER.write_text("\n".join(lines), encoding="utf-8")
 
 def main():
     if not SOURCE.is_dir():
@@ -104,6 +148,7 @@ def main():
         f"- Heuristic indicators recorded: {len(findings['items'])}\n\n"
         "**This is static scanning only, not a completed source-code audit. No file is marked AUDITED.**\n",
         encoding="utf-8")
+    write_tracker(files, records, commit, state, findings)
     print(f"source_commit={commit} total={len(files)} batch={processed} range={start}:{next_index} inventory_complete={complete}")
     print(f"static_reviewed={state['static_reviewed_count']} blocked={state['blocked_count']} heuristic_indicators={len(findings['items'])}")
 if __name__ == "__main__": main()
