@@ -51,7 +51,7 @@ jobs:
       - name: Write scan metadata
         if: always()
         env:
-          SOURCE_COMMIT: \${{ steps.source.outputs.sha }}
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
         run: |
           mkdir -p reports
           printf 'source_commit=%s\n' "$SOURCE_COMMIT" > reports/semgrep-metadata.txt
@@ -61,7 +61,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: natively-semgrep-\${{ github.run_number }}
+          name: natively-semgrep-${{ github.run_number }}
           path: reports/semgrep-*
           if-no-files-found: warn
           retention-days: 30
