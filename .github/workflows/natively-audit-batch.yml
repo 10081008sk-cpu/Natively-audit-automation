@@ -6,9 +6,9 @@ on:
       batch_size:
         description: "Files to read in this run (1-200)"
         required: false
-        default: "40"
+        default: "200"
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
@@ -50,7 +50,7 @@ jobs:
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-          BATCH_SIZE: ${{ github.event.inputs.batch_size || '40' }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || '200' }}
         run: python scripts/audit_batch.py
 
       - name: Commit checkpoint and reports
