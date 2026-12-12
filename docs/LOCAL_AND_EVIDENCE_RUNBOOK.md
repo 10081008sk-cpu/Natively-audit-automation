@@ -74,6 +74,7 @@ A Gitleaks finding or OSV vulnerability is a lead for triage, not automatically 
 4. For the six-hour scheduled run, no manual prompt is required. GitHub can delay scheduled jobs, so inspect the run history rather than assuming an exact start time.
 5. Open the run and verify all steps succeeded, especially **Checkout Natively source read-only**, **Run bounded static batch**, **Commit checkpoint and reports**, and **Upload batch reports**.
 6. Review `reports/LATEST_RUN.md`, `reports/static_findings.json`, and `state/audit_state.json` in this repository. Download the run artifact for a point-in-time copy.
+7. For the additional Semgrep pass, open **Natively Semgrep Security Scan** in Actions and choose **Run workflow**. It also runs weekly on Monday. Download the `natively-semgrep-*` artifact and record its source commit alongside the findings. This workflow has read-only repository permissions and does not commit reports.
 
 ## 5. Evidence standard — what counts as audited
 
