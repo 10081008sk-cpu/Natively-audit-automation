@@ -9,7 +9,7 @@
 
 The Natively application source is read-only during this audit. Do not run formatters, fixers, dependency installers, migrations, build scripts, or tests that write generated files inside the source checkout unless the audit plan explicitly allows a disposable copy. Keep all reports, scanner caches, checkpoints, and notes in this automation repository or a separate temporary directory.
 
-The scheduled GitHub workflow is configured for every six hours. It checks out the source with persisted credentials disabled and writes checkpoint/report state only to this automation repository. A scheduled run is a bounded batch, not a continuously running process.
+The scheduled GitHub workflow is configured for every hour. It checks out the source with persisted credentials disabled and writes checkpoint/report state only to this automation repository. A scheduled run is a bounded batch, not a continuously running process.
 
 ## 2. One-time Windows setup
 
