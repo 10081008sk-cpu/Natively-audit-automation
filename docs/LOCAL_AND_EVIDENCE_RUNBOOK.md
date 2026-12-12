@@ -80,7 +80,7 @@ A Gitleaks finding or OSV vulnerability is a lead for triage, not automatically 
 
 1. Open https://github.com/10081008sk-cpu/Natively-audit-automation/actions.
 2. Select **Natively Audit Batch**.
-3. Choose **Run workflow** for a manual batch. The default batch size is 40; the supported input range is 1–200.
+3. Choose **Run workflow** for a manual batch. The default batch size is 200; the supported input range is 1–200.
 4. For the six-hour scheduled run, no manual prompt is required. GitHub can delay scheduled jobs, so inspect the run history rather than assuming an exact start time.
 5. Open the run and verify all steps succeeded, especially **Checkout Natively source read-only**, **Run bounded static batch**, **Commit checkpoint and reports**, and **Upload batch reports**.
 6. Review `reports/LATEST_RUN.md`, `reports/static_findings.json`, and `state/audit_state.json` in this repository. Download the run artifact for a point-in-time copy.
