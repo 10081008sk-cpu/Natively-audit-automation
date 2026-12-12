@@ -23,7 +23,17 @@ The scheduled GitHub workflow is configured for every six hours. It checks out t
    - Gitleaks: https://github.com/gitleaks/gitleaks/releases
    - OSV-Scanner: https://github.com/google/osv-scanner/releases
 
-   Extract the executables to a user-owned tools folder, for example `$env:USERPROFILE\tools\bin`, and add that folder to your user PATH. Do not download binaries from third-party mirror sites.
+   Create a user-owned tools folder and add it to your user PATH:
+   ```powershell
+   $toolDir = Join-Path $env:USERPROFILE "tools\bin"
+   New-Item -ItemType Directory -Force $toolDir | Out-Null
+   $userPath = [Environment]::GetEnvironmentVariable("Path", "User")
+   if (($userPath -split ";") -notcontains $toolDir) {
+       $newPath = if ([string]::IsNullOrWhiteSpace($userPath)) { $toolDir } else { "$userPath;$toolDir" }
+       [Environment]::SetEnvironmentVariable("Path", $newPath, "User")
+   }
+   ```
+   Download the Windows x64 archive from each official release page, extract the executable into that folder, then close and reopen PowerShell. Do not download binaries from third-party mirror sites.
 
 3. Verify:
    ```powershell
