@@ -23,7 +23,7 @@ The scheduled GitHub workflow is configured for every six hours. It checks out t
    - Gitleaks: https://github.com/gitleaks/gitleaks/releases
    - OSV-Scanner: https://github.com/google/osv-scanner/releases
 
-   Extract the executables to a user-owned tools folder, for example \`$env:USERPROFILE\\tools\\bin\`, and add that folder to your user PATH. Do not download binaries from third-party mirror sites.
+   Extract the executables to a user-owned tools folder, for example \`$env:USERPROFILE\tools\bin\`, and add that folder to your user PATH. Do not download binaries from third-party mirror sites.
 
 3. Verify:
    \`\`\`powershell
@@ -33,21 +33,21 @@ The scheduled GitHub workflow is configured for every six hours. It checks out t
 
 4. Clone the automation repository:
    \`\`\`powershell
-   New-Item -ItemType Directory -Force "$env:USERPROFILE\\Natively-Audit" | Out-Null
-   Set-Location "$env:USERPROFILE\\Natively-Audit"
+   New-Item -ItemType Directory -Force "$env:USERPROFILE\Natively-Audit" | Out-Null
+   Set-Location "$env:USERPROFILE\Natively-Audit"
    git clone https://github.com/10081008sk-cpu/Natively-audit-automation.git
    \`\`\`
 
 5. Clone the Natively source branch separately:
    \`\`\`powershell
-   git clone --branch source-audit-NativelyTrial-1 --single-branch https://github.com/10081008sk-cpu/Natively-source-code-.git .\\Natively-source-code-
+   git clone --branch source-audit-NativelyTrial-1 --single-branch https://github.com/10081008sk-cpu/Natively-source-code-.git .\Natively-source-code-
    \`\`\`
 
    If the source checkout already exists, update it without merging:
    \`\`\`powershell
-   git -C .\\Natively-source-code- fetch origin
-   git -C .\\Natively-source-code- checkout source-audit-NativelyTrial-1
-   git -C .\\Natively-source-code- pull --ff-only origin source-audit-NativelyTrial-1
+   git -C .\Natively-source-code- fetch origin
+   git -C .\Natively-source-code- checkout source-audit-NativelyTrial-1
+   git -C .\Natively-source-code- pull --ff-only origin source-audit-NativelyTrial-1
    \`\`\`
 
 ## 3. Run local checks
@@ -56,8 +56,9 @@ From the automation repository root, run:
 
 \`\`\`powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-$sourceRoot = Join-Path (Get-Location) "Natively-source-code-\\natively-source\\Natively Source Code"
-.\\scripts\\run_local_checks.ps1 -SourcePath $sourceRoot
+$workspace = Split-Path (Get-Location).Path -Parent
+$sourceRoot = Join-Path $workspace "Natively-source-code-\natively-source\Natively Source Code"
+.\scripts\run_local_checks.ps1 -SourcePath $sourceRoot
 \`\`\`
 
 The script runs Gitleaks against the working tree and, when the source checkout contains Git metadata, its available Git history. It also runs OSV-Scanner recursively against dependency manifests and lockfiles. Reports are written under a timestamped \`reports/local/\` directory in the automation repository, not in the Natively source tree.
