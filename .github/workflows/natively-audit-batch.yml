@@ -3,6 +3,12 @@ name: Natively Audit Batch
 run-name: Natively audit batch (${{ github.event_name }})
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/natively-audit-batch.yml"
+      - "scripts/audit_batch.py"
+      - "state/history/**"
   workflow_dispatch:
     inputs:
       batch_size:
