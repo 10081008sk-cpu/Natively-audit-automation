@@ -1,11 +1,11 @@
 # Latest automated batch
 
-- Source commit: `b86a5e18603be2f007191e7960c2971a1224eefc`
+- Source commit: `d496396679532f808316d8acc658308832665440`
 - Files in source root: 2922
-- Batch processed: 200 (indices 240–440)
-- Static-reviewed files recorded: 393
-- Blocked files: 47
+- Batch processed: 200 (indices 0–200)
+- Static-reviewed files recorded: 177
+- Blocked files: 23
 - Inventory cycle complete: False
-- Heuristic indicators recorded: 33
+- Heuristic indicators recorded: 20
 
 **This is static scanning only, not a completed source-code audit. No file is marked AUDITED.**
