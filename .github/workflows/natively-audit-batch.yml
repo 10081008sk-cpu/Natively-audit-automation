@@ -1,14 +1,18 @@
 name: Natively Audit Batch
 
+run-name: Natively audit batch (${{ github.event_name }})
+
 on:
   workflow_dispatch:
     inputs:
       batch_size:
-        description: "Files to read in this run (1-200); scheduled runs start every 5 minutes"
+        description: "Files to read in this run (1-200)"
         required: false
         default: "200"
   schedule:
-    - cron: "*/5 * * * *"
+    # Offset from minute 0 to reduce contention at the start of the hour.
+    # GitHub-hosted schedules are best-effort and are not guaranteed real-time.
+    - cron: "3-58/5 * * * *"
 
 permissions:
   contents: write
