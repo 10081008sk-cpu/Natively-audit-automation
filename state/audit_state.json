@@ -1,5 +1,5 @@
 {
-  "blocked_count": 23,
+  "blocked_count": 37,
   "files": {
     ".env.example": {
       "bytes": 754,
@@ -676,6 +676,94 @@
       "notes": [],
       "reviewed_at": "2026-12-13T07:06:39.335941+00:00",
       "sha256": "549bbc6f395e572bf956b0ee7d7ee05ab5a5f419f61383850a6b6e1db738894a",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/SessionTracker.ts": {
+      "bytes": 23878,
+      "lines": 604,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859794+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.000114+00:00",
+      "scanner_version": 1,
+      "sha256": "c19f38cc4be1afeb1d99c7d80012ef350fcd20289ff183365a978800ce20a019",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/SettingsWindowHelper.ts": {
+      "bytes": 12788,
+      "lines": 334,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859878+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.002546+00:00",
+      "scanner_version": 1,
+      "sha256": "ff1e3ff158220c64c041cef1f413afddb4ee405a965639e6e522a9e669855e78",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/SilenceDetector.ts": {
+      "bytes": 2615,
+      "lines": 104,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.860300+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.008862+00:00",
+      "scanner_version": 1,
+      "sha256": "b8b17f6a37c4f7afffe8504496c753cd4e2c418f1cca3ba8773478417c6807cd",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/SpeakerDiarization.ts": {
+      "bytes": 2478,
+      "lines": 81,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.860431+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.009147+00:00",
+      "scanner_version": 1,
+      "sha256": "eace0ef70455581216166e5c6a552565cd0d19218ce0b03ef424966469748a90",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/ThemeManager.ts": {
+      "bytes": 2945,
+      "lines": 103,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861746+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.039575+00:00",
+      "scanner_version": 1,
+      "sha256": "1dc2d4e8f47065e264e3a651ee9afe6697e565f0d98ccae9c174de8950949eef",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/WindowHelper.ts": {
+      "bytes": 34487,
+      "lines": 888,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862521+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.044408+00:00",
+      "scanner_version": 1,
+      "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/WindowHelper.ts.bak": {
+      "bytes": 37567,
+      "lines": 920,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862649+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.047932+00:00",
+      "scanner_version": 1,
+      "sha256": "8bc512edc7253fc54a3b56ba3824f5fd9f2280308069ffc641c0db14bd9514a2",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/WindowManager.ts": {
+      "bytes": 13578,
+      "lines": 477,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862735+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.051761+00:00",
+      "scanner_version": 1,
+      "sha256": "f94bffeabbe27a208eb1ee14d9e5fc95d34bcedfd0dac1a4f761cdd870ad84b1",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
       "status": "STATIC_REVIEWED"
     },
     "electron/ai-engine.ts": {
@@ -1640,6 +1728,199 @@
       "sha256": "b8a3e643db15c9000a6e31bb31a37f89740414407aa0a01627d36183c22f1166",
       "status": "STATIC_REVIEWED"
     },
+    "electron/services/CalendarManager.ts": {
+      "bytes": 19098,
+      "lines": 494,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.856353+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.945223+00:00",
+      "scanner_version": 1,
+      "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/CodexCliService.ts": {
+      "bytes": 15572,
+      "lines": 421,
+      "notes": [
+        "SHELL_EXECUTION_API"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.856443+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.947232+00:00",
+      "scanner_version": 1,
+      "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/CredentialsManager.ts": {
+      "bytes": 24268,
+      "lines": 616,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.856843+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.951346+00:00",
+      "scanner_version": 1,
+      "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/ErrorNotificationService.ts": {
+      "bytes": 9727,
+      "lines": 341,
+      "notes": [
+        "UNSAFE_HTML_SINK"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.857276+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.956059+00:00",
+      "scanner_version": 1,
+      "sha256": "5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/ImeDetector.ts": {
+      "bytes": 3307,
+      "lines": 81,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.857356+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.957309+00:00",
+      "scanner_version": 1,
+      "sha256": "08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/InstallPingManager.ts": {
+      "bytes": 6516,
+      "lines": 183,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.857439+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.957935+00:00",
+      "scanner_version": 1,
+      "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/KeybindManager.ts": {
+      "bytes": 24147,
+      "lines": 519,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.857557+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.959007+00:00",
+      "scanner_version": 1,
+      "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/KnowledgeBaseService.ts": {
+      "bytes": 10815,
+      "lines": 413,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.857654+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.962780+00:00",
+      "scanner_version": 1,
+      "sha256": "035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/LastPromptOutputWriter.ts": {
+      "bytes": 5073,
+      "lines": 139,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.857738+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.964546+00:00",
+      "scanner_version": 1,
+      "sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/ModeContextRetriever.ts": {
+      "bytes": 10206,
+      "lines": 252,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.857823+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.965517+00:00",
+      "scanner_version": 1,
+      "sha256": "ffe3e341e2b529e4b90a1e6f03bebdebe2e253c69bc686b196f15cd8caf0a322",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/ModelVersionManager.ts": {
+      "bytes": 46174,
+      "lines": 1210,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.857933+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.967387+00:00",
+      "scanner_version": 1,
+      "sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/ModesManager.ts": {
+      "bytes": 23740,
+      "lines": 543,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.858132+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.976224+00:00",
+      "scanner_version": 1,
+      "sha256": "417ec85b25841abc2f83499f6adc10507051e7ea43a79c2aba86e1d6bf41ea32",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/OllamaManager.ts": {
+      "bytes": 6082,
+      "lines": 163,
+      "notes": [
+        "SHELL_EXECUTION_API"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.858214+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.978631+00:00",
+      "scanner_version": 1,
+      "sha256": "39eea9449902db839e05e9c1239238871682dd6e9b70b3afb468a762cecd1d4a",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/PhoneMirrorService.ts": {
+      "bytes": 19396,
+      "lines": 562,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.858412+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.983601+00:00",
+      "scanner_version": 1,
+      "sha256": "543472852715dbf690577eadeb76e118db853bb1a238c2a9bc2690ec34ab7a09",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/RateLimiter.ts": {
+      "bytes": 4573,
+      "lines": 116,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.858603+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.986447+00:00",
+      "scanner_version": 1,
+      "sha256": "7f4dd142b7ac8c7ec436a3837cc342d52bfab0125fbf198fb026fcfa00578abe",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/SettingsManager.ts": {
+      "bytes": 8700,
+      "lines": 190,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859502+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.996393+00:00",
+      "scanner_version": 1,
+      "sha256": "1b9dd91ca55bca5d99b9de18807827babb614348bded5fa9bd2422d3a98958fe",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/StealthKeyboardManager.ts": {
+      "bytes": 17997,
+      "lines": 393,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859612+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.997344+00:00",
+      "scanner_version": 1,
+      "sha256": "9bccea1fb5b6c4c61d75d47c8d14b2c9fbf9ff96f90958524d1f04ba2d0484c6",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
     "electron/services/__tests__/CodexCliService.test.mjs": {
       "bytes": 11535,
       "lines": 276,
@@ -1663,16 +1944,2347 @@
       "reviewed_at": "2026-12-13T07:06:39.338773+00:00",
       "sha256": "a6f8a76fce6fac4ee4365d4602771ef1c260b9e616364cf74ad7658083cc54b5",
       "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/DynamicActionEngine.test.mjs": {
+      "bytes": 15856,
+      "lines": 428,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.851520+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.026358+00:00",
+      "scanner_version": 1,
+      "sha256": "7fe8e9782c89df85803f2425dbaac9830555f8f0e7469c1d0349e6b0d334925e",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs": {
+      "bytes": 2180,
+      "lines": 40,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.851655+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.027909+00:00",
+      "scanner_version": 1,
+      "sha256": "bb9e716123cbe6eb385b86d5e4386ae8191437770cfaf051b30bb45aa4635826",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/E2EParityEvidence.test.mjs": {
+      "bytes": 1807,
+      "lines": 41,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.851752+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.028246+00:00",
+      "scanner_version": 1,
+      "sha256": "017dfb5108459a8e9881874b664a777c9a452a74124ebc4d77da5c1244b84cdb",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ExternalUrlIpc.test.mjs": {
+      "bytes": 1805,
+      "lines": 38,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.851841+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.028562+00:00",
+      "scanner_version": 1,
+      "sha256": "bf107dfb04a0d01f9b65229d4bbcc6feebd43c9db247561b6a90eaf5b80a9c70",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ImageOptimizer.test.mjs": {
+      "bytes": 6326,
+      "lines": 158,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.851932+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.028835+00:00",
+      "scanner_version": 1,
+      "sha256": "39eb73e896a01c8bd7733b76af087ef46e69c2726aebc6218c213f942080520e",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ImagePathValidation.test.mjs": {
+      "bytes": 8162,
+      "lines": 167,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852033+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.029617+00:00",
+      "scanner_version": 1,
+      "sha256": "464efb9d16eec710e004fe3af62a311c16666ac1a71e89d866b5dd209c656b0e",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/IntelligenceEngineCodeHint.test.mjs": {
+      "bytes": 1971,
+      "lines": 60,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852120+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.030465+00:00",
+      "scanner_version": 1,
+      "sha256": "e8100a0e3c5ec6006019d04bfacfadb9c47353f2684773bca3a7f02770d6b565",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/IntelligenceEngineDynamicActions.test.mjs": {
+      "bytes": 9184,
+      "lines": 194,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852213+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.030753+00:00",
+      "scanner_version": 1,
+      "sha256": "9ee242b694472b5bca794cc10232d69d4f3b50dfadf4850db420a94648a2e9f9",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/IntelligenceEnginePlanner.test.mjs": {
+      "bytes": 5101,
+      "lines": 158,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852302+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.031896+00:00",
+      "scanner_version": 1,
+      "sha256": "61e33767a89f2d7217d5e605e7c6b266a7fda3045b6c78aeda6fe15ed1410015",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/IntelligenceEngineScreenContext.test.mjs": {
+      "bytes": 4549,
+      "lines": 126,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852389+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.032486+00:00",
+      "scanner_version": 1,
+      "sha256": "364ab3e51ea4294b00dd3d8b5e31e1df639caada651c81200ab9cd210829a70e",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/IntelligenceEngineSentinel.test.mjs": {
+      "bytes": 6838,
+      "lines": 152,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852478+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.033016+00:00",
+      "scanner_version": 1,
+      "sha256": "63a0d427757392f8696d0067975b2cdcfe2390b6d5cd9d4d22c87d5985e00ce5",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/KnowledgeOrchestratorIngest.test.mjs": {
+      "bytes": 9391,
+      "lines": 211,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852592+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.033761+00:00",
+      "scanner_version": 1,
+      "sha256": "b695ea72c3d00c9ff92f52676f83220e6162fb81ff4b45ad4f09d7ad9f1f989d",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/LiveInterview.test.mjs": {
+      "bytes": 22585,
+      "lines": 569,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852697+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.034762+00:00",
+      "scanner_version": 1,
+      "sha256": "c5cabb979912f9ee205ee59be2b3fcc0708eafa4ca05e629331dcd362f50f439",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/LocalWhisperStopFlush.test.mjs": {
+      "bytes": 2189,
+      "lines": 35,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852783+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.037206+00:00",
+      "scanner_version": 1,
+      "sha256": "28335e11907ab42d96b813a2d52f00da6d0d0cb702d041946e184f9f3f7a9e93",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/MainTeardown.test.mjs": {
+      "bytes": 1355,
+      "lines": 28,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852866+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.037579+00:00",
+      "scanner_version": 1,
+      "sha256": "ec545006b5fc8a2eb16548800886b78a48171e30f4ceaa4f2ac9f5242bbe169e",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/MeetingPersistenceRace.test.mjs": {
+      "bytes": 1334,
+      "lines": 25,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.852955+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.037800+00:00",
+      "scanner_version": 1,
+      "sha256": "9a1c357696fe23a7ac7f30d659c1c0ff6f9af4c25c284530f45fe8de206eb764",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs": {
+      "bytes": 5866,
+      "lines": 121,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853047+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.038016+00:00",
+      "scanner_version": 1,
+      "sha256": "877cc9e2eec12d3101df22b5ae28523530106fee770c0e5a15d48abdf73c2d76",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeBatchEmbedding.test.mjs": {
+      "bytes": 7535,
+      "lines": 175,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853136+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.038758+00:00",
+      "scanner_version": 1,
+      "sha256": "985d4b5ebcf94ee6f435c68d5e5475380537a64c1435eb493fda53e91fb11e5f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeBleeding.test.mjs": {
+      "bytes": 11155,
+      "lines": 188,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853227+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.039686+00:00",
+      "scanner_version": 1,
+      "sha256": "a20e37f93f787dd422a4ce5cbed452566ee9b9012d31b0020c7f9ce8dbe18eb2",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeBleedingMatrix.test.mjs": {
+      "bytes": 8225,
+      "lines": 174,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853315+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.040935+00:00",
+      "scanner_version": 1,
+      "sha256": "b22a8bd0a2b02f0e049e798971da352574eb2ed92df62ad5c42d60c69448038a",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeContextRetriever.test.mjs": {
+      "bytes": 3770,
+      "lines": 100,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853400+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.041966+00:00",
+      "scanner_version": 1,
+      "sha256": "426b89f15286cbd7861a061f542836947bd3fd35dae803358d46de75f24ffaec",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeFixtureIntegrity.test.mjs": {
+      "bytes": 3517,
+      "lines": 82,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853483+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.042414+00:00",
+      "scanner_version": 1,
+      "sha256": "c30f8eda3d9d08c17a68a8d39146629213f6e0c20bc3508dc85d47fa33fe88d2",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeHybridRetriever.test.mjs": {
+      "bytes": 9547,
+      "lines": 265,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853594+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.042889+00:00",
+      "scanner_version": 1,
+      "sha256": "e668fcecaf6c1b8b38b916488afe1c4cc01c1f34f28ab6c817965a334b35b0dd",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeLongSession.test.mjs": {
+      "bytes": 5462,
+      "lines": 112,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853682+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.043901+00:00",
+      "scanner_version": 1,
+      "sha256": "bf4c5987cbe3b5c8670ac0d971e96601e17779d2fb85392dc41f51370995164f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModePersonaScenarios.test.mjs": {
+      "bytes": 21457,
+      "lines": 561,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853781+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.044607+00:00",
+      "scanner_version": 1,
+      "sha256": "63d95537906ba3c5afcbda177eef5f958590fccea1bafc30dae1bd569c99f7ae",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeRagFallbackTelemetry.test.mjs": {
+      "bytes": 9046,
+      "lines": 215,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853870+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.047015+00:00",
+      "scanner_version": 1,
+      "sha256": "0d2f138dd956806068bfba48543565784de28f987ca6cc4b617a7b65d420d5c0",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeReferenceFormats.test.mjs": {
+      "bytes": 6520,
+      "lines": 139,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.853959+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.048148+00:00",
+      "scanner_version": 1,
+      "sha256": "c6941aad66fdd672c283d0f727df5f647eda4b1e30373792e02f64149280c8f5",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeRetrievalIsolation.test.mjs": {
+      "bytes": 4602,
+      "lines": 114,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854045+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.048997+00:00",
+      "scanner_version": 1,
+      "sha256": "cc18ddbc62ae9417508e0bf7efd4a9807f7923004804de315169e41044af5778",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs": {
+      "bytes": 5850,
+      "lines": 128,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854221+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.050824+00:00",
+      "scanner_version": 1,
+      "sha256": "02803888b57d8c3f4ed7bd4390e52fe7786235dd2f6511374de8906c5e3b0bd6",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModeUploadHardening.test.mjs": {
+      "bytes": 5536,
+      "lines": 104,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854306+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.051605+00:00",
+      "scanner_version": 1,
+      "sha256": "398f88eeea4c955779bbebd23133d97e578f2df0070f3ed5a10f2689e7099635",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ModesManager.test.mjs": {
+      "bytes": 11824,
+      "lines": 297,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854135+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.049628+00:00",
+      "scanner_version": 1,
+      "sha256": "42173edba0ce25e996a4801d201ebd4ed54f935ceec272450f41688f90dee280",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/NativelyApiE2E.test.mjs": {
+      "bytes": 2261,
+      "lines": 50,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854387+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.052341+00:00",
+      "scanner_version": 1,
+      "sha256": "36244a1b53271f6443aefd8023accbdbaf7681f1466bcb6bf4bc8f214d087b71",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/OcrRealFixtures.test.mjs": {
+      "bytes": 5283,
+      "lines": 130,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854471+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.052700+00:00",
+      "scanner_version": 1,
+      "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/PostCallSummarySafety.test.mjs": {
+      "bytes": 4445,
+      "lines": 97,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854578+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.053407+00:00",
+      "scanner_version": 1,
+      "sha256": "663b3b2fa14b1e64fb109f023217de231d28d0d9b3f72f81bf75d12d9701bf9c",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/PostCallWorkflow.test.mjs": {
+      "bytes": 5251,
+      "lines": 129,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854670+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.053901+00:00",
+      "scanner_version": 1,
+      "sha256": "e212e2fa8a84622768e180060335aeae21b3387b684356a75e023079e1e05efe",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ProfileIntelligenceGate.test.mjs": {
+      "bytes": 3738,
+      "lines": 93,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854756+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.054493+00:00",
+      "scanner_version": 1,
+      "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/PromptAssembler.test.mjs": {
+      "bytes": 16281,
+      "lines": 404,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854856+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.055014+00:00",
+      "scanner_version": 1,
+      "sha256": "b2241fb2e079481de28f68af89f513da8d4a6a0367d1fc4c5a79eb3e492e8fe0",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ProviderGatewayPolicy.test.mjs": {
+      "bytes": 6080,
+      "lines": 147,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.854944+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.056877+00:00",
+      "scanner_version": 1,
+      "sha256": "f2c2636e2a899c806b8814ef7780ae721e4a02d0556398fdcc4be886f6a4ce6b",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ProviderRouting.test.mjs": {
+      "bytes": 9472,
+      "lines": 294,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855036+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.057620+00:00",
+      "scanner_version": 1,
+      "sha256": "b3d968a8293388c3654790e0347ba84b7f2d2b4d1126b64b62745c8679920dc7",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/RedactForLog.test.mjs": {
+      "bytes": 4449,
+      "lines": 107,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855122+00:00",
+      "reviewed_at": "2026-12-12T16:37:48.058637+00:00",
+      "scanner_version": 1,
+      "sha256": "1cd3632fb3da20b9c1b511f64ec3cf31630fc9933d28e197bfe2afff749ea9f0",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/RetentionAndHybridRag.test.mjs": {
+      "bytes": 4635,
+      "lines": 80,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855208+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.936814+00:00",
+      "scanner_version": 1,
+      "sha256": "f12ee08fe66709b8df13453c0b6db3de484056889f5565c5cd52b6ac50a7b258",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/RetentionUiReachability.test.mjs": {
+      "bytes": 2521,
+      "lines": 48,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855292+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.937389+00:00",
+      "scanner_version": 1,
+      "sha256": "56ee085ec76ec9919bd4b388d85488f63fb991eb9546381369cbfe2e7e58b5fe",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ScreenContextService.test.mjs": {
+      "bytes": 7913,
+      "lines": 188,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855381+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.937703+00:00",
+      "scanner_version": 1,
+      "sha256": "4ac0d37272029ae015ff35fe9d4b82b4410b0f0614aebe2dd4e8c56f6178d2d2",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ScreenUnderstandingMode.test.mjs": {
+      "bytes": 10854,
+      "lines": 279,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855471+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.938560+00:00",
+      "scanner_version": 1,
+      "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/ScreenUnderstandingService.test.mjs": {
+      "bytes": 5664,
+      "lines": 149,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855577+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.939711+00:00",
+      "scanner_version": 1,
+      "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/SensitiveLogRedaction.test.mjs": {
+      "bytes": 4862,
+      "lines": 87,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855665+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.940340+00:00",
+      "scanner_version": 1,
+      "sha256": "0dc9da83dd0846933db5ff72c511aa6ce78b1c24291f3ac392c8f6e4e0d6c57f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/SsrfProtection.test.mjs": {
+      "bytes": 5869,
+      "lines": 134,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855751+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.940842+00:00",
+      "scanner_version": 1,
+      "sha256": "d602dfc799f654509b2fd8c1f2b2f2e572fca58a9a88cf608fdb1aac8c443960",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/SttApiKeyRedaction.test.mjs": {
+      "bytes": 6348,
+      "lines": 117,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855836+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.941413+00:00",
+      "scanner_version": 1,
+      "sha256": "3ffc8d1eec23f6c2bf65e2c5ee04d1fc58d844d19b2035a91a4944fb73dad334",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/TelemetryEmissionSites.test.mjs": {
+      "bytes": 5268,
+      "lines": 100,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.855920+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.942126+00:00",
+      "scanner_version": 1,
+      "sha256": "e4f97ee4cb57f64c8f5a925c82607cdf2c0fd85cfdcf950d71cf35a7601ea6b5",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/TelemetryService.test.mjs": {
+      "bytes": 6278,
+      "lines": 164,
+      "notes": [
+        "POSSIBLE_SECRET_LITERAL"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.856005+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.942736+00:00",
+      "scanner_version": 1,
+      "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/TestDiscovery.test.mjs": {
+      "bytes": 1334,
+      "lines": 29,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.856087+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.943368+00:00",
+      "scanner_version": 1,
+      "sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/TrialIpcRedaction.test.mjs": {
+      "bytes": 1902,
+      "lines": 41,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.856168+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.943542+00:00",
+      "scanner_version": 1,
+      "sha256": "59e0078c8bfed77ff2d12aaf86e5419d12785e97fb601e448f9a650ad26e00a8",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/__tests__/VisionProviderFallbackChain.test.mjs": {
+      "bytes": 13533,
+      "lines": 370,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.856260+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.943790+00:00",
+      "scanner_version": 1,
+      "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/context/ContextPacket.ts": {
+      "bytes": 445,
+      "lines": 15,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.856526+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.948907+00:00",
+      "scanner_version": 1,
+      "sha256": "d9020e172d6b94ea8a1ff06f9efa5807cd3fc9dbfe8fd71295bb5ec137344b26",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/context/PromptAssembler.ts": {
+      "bytes": 19149,
+      "lines": 465,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.856658+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.949021+00:00",
+      "scanner_version": 1,
+      "sha256": "403dc2e7ddc15f4a5f8187f0102ee7400246d9e52f1e5347b95ee0e0aa11c44a",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/context/TrustLevels.ts": {
+      "bytes": 3070,
+      "lines": 91,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.856746+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.950974+00:00",
+      "scanner_version": 1,
+      "sha256": "93e8957907dd33e808dabee6f4bb97bb1b765d304635842ba125ccfa78d3500f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/dynamic-actions/DynamicAction.ts": {
+      "bytes": 947,
+      "lines": 32,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.856929+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.953807+00:00",
+      "scanner_version": 1,
+      "sha256": "a0c6fd172bf4ba596f2a5bcf54a60e2a64f1f4c2578022d7a10e2707482d88af",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/dynamic-actions/DynamicActionDetector.ts": {
+      "bytes": 15281,
+      "lines": 352,
+      "notes": [
+        "SHELL_EXECUTION_API"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.857023+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.953965+00:00",
+      "scanner_version": 1,
+      "sha256": "235927b2be96afefd540a600b71b91d999cb6af765a186b25c59aaa9a9a3446f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/dynamic-actions/DynamicActionEngine.ts": {
+      "bytes": 3470,
+      "lines": 104,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.857109+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.955395+00:00",
+      "scanner_version": 1,
+      "sha256": "702e9d30f6105301b2c2099d5e83b938da3252e40428189a26a0b0d4ed7f4b32",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/dynamic-actions/DynamicActionStore.ts": {
+      "bytes": 2296,
+      "lines": 72,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.857192+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.955786+00:00",
+      "scanner_version": 1,
+      "sha256": "092004f0b6a83467950fc702b38931ed0c949b15f60c74f558af0dd8a3c420ef",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/modes/ModeHybridRetriever.ts": {
+      "bytes": 29045,
+      "lines": 754,
+      "notes": [
+        "SHELL_EXECUTION_API"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.858038+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.973027+00:00",
+      "scanner_version": 1,
+      "sha256": "3c013bf6389b2972810348cb2051861073d8422dedc8ee42637824245103e3a8",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/phoneMirrorClient.ts": {
+      "bytes": 41252,
+      "lines": 842,
+      "notes": [
+        "UNSAFE_HTML_SINK"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.858320+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.979294+00:00",
+      "scanner_version": 1,
+      "sha256": "872e261b7cb8fdaea9240754280f757907e49b60a2f3abb4b81e786e9363a994",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/post-call/PostCallWorkflow.ts": {
+      "bytes": 8053,
+      "lines": 208,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.858499+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.985670+00:00",
+      "scanner_version": 1,
+      "sha256": "b1df4cb37b150798a1e0ee0c01ee1045659982ed50e203cfd9583b2e9c57795f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/screen/ImageHashService.ts": {
+      "bytes": 2777,
+      "lines": 72,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.858689+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.987011+00:00",
+      "scanner_version": 1,
+      "sha256": "a4734a7404d6ea6ee1715ba4c07f97a89288271b3e6db95bffebde53d216bf91",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/screen/ImageOptimizer.ts": {
+      "bytes": 10723,
+      "lines": 310,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.858779+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.987350+00:00",
+      "scanner_version": 1,
+      "sha256": "0c1ea8cefcdd11b08608f168ef86067e5c86f1d2c4daccde9a57bda3f2ca5b2b",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/screen/OcrProvider.ts": {
+      "bytes": 9089,
+      "lines": 293,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.858871+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.988566+00:00",
+      "scanner_version": 1,
+      "sha256": "96c5c9a15b1beed55c33bbb9e7510ef8711c01b4cadddbc5b9f4c5c8b4439538",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/screen/OcrProviderManager.ts": {
+      "bytes": 6268,
+      "lines": 187,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.858959+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.989590+00:00",
+      "scanner_version": 1,
+      "sha256": "d65471a03db4ab741ef2aa453f43cf2be990340d3f2eb2d30299042ac07e64da",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/screen/ScreenContextService.ts": {
+      "bytes": 6565,
+      "lines": 191,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859045+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.990284+00:00",
+      "scanner_version": 1,
+      "sha256": "77294b87cd7d646136e92550f0c2ab1c4e89444c9dc4980cd450cd3be9523036",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/screen/ScreenUnderstandingService.ts": {
+      "bytes": 18775,
+      "lines": 509,
+      "notes": [
+        "SHELL_EXECUTION_API"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.859141+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.991036+00:00",
+      "scanner_version": 1,
+      "sha256": "3be0bf5a2ad4e8e8716060c620206aa4f451ef9ca8f63debce97fb464199e1ca",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/screen/VisionProviderFallbackChain.ts": {
+      "bytes": 14309,
+      "lines": 372,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859319+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.993619+00:00",
+      "scanner_version": 1,
+      "sha256": "66da4893116affc272e0036f36a16aac12f15dd0f33864673d9dd87f7dbea4d7",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/screen/VisionProviderRegistry.ts": {
+      "bytes": 12136,
+      "lines": 329,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859411+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.995136+00:00",
+      "scanner_version": 1,
+      "sha256": "f84398934273342a8d8d68a4005deb7ea286d43978edc74f5d2f5350caa1a167",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/screen/visionPrompts.ts": {
+      "bytes": 5571,
+      "lines": 111,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859227+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.992979+00:00",
+      "scanner_version": 1,
+      "sha256": "3f276ea824f51d4bde3f6c3f6b4218ef45f3bc7535d319919ac0b87fe01f1da1",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/services/telemetry/TelemetryService.ts": {
+      "bytes": 7651,
+      "lines": 220,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859701+00:00",
+      "reviewed_at": "2026-12-12T17:45:21.999246+00:00",
+      "scanner_version": 1,
+      "sha256": "ccc082ff00f4340179fe47284b13567114c89bab3c1d2c5fa106be09fada831a",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/sidecar/OrchestrationSidecarWorker.ts": {
+      "bytes": 17239,
+      "lines": 622,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.860051+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.004491+00:00",
+      "scanner_version": 1,
+      "sha256": "8b3d2eafb60ffb4f0ade132ced18412b69d37b6a3c994569d31470f709295a1c",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/sidecar/audioRingBuffer.ts": {
+      "bytes": 7142,
+      "lines": 215,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.859960+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.003772+00:00",
+      "scanner_version": 1,
+      "sha256": "c5117f6443b16d7b7f0a40c8ebdcfa9f2fa368abfcfad30ee269cc1b421a76b2",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/sidecar/sidecarIntegration.ts": {
+      "bytes": 5880,
+      "lines": 189,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.860133+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.006106+00:00",
+      "scanner_version": 1,
+      "sha256": "98a097b725d2879a3a2980285d2f159dfdf314baadf2b6e74524569e8ac4f55b",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/sidecar/sttSidecarWorker.ts": {
+      "bytes": 23012,
+      "lines": 787,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.860226+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.006716+00:00",
+      "scanner_version": 1,
+      "sha256": "2eb42dc7780602a37fde1cd7f480dd337424bec8fe53498c2fd77410a09c70ea",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/speechPreload.ts": {
+      "bytes": 386,
+      "lines": 11,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.860525+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.009433+00:00",
+      "scanner_version": 1,
+      "sha256": "149e6e1c4e974603b83d8eaf5988f37289232d13b829a63e10ae323ce7e00516",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/__tests__/evalHarnessPatterns.test.mjs": {
+      "bytes": 17613,
+      "lines": 366,
+      "notes": [
+        "DYNAMIC_CODE_EXECUTION"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.860660+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.009546+00:00",
+      "scanner_version": 1,
+      "sha256": "f40107469fee3f5e11955cb8d318d552b6f7a4b26422181fe0ea32b989cdb6b9",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/erp-1hour-real.test.ts": {
+      "bytes": 33388,
+      "lines": 454,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.860769+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.011495+00:00",
+      "scanner_version": 1,
+      "sha256": "44e128324a545cd06e181ccc40d04466f82ad07b7ac6f0c03cc4ee84284f1d3f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/erp-3hour-stress.test.ts": {
+      "bytes": 80409,
+      "lines": 1054,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.860906+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.015051+00:00",
+      "scanner_version": 1,
+      "sha256": "bee656531916948a71400a63051dd2d7f30c3febbc6cf6a81eda65a9a942e11a",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/erp-mode-stress.test.ts": {
+      "bytes": 37539,
+      "lines": 501,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861013+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.023439+00:00",
+      "scanner_version": 1,
+      "sha256": "44061b0274de95bdfad4f28968e96163ae64100a2f35b732d66ad025197be1eb",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/erp-mode-stress.ts": {
+      "bytes": 22972,
+      "lines": 397,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861110+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.027313+00:00",
+      "scanner_version": 1,
+      "sha256": "7c27953c6a3accafcfb27eb114daadfa01e31ddbc736d1ac8c986aaeb07520f9",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/input-fuzzing.test.ts": {
+      "bytes": 14291,
+      "lines": 281,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861197+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.029702+00:00",
+      "scanner_version": 1,
+      "sha256": "e8c90c1a97c30056cdb05a20de98dd79c5b6f1c4026048057ff51be8c978edc7",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/memory-leak-long-session.test.ts": {
+      "bytes": 9483,
+      "lines": 192,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861281+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.031141+00:00",
+      "scanner_version": 1,
+      "sha256": "05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/modes-live-response-eval.ts": {
+      "bytes": 50880,
+      "lines": 857,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861393+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.032151+00:00",
+      "scanner_version": 1,
+      "sha256": "9a8cf934f19b64aabbbd7b593ed8e1f8d37169ec8d383634c05becc564acf368",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/preload.cjs": {
+      "bytes": 931,
+      "lines": 28,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861472+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.037584+00:00",
+      "scanner_version": 1,
+      "sha256": "36664459c2f310f71db7e8255ea9d1353a5a0333b8c5a2e7e4f33cd852241b93",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/tcc-edge-cases.test.ts": {
+      "bytes": 12584,
+      "lines": 362,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861576+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.037780+00:00",
+      "scanner_version": 1,
+      "sha256": "516afb1b796acb1b087d78654c3022e539ed774b9381f9467a9fbd804a990b23",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/test/what-to-answer-latency.test.ts": {
+      "bytes": 4550,
+      "lines": 124,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861664+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.039068+00:00",
+      "scanner_version": 1,
+      "sha256": "e87f7261be89baef055b04351ff0708615968e1a953ad268a4ad48328613d259",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/tsconfig.json": {
+      "bytes": 796,
+      "lines": 39,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861821+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.039896+00:00",
+      "scanner_version": 1,
+      "sha256": "54f78e8085aeac92357d84f55217ea4f76efe90afad142935894af1d4e56415b",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/update/ReleaseNotesManager.ts": {
+      "bytes": 6674,
+      "lines": 179,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.861908+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.040027+00:00",
+      "scanner_version": 1,
+      "sha256": "9ce379b980ae964fbe95209cc0542e9d793578a0b104f1af46c3b9753ff87c30",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/utils/__tests__/validateImagePath.test.mjs": {
+      "bytes": 3359,
+      "lines": 79,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862002+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.040701+00:00",
+      "scanner_version": 1,
+      "sha256": "3a8d0cd9aea8308dd5b2c1fd93311c1de7398f8486ef5ad4853ef2e0a958c4f9",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/utils/curlUtils.ts": {
+      "bytes": 12592,
+      "lines": 353,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862089+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.041107+00:00",
+      "scanner_version": 1,
+      "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/utils/emailUtils.ts": {
+      "bytes": 4235,
+      "lines": 138,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862171+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.042438+00:00",
+      "scanner_version": 1,
+      "sha256": "28af9ec9750db616fe77346b54db0d329ca2fa9aab27fef8e9f002d3e0f9131e",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/utils/modelFetcher.ts": {
+      "bytes": 6185,
+      "lines": 165,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862254+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.042922+00:00",
+      "scanner_version": 1,
+      "sha256": "60cab6124e0668b5dd7111994519e249a3cfbaa04e9f96d1711755e7de1c5408",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/utils/redactForLog.ts": {
+      "bytes": 6060,
+      "lines": 143,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862337+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.043622+00:00",
+      "scanner_version": 1,
+      "sha256": "d07df80bf7d781619cac78c437c6f7160124381cdb958962a47cd6ce83f86b7c",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "electron/verboseLog.ts": {
+      "bytes": 450,
+      "lines": 15,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862416+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.044290+00:00",
+      "scanner_version": 1,
+      "sha256": "ec03e64a16e1acfb59583f2d6735be7ace1dc8e4f86a84bf9e53e523d89af8d2",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "index.html": {
+      "bytes": 1389,
+      "lines": 26,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862802+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.053205+00:00",
+      "scanner_version": 1,
+      "sha256": "ab64c967de9b1d98fd9ff3ee5f0777801e2692fdea2b0ce4365009113971adb2",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/.cargo/config.toml": {
+      "bytes": 210,
+      "lines": 6,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862886+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.053410+00:00",
+      "scanner_version": 1,
+      "sha256": "59ba1a07cdf5c21f5379def211d1ed451570f4e544698f9e2579fc667e3d5306",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/.npmignore": {
+      "bytes": 156,
+      "lines": 13,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.862958+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.053481+00:00",
+      "scanner_version": 1,
+      "sha256": "f031995c882fb4ffb236fb082809385d6cfd5a1eb5d01692ff5819953ad51919",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/Cargo.lock": {
+      "bytes": 76100,
+      "lines": 2973,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.863083+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.053648+00:00",
+      "scanner_version": 1,
+      "sha256": "9bd2badda87f9a0d7cfa73b8841abeaea826b28ff5abf9ed9890eddadbbc47b8",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/Cargo.toml": {
+      "bytes": 1826,
+      "lines": 50,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.863156+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.060495+00:00",
+      "scanner_version": 1,
+      "sha256": "830b0e080a6ce5fcd6b8078176ffd33c7af0847a89ceaa013c8698b1a922f7a5",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/index.d.ts": {
+      "bytes": 3497,
+      "lines": 83,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.863229+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.060785+00:00",
+      "scanner_version": 1,
+      "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/index.js": {
+      "bytes": 25339,
+      "lines": 600,
+      "notes": [
+        "SHELL_EXECUTION_API"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.863320+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.061213+00:00",
+      "scanner_version": 1,
+      "sha256": "66c594c6d2fded2fbfac0c190f0aa33bb1c3a32c44eb70ebe3f6feb47621013f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/index.win32-x64-msvc.node": {
+      "bytes": 3508736,
+      "notes": [
+        "Skipped content scan: file exceeds 2 MiB safety limit."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.867446+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.068022+00:00",
+      "scanner_version": 1,
+      "sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_OVERSIZE"
+    },
+    "native-module/package-lock.json": {
+      "bytes": 741,
+      "lines": 31,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.867825+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.068282+00:00",
+      "scanner_version": 1,
+      "sha256": "fe475de1e181f686f42d2f8217213e156847ab6faec91f26e2196c29b08f5c11",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/package.json": {
+      "bytes": 191,
+      "lines": 10,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.867917+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.068424+00:00",
+      "scanner_version": 1,
+      "sha256": "1f5fc57c8337918ff9d448767e40e0f34209cc8c7b239f52213a367a19faab6d",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/audio_config.rs": {
+      "bytes": 1996,
+      "lines": 50,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.868003+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.068502+00:00",
+      "scanner_version": 1,
+      "sha256": "ea4dcb29d439f8a134eca8a637e286e20f8184dce5c57923e92ae578f03bede1",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/keyboard_tap.rs": {
+      "bytes": 34560,
+      "lines": 739,
+      "notes": [
+        "SHELL_EXECUTION_API"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.868108+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.068832+00:00",
+      "scanner_version": 1,
+      "sha256": "30a126751f47704d8ef041ee54ec7ba09795439ca88014f46f699e9478797711",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/lib.rs": {
+      "bytes": 23023,
+      "lines": 594,
+      "notes": [
+        "SHELL_EXECUTION_API"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.868203+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.072508+00:00",
+      "scanner_version": 1,
+      "sha256": "6279eae5e28a367aa3d2b22c45610eef86d80334b72f85694fd1168ef28db2b6",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/license.rs": {
+      "bytes": 20053,
+      "lines": 467,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.868296+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.075000+00:00",
+      "scanner_version": 1,
+      "sha256": "68cd6e410fa09b06d8ab2bda4037917e15491942af9d424f213ac3f1064ca90b",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/microphone.rs": {
+      "bytes": 16915,
+      "lines": 475,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.868387+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.077087+00:00",
+      "scanner_version": 1,
+      "sha256": "a6e3da06af0656bf83e4669288378dd8294f9aa0d8468483a93487b94d901837",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/resampler.rs": {
+      "bytes": 2909,
+      "lines": 78,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.868465+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.078908+00:00",
+      "scanner_version": 1,
+      "sha256": "5ff7b82f325d6fd68dda922ad6318eb43dcf382d1b399a7e25944a2dfd67e53e",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/silence_suppression.rs": {
+      "bytes": 17094,
+      "lines": 447,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.868581+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.079233+00:00",
+      "scanner_version": 1,
+      "sha256": "b4545d120392041c8d896c6180c48e6180b30c9baf15981f581c9de057a84dcf",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/speaker/core_audio.rs": {
+      "bytes": 9653,
+      "lines": 264,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.868678+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.081039+00:00",
+      "scanner_version": 1,
+      "sha256": "ccaf376699535172e7ffc74232fbcf14e94771a38863645aabe0b909923792f4",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/speaker/macos.rs": {
+      "bytes": 3282,
+      "lines": 110,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.868762+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.082073+00:00",
+      "scanner_version": 1,
+      "sha256": "e9962fc0476deca5ec5a2f37edff66440b7ebee22502b1640f22645e70333e2f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/speaker/mod.rs": {
+      "bytes": 3780,
+      "lines": 102,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.868897+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.082425+00:00",
+      "scanner_version": 1,
+      "sha256": "e54d7f73d9a54b2c8a240248a1d6baddf8c8620793957485c9d058e56bc7e249",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/speaker/sck.rs": {
+      "bytes": 11831,
+      "lines": 334,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.868988+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.082886+00:00",
+      "scanner_version": 1,
+      "sha256": "93057717de259ec13ad96df097daa8e9b3fa8126ef18700bf57f5ef03fca3498",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/speaker/windows.rs": {
+      "bytes": 11455,
+      "lines": 301,
+      "notes": [
+        "SHELL_EXECUTION_API"
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.869077+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.084167+00:00",
+      "scanner_version": 1,
+      "sha256": "2c785125bce42672b63898bb19752f244fd3e82cc4dbd5f1ad74a1cd079e5de3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/stealth_window.rs": {
+      "bytes": 11976,
+      "lines": 232,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.869165+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.085411+00:00",
+      "scanner_version": 1,
+      "sha256": "aa859e6b767f9c1c84f68f148d016b0493098421a146b67f7c593aca0dcd9d4a",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/src/vad.rs": {
+      "bytes": 4033,
+      "lines": 141,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.869245+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.086659+00:00",
+      "scanner_version": 1,
+      "sha256": "9841e58325568766d5dfd12f41a18ac4f0800c38d58359a23202c71b4ba52730",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/.rustc_info.json": {
+      "bytes": 1879,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.869324+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.087078+00:00",
+      "scanner_version": 1,
+      "sha256": "4867ddc3bdf3c9c498264d90bd384846258dcf51e26e940a7f23d054c6247c7b",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/napi-rs/natively-audio-e8be29cf/natively-audio": {
+      "bytes": 4286,
+      "lines": 14,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.869415+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.087308+00:00",
+      "scanner_version": 1,
+      "sha256": "f12aaf1450312c7160eed69a1b073362b24fc158787eae464de41946dcbaa7a8",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.cargo-lock": {
+      "bytes": 0,
+      "lines": 0,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.869498+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.087783+00:00",
+      "scanner_version": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/dep-lib-aho_corasick": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.869615+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.087851+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.869708+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.087922+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/lib-aho_corasick": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.869798+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.087986+00:00",
+      "scanner_version": 1,
+      "sha256": "6517e69820a1f6fd06a5eb0e0359ea26efbde4e999a10aeb325751956b0f82e3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/lib-aho_corasick.json": {
+      "bytes": 493,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.869889+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088044+00:00",
+      "scanner_version": 1,
+      "sha256": "8b363d77318a6a2f5e7a0437f9031f7a132bdacdb5e2e64b61734379a31f09cf",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/anyhow-3a80d43dc8ce952d/build-script-build-script-build": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.869979+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088146+00:00",
+      "scanner_version": 1,
+      "sha256": "40d7dd84b2cc8a2280c7bc90c8b20c09da02b3ba80274180861bfc57f36a986a",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/anyhow-3a80d43dc8ce952d/build-script-build-script-build.json": {
+      "bytes": 427,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.870070+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088206+00:00",
+      "scanner_version": 1,
+      "sha256": "72f229bebd2cdef026e6a482e6495a808ec6dbda47a1e71ef804482336a7915e",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/anyhow-3a80d43dc8ce952d/dep-build-script-build-script-build": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.870159+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088300+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/anyhow-3a80d43dc8ce952d/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.870249+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088359+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/anyhow-5b7a4509f276f7c3/build-script-build-script-build": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.870339+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088422+00:00",
+      "scanner_version": 1,
+      "sha256": "b7062c863f2f998a976f1587d24640a020a9669572722a837e57b83c999e1b85",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/anyhow-5b7a4509f276f7c3/build-script-build-script-build.json": {
+      "bytes": 426,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.870428+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088481+00:00",
+      "scanner_version": 1,
+      "sha256": "f26c86228697160232cce1783e46251c236e64288c67859004abc63dd07c0ceb",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/anyhow-5b7a4509f276f7c3/dep-build-script-build-script-build": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.870518+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088589+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/anyhow-5b7a4509f276f7c3/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.870679+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088649+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/autocfg-dffea52b2fef0de4/dep-lib-autocfg": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.870777+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088715+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/autocfg-dffea52b2fef0de4/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.870868+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088771+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/autocfg-dffea52b2fef0de4/lib-autocfg": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.870961+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088832+00:00",
+      "scanner_version": 1,
+      "sha256": "552c369d6b3088b67436c0a03ce6e3c3090402ea1579766f07ffc693a536be0f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/autocfg-dffea52b2fef0de4/lib-autocfg.json": {
+      "bytes": 351,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.871055+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088891+00:00",
+      "scanner_version": 1,
+      "sha256": "0dd641957a95bb3856d6acae6d634d034419acd82396d34b98fb553d25e96497",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/autocfg-e2156f23888faec0/dep-lib-autocfg": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.871145+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.088978+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/autocfg-e2156f23888faec0/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.871235+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089033+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/autocfg-e2156f23888faec0/lib-autocfg": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.871323+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089092+00:00",
+      "scanner_version": 1,
+      "sha256": "99846069dc42f37245d16eb6c36afb866f034ec78210009ba6c24f83e588470b",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/autocfg-e2156f23888faec0/lib-autocfg.json": {
+      "bytes": 351,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.871412+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089150+00:00",
+      "scanner_version": 1,
+      "sha256": "c44be0d514ad7b2d27b2c44c0e7c6dacc1abc05c1e6b4b49fc16b98c5d5743f1",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cc-3b8c5cb93588bef4/dep-lib-cc": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.871508+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089235+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/cc-3b8c5cb93588bef4/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.871637+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089289+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cc-3b8c5cb93588bef4/lib-cc": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.871728+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089361+00:00",
+      "scanner_version": 1,
+      "sha256": "95dbf2bbb58af131d20ebefec721bf4e979c08587cf7532dd258d1f10b382667",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cc-3b8c5cb93588bef4/lib-cc.json": {
+      "bytes": 493,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.871819+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089422+00:00",
+      "scanner_version": 1,
+      "sha256": "6e4c5b860dcad2c986caad8e99f846012471cdda53af6dfe05d5d98874037bc2",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cc-8f52af495608e1a0/dep-lib-cc": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.871909+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089525+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/cc-8f52af495608e1a0/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.872006+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089600+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cc-8f52af495608e1a0/lib-cc": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.872096+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089670+00:00",
+      "scanner_version": 1,
+      "sha256": "7999af03af482e677eeebd1b17904fc9e1477379120af54dabb50fb308dc5431",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cc-8f52af495608e1a0/lib-cc.json": {
+      "bytes": 491,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.872187+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089730+00:00",
+      "scanner_version": 1,
+      "sha256": "64724e2ad35e6535b3dca84388ff19c5c9e6352d6b1205f38e6ea94745b44085",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cfg-if-b7ab4ef2a53904cf/dep-lib-cfg_if": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.872278+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089831+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/cfg-if-b7ab4ef2a53904cf/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.872371+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089887+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cfg-if-b7ab4ef2a53904cf/lib-cfg_if": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.872463+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.089948+00:00",
+      "scanner_version": 1,
+      "sha256": "1b7c5b3214ee719f47a5d77ebf5b2da40e25fa43fa656987d3eb010e679288d3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cfg-if-b7ab4ef2a53904cf/lib-cfg_if.json": {
+      "bytes": 379,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.872572+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090007+00:00",
+      "scanner_version": 1,
+      "sha256": "b130322a846f31209f8d52749ebe8c9416f1bc8a068e3d445cb26ea95b668c18",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/convert_case-1f8c2fba17613c17/dep-lib-convert_case": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.872667+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090096+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/convert_case-1f8c2fba17613c17/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.872755+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090151+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/convert_case-1f8c2fba17613c17/lib-convert_case": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.872845+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090212+00:00",
+      "scanner_version": 1,
+      "sha256": "a8c8e4011f73c68a8e0ddcf9244140e62bb1ae338bca10d8f080df8ed41fc572",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/convert_case-1f8c2fba17613c17/lib-convert_case.json": {
+      "bytes": 453,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.872935+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090269+00:00",
+      "scanner_version": 1,
+      "sha256": "1b05f9961ddb5e47e0fff7985935e0c590af4a0e54e9aae8bab99c3e4ace86be",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/convert_case-7876955aa6200663/dep-lib-convert_case": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.873024+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090362+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/convert_case-7876955aa6200663/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.873114+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090416+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/convert_case-7876955aa6200663/lib-convert_case": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.873202+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090476+00:00",
+      "scanner_version": 1,
+      "sha256": "21d3ca753321bf517939d95766e0d23bb8166a1c71f9c643e953ca1b8dffe278",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/convert_case-7876955aa6200663/lib-convert_case.json": {
+      "bytes": 434,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.873291+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090536+00:00",
+      "scanner_version": 1,
+      "sha256": "d9c33f0ed6f0236818296935e1ad3731b70c29de69790d6d1bae9eaa76a3c5b4",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cpal-4788783ac64471d1/build-script-build-script-build": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.873382+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090648+00:00",
+      "scanner_version": 1,
+      "sha256": "689b2d4df1d43eec9a78f786312d74512f5c15e56be70bbeb1041a2d6e77bb6f",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cpal-4788783ac64471d1/build-script-build-script-build.json": {
+      "bytes": 459,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.873471+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090709+00:00",
+      "scanner_version": 1,
+      "sha256": "776b3af8b1a5dbd411ee8cf2a025659127b83697e1afbbce8c7674bf54b020b0",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/cpal-4788783ac64471d1/dep-build-script-build-script-build": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.873586+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090807+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/cpal-4788783ac64471d1/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.873677+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090862+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/crossbeam-utils-08c5b14fe94a685d/build-script-build-script-build": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.873767+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090923+00:00",
+      "scanner_version": 1,
+      "sha256": "e8cf15897950647f069550e853d4ae9aadcc3a1b18c748da5248f155eea360ee",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/crossbeam-utils-08c5b14fe94a685d/build-script-build-script-build.json": {
+      "bytes": 422,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.873856+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.090981+00:00",
+      "scanner_version": 1,
+      "sha256": "69d6e6bf36ecba25b440afa331d75574effadc43dbc67c14b30c32c80cf607cd",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/crossbeam-utils-08c5b14fe94a685d/dep-build-script-build-script-build": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.873945+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.091078+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/crossbeam-utils-08c5b14fe94a685d/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.874035+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.091141+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/ctor-b155e639d99efde1/dep-lib-ctor": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "revalidated_at": "2026-12-13T19:17:16.874125+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.091204+00:00",
+      "scanner_version": 1,
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "native-module/target/release/.fingerprint/ctor-b155e639d99efde1/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.874213+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.091259+00:00",
+      "scanner_version": 1,
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/ctor-b155e639d99efde1/lib-ctor": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "revalidated_at": "2026-12-13T19:17:16.874303+00:00",
+      "reviewed_at": "2026-12-12T17:45:22.091318+00:00",
+      "scanner_version": 1,
+      "sha256": "f51e30e28fbfe5c11808ba903f3b98f48688a672a49adf792a5ed344e2549bed",
+      "source_commit": "d496396679532f808316d8acc658308832665440",
+      "status": "STATIC_REVIEWED"
+    },
+    "native-module/target/release/.fingerprint/ctor-b155e639d99efde1/lib-ctor.json": {
+      "bytes": 474,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.091376+00:00",
+      "sha256": "53e737d5836b9eba7965d27059e594675a2edca23ad5b613e46c1e4eac66795c",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/ctor-d5b16d6174a4d70b/dep-lib-ctor": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.091474+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/ctor-d5b16d6174a4d70b/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.091530+00:00",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/ctor-d5b16d6174a4d70b/lib-ctor": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.091610+00:00",
+      "sha256": "4f41b8532157577f3383e35da3655e5b9bad36960ab2dc5421f09dc2a216f284",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/ctor-d5b16d6174a4d70b/lib-ctor.json": {
+      "bytes": 625,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.091676+00:00",
+      "sha256": "585d1baaa3e04c74a04980875ab8b0a98cb9d1ab63e2af1c75170bb381a03aea",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/ctor-proc-macro-59e2e4053f55d219/dep-lib-ctor_proc_macro": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.091793+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/ctor-proc-macro-59e2e4053f55d219/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.091851+00:00",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/ctor-proc-macro-59e2e4053f55d219/lib-ctor_proc_macro": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.091973+00:00",
+      "sha256": "79270a375246eb916d7873b6f2636eac405a078dfc6dd941b824ad39a9daad25",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/ctor-proc-macro-59e2e4053f55d219/lib-ctor_proc_macro.json": {
+      "bytes": 389,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092036+00:00",
+      "sha256": "9d168828572cbb5a0ef9ee348b6178dbd2b25207fe81cf5aef11bbb645a00fed",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/displaydoc-65b6d1f7df416800/dep-lib-displaydoc": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.092131+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/displaydoc-65b6d1f7df416800/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092188+00:00",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/displaydoc-65b6d1f7df416800/lib-displaydoc": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092251+00:00",
+      "sha256": "be74696363775df3737fca8f75ab44eec0daf5a0a4ddeae7eecc80fbd85b6a7c",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/displaydoc-65b6d1f7df416800/lib-displaydoc.json": {
+      "bytes": 553,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092309+00:00",
+      "sha256": "58c5a3f32c9929326737648bf459616d6561604759f9043cd525c94cb3ccfa56",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/displaydoc-afad3f95fd00e3e4/dep-lib-displaydoc": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.092418+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/displaydoc-afad3f95fd00e3e4/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092474+00:00",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/displaydoc-afad3f95fd00e3e4/lib-displaydoc": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092535+00:00",
+      "sha256": "658753c382dcefbfdb89ca1953020ce2da562ebacd1cd00dcdede216e773fe34",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/displaydoc-afad3f95fd00e3e4/lib-displaydoc.json": {
+      "bytes": 549,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092613+00:00",
+      "sha256": "82fc3e3419f000f8a233e23cef93a63b9d3f244de4a86c9720508346f349350d",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/dtor-1e591c6922ee65a5/dep-lib-dtor": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.092727+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/dtor-1e591c6922ee65a5/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092786+00:00",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/dtor-1e591c6922ee65a5/lib-dtor": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092850+00:00",
+      "sha256": "60a3d5e7af7d2047e4e974b12852b84696c3fb7be9be8cb5542aa7cfce1afbb8",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/dtor-1e591c6922ee65a5/lib-dtor.json": {
+      "bytes": 536,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.092910+00:00",
+      "sha256": "df18a64ea011821a411b8124ab6bbdaa54857a3c68b65dbae993519b890a1cca",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/dtor-proc-macro-392a0603ac06d566/dep-lib-dtor_proc_macro": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.093016+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/dtor-proc-macro-392a0603ac06d566/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093071+00:00",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/dtor-proc-macro-392a0603ac06d566/lib-dtor_proc_macro": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093134+00:00",
+      "sha256": "fd887ab3b4e83de70a0645c8265e4bcd6cebad4507573643ad52557a13fcd1fe",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/dtor-proc-macro-392a0603ac06d566/lib-dtor_proc_macro.json": {
+      "bytes": 390,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093193+00:00",
+      "sha256": "2a3eda5307eb26c0bd2f1f365116770fcc802ebcf90ec226ee005fc39ceabb99",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-87e56cbcad259dbd/dep-lib-find_msvc_tools": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.093287+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-87e56cbcad259dbd/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093342+00:00",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-87e56cbcad259dbd/lib-find_msvc_tools": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093403+00:00",
+      "sha256": "eb804e63a6d81c2d0ba74acb96b7c782d017df5a08965174110a7dab34486c20",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-87e56cbcad259dbd/lib-find_msvc_tools.json": {
+      "bytes": 370,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093462+00:00",
+      "sha256": "70deeb48f047171e7c01f71857354230a53e4a5aa7be71091440ded759511ff8",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-e9c94593d67b0f0b/dep-lib-find_msvc_tools": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.093561+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-e9c94593d67b0f0b/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093627+00:00",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-e9c94593d67b0f0b/lib-find_msvc_tools": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093691+00:00",
+      "sha256": "c82bf351c31eb648d73cf6f3d80ecf2694b1e78b07dffe1a59f9dc36b52dbc2a",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-e9c94593d67b0f0b/lib-find_msvc_tools.json": {
+      "bytes": 370,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093757+00:00",
+      "sha256": "8ae24a2f1e6695b9124bfbce6e9be1595844b1f88644e787b55161b317b8753b",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/futures-macro-dbd34b842e6f8afc/dep-lib-futures_macro": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.093858+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/futures-macro-dbd34b842e6f8afc/invoked.timestamp": {
+      "bytes": 48,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093916+00:00",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/futures-macro-dbd34b842e6f8afc/lib-futures_macro": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.093977+00:00",
+      "sha256": "583972b979974a8886e0919f8feb8637c375285360025cce5aef5f61880d9d78",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/futures-macro-dbd34b842e6f8afc/lib-futures_macro.json": {
+      "bytes": 536,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.094036+00:00",
+      "sha256": "2b8e5aaacf42c9a87cdb3e4ec70a637b2190cfe4dafeffc96e58877fe25dc98a",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/generic-array-dee2c5123f6bec65/build-script-build-script-build": {
+      "bytes": 16,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.094137+00:00",
+      "sha256": "c2969b4dd9fee8dd15f6aa21d9b935f4990d33f5e8d741bd486cf16a9104c2d8",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/generic-array-dee2c5123f6bec65/build-script-build-script-build.json": {
+      "bytes": 499,
+      "lines": 1,
+      "notes": [],
+      "previous_status": "STATIC_REVIEWED",
+      "reviewed_at": "2026-12-12T17:45:22.094194+00:00",
+      "sha256": "78d565f7de40c3bc72bf2e96688be35d2390b7bd085ca1fa8a3e140f5c0df9f1",
+      "status": "PENDING_REVALIDATION"
+    },
+    "native-module/target/release/.fingerprint/generic-array-dee2c5123f6bec65/dep-build-script-build-script-build": {
+      "bytes": 14,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "previous_status": "BLOCKED_NON_UTF8",
+      "reviewed_at": "2026-12-12T17:45:22.094293+00:00",
+      "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "status": "PENDING_REVALIDATION"
     }
   },
   "inventory_complete": false,
-  "last_batch_end": 200,
-  "last_batch_start": 0,
-  "last_run_at": "2026-12-13T07:06:39.340465+00:00",
-  "next_index": 200,
-  "schema": 1,
+  "last_batch_end": 400,
+  "last_batch_start": 200,
+  "last_run_at": "2026-12-13T19:17:17.027133+00:00",
+  "next_index": 400,
+  "not_started_count": 2482,
+  "pending_revalidation_count": 40,
+  "schema": 2,
   "semantic_audit_complete": false,
   "source_commit": "d496396679532f808316d8acc658308832665440",
-  "static_reviewed_count": 177,
+  "static_reviewed_count": 363,
   "total_files": 2922
 }
