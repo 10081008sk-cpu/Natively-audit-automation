@@ -135,8 +135,17 @@ def main():
     if history_dir.exists():
         for history_path in sorted(history_dir.glob("checkpoint-*.json")):
             historical = load_json(history_path, {})
+            history_commit = historical.get("source_commit")
             for rel, rec in historical.get("files", {}).items():
-                records.setdefault(rel, rec)
+                if rel not in records:
+                    inherited = dict(rec)
+                    inherited_status = inherited.get("status", "")
+                    if history_commit != commit and inherited_status in (
+                        "STATIC_REVIEWED", "BLOCKED_NON_UTF8", "BLOCKED_OVERSIZE"
+                    ):
+                        inherited["previous_status"] = inherited_status
+                        inherited["status"] = "PENDING_REVALIDATION"
+                    records[rel] = inherited
 
     source_changed = current_commit not in (None, commit)
     if source_changed:
