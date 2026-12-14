@@ -18,7 +18,7 @@ on:
   schedule:
     # Standard five-minute cadence. GitHub-hosted schedules are best-effort;
     # GitHub may delay or drop scheduled events, so monitor the run history.
-    - cron: "*/5 * * * *"
+    - cron: "3/5 * * * *"
 
 permissions:
   contents: write
