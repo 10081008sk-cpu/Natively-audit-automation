@@ -1,5 +1,5 @@
 {
-  "blocked_count": 940,
+  "blocked_count": 1102,
   "files": {
     ".env.example": {
       "bytes": 754,
@@ -27907,6 +27907,106 @@
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "STATIC_REVIEWED"
     },
+    "src/components/SettingsOverlay.tsx": {
+      "bytes": 91498,
+      "lines": 1624,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.633072+00:00",
+      "scanner_version": 1,
+      "sha256": "826433b824b7f6e21b995af6a173a23c17d64ef657ea634f69e1713a5e855bd2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/SettingsPopup.tsx": {
+      "bytes": 22637,
+      "lines": 419,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.639981+00:00",
+      "scanner_version": 1,
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/Solutions/SolutionCommands.tsx": {
+      "bytes": 11613,
+      "lines": 260,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.641701+00:00",
+      "scanner_version": 1,
+      "sha256": "d249c7584adcd9c11f6b0f44c78b4641f765cabadd46da710bc8a5d096b885aa",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/StartupSequence.tsx": {
+      "bytes": 18273,
+      "lines": 283,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.642632+00:00",
+      "scanner_version": 1,
+      "sha256": "a8b572436c23a3b170876fa9b423d2d0de899b0590190493d165db2a2c90900d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/SuggestionOverlay.tsx": {
+      "bytes": 6110,
+      "lines": 161,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.644034+00:00",
+      "scanner_version": 1,
+      "sha256": "b6505155bc100ae846f6309a1568d3d91579b8ac4b93d14701d74d286ba69df3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/SupportToaster.tsx": {
+      "bytes": 11940,
+      "lines": 221,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.644545+00:00",
+      "scanner_version": 1,
+      "sha256": "9e7202a57b73c80b515657434d7e6bd29310053e9ba05e500a91dfd604a56e34",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/TopSearchPill.tsx": {
+      "bytes": 21028,
+      "lines": 439,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.645487+00:00",
+      "scanner_version": 1,
+      "sha256": "418c43f2ed4077d2947becd6b6b91e2bdb539377331905da68ea8de5c343bc48",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/UpdateBanner.tsx": {
+      "bytes": 5262,
+      "lines": 130,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.656093+00:00",
+      "scanner_version": 1,
+      "sha256": "30aae43bd30e9a21fce39007e0ade153902569d86946d1c5191c8308f411186e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/UpdateModal.tsx": {
+      "bytes": 20717,
+      "lines": 376,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.656474+00:00",
+      "scanner_version": 1,
+      "sha256": "59d63ddc787e6bc54361465db849a3712005fd515817a569d6e1bb9293476410",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/WindowControls.tsx": {
+      "bytes": 3008,
+      "lines": 78,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.658026+00:00",
+      "scanner_version": 1,
+      "sha256": "b12d16d5ae3e12db4b891edc99b1d003796c7b7003f5c55e53c60b8d1b8663ce",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
     "src/components/dynamic-actions/DynamicActionBar.tsx": {
       "bytes": 4478,
       "lines": 116,
@@ -28018,14 +28118,2076 @@
       "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "STATIC_REVIEWED"
+    },
+    "src/components/settings/PhoneMirrorSettings.tsx": {
+      "bytes": 14527,
+      "lines": 267,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.629710+00:00",
+      "scanner_version": 1,
+      "sha256": "923d211e7b91516957cde9d7c9f38ecc6340314eb996f145bc5b698fca2091ee",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/settings/ProviderCard.tsx": {
+      "bytes": 12771,
+      "lines": 270,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.630959+00:00",
+      "scanner_version": 1,
+      "sha256": "aa10d9293dd4ec0ca6955e4029f5a8574bf89130b5229c091bd11297708b519a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/settings/Sidebar.tsx": {
+      "bytes": 2786,
+      "lines": 50,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.631976+00:00",
+      "scanner_version": 1,
+      "sha256": "c1f45902cae048dcefdf2820c3e8cdf21adc65e24731c005fb644f6258c635b5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/settings/WhisperSettings.tsx": {
+      "bytes": 11442,
+      "lines": 271,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.632235+00:00",
+      "scanner_version": 1,
+      "sha256": "0a80cfd0e482ec72de4a53706214e82409730782ae873ffe40e675ef552a6b88",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/trial/FreeTrialBanner.tsx": {
+      "bytes": 5496,
+      "lines": 137,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.647129+00:00",
+      "scanner_version": 1,
+      "sha256": "90aef3f68e2b8f37050166294b8cfb69a7d3a8776594bf5ac929e73324c46f93",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/trial/FreeTrialModal.tsx": {
+      "bytes": 26220,
+      "lines": 559,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.647555+00:00",
+      "scanner_version": 1,
+      "sha256": "a5de5d0b311930491e8cbecf74c7909731266e0c7239c30cdca6c60c79f82fe1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/trial/TrialPromoToaster.tsx": {
+      "bytes": 16614,
+      "lines": 335,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.649543+00:00",
+      "scanner_version": 1,
+      "sha256": "64dafb616e57502f35a3a04caa7442170c85e41a7d8051acebd87eb01c934d31",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/ChannelCard.tsx": {
+      "bytes": 6670,
+      "lines": 152,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.650892+00:00",
+      "scanner_version": 1,
+      "sha256": "88967be9fffc209c61db80e7bc9c09300f3fb0183c1b2308ccedb1c02f7d4578",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/ConnectCalendarButton.tsx": {
+      "bytes": 9588,
+      "lines": 213,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.651388+00:00",
+      "scanner_version": 1,
+      "sha256": "79e7f584c04d0b74db72b4c723fe7cd41909cd2e689d44a93b4fca71b29457cc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/GlassEffectLayer.tsx": {
+      "bytes": 5262,
+      "lines": 128,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.652194+00:00",
+      "scanner_version": 1,
+      "sha256": "ee7a60f19908686610223b2667e97d6e1df61ffc06ca82c03d1e3c36b8253cc6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/KeyBadge.tsx": {
+      "bytes": 1864,
+      "lines": 52,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.652621+00:00",
+      "scanner_version": 1,
+      "sha256": "ececb7e7999b24a7f46f740be39c98594e02e08eec6e3eeb652cef25152479d7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/KeyRecorder.tsx": {
+      "bytes": 3748,
+      "lines": 96,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.652801+00:00",
+      "scanner_version": 1,
+      "sha256": "6f67b8cd52d1286f61ba2c556f621178699aaae45ff6cdcdedcc741fe1a37167",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/ModelSelector.tsx": {
+      "bytes": 13172,
+      "lines": 254,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.653141+00:00",
+      "scanner_version": 1,
+      "sha256": "ed1df58e427d1367c7d5ed494378bd6a3bf21a8d4445e9bb84c3ad08f3e131ae",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/RollingTranscript.tsx": {
+      "bytes": 18541,
+      "lines": 320,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.654177+00:00",
+      "scanner_version": 1,
+      "sha256": "2ce0260f3b0d62486d04303742b33a62de1b5a73a437aa45cb6468ee776ccc01",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/TopPill.tsx": {
+      "bytes": 3154,
+      "lines": 99,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.655836+00:00",
+      "scanner_version": 1,
+      "sha256": "aba3efbe5a6d85f762b6e781dd99bbe5f64918387cf923b4c7ab49ad32a99ea5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/card.tsx": {
+      "bytes": 0,
+      "lines": 0,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.650835+00:00",
+      "scanner_version": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/dialog.tsx": {
+      "bytes": 1405,
+      "lines": 47,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.652045+00:00",
+      "scanner_version": 1,
+      "sha256": "d3eaab2195ff501e65ee35e5e61f1589a4d799faa499efcc359118d8aa046dbe",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/components/ui/toast.tsx": {
+      "bytes": 3413,
+      "lines": 121,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.655583+00:00",
+      "scanner_version": 1,
+      "sha256": "28c956ee85cc78dccd07f47634d3c0e406fc7aa451ddffb4dd521da126729329",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/config/languages.ts": {
+      "bytes": 921,
+      "lines": 35,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.658315+00:00",
+      "scanner_version": 1,
+      "sha256": "97b0fd104477e2485e01233c0da02cd875618f84cf2bad4a2782388db9fc874d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/config/stt.constants.ts": {
+      "bytes": 5018,
+      "lines": 143,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.658415+00:00",
+      "scanner_version": 1,
+      "sha256": "57860533a8e9bf55533c2460952296b61b4c1b6247547c8748f82a300a6820d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/config/urls.ts": {
+      "bytes": 811,
+      "lines": 20,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.658769+00:00",
+      "scanner_version": 1,
+      "sha256": "d90a97846f9486d97b5e1bbf5e562f1486ecc8628a8528629263e11ef0cc3d2f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/font/Inter-4.1/Inter.ttc": {
+      "bytes": 13172948,
+      "notes": [
+        "Skipped content scan: file exceeds 2 MiB safety limit."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.708082+00:00",
+      "scanner_version": 1,
+      "sha256": "ea4e3d9970b9b6b566110a1b0e13635fe235280b83dd2443dcb3faca1e2456ef",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_OVERSIZE"
+    },
+    "src/font/Inter-4.1/InterVariable-Italic.ttf": {
+      "bytes": 910252,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.709183+00:00",
+      "scanner_version": 1,
+      "sha256": "d6f1f6a172d9e588438db9f986fd5cfad7b30f644374080a8a9d4d91e344586f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/InterVariable.ttf": {
+      "bytes": 879708,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.710049+00:00",
+      "scanner_version": 1,
+      "sha256": "4989b125924991b90d05b2d16e0e388c48f7d5bb8b30539bbf9c755278d0ccaf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/LICENSE.txt": {
+      "bytes": 4380,
+      "lines": 93,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.710192+00:00",
+      "scanner_version": 1,
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-Black.otf": {
+      "bytes": 626660,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.659307+00:00",
+      "scanner_version": 1,
+      "sha256": "da79284ab25b9630e62d967d84fe1c3a1766fa2d7eb39314849ceb3b0759c362",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-BlackItalic.otf": {
+      "bytes": 598396,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.660137+00:00",
+      "scanner_version": 1,
+      "sha256": "54302c38cf020111ea06deaa137ba0c17b703d0f8acf0a5cd37f054c09f11c51",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-Bold.otf": {
+      "bytes": 631880,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.660662+00:00",
+      "scanner_version": 1,
+      "sha256": "9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-BoldItalic.otf": {
+      "bytes": 609372,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.661350+00:00",
+      "scanner_version": 1,
+      "sha256": "84e07cd77951a855c668f71e63af261f42d019dc80e963326b4c560b1fca8dcd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-ExtraBold.otf": {
+      "bytes": 633580,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.661878+00:00",
+      "scanner_version": 1,
+      "sha256": "db2643a54b9c2492e99cd70f73702906d1677aedde969f63bffd4cbc3789ad6d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-ExtraBoldItalic.otf": {
+      "bytes": 608668,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.662443+00:00",
+      "scanner_version": 1,
+      "sha256": "8ca47cd667caebb133732d7f4d50022385d9d27c23a272b9520afc841ae75c70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-ExtraLight.otf": {
+      "bytes": 593100,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.662925+00:00",
+      "scanner_version": 1,
+      "sha256": "09c80155d69174316313b9b81eabacea453aa76817f8fd4be9c3c263034b67f9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-ExtraLightItalic.otf": {
+      "bytes": 582880,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.663408+00:00",
+      "scanner_version": 1,
+      "sha256": "192a8080af58199aa5954ccf254ed44ffd8b09944807d8f2010b9b36f4343818",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-Italic.otf": {
+      "bytes": 589784,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.663882+00:00",
+      "scanner_version": 1,
+      "sha256": "3bdf49f72ad2f2959a2619ceef700784504f6d17f502e2e2bc6edce5d43ca631",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-Light.otf": {
+      "bytes": 612020,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.664385+00:00",
+      "scanner_version": 1,
+      "sha256": "0817fd071377740a8e1cba673baf2c726ef5e5c4e6e0962c6e5bdc096329586d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-LightItalic.otf": {
+      "bytes": 592672,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.664856+00:00",
+      "scanner_version": 1,
+      "sha256": "8a82ddbbea502c53257e021de334990f3db64b4d78b03abbb713e405603188d0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-Medium.otf": {
+      "bytes": 627988,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.665357+00:00",
+      "scanner_version": 1,
+      "sha256": "6c222ed2c3660524dd0c14fb745e00fee65c5361ab28f60fba6730bf4e648763",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-MediumItalic.otf": {
+      "bytes": 605956,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.665856+00:00",
+      "scanner_version": 1,
+      "sha256": "e19606d43736c84eae63cd4934d9d877e36bc615a8e0bcfc98d87fb037b9826f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-Regular.otf": {
+      "bytes": 609600,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.666368+00:00",
+      "scanner_version": 1,
+      "sha256": "d4f2b9e148059a15f014cb0f0b8fea8cd11bfa447dd483bedf1b0adc0e2ba799",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-SemiBold.otf": {
+      "bytes": 629912,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.666871+00:00",
+      "scanner_version": 1,
+      "sha256": "0a4d30778fa2dc239368d90fd854b88b27e7ede737450da72686a90eca66f02c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-SemiBoldItalic.otf": {
+      "bytes": 608028,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.667373+00:00",
+      "scanner_version": 1,
+      "sha256": "a350102650a86612efa66e0291315dba24be43e1f3716359c17d365376bea11e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-Thin.otf": {
+      "bytes": 580244,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.667849+00:00",
+      "scanner_version": 1,
+      "sha256": "cac20f7a0c98f45770b098f3eea4bbf5ca020f91602ae119342198dfca14107c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/Inter-ThinItalic.otf": {
+      "bytes": 575340,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.668311+00:00",
+      "scanner_version": 1,
+      "sha256": "d33dd9cdf84781e35accad58086a13b494cfac33f35d2eca697579a11a86b6f5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-Black.otf": {
+      "bytes": 623980,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.668797+00:00",
+      "scanner_version": 1,
+      "sha256": "84ca5a51b3303c01b48cdd271637d3d20c263e09d00ec0ff2a945f122492a4d0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-BlackItalic.otf": {
+      "bytes": 596692,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.669277+00:00",
+      "scanner_version": 1,
+      "sha256": "23567c0b610fc7a7687cadf0becd0826798fedfadfc9e1667917d62d19efbef4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-Bold.otf": {
+      "bytes": 629020,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.669782+00:00",
+      "scanner_version": 1,
+      "sha256": "d7a7394984bbb3bc3c3e507a6618d34e006c94f27c7105d0ef4376667aeaf4ee",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-BoldItalic.otf": {
+      "bytes": 603476,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.670294+00:00",
+      "scanner_version": 1,
+      "sha256": "095f2bd9b95275826bd361f80ce40b3619b4cb586c7bc4f64d5210cedb29fd89",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-ExtraBold.otf": {
+      "bytes": 629712,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.670787+00:00",
+      "scanner_version": 1,
+      "sha256": "0c69ed0a858246e986f4205947fdb631cf0e0eda00bee13e3665e0745d47786b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-ExtraBoldItalic.otf": {
+      "bytes": 605612,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.671280+00:00",
+      "scanner_version": 1,
+      "sha256": "fe8ecdf422116dbd380707fdde10377aa6c23883b5f6bf5b024ca8ddbf001598",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-ExtraLight.otf": {
+      "bytes": 588108,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.671752+00:00",
+      "scanner_version": 1,
+      "sha256": "ce77d43ea6954950cdf0b72525a06555a2570e24c030a7ce28142aaf360b6f0b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-ExtraLightItalic.otf": {
+      "bytes": 579136,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.672221+00:00",
+      "scanner_version": 1,
+      "sha256": "95803132d2f383a629ec49f3b090f1520a8afec281936c4bd6f520271856c7ff",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-Italic.otf": {
+      "bytes": 587700,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.672683+00:00",
+      "scanner_version": 1,
+      "sha256": "1aebd4cf46aadb7c59eca4007f41c6725cafc082876833b4c92543f5444f2cdb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-Light.otf": {
+      "bytes": 606920,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.673166+00:00",
+      "scanner_version": 1,
+      "sha256": "86038978bb5204bce49cd306586d88dd325010bac065099b8588f8bbe8a94391",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-LightItalic.otf": {
+      "bytes": 590688,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.673628+00:00",
+      "scanner_version": 1,
+      "sha256": "5a84fbda0aa0b5c77dcf98eae361c4af1791ee952d443195b8947e11b2fc2225",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-Medium.otf": {
+      "bytes": 623380,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.674146+00:00",
+      "scanner_version": 1,
+      "sha256": "9a17712bbd6da13b7ce9beb056d19fe15648799a11d5c35f8086a1270a0d13b2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-MediumItalic.otf": {
+      "bytes": 599904,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.674625+00:00",
+      "scanner_version": 1,
+      "sha256": "50dc3f67a6b9c73e4174538c908d3970b6cff847258ab00deaffd75eaa67348d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-Regular.otf": {
+      "bytes": 608160,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.675108+00:00",
+      "scanner_version": 1,
+      "sha256": "35c1f7437dd6d63f4e60a49144df4b4e4edc190e13ffc1e54b86083747fe3acf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-SemiBold.otf": {
+      "bytes": 625296,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.675595+00:00",
+      "scanner_version": 1,
+      "sha256": "991234562ac06b47aefa2ca4d4ff74360a164a5653ec05357816fc4ffe3ca8a2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-SemiBoldItalic.otf": {
+      "bytes": 601772,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.676078+00:00",
+      "scanner_version": 1,
+      "sha256": "fabf4d338bcd65d9d4d9b051ec40d787aa4b9bff526af954c0ab90189d4ee8d4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-Thin.otf": {
+      "bytes": 575268,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.676533+00:00",
+      "scanner_version": 1,
+      "sha256": "19603bb14a8639d7ed6bbaaa93dc0769cacd37a0aa42be8683b8fc10fc71863c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/otf/InterDisplay-ThinItalic.otf": {
+      "bytes": 570776,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.676969+00:00",
+      "scanner_version": 1,
+      "sha256": "8077baefe0ac4bd21391421eda7b592c46e0dde3b098dbec96f941f1142774a2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-Black.ttf": {
+      "bytes": 419968,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.677339+00:00",
+      "scanner_version": 1,
+      "sha256": "6342d3ea6dc088b43867f615e807d898adf100c93edb978b8e52c5eb71a264da",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-BlackItalic.ttf": {
+      "bytes": 428036,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.677685+00:00",
+      "scanner_version": 1,
+      "sha256": "1737f7d5b391520e9adcc3ea8c730a0854fe6fdd9b9c93c4100c89beb215a931",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-Bold.ttf": {
+      "bytes": 420428,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.678069+00:00",
+      "scanner_version": 1,
+      "sha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-BoldItalic.ttf": {
+      "bytes": 425296,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.678414+00:00",
+      "scanner_version": 1,
+      "sha256": "948405a16cdc62701da5f4005ed068ca5f4d27061d98f7974ccfc37831d9581d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-ExtraBold.ttf": {
+      "bytes": 421796,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.678742+00:00",
+      "scanner_version": 1,
+      "sha256": "e6756ad5690b77606aa62249a7b420d9902d45cae4b0048a24911fd4324b0a22",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-ExtraBoldItalic.ttf": {
+      "bytes": 428284,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.679096+00:00",
+      "scanner_version": 1,
+      "sha256": "31b58a00cb9e8d00cb936057285282310e81d2f834461264c543c96983af64a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-ExtraLight.ttf": {
+      "bytes": 414676,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.679437+00:00",
+      "scanner_version": 1,
+      "sha256": "f3c7079d9eb4a799251a844acea9eb55f99094479306e2ac1bee875dd9f7ae80",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-ExtraLightItalic.ttf": {
+      "bytes": 420260,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.679768+00:00",
+      "scanner_version": 1,
+      "sha256": "22fca887d9a9336e8a29601b19683947a57b53911c74e251c3657ee798635275",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-Italic.ttf": {
+      "bytes": 417388,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.680118+00:00",
+      "scanner_version": 1,
+      "sha256": "bbc051dd204b5019a1aa0bc0ae2aa8a05ab13e7a3f979fa357631dc7feb6833a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-Light.ttf": {
+      "bytes": 412844,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.680450+00:00",
+      "scanner_version": 1,
+      "sha256": "164414f0aacbe98a7e64addc43f7b3bfd2e32f7b90e101feeab227f14c371bda",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-LightItalic.ttf": {
+      "bytes": 419468,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.680772+00:00",
+      "scanner_version": 1,
+      "sha256": "c3f9efa776957eefaeac8a2991a990fd1bba6cb928dbaeab7abd0655f3a7693c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-Medium.ttf": {
+      "bytes": 417300,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.681122+00:00",
+      "scanner_version": 1,
+      "sha256": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-MediumItalic.ttf": {
+      "bytes": 423452,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.681463+00:00",
+      "scanner_version": 1,
+      "sha256": "51c2c8d7c36f7c26e6e2678b5c3069b329bde9a081154553b0f5bc2d4fc14075",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-Regular.ttf": {
+      "bytes": 411640,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.681800+00:00",
+      "scanner_version": 1,
+      "sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-SemiBold.ttf": {
+      "bytes": 419744,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.682165+00:00",
+      "scanner_version": 1,
+      "sha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-SemiBoldItalic.ttf": {
+      "bytes": 423976,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.682512+00:00",
+      "scanner_version": 1,
+      "sha256": "eff2930c3d3b35d3fcf5f76252b6baef4c3e907d9d2fde1d16cf5d417f8deef4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-Thin.ttf": {
+      "bytes": 406736,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.682844+00:00",
+      "scanner_version": 1,
+      "sha256": "22453f995345e5618d539315a8501f4c74ca41d1898ce44e7d1b8206f0d097d4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/Inter-ThinItalic.ttf": {
+      "bytes": 413532,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.683195+00:00",
+      "scanner_version": 1,
+      "sha256": "d89ffb2849ef91246283de40a929f671b6e0c8ad1c235701f9362fb0406b4cce",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-Black.ttf": {
+      "bytes": 417540,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.683540+00:00",
+      "scanner_version": 1,
+      "sha256": "25460b0d5b3afd9764d63cf838f94145af624f8d4c9d20e0f74116be42878b32",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-BlackItalic.ttf": {
+      "bytes": 424796,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.683881+00:00",
+      "scanner_version": 1,
+      "sha256": "d4f3426d62f37f4960352201d109b07f4d50e689e321938770af1ca2d4729c67",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-Bold.ttf": {
+      "bytes": 418856,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.684230+00:00",
+      "scanner_version": 1,
+      "sha256": "b74c8e0dd744b3347faca4c96bc7b2e32f7d6f62300a79b1d1a99331e44a5bc4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-BoldItalic.ttf": {
+      "bytes": 424108,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.684569+00:00",
+      "scanner_version": 1,
+      "sha256": "71e7d3709238b1c21b107ba6433d3a87c6377041a507afd9cf7de3c36ab585f2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-ExtraBold.ttf": {
+      "bytes": 419716,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.684894+00:00",
+      "scanner_version": 1,
+      "sha256": "776d88313defcd42d33bc43bddcba6fc1e93ee3eaeca1c1ded2eacf2baec9d24",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-ExtraBoldItalic.ttf": {
+      "bytes": 426808,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.685243+00:00",
+      "scanner_version": 1,
+      "sha256": "857cf06880d9fe99f9d588a64386b875c2d7001c43624e086d0b8424b55bf415",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-ExtraLight.ttf": {
+      "bytes": 407212,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.685585+00:00",
+      "scanner_version": 1,
+      "sha256": "0d6606f81e4e5e98255e5194138229056380a74fcdebd779d4616d9ebc2819ed",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-ExtraLightItalic.ttf": {
+      "bytes": 413420,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.685927+00:00",
+      "scanner_version": 1,
+      "sha256": "9d055889c083f1f8869a2a9ea1440da9168e996f589ae43a36415a27c857a37b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-Italic.ttf": {
+      "bytes": 414908,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.686294+00:00",
+      "scanner_version": 1,
+      "sha256": "20cf47556669f80d12966d2f5eac5054b7486ce5d076feb744dbe24842e2593b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-Light.ttf": {
+      "bytes": 413164,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.686636+00:00",
+      "scanner_version": 1,
+      "sha256": "1d6072bc7807fa7bf08a6d273368f04ac68e77438258f32975057a61c8772811",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-LightItalic.ttf": {
+      "bytes": 418544,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.686968+00:00",
+      "scanner_version": 1,
+      "sha256": "07d4f953666f6e60022fc2fd6e62c48fe616bff7f2bf7eeaaeebc8febd01bfc9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-Medium.ttf": {
+      "bytes": 416668,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.687330+00:00",
+      "scanner_version": 1,
+      "sha256": "99665c256585aeaab2d06950c2d7715cca8fd7883c2d0e7a421b8b287e1f17de",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-MediumItalic.ttf": {
+      "bytes": 422252,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.687681+00:00",
+      "scanner_version": 1,
+      "sha256": "443cfbc6d8013dd0c6f4f2a3952ee02a3b84a1ba44fd1456419b7e4f96f8c2a2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-Regular.ttf": {
+      "bytes": 408972,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.688009+00:00",
+      "scanner_version": 1,
+      "sha256": "99614bda7ff423aaf470990692dd93613a5971ab4446e4a6d5a83b3d74865074",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-SemiBold.ttf": {
+      "bytes": 418540,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.688363+00:00",
+      "scanner_version": 1,
+      "sha256": "0310d7a325896129730c6c8cf9a6e0f81ee258bedf77b1ff059b2a7b75f74e02",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-SemiBoldItalic.ttf": {
+      "bytes": 424544,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.688694+00:00",
+      "scanner_version": 1,
+      "sha256": "7ff566a2fb8e811f6c846050444c3638b7d370fa3aabd08758fb8a0a2012b1ee",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-Thin.ttf": {
+      "bytes": 402828,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.689013+00:00",
+      "scanner_version": 1,
+      "sha256": "52762c933467ae114fd5b862c8cffdc289c8f93ef4073782fec1238d3d4a66df",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/ttf/InterDisplay-ThinItalic.ttf": {
+      "bytes": 408668,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.689365+00:00",
+      "scanner_version": 1,
+      "sha256": "c3fc28a382edd767041e5ce3cf669cf8b09a150cffbe2086f798e8c5097fd257",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-Black.woff2": {
+      "bytes": 142288,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.689523+00:00",
+      "scanner_version": 1,
+      "sha256": "08190633a5722827f6e257ba74bf4c16a88b536406ee199c3a799a1746d111df",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-BlackItalic.woff2": {
+      "bytes": 149844,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.689666+00:00",
+      "scanner_version": 1,
+      "sha256": "1c87a940e73264b8f47c524ed5f51153d3ab0485f01af4e00c7064774d6a0230",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-Bold.woff2": {
+      "bytes": 144636,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.689821+00:00",
+      "scanner_version": 1,
+      "sha256": "98c66e49c299c5675426bf5562b1876c2b6b9bd8dc90a8922a49703ed4848813",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-BoldItalic.woff2": {
+      "bytes": 151544,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.689977+00:00",
+      "scanner_version": 1,
+      "sha256": "3bb07493d5cecdc45082e41693b35b0c6f59236c1d941faddf068301209d2edf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-ExtraBold.woff2": {
+      "bytes": 144568,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.690136+00:00",
+      "scanner_version": 1,
+      "sha256": "22fb4a09acb591660e0a6be4a611dfb683c5f4b3213dad584209e6f452f0bea0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-ExtraBoldItalic.woff2": {
+      "bytes": 152244,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.690288+00:00",
+      "scanner_version": 1,
+      "sha256": "3fbea73bdb9b772b169bda6eec12ec8be7ea1eb14e6c8ffbc9df0b9f48b1d19a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-ExtraLight.woff2": {
+      "bytes": 141380,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.690426+00:00",
+      "scanner_version": 1,
+      "sha256": "e7ec1a25ab9bded2f968d8fcfd1aafeaec143ec14fd03684ced1c75311465acb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-ExtraLightItalic.woff2": {
+      "bytes": 148124,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.690615+00:00",
+      "scanner_version": 1,
+      "sha256": "3dd98d96bf6eb00f7c7eaa47031a1d40995d914c86f92bba318d0a7157abfd18",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-Italic.woff2": {
+      "bytes": 147360,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.690753+00:00",
+      "scanner_version": 1,
+      "sha256": "2ed981074b03731b7f89346ee81ca027961381c830ad831abf28eca269f6eb74",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-Light.woff2": {
+      "bytes": 142268,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.690889+00:00",
+      "scanner_version": 1,
+      "sha256": "6ee2d73d12b1510a6927dbe48ded74323a562197b60bc391ccf918d17e4d0074",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-LightItalic.woff2": {
+      "bytes": 148972,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.691030+00:00",
+      "scanner_version": 1,
+      "sha256": "ee4cfd6bb42895afda52d21dc68ed1c05f56761d0e8845bbb2dbdaea5a990407",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-Medium.woff2": {
+      "bytes": 143664,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.691198+00:00",
+      "scanner_version": 1,
+      "sha256": "7e80d9f65861ee6836a0081d4e75d88fb8789e5651d05edbc49640442a9610ee",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-MediumItalic.woff2": {
+      "bytes": 150760,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.691340+00:00",
+      "scanner_version": 1,
+      "sha256": "d66539fe921d49550506603ae959e628e5994f40b1cf3d5a8f69abd37ae341b3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-Regular.woff2": {
+      "bytes": 140944,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.691485+00:00",
+      "scanner_version": 1,
+      "sha256": "338239f6b590b8ced3bf857654d32da3fd3663294cd3003651ed57aa3abd7aa1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-SemiBold.woff2": {
+      "bytes": 144628,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.691625+00:00",
+      "scanner_version": 1,
+      "sha256": "5013f48d77ab627b1db7c2415914284ef09abc3f60a8e0d0d8f3cd1bfebefb5e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-SemiBoldItalic.woff2": {
+      "bytes": 151084,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.691765+00:00",
+      "scanner_version": 1,
+      "sha256": "938aa556bc98431849b58a940257f5d885de124dfa80ac74fdc01b2e29a6a79b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-Thin.woff2": {
+      "bytes": 136572,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.691894+00:00",
+      "scanner_version": 1,
+      "sha256": "c91dd7b4397d4c861c4a583ae7a1a138c4cbd6fd4583117720ee292b7ad27ec6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/Inter-ThinItalic.woff2": {
+      "bytes": 144324,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.692030+00:00",
+      "scanner_version": 1,
+      "sha256": "f2809d25a98b7faca52a942b2379428315e6da03d25fed00e4d07f2da57e4bd0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-Black.woff2": {
+      "bytes": 141144,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.692190+00:00",
+      "scanner_version": 1,
+      "sha256": "e2042d479d864db26eda3688b4dd7415558ec2a44676364b31f236d8626d32f8",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-BlackItalic.woff2": {
+      "bytes": 147768,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.692331+00:00",
+      "scanner_version": 1,
+      "sha256": "2b052ac04287c20c6cdc9cb5fb6d6d5e6ec9ecdede082cffdee69012ae57f45d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-Bold.woff2": {
+      "bytes": 142444,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.692465+00:00",
+      "scanner_version": 1,
+      "sha256": "4f6407db0c71819db5170735377ec858fbd3f64afab991b4024a128519cebb72",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-BoldItalic.woff2": {
+      "bytes": 150296,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.692604+00:00",
+      "scanner_version": 1,
+      "sha256": "111a40157dae600af6082c4bdf96dd7020c968d1d74df6446c22e22f3706d40c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-ExtraBold.woff2": {
+      "bytes": 143076,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.692741+00:00",
+      "scanner_version": 1,
+      "sha256": "cddce4581a0e0bb13ad250609b58feba0caeea5b80e5962ad85e3a2c0d304f38",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-ExtraBoldItalic.woff2": {
+      "bytes": 150816,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.692879+00:00",
+      "scanner_version": 1,
+      "sha256": "fdb59af190a1cbeac3fde277ff07f88dc247735230496941e19625625fe4b633",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-ExtraLight.woff2": {
+      "bytes": 140144,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.693013+00:00",
+      "scanner_version": 1,
+      "sha256": "a1e3f62e0a54af766c9b3fc05c1108c757460b0b97adfecc40f5b215bc0eca24",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-ExtraLightItalic.woff2": {
+      "bytes": 147476,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.693176+00:00",
+      "scanner_version": 1,
+      "sha256": "76eecac0f5fb422dc0e53a7d9a1779209bb1045e253756b44383d638b8abeba4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-Italic.woff2": {
+      "bytes": 145220,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.693316+00:00",
+      "scanner_version": 1,
+      "sha256": "6faa154e6748f861612a9cd3ac6fc95969387903328d7460ed7e9fe902a052b6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-Light.woff2": {
+      "bytes": 140952,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.693450+00:00",
+      "scanner_version": 1,
+      "sha256": "65d5782192d661540c8c27d26490f8df34c06d9724d6b0967332915bb24369bd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-LightItalic.woff2": {
+      "bytes": 148348,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.693622+00:00",
+      "scanner_version": 1,
+      "sha256": "d601bc8b56fca7927e46a45d6e4d85e6ddda2895fb4b78451ca93424cd204826",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-Medium.woff2": {
+      "bytes": 142220,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.693768+00:00",
+      "scanner_version": 1,
+      "sha256": "b42f614aea53987890640750c471d665ae109cea808cadf3fe25a0df8d25e4c2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-MediumItalic.woff2": {
+      "bytes": 150080,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.693923+00:00",
+      "scanner_version": 1,
+      "sha256": "49161ebde0a56e2bc06280d25bb24d4743ec3d02f2c58faedcff45fdc8983b6d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-Regular.woff2": {
+      "bytes": 137584,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.694078+00:00",
+      "scanner_version": 1,
+      "sha256": "4da7f83ac92e735dbe6fb1c0dc68d61f2ea32654203b601bfe492a727046d12c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-SemiBold.woff2": {
+      "bytes": 142824,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.694225+00:00",
+      "scanner_version": 1,
+      "sha256": "e052cab76f620b165fdba8d6f2c28bd38aa70dda1aeda1cac8ff985b8d2575ad",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-SemiBoldItalic.woff2": {
+      "bytes": 150516,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.694366+00:00",
+      "scanner_version": 1,
+      "sha256": "934518371bb150e5b196482707545ab6cae2a5b8bb97760c82f11dcfa7eae79d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-Thin.woff2": {
+      "bytes": 135532,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.694495+00:00",
+      "scanner_version": 1,
+      "sha256": "766a5e5a5d5d8dc94d9fc5f61dabcbff295f4db68bf8a290e8791751ed4a65fa",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/extras/woff-hinted/InterDisplay-ThinItalic.woff2": {
+      "bytes": 143260,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.694629+00:00",
+      "scanner_version": 1,
+      "sha256": "158b6ced81a2be3b81cdc691759b4a303f2f728b9bed2015d0bae3c82bcd9fdb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/help.txt": {
+      "bytes": 5813,
+      "lines": 166,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.694674+00:00",
+      "scanner_version": 1,
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/font/Inter-4.1/web/Inter-Black.woff2": {
+      "bytes": 111668,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.710600+00:00",
+      "scanner_version": 1,
+      "sha256": "12ed0eed6749099b46c7b2e8198dc30c2d7e0f2a4e5fb1d12f0b6ae2c4f33cc4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-BlackItalic.woff2": {
+      "bytes": 118420,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.710730+00:00",
+      "scanner_version": 1,
+      "sha256": "308e101141e9dee3b6b121614da03969eb8179886975a9eeb5348021b04368fe",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-Bold.woff2": {
+      "bytes": 114840,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.710850+00:00",
+      "scanner_version": 1,
+      "sha256": "fa888127b6da015b65569f0351f3b5c391ad928904951f1c20e9f8462a8d95ea",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-BoldItalic.woff2": {
+      "bytes": 121500,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.710971+00:00",
+      "scanner_version": 1,
+      "sha256": "4a10532d76c90c4597c0ad4bfc9284600e597d3012dd1ec16c1d44e0ad0058ab",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-ExtraBold.woff2": {
+      "bytes": 114856,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.711109+00:00",
+      "scanner_version": 1,
+      "sha256": "6f75025856f8db1b2186e9cb89be9de9894932c8b7b20f4df5e65916ff714e34",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-ExtraBoldItalic.woff2": {
+      "bytes": 121516,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.711243+00:00",
+      "scanner_version": 1,
+      "sha256": "53bb20ba292e2ac28a0777bf0f56f31b98be432a3cc04359e2eb608c758349c7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-ExtraLight.woff2": {
+      "bytes": 112728,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.711365+00:00",
+      "scanner_version": 1,
+      "sha256": "ba4fc81dbb25871f1bcabc664b1e37703fca0a05f7248a923e7db497c6d211cc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-ExtraLightItalic.woff2": {
+      "bytes": 119320,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.711485+00:00",
+      "scanner_version": 1,
+      "sha256": "38bad3a6a9ad1a7fcd8082e6423ba5e0baea16598f2cf304e527844f697e32b2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-Italic.woff2": {
+      "bytes": 117700,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.711604+00:00",
+      "scanner_version": 1,
+      "sha256": "2d078cb3bc8f934740d53b39dd23b0678f2f97477e49ec785dd9d8acd8b96bfc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-Light.woff2": {
+      "bytes": 112592,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.711719+00:00",
+      "scanner_version": 1,
+      "sha256": "e111a1e2ad914ccda9179b95e83fb10234dd52a1932e0b93c480476227983fd9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-LightItalic.woff2": {
+      "bytes": 119608,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.711834+00:00",
+      "scanner_version": 1,
+      "sha256": "050265b27d11860a26c66c054210852661abb5d229c4e0bb3525757a830f3790",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-Medium.woff2": {
+      "bytes": 114348,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.711945+00:00",
+      "scanner_version": 1,
+      "sha256": "0ff3e94614e1493eb556314fd247ae6c4a85a7783b4cc86be539940cf83f2a48",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-MediumItalic.woff2": {
+      "bytes": 120784,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.712079+00:00",
+      "scanner_version": 1,
+      "sha256": "1b0df503de488a92082a8c5d72ddc4c0229183ceb645ae1c25c2d0d63778517c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-Regular.woff2": {
+      "bytes": 111268,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.712201+00:00",
+      "scanner_version": 1,
+      "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-SemiBold.woff2": {
+      "bytes": 114812,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.712315+00:00",
+      "scanner_version": 1,
+      "sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-SemiBoldItalic.woff2": {
+      "bytes": 121416,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.712432+00:00",
+      "scanner_version": 1,
+      "sha256": "5e2a2bc3b5b9af0644f005693b10499dab18065d6aedbf46c8b74ccede27daeb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-Thin.woff2": {
+      "bytes": 109548,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.712545+00:00",
+      "scanner_version": 1,
+      "sha256": "70ca998635d9fc627dede8108f04d0989e6e03346183f0ad0917723e790f6973",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/Inter-ThinItalic.woff2": {
+      "bytes": 116880,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.712657+00:00",
+      "scanner_version": 1,
+      "sha256": "930d666b74e0dc0c26c2821f5643b701f8a41beaf3bb95ce146298104f29169c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Black.woff2": {
+      "bytes": 110308,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.713515+00:00",
+      "scanner_version": 1,
+      "sha256": "05650cb83c70fda2a465eade0c0a1a6c25d37ec49df3cd74b7e564683f9729f1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-BlackItalic.woff2": {
+      "bytes": 116820,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.713633+00:00",
+      "scanner_version": 1,
+      "sha256": "9746bf2bd43fe158144b83ede747088e80396daad55b9e6ea7232e0e22ee6fce",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Bold.woff2": {
+      "bytes": 113556,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.713755+00:00",
+      "scanner_version": 1,
+      "sha256": "23bc37619593377e128f24660fedb2869d18277b4026cb46e5637be7643faf91",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-BoldItalic.woff2": {
+      "bytes": 120432,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.713885+00:00",
+      "scanner_version": 1,
+      "sha256": "5a0fe1f01b8777fab4a5f73c757743fa52579c7723b0291777625cb53c0a792a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ExtraBold.woff2": {
+      "bytes": 113636,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.714002+00:00",
+      "scanner_version": 1,
+      "sha256": "97eeee5a6f4f22fef1f607cf8836104d65968f03e59bc068a7586bf18364a8a7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ExtraBoldItalic.woff2": {
+      "bytes": 120712,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.714139+00:00",
+      "scanner_version": 1,
+      "sha256": "159b72ba47887032915420aa1445ae6768197e7ea732230182998f14d1cdb932",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ExtraLight.woff2": {
+      "bytes": 113108,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.714260+00:00",
+      "scanner_version": 1,
+      "sha256": "9031b6d2a1a559753d50b311ecb463ddf7acaaae1d992a7e9b009620d8ce6def",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ExtraLightItalic.woff2": {
+      "bytes": 120124,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.714382+00:00",
+      "scanner_version": 1,
+      "sha256": "e8d7078160ef92b82c2123857c1b3aefaa4a795a44b56df5fe3edade60d81576",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Italic.woff2": {
+      "bytes": 116988,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.714498+00:00",
+      "scanner_version": 1,
+      "sha256": "dfd398d7372b61278e1505bfbdfc5ab0f6511ef887a47a2c90c13475eae585da",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Light.woff2": {
+      "bytes": 112976,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.714608+00:00",
+      "scanner_version": 1,
+      "sha256": "01dd2d491ed863177e61f6e9458813baa85453ad97b32c5c1216927d4eebfe65",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-LightItalic.woff2": {
+      "bytes": 119692,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.714726+00:00",
+      "scanner_version": 1,
+      "sha256": "59b5be56306fd353d067aa6995c2c92bc3feb3ace73684d94e3c6e73fe2beaac",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Medium.woff2": {
+      "bytes": 113476,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.714838+00:00",
+      "scanner_version": 1,
+      "sha256": "f1227907684853882ad00d7f97ce9f64bc17b89a2a291a7d4ec84fccfa442934",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-MediumItalic.woff2": {
+      "bytes": 120560,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.714952+00:00",
+      "scanner_version": 1,
+      "sha256": "6bf254c1a65c806c019f52818add66747da83595a314112917911bcf5fa2f5c5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Regular.woff2": {
+      "bytes": 108948,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.715076+00:00",
+      "scanner_version": 1,
+      "sha256": "3a9463a58c3e7ba1e3cd65b5dbff91a35c508ff78a104cd1121feff83efeb787",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-SemiBold.woff2": {
+      "bytes": 113772,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.715196+00:00",
+      "scanner_version": 1,
+      "sha256": "d9f63a82b826fb0117c92715c3a52a2d2247bc321bc39341420bf52d91e8277a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-SemiBoldItalic.woff2": {
+      "bytes": 120468,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.715318+00:00",
+      "scanner_version": 1,
+      "sha256": "dd9d78314bdd5062302a73c7e2954008bab8158304fa7ac4f0ea8977b841dccb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Thin.woff2": {
+      "bytes": 108820,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.715428+00:00",
+      "scanner_version": 1,
+      "sha256": "21cfe42e7f1031b410e247ed199f43fc362415af81b3a8e442a97f63b4dbe327",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ThinItalic.woff2": {
+      "bytes": 116040,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.715540+00:00",
+      "scanner_version": 1,
+      "sha256": "eff21589eacf1f6a596191038d7b47b4dd2455a096b175bb3572ecb6d026a611",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterVariable-Italic.woff2": {
+      "bytes": 387976,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.715825+00:00",
+      "scanner_version": 1,
+      "sha256": "e564f652916db6c139570fefb9524a77c4d48f30c92928de9db19b6b5c7a262a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/InterVariable.woff2": {
+      "bytes": 352240,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.716119+00:00",
+      "scanner_version": 1,
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Inter-4.1/web/inter.css": {
+      "bytes": 10510,
+      "lines": 149,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.712707+00:00",
+      "scanner_version": 1,
+      "sha256": "868d674eb57814ea39415af15132b4077ccdc081b1c8e15cf31e652e12bf3cc9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/font/Masterfont - Celeb MF Light.otf": {
+      "bytes": 45552,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.716216+00:00",
+      "scanner_version": 1,
+      "sha256": "f24c02dd53891a755bfaac287bfccdb782f97cf18e086adb2db985243b9308c3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/font/Masterfont - Celeb MF Medium.otf": {
+      "bytes": 45024,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.716289+00:00",
+      "scanner_version": 1,
+      "sha256": "93e28fd1f599281cff108fc4afe06d575249b54860706f162781b1947206936b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/hooks/useLazyLoad.ts": {
+      "bytes": 1016,
+      "lines": 40,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.716328+00:00",
+      "scanner_version": 1,
+      "sha256": "204694b0d59b68f6466e7abcc94a18084aadd8ff1f1716fe57da2cbaf93933e1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/hooks/useResolvedTheme.ts": {
+      "bytes": 1149,
+      "lines": 35,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.716440+00:00",
+      "scanner_version": 1,
+      "sha256": "1b62779cde9374b00903459f17438bf06c6dfd24bc118e2a7b4d7578d38ba95b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/hooks/useShortcuts.ts": {
+      "bytes": 13945,
+      "lines": 318,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.716571+00:00",
+      "scanner_version": 1,
+      "sha256": "701dbc869671ee2519540d6b37e269865872eaeb7ceaa45e184a712cf7302dcf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/hooks/useStreamBuffer.ts": {
+      "bytes": 1987,
+      "lines": 60,
+      "notes": [],
+      "reviewed_at": "2026-12-14T11:41:22.717623+00:00",
+      "scanner_version": 1,
+      "sha256": "46f22d4db83077d6996fc9d46f89eddd3b9ab998d46796b7f64fdd6849889a78",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "STATIC_REVIEWED"
+    },
+    "src/icons/AppIcon.icns": {
+      "bytes": 1702000,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.718960+00:00",
+      "scanner_version": 1,
+      "sha256": "798d5a398c516cbf0fa82311de20d35530e50cfbcd766fb711ee9dd8809358f4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/icon_1024x1024.png": {
+      "bytes": 1014402,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.720346+00:00",
+      "scanner_version": 1,
+      "sha256": "f0a26a8b13b38511b4eacd27e0eaf42f91f75581a058abea0ed039df71b59107",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/icon_128x128.png": {
+      "bytes": 20405,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.720688+00:00",
+      "scanner_version": 1,
+      "sha256": "e8628758dfe0cc0e44f048c13ca6f088653d507568fde694d2f981681cc72a30",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/icon_16x16.png": {
+      "bytes": 933,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.720730+00:00",
+      "scanner_version": 1,
+      "sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/icon_256x256.png": {
+      "bytes": 68722,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.720812+00:00",
+      "scanner_version": 1,
+      "sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/icon_32x32.png": {
+      "bytes": 2573,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.720851+00:00",
+      "scanner_version": 1,
+      "sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/icon_512x512.png": {
+      "bytes": 274607,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.721086+00:00",
+      "scanner_version": 1,
+      "sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/icon_64x64.png": {
+      "bytes": 7102,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.721146+00:00",
+      "scanner_version": 1,
+      "sha256": "7ce68b76fe64153476bc31d8bee626893c28d1ce52b09efd3dba063fc4a5a8e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/natively.iconset/icon_128x128.png": {
+      "bytes": 20405,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.721202+00:00",
+      "scanner_version": 1,
+      "sha256": "e8628758dfe0cc0e44f048c13ca6f088653d507568fde694d2f981681cc72a30",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/natively.iconset/icon_128x128@2x.png": {
+      "bytes": 68722,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.721285+00:00",
+      "scanner_version": 1,
+      "sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
+    },
+    "src/icons/natively.iconset/icon_16x16.png": {
+      "bytes": 933,
+      "notes": [
+        "Binary or non-UTF-8 file; hash recorded, content not scanned."
+      ],
+      "reviewed_at": "2026-12-14T11:41:22.721324+00:00",
+      "scanner_version": 1,
+      "sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "BLOCKED_NON_UTF8"
     }
   },
   "inventory_complete": false,
-  "last_batch_end": 2600,
-  "last_batch_start": 2400,
-  "last_run_at": "2026-12-14T11:31:45.338369+00:00",
-  "next_index": 2600,
-  "not_started_count": 322,
+  "last_batch_end": 2800,
+  "last_batch_start": 2600,
+  "last_run_at": "2026-12-14T11:41:22.808607+00:00",
+  "next_index": 2800,
+  "not_started_count": 122,
   "pending_revalidation_count": 0,
   "schema": 2,
   "semantic_audit_complete": false,
@@ -28033,6 +30195,6 @@
   "source_commit_history": [
     "d496396679532f808316d8acc658308832665440"
   ],
-  "static_reviewed_count": 1660,
+  "static_reviewed_count": 1698,
   "total_files": 2922
 }
