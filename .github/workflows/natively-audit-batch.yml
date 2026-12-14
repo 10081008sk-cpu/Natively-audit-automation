@@ -16,21 +16,73 @@ on:
         required: false
         default: "200"
   schedule:
-    # Standard five-minute cadence. GitHub-hosted schedules are best-effort;
-    # GitHub may delay or drop scheduled events, so monitor the run history.
+    # Standard five-minute cadence. GitHub-hosted schedules are best-effort.
     - cron: "3/5 * * * *"
 
 permissions:
-  contents: write
+  actions: read
+  contents: read
 
 concurrency:
   group: natively-audit-batch
   cancel-in-progress: false
 
 jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    outputs:
+      run_batch: ${{ steps.guard.outputs.run_batch }}
+    steps:
+      - name: Guard backup dispatch against recent successful batches
+        id: guard
+        uses: actions/github-script@v7
+        with:
+          script: |
+            if (context.eventName !== "workflow_dispatch") {
+              core.setOutput("run_batch", "true");
+              core.info("Scheduled and push-triggered runs are not suppressed.");
+              return;
+            }
+
+            const { data } = await github.rest.actions.listWorkflowRuns({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: "natively-audit-batch.yml",
+              branch: "main",
+              per_page: 30
+            });
+
+            const previousSuccess = data.workflow_runs
+              .filter(run =>
+                run.id !== context.runId &&
+                run.status === "completed" &&
+                run.conclusion === "success" &&
+                run.completed_at
+              )
+              .sort((a, b) =>
+                Date.parse(b.completed_at) - Date.parse(a.completed_at)
+              )[0];
+
+            const ageMs = previousSuccess
+              ? Date.now() - Date.parse(previousSuccess.completed_at)
+              : Number.POSITIVE_INFINITY;
+            const thresholdMs = 9 * 60 * 1000;
+            const shouldRun = ageMs >= thresholdMs;
+
+            core.setOutput("run_batch", String(shouldRun));
+            if (shouldRun) {
+              core.notice("Backup dispatch accepted: no successful batch in the last 9 minutes.");
+            } else {
+              core.notice("Backup dispatch skipped: a successful batch completed less than 9 minutes ago.");
+            }
+
   static-batch:
+    needs: preflight
+    if: needs.preflight.outputs.run_batch == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: write
     steps:
       - name: Checkout automation repository
         uses: actions/checkout@v4
