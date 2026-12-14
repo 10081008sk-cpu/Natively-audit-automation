@@ -8,9 +8,9 @@
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 2800–2922
-- Last run (UTC): 2026-12-14T16:41:27.479340+00:00
-- Inventory cycle complete: True
+- Last batch: 0–200
+- Last run (UTC): 2026-12-14T16:51:27.054818+00:00
+- Inventory cycle complete: False
 - Heuristic indicators: 7
 
 ## Status counts
