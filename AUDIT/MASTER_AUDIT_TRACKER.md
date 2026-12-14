@@ -4,21 +4,21 @@
 - Branch: source-audit-NativelyTrial-1
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Total inventory paths: 2922
-- Static-reviewed and hash-verified: 1445
-- Blocked from text scanning and hash-verified: 555
+- Static-reviewed and hash-verified: 1447
+- Blocked from text scanning and hash-verified: 753
 - Pending revalidation: 0
-- Not started: 922
-- Last batch: 1800–2000
-- Last run (UTC): 2026-12-14T11:02:01.857312+00:00
+- Not started: 722
+- Last batch: 2000–2200
+- Last run (UTC): 2026-12-14T11:11:14.772681+00:00
 - Inventory cycle complete: False
 - Heuristic indicators: 0
 
 ## Status counts
 
-- BLOCKED_NON_UTF8: 506
-- BLOCKED_OVERSIZE: 49
-- NOT_STARTED: 922
-- STATIC_REVIEWED: 1445
+- BLOCKED_NON_UTF8: 679
+- BLOCKED_OVERSIZE: 74
+- NOT_STARTED: 722
+- STATIC_REVIEWED: 1447
 
 ## Audit interpretation
 
