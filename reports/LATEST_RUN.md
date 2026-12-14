@@ -2,14 +2,14 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Files in source root: 2922
-- Batch processed: 200 (indices 2600–2800)
+- Batch processed: 122 (indices 2800–2922)
 - Hash revalidated and carried forward: 0
-- Files rescanned: 200
-- Static-reviewed and verified: 1698
-- Blocked and hash-verified: 1102
+- Files rescanned: 122
+- Static-reviewed and verified: 1807
+- Blocked and hash-verified: 1115
 - Pending revalidation: 0
-- Not started: 122
-- Inventory cycle complete: False
-- Heuristic indicators recorded: 6
+- Not started: 0
+- Inventory cycle complete: True
+- Heuristic indicators recorded: 7
 
 **This is static scanning only, not a completed source-code audit. No file is marked AUDITED.**
