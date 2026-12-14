@@ -16,9 +16,9 @@ on:
         required: false
         default: "200"
   schedule:
-    # Offset from minute 0 to reduce contention at the start of the hour.
-    # GitHub-hosted schedules are best-effort and are not guaranteed real-time.
-    - cron: "3-58/5 * * * *"
+    # Standard five-minute cadence. GitHub-hosted schedules are best-effort;
+    # GitHub may delay or drop scheduled events, so monitor the run history.
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
