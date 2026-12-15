@@ -8,6 +8,7 @@ on:
     paths:
       - ".github/workflows/natively-audit-batch.yml"
       - "scripts/audit_batch.py"
+      - "scripts/format_aware_inventory.py"
       - "state/history/**"
   workflow_dispatch:
     inputs:
@@ -114,6 +115,13 @@ jobs:
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
           BATCH_SIZE: ${{ github.event.inputs.batch_size || '200' }}
         run: python scripts/audit_batch.py
+
+      - name: Run format-aware inspection of blocked files
+        env:
+          SOURCE_DIR: source/natively-source/Natively Source Code
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
+          FORMAT_BATCH_SIZE: "25"
+        run: python scripts/format_aware_inventory.py
 
       - name: Commit checkpoint and reports
         shell: bash
