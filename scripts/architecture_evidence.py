@@ -184,9 +184,12 @@ def main() -> None:
     queue = [
         row for row in eligible
         if not (
-            records.get(row["path"], {}).get("sha256") == row.get("sha256")
-            and records.get(row["path"], {}).get("status") == "MAPPED"
+            records.get(row["path"], {}).get("expected_sha256", records.get(row["path"], {}).get("sha256")) == row.get("sha256")
             and records.get(row["path"], {}).get("scanner_version") == SCANNER_VERSION
+            and records.get(row["path"], {}).get("status") in {
+                "MAPPED", "MAPPING_BLOCKED_OVERSIZE", "MAPPING_BLOCKED_NON_UTF8",
+                "MAPPING_REQUIRES_PATH_REVIEW", "MAPPING_HASH_MISMATCH"
+            }
         )
     ]
     batch = queue[:BATCH_SIZE]
@@ -197,13 +200,13 @@ def main() -> None:
         raw_path = SOURCE / rel
         resolved = raw_path.resolve()
         if raw_path.is_symlink() or not resolved.is_relative_to(SOURCE) or not resolved.is_file():
-            records[rel] = {"path": rel, "status": "MAPPING_REQUIRES_PATH_REVIEW", "expected_sha256": row.get("sha256", "")}
+            records[rel] = {"path": rel, "status": "MAPPING_REQUIRES_PATH_REVIEW", "expected_sha256": row.get("sha256", ""), "scanner_version": SCANNER_VERSION, "source_commit": SOURCE_COMMIT}
             processed += 1
             continue
         raw = resolved.read_bytes()
         digest = sha256_bytes(raw)
         if digest != row.get("sha256"):
-            records[rel] = {"path": rel, "status": "MAPPING_HASH_MISMATCH", "expected_sha256": row.get("sha256", ""), "current_sha256": digest}
+            records[rel] = {"path": rel, "status": "MAPPING_HASH_MISMATCH", "expected_sha256": row.get("sha256", ""), "current_sha256": digest, "scanner_version": SCANNER_VERSION, "source_commit": SOURCE_COMMIT}
         else:
             record = parse_file(rel, raw, digest)
             record["scanner_version"] = SCANNER_VERSION
@@ -245,13 +248,23 @@ def main() -> None:
         channel: refs for channel, refs in ipc_index.items()
         if sum(1 for item in refs if item["api"].startswith("ipcMain.")) > 1
     }
-    pending = len(eligible) - len(mapped_records)
+    processed_records = {
+        rel: rec for rel, rec in records.items()
+        if rec.get("source_commit") == SOURCE_COMMIT
+        and rec.get("scanner_version") == SCANNER_VERSION
+        and rec.get("status") in {
+            "MAPPED", "MAPPING_BLOCKED_OVERSIZE", "MAPPING_BLOCKED_NON_UTF8",
+            "MAPPING_REQUIRES_PATH_REVIEW", "MAPPING_HASH_MISMATCH"
+        }
+    }
+    pending = len(eligible) - len(processed_records)
+    unresolved = len(processed_records) - len(mapped_records)
     complete = pending == 0
     result = {
         "schema_version": 1, "source_commit": SOURCE_COMMIT,
         "scanner_version": SCANNER_VERSION, "generated_at_utc": now(),
         "eligible_text_files": len(eligible), "mapped_files": len(mapped_records),
-        "pending_files": pending, "stage_complete": complete,
+        "pending_files": pending, "unresolved_files": unresolved, "stage_complete": complete,
         "import_edges": import_edges, "unresolved_relative_imports": unresolved_relative_imports,
         "symbol_index": {name: sorted(paths) for name, paths in sorted(symbol_index.items())},
         "candidate_call_edges": call_edges, "ipc_channels": ipc_index,
@@ -282,6 +295,7 @@ def main() -> None:
         f"- Eligible text files: {len(eligible)}",
         f"- Mapped files: {len(mapped_records)}",
         f"- Pending files: {pending}",
+        f"- Processed but unresolved files: {unresolved}",
         f"- Stage complete: {complete}",
         f"- Local import edges: {len(import_edges)}",
         f"- Unresolved relative imports: {len(unresolved_relative_imports)}",
@@ -304,6 +318,7 @@ def main() -> None:
             f"- Eligible text files: {len(eligible)}",
             f"- Mapped files: {len(mapped_records)}",
             f"- Pending files: {pending}",
+            f"- Processed but unresolved files: {unresolved}",
             f"- Local import edges: {len(import_edges)}",
             f"- Candidate cross-file call edges: {len(call_edges)}",
             f"- IPC channels observed: {len(ipc_index)}",
