@@ -125,7 +125,11 @@ jobs:
             echo "No checkpoint changes to commit."
           else
             git commit -m "chore(audit): save resumable static checkpoint"
-            git push
+            # Reconcile unrelated automation-repository updates before pushing.
+            # Never force-push; a genuine same-file conflict must fail visibly.
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
 
       - name: Upload batch reports
