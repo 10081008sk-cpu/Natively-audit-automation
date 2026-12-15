@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+  "required_areas": [
+    "electron_main_preload_browserwindow",
+    "ipc_authorization_validation",
+    "filesystem_path_symlink_deletion",
+    "process_execution_command_injection",
+    "network_provider_ssrf_tls_secrets",
+    "authentication_licensing_entitlements",
+    "audio_stt_models_native_binaries",
+    "dependencies_supply_chain",
+    "cross_file_architecture_call_graph",
+    "build_test_packaging_release",
+    "privacy_data_retention_logging",
+    "regression_validation"
+  ],
+  "attestations": {},
+  "note": "No review-area sign-offs have been asserted by this template. Add evidence-backed attestations only after the work is actually completed."
+}
