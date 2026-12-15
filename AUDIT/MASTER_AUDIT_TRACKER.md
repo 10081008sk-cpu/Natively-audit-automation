@@ -4,13 +4,13 @@
 - Branch: source-audit-NativelyTrial-1
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Total inventory paths: 2922
-- Current inventory-cycle progress: 1000 / 2922 (34.2%)
+- Current inventory-cycle progress: 1200 / 2922 (41.1%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 800–1000
-- Last run (UTC): 2026-12-15T17:24:11.870975+00:00
+- Last batch: 1000–1200
+- Last run (UTC): 2026-12-15T17:31:39.764909+00:00
 - Inventory cycle complete: False
 - Heuristic indicators: 7
 
@@ -51,5 +51,5 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-15T17:24:12.345491+00:00
+- Last run (UTC): 2026-12-15T17:31:40.067706+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
