@@ -110,6 +110,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Validate audit scripts compile
+        run: python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py
+
       - name: Run bounded inventory and legacy static scan
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
