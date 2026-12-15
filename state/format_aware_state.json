@@ -1,10 +1,10 @@
 {
   "complete": false,
-  "inspected_count": 125,
-  "last_batch_end": 125,
-  "last_batch_start": 100,
-  "last_run_at": "2026-12-15T11:21:15.898379+00:00",
-  "next_index": 125,
+  "inspected_count": 150,
+  "last_batch_end": 150,
+  "last_batch_start": 125,
+  "last_run_at": "2026-12-15T11:31:42.593532+00:00",
+  "next_index": 150,
   "records": {
     "assets/dashboard-preview.png": {
       "current_bytes": 1080054,
@@ -1864,6 +1864,366 @@
       "inspected_at": "2026-12-15T11:21:15.898259+00:00",
       "notes": [],
       "path": "native-module/target/release/deps/displaydoc-65b6d1f7df416800.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/displaydoc-65b6d1f7df416800.dll.lib": {
+      "current_bytes": 2374,
+      "current_sha256": "fef832c1cb75f01d88ee7f9fb4307cdd163b7c25e5675276e89f41b4844e7a0e",
+      "expected_bytes": 2374,
+      "expected_sha256": "fef832c1cb75f01d88ee7f9fb4307cdd163b7c25e5675276e89f41b4844e7a0e",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.559253+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/displaydoc-65b6d1f7df416800.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/displaydoc-65b6d1f7df416800.pdb": {
+      "current_bytes": 2641920,
+      "current_sha256": "c03c8eec6a1afb7aa33ee9636880f1abd9ac5c433694f452b2fa5aa1ee5e7ab3",
+      "expected_bytes": 2641920,
+      "expected_sha256": "c03c8eec6a1afb7aa33ee9636880f1abd9ac5c433694f452b2fa5aa1ee5e7ab3",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T11:31:42.559614+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/displaydoc-65b6d1f7df416800.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/displaydoc-afad3f95fd00e3e4.dll": {
+      "current_bytes": 1795072,
+      "current_sha256": "774e7963e2a828b67efdedf90350c0a3053780c18f342f05901ab8a7ef07e8a3",
+      "expected_bytes": 1795072,
+      "expected_sha256": "774e7963e2a828b67efdedf90350c0a3053780c18f342f05901ab8a7ef07e8a3",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T11:31:42.562822+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed."
+      ],
+      "path": "native-module/target/release/deps/displaydoc-afad3f95fd00e3e4.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/displaydoc-afad3f95fd00e3e4.dll.exp": {
+      "current_bytes": 1386,
+      "current_sha256": "35767a83d70550d59dc2787a4689bd9af0cf55b5a7a030b0eb3d103adc15a03f",
+      "expected_bytes": 1386,
+      "expected_sha256": "35767a83d70550d59dc2787a4689bd9af0cf55b5a7a030b0eb3d103adc15a03f",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T11:31:42.565260+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/displaydoc-afad3f95fd00e3e4.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/displaydoc-afad3f95fd00e3e4.dll.lib": {
+      "current_bytes": 2374,
+      "current_sha256": "8041809f4b1c3789f9621ed36acb85b7e5785ea485a31a7d8e6f70ea5aec07f3",
+      "expected_bytes": 2374,
+      "expected_sha256": "8041809f4b1c3789f9621ed36acb85b7e5785ea485a31a7d8e6f70ea5aec07f3",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.565485+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/displaydoc-afad3f95fd00e3e4.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/displaydoc-afad3f95fd00e3e4.pdb": {
+      "current_bytes": 2641920,
+      "current_sha256": "69758b696fe4c8b1b3eb365314777df0058883695f2fd42606f5da3cd1b3f7bd",
+      "expected_bytes": 2641920,
+      "expected_sha256": "69758b696fe4c8b1b3eb365314777df0058883695f2fd42606f5da3cd1b3f7bd",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T11:31:42.565689+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/displaydoc-afad3f95fd00e3e4.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/dtor_proc_macro-392a0603ac06d566.dll": {
+      "current_bytes": 216064,
+      "current_sha256": "d6402ceccb7684987ec6640c66d05bec909402e887cd8adbe0bd50489ac1d362",
+      "expected_bytes": 216064,
+      "expected_sha256": "d6402ceccb7684987ec6640c66d05bec909402e887cd8adbe0bd50489ac1d362",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T11:31:42.568710+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed."
+      ],
+      "path": "native-module/target/release/deps/dtor_proc_macro-392a0603ac06d566.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/dtor_proc_macro-392a0603ac06d566.dll.exp": {
+      "current_bytes": 1417,
+      "current_sha256": "2b1eb13ad849eb0370bac209394ffeceaa7b4188dd9951824d80e6ce9b520699",
+      "expected_bytes": 1417,
+      "expected_sha256": "2b1eb13ad849eb0370bac209394ffeceaa7b4188dd9951824d80e6ce9b520699",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T11:31:42.569170+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/dtor_proc_macro-392a0603ac06d566.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/dtor_proc_macro-392a0603ac06d566.dll.lib": {
+      "current_bytes": 2464,
+      "current_sha256": "c82759cdb3af7d3405f263a363ef1bdc215204520527f93f542f05599b0f7574",
+      "expected_bytes": 2464,
+      "expected_sha256": "c82759cdb3af7d3405f263a363ef1bdc215204520527f93f542f05599b0f7574",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.569376+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/dtor_proc_macro-392a0603ac06d566.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/dtor_proc_macro-392a0603ac06d566.pdb": {
+      "current_bytes": 1413120,
+      "current_sha256": "9c0b8cd3fefd352febf1f7fe8115320e8fa6227db35358684a599479aff54f39",
+      "expected_bytes": 1413120,
+      "expected_sha256": "9c0b8cd3fefd352febf1f7fe8115320e8fa6227db35358684a599479aff54f39",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T11:31:42.569570+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/dtor_proc_macro-392a0603ac06d566.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/futures_macro-dbd34b842e6f8afc.dll": {
+      "current_bytes": 1636864,
+      "current_sha256": "e1c043dbb25f8d86f06cc546a7b9d4a04177a05e904d5bd063a991f33fb4f6e7",
+      "expected_bytes": 1636864,
+      "expected_sha256": "e1c043dbb25f8d86f06cc546a7b9d4a04177a05e904d5bd063a991f33fb4f6e7",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T11:31:42.571337+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed."
+      ],
+      "path": "native-module/target/release/deps/futures_macro-dbd34b842e6f8afc.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/futures_macro-dbd34b842e6f8afc.dll.exp": {
+      "current_bytes": 1407,
+      "current_sha256": "d741cff272150789a4da01bcbd0de3675708da6ca4e8a96287425f018bf57eea",
+      "expected_bytes": 1407,
+      "expected_sha256": "d741cff272150789a4da01bcbd0de3675708da6ca4e8a96287425f018bf57eea",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T11:31:42.573505+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/futures_macro-dbd34b842e6f8afc.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/futures_macro-dbd34b842e6f8afc.dll.lib": {
+      "current_bytes": 2430,
+      "current_sha256": "6e53368a3c71c78d141d7ab95491c5138b3dd6e32e05c10022cbc149c33e135e",
+      "expected_bytes": 2430,
+      "expected_sha256": "6e53368a3c71c78d141d7ab95491c5138b3dd6e32e05c10022cbc149c33e135e",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.573727+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/futures_macro-dbd34b842e6f8afc.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/futures_macro-dbd34b842e6f8afc.pdb": {
+      "current_bytes": 2478080,
+      "current_sha256": "bd7656972634ee591cb6b2611c40fc4e8ee6f5924effc66591cfdbaf606370a4",
+      "expected_bytes": 2478080,
+      "expected_sha256": "bd7656972634ee591cb6b2611c40fc4e8ee6f5924effc66591cfdbaf606370a4",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T11:31:42.573956+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/futures_macro-dbd34b842e6f8afc.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libaho_corasick-db8016eb89c7c0fc.rlib": {
+      "current_bytes": 4470898,
+      "current_sha256": "9b96a4fd30fd95b6864b5b7a2df1fafab5d68e2c37de765fc60be802d9eaf1fe",
+      "expected_bytes": 4470898,
+      "expected_sha256": "9b96a4fd30fd95b6864b5b7a2df1fafab5d68e2c37de765fc60be802d9eaf1fe",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.576867+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/libaho_corasick-db8016eb89c7c0fc.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libaho_corasick-db8016eb89c7c0fc.rmeta": {
+      "current_bytes": 1851615,
+      "current_sha256": "4126ffded7819ec869c49da59de4c2462edf424da9e13297401fc56b24354628",
+      "expected_bytes": 1851615,
+      "expected_sha256": "4126ffded7819ec869c49da59de4c2462edf424da9e13297401fc56b24354628",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T11:31:42.581272+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/libaho_corasick-db8016eb89c7c0fc.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libautocfg-dffea52b2fef0de4.rlib": {
+      "current_bytes": 697494,
+      "current_sha256": "04e4a521c6a5efdf4b3217c21d1da859387ae56a1669117efda461d5c52b24ec",
+      "expected_bytes": 697494,
+      "expected_sha256": "04e4a521c6a5efdf4b3217c21d1da859387ae56a1669117efda461d5c52b24ec",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.583812+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/libautocfg-dffea52b2fef0de4.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libautocfg-dffea52b2fef0de4.rmeta": {
+      "current_bytes": 81374,
+      "current_sha256": "1b334b598fd94028fb6f3ef1fd883fc13996857d4f4609a67d6da0b733b3dff9",
+      "expected_bytes": 81374,
+      "expected_sha256": "1b334b598fd94028fb6f3ef1fd883fc13996857d4f4609a67d6da0b733b3dff9",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T11:31:42.584769+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/libautocfg-dffea52b2fef0de4.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libautocfg-e2156f23888faec0.rlib": {
+      "current_bytes": 695360,
+      "current_sha256": "d9626ab787bf68a19388b4a7e763151510da7616fe04de365dc1e1ba31e993ca",
+      "expected_bytes": 695360,
+      "expected_sha256": "d9626ab787bf68a19388b4a7e763151510da7616fe04de365dc1e1ba31e993ca",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.585057+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/libautocfg-e2156f23888faec0.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libautocfg-e2156f23888faec0.rmeta": {
+      "current_bytes": 81374,
+      "current_sha256": "7f1e41551be9aede4f791e05a0f25814fd8c0db93dcfc9e022a2817a46e82d32",
+      "expected_bytes": 81374,
+      "expected_sha256": "7f1e41551be9aede4f791e05a0f25814fd8c0db93dcfc9e022a2817a46e82d32",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T11:31:42.585735+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/libautocfg-e2156f23888faec0.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libcc-3b8c5cb93588bef4.rlib": {
+      "current_bytes": 2859808,
+      "current_sha256": "8719a005d1a93e104aed96f4021c0c9c15a6611494a2253873f7927148871d9b",
+      "expected_bytes": 2859808,
+      "expected_sha256": "8719a005d1a93e104aed96f4021c0c9c15a6611494a2253873f7927148871d9b",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.586001+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/libcc-3b8c5cb93588bef4.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libcc-3b8c5cb93588bef4.rmeta": {
+      "current_bytes": 414359,
+      "current_sha256": "8e0dc9b2a4812180ed22675293c0793c99ab61f487bc783e9052851fe5e298ea",
+      "expected_bytes": 414359,
+      "expected_sha256": "8e0dc9b2a4812180ed22675293c0793c99ab61f487bc783e9052851fe5e298ea",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T11:31:42.589003+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/libcc-3b8c5cb93588bef4.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libcc-8f52af495608e1a0.rlib": {
+      "current_bytes": 2803582,
+      "current_sha256": "5a2deed9f4845600e31154b49fe18b41bbd8b0c96b65cb9785a14394b437c307",
+      "expected_bytes": 2803582,
+      "expected_sha256": "5a2deed9f4845600e31154b49fe18b41bbd8b0c96b65cb9785a14394b437c307",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.589661+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/libcc-8f52af495608e1a0.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libcc-8f52af495608e1a0.rmeta": {
+      "current_bytes": 415395,
+      "current_sha256": "253694936ee84325ed86b1038918645309802fab242b44907dcf9f70441bbfe7",
+      "expected_bytes": 415395,
+      "expected_sha256": "253694936ee84325ed86b1038918645309802fab242b44907dcf9f70441bbfe7",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T11:31:42.592732+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/libcc-8f52af495608e1a0.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/libcfg_if-b7ab4ef2a53904cf.rlib": {
+      "current_bytes": 6296,
+      "current_sha256": "c1c9d664e3573772ec34f3e47009fed98c6bb5a49cc8b775e5a4ae7f3e656482",
+      "expected_bytes": 6296,
+      "expected_sha256": "c1c9d664e3573772ec34f3e47009fed98c6bb5a49cc8b775e5a4ae7f3e656482",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T11:31:42.593409+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/libcfg_if-b7ab4ef2a53904cf.rlib",
       "scanner_version": 1,
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
