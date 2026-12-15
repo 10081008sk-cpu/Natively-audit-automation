@@ -2,13 +2,13 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Eligible text files: 869
-- Mapped files: 300
-- Pending files: 569
+- Mapped files: 450
+- Pending files: 419
 - Processed but unresolved files: 0
 - Stage complete: False
 - Local import edges: 430
 - Unresolved relative imports: 146
-- Candidate cross-file call edges: 1273
+- Candidate cross-file call edges: 1893
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 

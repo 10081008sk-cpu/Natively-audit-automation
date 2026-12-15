@@ -1,9 +1,9 @@
 {
   "eligible_text_files": 869,
   "last_batch_processed": 150,
-  "last_run_at": "2026-12-15T18:21:24.155230+00:00",
-  "mapped_files": 300,
-  "pending_files": 569,
+  "last_run_at": "2026-12-15T18:24:43.040636+00:00",
+  "mapped_files": 450,
+  "pending_files": 419,
   "records": {
     ".github/FUNDING.yml": {
       "call_name_candidates": [],
@@ -26919,6 +26919,3997 @@
       "scanner_version": 1,
       "sensitive_api_markers": [],
       "sha256": "1f5fc57c8337918ff9d448767e40e0f34209cc8c7b239f52213a367a19faab6d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/src/audio_config.rs": {
+      "call_name_candidates": [
+        "buffer",
+        "chunks",
+        "cost",
+        "milliseconds",
+        "threshold",
+        "thresholds",
+        "tsfn"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 49,
+      "mapped_at": "2026-12-15T18:24:42.928543+00:00",
+      "path": "native-module/src/audio_config.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ea4dcb29d439f8a134eca8a637e286e20f8184dce5c57923e92ae578f03bede1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/src/keyboard_tap.rs": {
+      "call_name_candidates": [
+        "AXIsProcessTrusted",
+        "AssertUnwindSafe",
+        "CFMachPortCreateRunLoopSource",
+        "CFMachPortInvalidate",
+        "CFRelease",
+        "CFRunLoopAddSource",
+        "CFRunLoopGetCurrent",
+        "CFRunLoopRemoveSource",
+        "CFRunLoopRun",
+        "CGEventKeyboardGetUnicodeString",
+        "CGEventMaskBit",
+        "CGEventTapCreate",
+        "CGEventTapEnable",
+        "Err",
+        "FILTER",
+        "FIX",
+        "H",
+        "Mutexes",
+        "Ok",
+        "RunLoopHandle",
+        "Some",
+        "Space",
+        "UniChar",
+        "app",
+        "as_mut_ptr",
+        "as_ptr",
+        "as_ref",
+        "bitmask",
+        "call",
+        "callback",
+        "catch_unwind",
+        "cfg",
+        "cge_get_flags",
+        "cge_get_int_field",
+        "chars",
+        "clone",
+        "composition",
+        "compositions",
+        "contract",
+        "core_graphics_get_flags",
+        "core_graphics_get_int_field",
+        "deletes",
+        "derive",
+        "detection",
+        "disabled",
+        "disengage",
+        "docs",
+        "event",
+        "events",
+        "false",
+        "flag",
+        "flagsChanged",
+        "flat",
+        "fn",
+        "forget",
+        "from_raw",
+        "from_raw_parts",
+        "from_utf16_lossy",
+        "hotkey",
+        "into_inner",
+        "into_raw",
+        "is_accessibility_granted",
+        "is_null",
+        "it",
+        "kCGEventTapOptionDefault",
+        "kCGHeadInsertEventTap",
+        "kCGSessionEventTap",
+        "keycode",
+        "keys",
+        "len",
+        "link",
+        "load",
+        "lock",
+        "map",
+        "min",
+        "modifier",
+        "napi",
+        "null_mut",
+        "panics",
+        "purpose",
+        "renderer",
+        "repr",
+        "request_accessibility_permission",
+        "restarted",
+        "scenario",
+        "side",
+        "start",
+        "stop",
+        "store",
+        "submits",
+        "swap",
+        "tap",
+        "tap_callback",
+        "tap_callback_inner",
+        "tap_worker",
+        "thread",
+        "through",
+        "true",
+        "trust",
+        "unwrap"
+      ],
+      "imports": [
+        {
+          "line": 67,
+          "specifier": "std::ffi::c_void"
+        },
+        {
+          "line": 68,
+          "specifier": "std::ptr"
+        },
+        {
+          "line": 69,
+          "specifier": "std::sync::atomic::{AtomicBool, AtomicU64, Ordering}"
+        },
+        {
+          "line": 70,
+          "specifier": "std::sync::{Arc, Mutex}"
+        },
+        {
+          "line": 71,
+          "specifier": "std::thread"
+        },
+        {
+          "line": 73,
+          "specifier": "napi::bindgen_prelude::*"
+        },
+        {
+          "line": 74,
+          "specifier": "napi::threadsafe_function::{ThreadsafeFunction, ThreadsafeFunctionCallMode}"
+        },
+        {
+          "line": 76,
+          "specifier": "core_foundation::base::CFRelease"
+        },
+        {
+          "line": 77,
+          "specifier": "core_foundation::mach_port::{CFMachPortInvalidate, CFMachPortRef}"
+        },
+        {
+          "line": 78,
+          "specifier": "core_foundation::runloop::{"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 738,
+      "mapped_at": "2026-12-15T18:24:42.939008+00:00",
+      "path": "native-module/src/keyboard_tap.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "process_execution"
+      ],
+      "sha256": "30a126751f47704d8ef041ee54ec7ba09795439ca88014f46f699e9478797711",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 96,
+          "name": "AXIsProcessTrusted"
+        },
+        {
+          "kind": "function",
+          "line": 104,
+          "name": "is_accessibility_granted"
+        },
+        {
+          "kind": "function",
+          "line": 121,
+          "name": "CGEventKeyboardGetUnicodeString"
+        },
+        {
+          "kind": "function",
+          "line": 128,
+          "name": "CGEventTapCreate"
+        },
+        {
+          "kind": "function",
+          "line": 137,
+          "name": "CGEventTapEnable"
+        },
+        {
+          "kind": "function",
+          "line": 139,
+          "name": "CFMachPortCreateRunLoopSource"
+        },
+        {
+          "kind": "function",
+          "line": 273,
+          "name": "tap_callback_inner"
+        },
+        {
+          "kind": "function",
+          "line": 470,
+          "name": "cge_get_int_field"
+        },
+        {
+          "kind": "function",
+          "line": 472,
+          "name": "cge_get_flags"
+        },
+        {
+          "kind": "function",
+          "line": 488,
+          "name": "tap_worker"
+        },
+        {
+          "kind": "function",
+          "line": 573,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 596,
+          "name": "start"
+        },
+        {
+          "kind": "function",
+          "line": 661,
+          "name": "stop"
+        },
+        {
+          "kind": "function",
+          "line": 729,
+          "name": "is_active"
+        },
+        {
+          "kind": "function",
+          "line": 735,
+          "name": "default"
+        }
+      ]
+    },
+    "native-module/src/lib.rs": {
+      "call_name_candidates": [
+        "CAPTURE",
+        "CHUNK_BATCH_COUNT",
+        "Created",
+        "Err",
+        "Init",
+        "MicrophoneStream",
+        "Natively",
+        "O",
+        "Ok",
+        "Send",
+        "Some",
+        "as_millis",
+        "as_mut",
+        "buffer",
+        "call",
+        "capacity",
+        "cfg",
+        "clamp",
+        "clear",
+        "clone",
+        "collect",
+        "cycles",
+        "default_output_device_uid",
+        "deny",
+        "drain",
+        "drop",
+        "elapsed",
+        "err_signal",
+        "errors",
+        "extend",
+        "extend_from_slice",
+        "flush",
+        "for_microphone",
+        "for_system_audio",
+        "from",
+        "from_millis",
+        "from_reason",
+        "get_default_output_device_id",
+        "get_input_devices",
+        "get_output_devices",
+        "get_sample_rate",
+        "i16_slice_to_le_bytes",
+        "id",
+        "into_iter",
+        "is_empty",
+        "is_none",
+        "is_some",
+        "join",
+        "len",
+        "let",
+        "list_input_devices",
+        "list_output_devices",
+        "load",
+        "lock",
+        "map",
+        "map_err",
+        "maybe_flush_timeout",
+        "napi",
+        "now",
+        "ok_or_else",
+        "pause",
+        "play",
+        "process",
+        "push",
+        "rate",
+        "reserve",
+        "sample_rate",
+        "scratch",
+        "sleep",
+        "spawn",
+        "start",
+        "started",
+        "stop",
+        "store",
+        "stream",
+        "take",
+        "take_consumer",
+        "to_le_bytes",
+        "to_string",
+        "to_vec",
+        "try_pop",
+        "tsfn",
+        "with_capacity"
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "specifier": "std::sync::atomic::{AtomicBool, AtomicU32, Ordering}"
+        },
+        {
+          "line": 7,
+          "specifier": "std::sync::Arc"
+        },
+        {
+          "line": 8,
+          "specifier": "std::thread"
+        },
+        {
+          "line": 9,
+          "specifier": "std::time::Duration"
+        },
+        {
+          "line": 11,
+          "specifier": "napi::bindgen_prelude::*"
+        },
+        {
+          "line": 12,
+          "specifier": "napi::threadsafe_function::{ThreadsafeFunction, ThreadsafeFunctionCallMode}"
+        },
+        {
+          "line": 13,
+          "specifier": "ringbuf::traits::Consumer"
+        },
+        {
+          "line": 15,
+          "specifier": "audio_config"
+        },
+        {
+          "line": 16,
+          "specifier": "license"
+        },
+        {
+          "line": 17,
+          "specifier": "microphone"
+        },
+        {
+          "line": 18,
+          "specifier": "silence_suppression"
+        },
+        {
+          "line": 19,
+          "specifier": "speaker"
+        },
+        {
+          "line": 22,
+          "specifier": "stealth_window"
+        },
+        {
+          "line": 25,
+          "specifier": "keyboard_tap"
+        },
+        {
+          "line": 27,
+          "specifier": "crate::audio_config::{CHUNK_BATCH_COUNT, CHUNK_BATCH_TIMEOUT_MS, DSP_POLL_MS}"
+        },
+        {
+          "line": 28,
+          "specifier": "crate::silence_suppression::{FrameAction, SilenceSuppressionConfig, SilenceSuppressor}"
+        },
+        {
+          "line": 29,
+          "specifier": "std::time::Instant"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 593,
+      "mapped_at": "2026-12-15T18:24:42.947456+00:00",
+      "path": "native-module/src/lib.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "process_execution"
+      ],
+      "sha256": "6279eae5e28a367aa3d2b22c45610eef86d80334b72f85694fd1168ef28db2b6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 46,
+          "name": "i16_slice_to_le_bytes"
+        },
+        {
+          "kind": "function",
+          "line": 68,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 75,
+          "name": "push"
+        },
+        {
+          "kind": "function",
+          "line": 85,
+          "name": "maybe_flush_timeout"
+        },
+        {
+          "kind": "function",
+          "line": 92,
+          "name": "flush"
+        },
+        {
+          "kind": "function",
+          "line": 128,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 142,
+          "name": "get_sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 147,
+          "name": "start"
+        },
+        {
+          "kind": "function",
+          "line": 315,
+          "name": "stop"
+        },
+        {
+          "kind": "function",
+          "line": 324,
+          "name": "drop"
+        },
+        {
+          "kind": "function",
+          "line": 352,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 376,
+          "name": "get_sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 381,
+          "name": "start"
+        },
+        {
+          "kind": "function",
+          "line": 530,
+          "name": "stop"
+        },
+        {
+          "kind": "function",
+          "line": 554,
+          "name": "get_input_devices"
+        },
+        {
+          "kind": "function",
+          "line": 568,
+          "name": "get_output_devices"
+        },
+        {
+          "kind": "function",
+          "line": 591,
+          "name": "get_default_output_device_id"
+        }
+      ]
+    },
+    "native-module/src/license.rs": {
+      "call_name_candidates": [
+        "Conflict",
+        "Err",
+        "ID",
+        "Ok",
+        "Some",
+        "activated",
+        "active",
+        "and_then",
+        "as_bool",
+        "as_bytes",
+        "as_str",
+        "as_u16",
+        "body",
+        "build",
+        "builder",
+        "canonical",
+        "compute",
+        "conflict",
+        "deactivate_dodo_key",
+        "enumerate",
+        "failure",
+        "field",
+        "fields",
+        "finalize",
+        "fingerprint",
+        "flow",
+        "form",
+        "from_reason",
+        "from_secs",
+        "get",
+        "get_hardware_id",
+        "header",
+        "hostname_fallback",
+        "identifiers",
+        "instance_id",
+        "iter",
+        "map",
+        "map_err",
+        "ok",
+        "open",
+        "or_else",
+        "post",
+        "properties",
+        "reached",
+        "read_to_string",
+        "resolve",
+        "response",
+        "revocations",
+        "send",
+        "status",
+        "success",
+        "text",
+        "this",
+        "time",
+        "timeout",
+        "to_string",
+        "trim",
+        "unwrap_or",
+        "unwrap_or_else",
+        "update",
+        "user_agent",
+        "validate_dodo_key",
+        "var",
+        "verify_dodo_key",
+        "verify_gumroad_key"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "sha2::{Digest, Sha256}"
+        },
+        {
+          "line": 17,
+          "specifier": "napi::bindgen_prelude::*"
+        },
+        {
+          "line": 18,
+          "specifier": "napi::Task"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 466,
+      "mapped_at": "2026-12-15T18:24:42.954591+00:00",
+      "path": "native-module/src/license.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem"
+      ],
+      "sha256": "68cd6e410fa09b06d8ab2bda4037917e15491942af9d424f213ac3f1064ca90b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 6,
+          "name": "get_hardware_id"
+        },
+        {
+          "kind": "type",
+          "line": 29,
+          "name": "Output"
+        },
+        {
+          "kind": "type",
+          "line": 30,
+          "name": "JsValue"
+        },
+        {
+          "kind": "function",
+          "line": 32,
+          "name": "compute"
+        },
+        {
+          "kind": "function",
+          "line": 86,
+          "name": "resolve"
+        },
+        {
+          "kind": "function",
+          "line": 95,
+          "name": "verify_gumroad_key"
+        },
+        {
+          "kind": "type",
+          "line": 121,
+          "name": "Output"
+        },
+        {
+          "kind": "type",
+          "line": 122,
+          "name": "JsValue"
+        },
+        {
+          "kind": "function",
+          "line": 124,
+          "name": "compute"
+        },
+        {
+          "kind": "function",
+          "line": 223,
+          "name": "resolve"
+        },
+        {
+          "kind": "function",
+          "line": 236,
+          "name": "verify_dodo_key"
+        },
+        {
+          "kind": "type",
+          "line": 263,
+          "name": "Output"
+        },
+        {
+          "kind": "type",
+          "line": 264,
+          "name": "JsValue"
+        },
+        {
+          "kind": "function",
+          "line": 266,
+          "name": "compute"
+        },
+        {
+          "kind": "function",
+          "line": 329,
+          "name": "resolve"
+        },
+        {
+          "kind": "function",
+          "line": 340,
+          "name": "validate_dodo_key"
+        },
+        {
+          "kind": "type",
+          "line": 367,
+          "name": "Output"
+        },
+        {
+          "kind": "type",
+          "line": 368,
+          "name": "JsValue"
+        },
+        {
+          "kind": "function",
+          "line": 370,
+          "name": "compute"
+        },
+        {
+          "kind": "function",
+          "line": 431,
+          "name": "resolve"
+        },
+        {
+          "kind": "function",
+          "line": 445,
+          "name": "deactivate_dodo_key"
+        },
+        {
+          "kind": "function",
+          "line": 457,
+          "name": "hostname_fallback"
+        }
+      ]
+    },
+    "native-module/src/microphone.rs": {
+      "call_name_candidates": [
+        "Err",
+        "F32",
+        "I16",
+        "I32",
+        "Ok",
+        "SampleRate",
+        "Some",
+        "as_deref",
+        "as_ref",
+        "build_input_stream",
+        "cfg",
+        "channels",
+        "chars",
+        "chunks",
+        "clone",
+        "collect",
+        "data_ready_signal",
+        "default_host",
+        "default_input_config",
+        "default_input_device",
+        "drop",
+        "eq_ignore_ascii_case",
+        "err_fn",
+        "err_signal",
+        "filter",
+        "find",
+        "first",
+        "format",
+        "input_devices",
+        "into",
+        "is_ascii_digit",
+        "is_empty",
+        "is_none",
+        "is_running",
+        "iter",
+        "join",
+        "let",
+        "list_input_devices",
+        "load",
+        "lock",
+        "map",
+        "map_err",
+        "max",
+        "max_sample_rate",
+        "min",
+        "min_sample_rate",
+        "name",
+        "normalize_collapses_unicode_dashes",
+        "normalize_device_name",
+        "normalize_idempotent_on_clean_name",
+        "normalize_strips_wasapi_index_prefix",
+        "normalize_trims_and_lowercases",
+        "notify_one",
+        "ok_or_else",
+        "pause",
+        "pick_supported_config",
+        "play",
+        "push",
+        "push_slice",
+        "resolve_input_device",
+        "sample_format",
+        "sample_rate",
+        "split",
+        "store",
+        "supported_input_configs",
+        "take",
+        "take_consumer",
+        "to_lowercase",
+        "to_string",
+        "trim",
+        "trim_end_matches",
+        "trim_start_matches",
+        "try_push",
+        "unwrap_or",
+        "unwrap_or_default",
+        "unwrap_or_else",
+        "with_sample_rate"
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "specifier": "anyhow::Result"
+        },
+        {
+          "line": 9,
+          "specifier": "cpal::traits::{DeviceTrait, HostTrait, StreamTrait}"
+        },
+        {
+          "line": 10,
+          "specifier": "cpal::{SampleFormat, Stream}"
+        },
+        {
+          "line": 11,
+          "specifier": "ringbuf::{"
+        },
+        {
+          "line": 15,
+          "specifier": "std::sync::atomic::{AtomicBool, Ordering}"
+        },
+        {
+          "line": 16,
+          "specifier": "std::sync::Arc"
+        },
+        {
+          "line": 17,
+          "specifier": "std::sync::{Condvar, Mutex}"
+        },
+        {
+          "line": 19,
+          "specifier": "crate::audio_config::RING_BUFFER_SAMPLES"
+        },
+        {
+          "line": 448,
+          "specifier": "tests {"
+        },
+        {
+          "line": 449,
+          "specifier": "super::normalize_device_name"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 474,
+      "mapped_at": "2026-12-15T18:24:42.961162+00:00",
+      "path": "native-module/src/microphone.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a6e3da06af0656bf83e4669288378dd8294f9aa0d8468483a93487b94d901837",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 22,
+          "name": "list_input_devices"
+        },
+        {
+          "kind": "function",
+          "line": 43,
+          "name": "normalize_device_name"
+        },
+        {
+          "kind": "function",
+          "line": 62,
+          "name": "resolve_input_device"
+        },
+        {
+          "kind": "function",
+          "line": 162,
+          "name": "pick_supported_config"
+        },
+        {
+          "kind": "function",
+          "line": 216,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 269,
+          "name": "play"
+        },
+        {
+          "kind": "function",
+          "line": 281,
+          "name": "pause"
+        },
+        {
+          "kind": "function",
+          "line": 293,
+          "name": "sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 298,
+          "name": "take_consumer"
+        },
+        {
+          "kind": "function",
+          "line": 303,
+          "name": "is_running"
+        },
+        {
+          "kind": "function",
+          "line": 308,
+          "name": "data_ready_signal"
+        },
+        {
+          "kind": "function",
+          "line": 314,
+          "name": "err_signal"
+        },
+        {
+          "kind": "function",
+          "line": 323,
+          "name": "build_input_stream"
+        },
+        {
+          "kind": "function",
+          "line": 441,
+          "name": "drop"
+        },
+        {
+          "kind": "function",
+          "line": 452,
+          "name": "normalize_strips_wasapi_index_prefix"
+        },
+        {
+          "kind": "function",
+          "line": 459,
+          "name": "normalize_collapses_unicode_dashes"
+        },
+        {
+          "kind": "function",
+          "line": 465,
+          "name": "normalize_trims_and_lowercases"
+        },
+        {
+          "kind": "function",
+          "line": 471,
+          "name": "normalize_idempotent_on_clean_name"
+        }
+      ]
+    },
+    "native-module/src/resampler.rs": {
+      "call_name_candidates": [
+        "Err",
+        "Hz",
+        "Ok",
+        "buffer",
+        "clamp",
+        "collect",
+        "drain",
+        "extend_from_slice",
+        "input_frames_next",
+        "is_empty",
+        "len",
+        "map_err",
+        "output_frames_next",
+        "process_into_buffer",
+        "push",
+        "resample",
+        "resize",
+        "rubato",
+        "size"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "anyhow::Result"
+        },
+        {
+          "line": 2,
+          "specifier": "rubato::{FftFixedIn, Resampler as RubatoResampler}"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 77,
+      "mapped_at": "2026-12-15T18:24:42.962409+00:00",
+      "path": "native-module/src/resampler.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5ff7b82f325d6fd68dda922ad6318eb43dcf382d1b399a7e25944a2dfd67e53e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 13,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 37,
+          "name": "resample"
+        }
+      ]
+    },
+    "native-module/src/silence_suppression.rs": {
+      "call_name_candidates": [
+        "DSP",
+        "Detector",
+        "Err",
+        "Ok",
+        "Returns",
+        "Send",
+        "VAD",
+        "adaptive_threshold",
+        "as_millis",
+        "audio",
+        "calculate_rms",
+        "cfg",
+        "check",
+        "clear",
+        "collect",
+        "consonants",
+        "default",
+        "delay",
+        "derive",
+        "detection",
+        "disabled",
+        "duration_since",
+        "ends",
+        "extend_from_slice",
+        "factor",
+        "for_microphone",
+        "for_system_audio",
+        "frame",
+        "from_millis",
+        "generate_silence_frame",
+        "immediately",
+        "is_empty",
+        "is_speech",
+        "is_voice",
+        "is_voice_segment",
+        "iter",
+        "len",
+        "let",
+        "map",
+        "max",
+        "microphone",
+        "models",
+        "new_with_rate_and_mode",
+        "now",
+        "only",
+        "pipeline",
+        "process",
+        "processed",
+        "push",
+        "ratios",
+        "reset",
+        "samples",
+        "sin",
+        "speech",
+        "speed",
+        "sqrt",
+        "state",
+        "stats",
+        "step_by",
+        "sum",
+        "test_silence_keepalive",
+        "test_speech_ended_detection",
+        "test_speech_immediate",
+        "threshold",
+        "to_vec",
+        "with_capacity"
+      ],
+      "imports": [
+        {
+          "line": 18,
+          "specifier": "std::time::{Duration, Instant}"
+        },
+        {
+          "line": 19,
+          "specifier": "webrtc_vad::{SampleRate as VadSampleRate, Vad, VadMode}"
+        },
+        {
+          "line": 374,
+          "specifier": "tests {"
+        },
+        {
+          "line": 375,
+          "specifier": "super::*"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 446,
+      "mapped_at": "2026-12-15T18:24:42.968387+00:00",
+      "path": "native-module/src/silence_suppression.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b4545d120392041c8d896c6180c48e6180b30c9baf15981f581c9de057a84dcf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 56,
+          "name": "default"
+        },
+        {
+          "kind": "function",
+          "line": 75,
+          "name": "for_system_audio"
+        },
+        {
+          "kind": "function",
+          "line": 92,
+          "name": "for_microphone"
+        },
+        {
+          "kind": "enum",
+          "line": 130,
+          "name": "SuppressionState"
+        },
+        {
+          "kind": "function",
+          "line": 148,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 205,
+          "name": "process"
+        },
+        {
+          "kind": "function",
+          "line": 281,
+          "name": "is_voice"
+        },
+        {
+          "kind": "function",
+          "line": 322,
+          "name": "stats"
+        },
+        {
+          "kind": "function",
+          "line": 327,
+          "name": "is_speech"
+        },
+        {
+          "kind": "function",
+          "line": 335,
+          "name": "adaptive_threshold"
+        },
+        {
+          "kind": "function",
+          "line": 340,
+          "name": "reset"
+        },
+        {
+          "kind": "function",
+          "line": 352,
+          "name": "calculate_rms"
+        },
+        {
+          "kind": "function",
+          "line": 369,
+          "name": "generate_silence_frame"
+        },
+        {
+          "kind": "function",
+          "line": 378,
+          "name": "test_speech_immediate"
+        },
+        {
+          "kind": "function",
+          "line": 395,
+          "name": "test_silence_keepalive"
+        },
+        {
+          "kind": "function",
+          "line": 417,
+          "name": "test_speech_ended_detection"
+        }
+      ]
+    },
+    "native-module/src/speaker/core_audio.rs": {
+      "call_name_candidates": [
+        "Err",
+        "Ok",
+        "Some",
+        "absd",
+        "actual_sample_rate",
+        "alloc",
+        "as_ref",
+        "as_type_ref",
+        "asbd",
+        "clone",
+        "common_format",
+        "create_io_proc_id",
+        "create_process_tap",
+        "data_f32_at",
+        "default_output_device",
+        "device_start",
+        "devices",
+        "drop",
+        "find",
+        "from_raw_parts",
+        "from_slice",
+        "from_str",
+        "init_excluding_processes_and_device",
+        "inline",
+        "into_iter",
+        "is_empty",
+        "is_none",
+        "is_null",
+        "is_private",
+        "is_stacked",
+        "len",
+        "let",
+        "load",
+        "main_sub_device",
+        "map",
+        "map_err",
+        "max",
+        "name",
+        "pause",
+        "paused",
+        "proc",
+        "push_audio",
+        "push_slice",
+        "rate",
+        "resume",
+        "sample_rate",
+        "set_mixdown",
+        "set_mono",
+        "set_mute_behavior",
+        "speed",
+        "split",
+        "store",
+        "stream",
+        "sub_device_list",
+        "take",
+        "take_consumer",
+        "tap_auto_start",
+        "tap_list",
+        "to_cf_string",
+        "to_string",
+        "try_push",
+        "uid",
+        "unwrap",
+        "unwrap_or",
+        "value_false",
+        "value_true",
+        "with_asbd",
+        "with_buf_list_no_copy",
+        "with_desc",
+        "with_keys_values",
+        "with_str"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "anyhow::Result"
+        },
+        {
+          "line": 2,
+          "specifier": "ca::aggregate_device_keys as agg_keys"
+        },
+        {
+          "line": 3,
+          "specifier": "cidre::{arc, av, cat, cf, core_audio as ca, ns, os}"
+        },
+        {
+          "line": 4,
+          "specifier": "ringbuf::{"
+        },
+        {
+          "line": 8,
+          "specifier": "std::sync::atomic::{AtomicU32, Ordering}"
+        },
+        {
+          "line": 9,
+          "specifier": "std::sync::Arc"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 263,
+      "mapped_at": "2026-12-15T18:24:42.972024+00:00",
+      "path": "native-module/src/speaker/core_audio.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ccaf376699535172e7ffc74232fbcf14e94771a38863645aabe0b909923792f4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 27,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 142,
+          "name": "stream"
+        },
+        {
+          "kind": "function",
+          "line": 200,
+          "name": "push_audio"
+        },
+        {
+          "kind": "function",
+          "line": 227,
+          "name": "sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 231,
+          "name": "take_consumer"
+        },
+        {
+          "kind": "function",
+          "line": 238,
+          "name": "pause"
+        },
+        {
+          "kind": "function",
+          "line": 245,
+          "name": "resume"
+        },
+        {
+          "kind": "function",
+          "line": 259,
+          "name": "drop"
+        }
+      ]
+    },
+    "native-module/src/speaker/macos.rs": {
+      "call_name_candidates": [
+        "CoreAudio",
+        "Err",
+        "Ok",
+        "Sck",
+        "Some",
+        "as_deref",
+        "clone",
+        "first",
+        "op",
+        "pause",
+        "resume",
+        "sample_rate",
+        "stream",
+        "take_consumer"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "super::core_audio"
+        },
+        {
+          "line": 2,
+          "specifier": "super::sck"
+        },
+        {
+          "line": 3,
+          "specifier": "anyhow::Result"
+        },
+        {
+          "line": 4,
+          "specifier": "ringbuf::HeapCons"
+        },
+        {
+          "line": 6,
+          "specifier": "super::sck::list_output_devices"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 109,
+      "mapped_at": "2026-12-15T18:24:42.973509+00:00",
+      "path": "native-module/src/speaker/macos.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e9962fc0476deca5ec5a2f37edff66440b7ebee22502b1640f22645e70333e2f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "enum",
+          "line": 12,
+          "name": "BackendInput"
+        },
+        {
+          "kind": "function",
+          "line": 18,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 46,
+          "name": "stream"
+        },
+        {
+          "kind": "enum",
+          "line": 68,
+          "name": "BackendStream"
+        },
+        {
+          "kind": "function",
+          "line": 74,
+          "name": "sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 81,
+          "name": "take_consumer"
+        },
+        {
+          "kind": "function",
+          "line": 89,
+          "name": "pause"
+        },
+        {
+          "kind": "function",
+          "line": 100,
+          "name": "resume"
+        }
+      ]
+    },
+    "native-module/src/speaker/mod.rs": {
+      "call_name_candidates": [
+        "Err",
+        "Linux",
+        "Ok",
+        "any",
+        "cfg",
+        "crate",
+        "default_output_device_uid",
+        "list_output_devices",
+        "not",
+        "pause",
+        "resume",
+        "sample_rate",
+        "stream",
+        "take_consumer"
+      ],
+      "imports": [
+        {
+          "line": 4,
+          "specifier": "core_audio"
+        },
+        {
+          "line": 6,
+          "specifier": "macos"
+        },
+        {
+          "line": 8,
+          "specifier": "sck"
+        },
+        {
+          "line": 10,
+          "specifier": "macos::list_output_devices"
+        },
+        {
+          "line": 12,
+          "specifier": "macos::SpeakerInput"
+        },
+        {
+          "line": 14,
+          "specifier": "macos::SpeakerStream"
+        },
+        {
+          "line": 16,
+          "specifier": "sck::default_output_device_uid"
+        },
+        {
+          "line": 19,
+          "specifier": "windows"
+        },
+        {
+          "line": 21,
+          "specifier": "windows::list_output_devices"
+        },
+        {
+          "line": 23,
+          "specifier": "windows::SpeakerInput"
+        },
+        {
+          "line": 25,
+          "specifier": "windows::SpeakerStream"
+        },
+        {
+          "line": 27,
+          "specifier": "windows::default_output_device_uid"
+        },
+        {
+          "line": 30,
+          "specifier": "fallback {"
+        },
+        {
+          "line": 37,
+          "specifier": "anyhow::Result"
+        },
+        {
+          "line": 38,
+          "specifier": "ringbuf::HeapCons"
+        },
+        {
+          "line": 93,
+          "specifier": "fallback::SpeakerStream"
+        },
+        {
+          "line": 95,
+          "specifier": "fallback::list_output_devices"
+        },
+        {
+          "line": 97,
+          "specifier": "fallback::SpeakerInput"
+        },
+        {
+          "line": 99,
+          "specifier": "fallback::SpeakerStream"
+        },
+        {
+          "line": 101,
+          "specifier": "fallback::default_output_device_uid"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 101,
+      "mapped_at": "2026-12-15T18:24:42.974919+00:00",
+      "path": "native-module/src/speaker/mod.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e54d7f73d9a54b2c8a240248a1d6baddf8c8620793957485c9d058e56bc7e249",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 42,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 45,
+          "name": "stream"
+        },
+        {
+          "kind": "function",
+          "line": 48,
+          "name": "sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 51,
+          "name": "pause"
+        },
+        {
+          "kind": "function",
+          "line": 54,
+          "name": "resume"
+        },
+        {
+          "kind": "function",
+          "line": 57,
+          "name": "stream"
+        },
+        {
+          "kind": "function",
+          "line": 62,
+          "name": "sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 63,
+          "name": "take_consumer"
+        },
+        {
+          "kind": "function",
+          "line": 64,
+          "name": "pause"
+        },
+        {
+          "kind": "function",
+          "line": 65,
+          "name": "resume"
+        },
+        {
+          "kind": "function",
+          "line": 70,
+          "name": "sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 73,
+          "name": "take_consumer"
+        },
+        {
+          "kind": "function",
+          "line": 76,
+          "name": "pause"
+        },
+        {
+          "kind": "function",
+          "line": 79,
+          "name": "resume"
+        },
+        {
+          "kind": "function",
+          "line": 84,
+          "name": "list_output_devices"
+        },
+        {
+          "kind": "function",
+          "line": 88,
+          "name": "default_output_device_uid"
+        }
+      ]
+    },
+    "native-module/src/speaker/sck.rs": {
+      "call_name_candidates": [
+        "Err",
+        "Flags",
+        "Ok",
+        "Some",
+        "add_stream_output",
+        "allow",
+        "as_ref",
+        "capture",
+        "changes",
+        "clone",
+        "completion",
+        "content",
+        "current_with_ch",
+        "default_output_device",
+        "default_output_device_uid",
+        "devices",
+        "displays",
+        "drop",
+        "fired",
+        "fires",
+        "format",
+        "from_raw_parts",
+        "from_secs",
+        "height",
+        "impl_stream_did_output_sample_buf",
+        "inner_mut",
+        "is_empty",
+        "is_none",
+        "is_null",
+        "let",
+        "list",
+        "list_output_devices",
+        "lock",
+        "map",
+        "map_err",
+        "name",
+        "notify_all",
+        "notify_one",
+        "number_buffers",
+        "output_stream_cfg",
+        "push",
+        "push_slice",
+        "retained",
+        "sample_rate",
+        "serial_with_ar_pool",
+        "set_captures_audio",
+        "set_channel_count",
+        "set_excludes_current_process_audio",
+        "set_height",
+        "set_minimum_frame_interval",
+        "set_queue_depth",
+        "set_sample_rate",
+        "set_width",
+        "split",
+        "start_with_ch",
+        "stop_with_ch",
+        "stream",
+        "take",
+        "take_consumer",
+        "timed_out",
+        "to_string",
+        "uid",
+        "unwrap",
+        "unwrap_or_default",
+        "wait_timeout",
+        "width",
+        "with",
+        "with_display_excluding_windows"
+      ],
+      "imports": [
+        {
+          "line": 4,
+          "specifier": "anyhow::Result"
+        },
+        {
+          "line": 5,
+          "specifier": "cidre::sc::StreamOutput"
+        },
+        {
+          "line": 6,
+          "specifier": "cidre::{arc, cm, define_obj_type, dispatch, ns, objc, sc}"
+        },
+        {
+          "line": 7,
+          "specifier": "ringbuf::{"
+        },
+        {
+          "line": 13,
+          "specifier": "cidre::core_audio as ca"
+        },
+        {
+          "line": 129,
+          "specifier": "std::sync::{Arc, Condvar, Mutex}"
+        },
+        {
+          "line": 236,
+          "specifier": "std::sync::{Condvar, Mutex}"
+        },
+        {
+          "line": 305,
+          "specifier": "std::sync::{Arc, Condvar, Mutex}"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 333,
+      "mapped_at": "2026-12-15T18:24:42.979513+00:00",
+      "path": "native-module/src/speaker/sck.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "93057717de259ec13ad96df097daa8e9b3fa8126ef18700bf57f5ef03fca3498",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 15,
+          "name": "list_output_devices"
+        },
+        {
+          "kind": "function",
+          "line": 37,
+          "name": "default_output_device_uid"
+        },
+        {
+          "kind": "function",
+          "line": 109,
+          "name": "new"
+        },
+        {
+          "kind": "type",
+          "line": 131,
+          "name": "WaitSlot"
+        },
+        {
+          "kind": "function",
+          "line": 206,
+          "name": "sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 210,
+          "name": "stream"
+        },
+        {
+          "kind": "function",
+          "line": 294,
+          "name": "sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 298,
+          "name": "take_consumer"
+        },
+        {
+          "kind": "function",
+          "line": 304,
+          "name": "drop"
+        }
+      ]
+    },
+    "native-module/src/speaker/windows.rs": {
+      "call_name_candidates": [
+        "Err",
+        "Ok",
+        "Some",
+        "apps",
+        "as_deref",
+        "call",
+        "capture_audio_loop",
+        "channel",
+        "clone",
+        "data_ready_signal",
+        "default_output_device_uid",
+        "device",
+        "drop",
+        "filter",
+        "find_device_by_id",
+        "from_le_bytes",
+        "from_secs",
+        "get_audiocaptureclient",
+        "get_default_device",
+        "get_device_at_index",
+        "get_friendlyname",
+        "get_iaudioclient",
+        "get_id",
+        "get_mixformat",
+        "get_nbr_devices",
+        "get_periods",
+        "get_samplespersec",
+        "initialize_client",
+        "is_empty",
+        "is_err",
+        "join",
+        "len",
+        "let",
+        "list_output_devices",
+        "lock",
+        "map_err",
+        "notify_all",
+        "ok",
+        "pop_front",
+        "push",
+        "push_slice",
+        "read_from_device_to_deque",
+        "recv_timeout",
+        "sample_rate",
+        "send",
+        "separately",
+        "set_get_eventhandle",
+        "spawn",
+        "spawned",
+        "split",
+        "start_stream",
+        "stop_stream",
+        "stream",
+        "take",
+        "take_consumer",
+        "unwrap",
+        "unwrap_or_default",
+        "wait_for_event",
+        "with_capacity"
+      ],
+      "imports": [
+        {
+          "line": 2,
+          "specifier": "crate::audio_config::RING_BUFFER_SAMPLES"
+        },
+        {
+          "line": 3,
+          "specifier": "anyhow::Result"
+        },
+        {
+          "line": 4,
+          "specifier": "ringbuf::{"
+        },
+        {
+          "line": 8,
+          "specifier": "std::collections::VecDeque"
+        },
+        {
+          "line": 9,
+          "specifier": "std::sync::{mpsc, Arc, Condvar, Mutex}"
+        },
+        {
+          "line": 10,
+          "specifier": "std::thread"
+        },
+        {
+          "line": 11,
+          "specifier": "std::time::Duration"
+        },
+        {
+          "line": 12,
+          "specifier": "tracing::error"
+        },
+        {
+          "line": 13,
+          "specifier": "wasapi::{get_default_device, DeviceCollection, Direction, SampleType, ShareMode, WaveFormat}"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 300,
+      "mapped_at": "2026-12-15T18:24:42.983842+00:00",
+      "path": "native-module/src/speaker/windows.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "process_execution"
+      ],
+      "sha256": "2c785125bce42672b63898bb19752f244fd3e82cc4dbd5f1ad74a1cd079e5de3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 32,
+          "name": "sample_rate"
+        },
+        {
+          "kind": "function",
+          "line": 36,
+          "name": "take_consumer"
+        },
+        {
+          "kind": "function",
+          "line": 40,
+          "name": "data_ready_signal"
+        },
+        {
+          "kind": "function",
+          "line": 52,
+          "name": "find_device_by_id"
+        },
+        {
+          "kind": "function",
+          "line": 68,
+          "name": "list_output_devices"
+        },
+        {
+          "kind": "function",
+          "line": 93,
+          "name": "default_output_device_uid"
+        },
+        {
+          "kind": "function",
+          "line": 101,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 110,
+          "name": "stream"
+        },
+        {
+          "kind": "function",
+          "line": 166,
+          "name": "capture_audio_loop"
+        },
+        {
+          "kind": "function",
+          "line": 292,
+          "name": "drop"
+        }
+      ]
+    },
+    "native-module/src/stealth_window.rs": {
+      "call_name_candidates": [
+        "APIs",
+        "BOOL",
+        "Caller",
+        "CanJoinAllSpaces",
+        "Cheap",
+        "Err",
+        "NSWindow",
+        "NSWindowCollectionBehaviorStationary",
+        "NSWindowSharingNone",
+        "Ok",
+        "ScreenCaptureKit",
+        "apply_stealth_to_window",
+        "as_bool",
+        "as_ref",
+        "bitmap",
+        "builds",
+        "call",
+        "cases",
+        "cfg",
+        "from_ne_bytes",
+        "gap",
+        "getNativeWindowHandle",
+        "initialization",
+        "is_null",
+        "it",
+        "key",
+        "len",
+        "map_err",
+        "observable",
+        "places",
+        "properties",
+        "setContentProtection",
+        "stderr",
+        "thread",
+        "try_into",
+        "window"
+      ],
+      "imports": [
+        {
+          "line": 35,
+          "specifier": "napi::bindgen_prelude::*"
+        },
+        {
+          "line": 36,
+          "specifier": "objc2::msg_send"
+        },
+        {
+          "line": 37,
+          "specifier": "objc2::runtime::{AnyObject, Bool, Sel}"
+        },
+        {
+          "line": 38,
+          "specifier": "objc2::sel"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 231,
+      "mapped_at": "2026-12-15T18:24:42.987868+00:00",
+      "path": "native-module/src/stealth_window.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "electron"
+      ],
+      "sha256": "aa859e6b767f9c1c84f68f148d016b0493098421a146b67f7c593aca0dcd9d4a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 51,
+          "name": "apply_stealth_to_window"
+        }
+      ]
+    },
+    "native-module/src/vad.rs": {
+      "call_name_candidates": [
+        "as_millis",
+        "calculate_rms",
+        "current_time_ms",
+        "derive",
+        "detected",
+        "duration_since",
+        "is_empty",
+        "is_speech",
+        "len",
+        "management",
+        "now",
+        "process",
+        "reset",
+        "sqrt",
+        "state",
+        "unwrap_or_default",
+        "update"
+      ],
+      "imports": [
+        {
+          "line": 12,
+          "specifier": "std::time::{SystemTime, UNIX_EPOCH}"
+        },
+        {
+          "line": 14,
+          "specifier": "crate::audio_config::{VAD_START_RMS, VAD_END_RMS, VAD_HANGOVER_MS}"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 140,
+      "mapped_at": "2026-12-15T18:24:42.989675+00:00",
+      "path": "native-module/src/vad.rs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "9841e58325568766d5dfd12f41a18ac4f0800c38d58359a23202c71b4ba52730",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 35,
+          "name": "new"
+        },
+        {
+          "kind": "function",
+          "line": 49,
+          "name": "update"
+        },
+        {
+          "kind": "function",
+          "line": 84,
+          "name": "is_speech"
+        },
+        {
+          "kind": "function",
+          "line": 88,
+          "name": "reset"
+        },
+        {
+          "kind": "function",
+          "line": 92,
+          "name": "calculate_rms"
+        },
+        {
+          "kind": "function",
+          "line": 116,
+          "name": "current_time_ms"
+        },
+        {
+          "kind": "function",
+          "line": 133,
+          "name": "process"
+        }
+      ]
+    },
+    "native-module/target/.rustc_info.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.990069+00:00",
+      "path": "native-module/target/.rustc_info.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "4867ddc3bdf3c9c498264d90bd384846258dcf51e26e940a7f23d054c6247c7b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/lib-aho_corasick.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.990286+00:00",
+      "path": "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/lib-aho_corasick.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8b363d77318a6a2f5e7a0437f9031f7a132bdacdb5e2e64b61734379a31f09cf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/anyhow-3a80d43dc8ce952d/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.990482+00:00",
+      "path": "native-module/target/release/.fingerprint/anyhow-3a80d43dc8ce952d/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "72f229bebd2cdef026e6a482e6495a808ec6dbda47a1e71ef804482336a7915e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/anyhow-5b7a4509f276f7c3/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.990696+00:00",
+      "path": "native-module/target/release/.fingerprint/anyhow-5b7a4509f276f7c3/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "f26c86228697160232cce1783e46251c236e64288c67859004abc63dd07c0ceb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/autocfg-dffea52b2fef0de4/lib-autocfg.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.990884+00:00",
+      "path": "native-module/target/release/.fingerprint/autocfg-dffea52b2fef0de4/lib-autocfg.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "0dd641957a95bb3856d6acae6d634d034419acd82396d34b98fb553d25e96497",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/autocfg-e2156f23888faec0/lib-autocfg.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.991060+00:00",
+      "path": "native-module/target/release/.fingerprint/autocfg-e2156f23888faec0/lib-autocfg.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c44be0d514ad7b2d27b2c44c0e7c6dacc1abc05c1e6b4b49fc16b98c5d5743f1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/cc-3b8c5cb93588bef4/lib-cc.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.991258+00:00",
+      "path": "native-module/target/release/.fingerprint/cc-3b8c5cb93588bef4/lib-cc.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "6e4c5b860dcad2c986caad8e99f846012471cdda53af6dfe05d5d98874037bc2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/cc-8f52af495608e1a0/lib-cc.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.991450+00:00",
+      "path": "native-module/target/release/.fingerprint/cc-8f52af495608e1a0/lib-cc.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "64724e2ad35e6535b3dca84388ff19c5c9e6352d6b1205f38e6ea94745b44085",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/cfg-if-b7ab4ef2a53904cf/lib-cfg_if.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.991655+00:00",
+      "path": "native-module/target/release/.fingerprint/cfg-if-b7ab4ef2a53904cf/lib-cfg_if.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b130322a846f31209f8d52749ebe8c9416f1bc8a068e3d445cb26ea95b668c18",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/convert_case-1f8c2fba17613c17/lib-convert_case.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.991857+00:00",
+      "path": "native-module/target/release/.fingerprint/convert_case-1f8c2fba17613c17/lib-convert_case.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "1b05f9961ddb5e47e0fff7985935e0c590af4a0e54e9aae8bab99c3e4ace86be",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/convert_case-7876955aa6200663/lib-convert_case.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.992044+00:00",
+      "path": "native-module/target/release/.fingerprint/convert_case-7876955aa6200663/lib-convert_case.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d9c33f0ed6f0236818296935e1ad3731b70c29de69790d6d1bae9eaa76a3c5b4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/cpal-4788783ac64471d1/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.992235+00:00",
+      "path": "native-module/target/release/.fingerprint/cpal-4788783ac64471d1/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "776b3af8b1a5dbd411ee8cf2a025659127b83697e1afbbce8c7674bf54b020b0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/crossbeam-utils-08c5b14fe94a685d/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.992420+00:00",
+      "path": "native-module/target/release/.fingerprint/crossbeam-utils-08c5b14fe94a685d/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "69d6e6bf36ecba25b440afa331d75574effadc43dbc67c14b30c32c80cf607cd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/ctor-b155e639d99efde1/lib-ctor.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.992612+00:00",
+      "path": "native-module/target/release/.fingerprint/ctor-b155e639d99efde1/lib-ctor.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "53e737d5836b9eba7965d27059e594675a2edca23ad5b613e46c1e4eac66795c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/ctor-d5b16d6174a4d70b/lib-ctor.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.992843+00:00",
+      "path": "native-module/target/release/.fingerprint/ctor-d5b16d6174a4d70b/lib-ctor.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "585d1baaa3e04c74a04980875ab8b0a98cb9d1ab63e2af1c75170bb381a03aea",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/ctor-proc-macro-59e2e4053f55d219/lib-ctor_proc_macro.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.993027+00:00",
+      "path": "native-module/target/release/.fingerprint/ctor-proc-macro-59e2e4053f55d219/lib-ctor_proc_macro.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "9d168828572cbb5a0ef9ee348b6178dbd2b25207fe81cf5aef11bbb645a00fed",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/displaydoc-65b6d1f7df416800/lib-displaydoc.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.993226+00:00",
+      "path": "native-module/target/release/.fingerprint/displaydoc-65b6d1f7df416800/lib-displaydoc.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "58c5a3f32c9929326737648bf459616d6561604759f9043cd525c94cb3ccfa56",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/displaydoc-afad3f95fd00e3e4/lib-displaydoc.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.993435+00:00",
+      "path": "native-module/target/release/.fingerprint/displaydoc-afad3f95fd00e3e4/lib-displaydoc.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "82fc3e3419f000f8a233e23cef93a63b9d3f244de4a86c9720508346f349350d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/dtor-1e591c6922ee65a5/lib-dtor.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.993643+00:00",
+      "path": "native-module/target/release/.fingerprint/dtor-1e591c6922ee65a5/lib-dtor.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "df18a64ea011821a411b8124ab6bbdaa54857a3c68b65dbae993519b890a1cca",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/dtor-proc-macro-392a0603ac06d566/lib-dtor_proc_macro.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.993826+00:00",
+      "path": "native-module/target/release/.fingerprint/dtor-proc-macro-392a0603ac06d566/lib-dtor_proc_macro.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "2a3eda5307eb26c0bd2f1f365116770fcc802ebcf90ec226ee005fc39ceabb99",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-87e56cbcad259dbd/lib-find_msvc_tools.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.993999+00:00",
+      "path": "native-module/target/release/.fingerprint/find-msvc-tools-87e56cbcad259dbd/lib-find_msvc_tools.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "70deeb48f047171e7c01f71857354230a53e4a5aa7be71091440ded759511ff8",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-e9c94593d67b0f0b/lib-find_msvc_tools.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.994172+00:00",
+      "path": "native-module/target/release/.fingerprint/find-msvc-tools-e9c94593d67b0f0b/lib-find_msvc_tools.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8ae24a2f1e6695b9124bfbce6e9be1595844b1f88644e787b55161b317b8753b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/futures-macro-dbd34b842e6f8afc/lib-futures_macro.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.994364+00:00",
+      "path": "native-module/target/release/.fingerprint/futures-macro-dbd34b842e6f8afc/lib-futures_macro.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "2b8e5aaacf42c9a87cdb3e4ec70a637b2190cfe4dafeffc96e58877fe25dc98a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/generic-array-dee2c5123f6bec65/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.994555+00:00",
+      "path": "native-module/target/release/.fingerprint/generic-array-dee2c5123f6bec65/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "78d565f7de40c3bc72bf2e96688be35d2390b7bd085ca1fa8a3e140f5c0df9f1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/httparse-76b456a51729cf66/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.994756+00:00",
+      "path": "native-module/target/release/.fingerprint/httparse-76b456a51729cf66/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "3013fbfce854bc0247a39ba1b31653266d4d94cdb466c42299fe9e0e12c6196a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/icu_normalizer_data-33dd11c64cf0d1be/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.994933+00:00",
+      "path": "native-module/target/release/.fingerprint/icu_normalizer_data-33dd11c64cf0d1be/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "921cb9ca6834c5f6058332766cc3a732ad1702b0ee47ebbdebb754b8e6f46485",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/icu_normalizer_data-853de33ac60e2af5/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.995106+00:00",
+      "path": "native-module/target/release/.fingerprint/icu_normalizer_data-853de33ac60e2af5/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "9ccc17cf4c0e3a7ea4a1b0042e832ffdd1c55d7abc2c0d3dd39ac0c4e392702b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/icu_properties_data-b736a929507b66af/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.995282+00:00",
+      "path": "native-module/target/release/.fingerprint/icu_properties_data-b736a929507b66af/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "356e12d51f6406e4535be0535ac019f0c5c9a4846cab11c03413ebe8f403dcc1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/icu_properties_data-fcac952998c8c318/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.995468+00:00",
+      "path": "native-module/target/release/.fingerprint/icu_properties_data-fcac952998c8c318/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "4c8f43e5a0cd039ac9bf0486250715789f3f1a7695c413c0654f6709e7c0f6fb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/libc-02556f347ab24410/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.995677+00:00",
+      "path": "native-module/target/release/.fingerprint/libc-02556f347ab24410/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "1624b05c19f48859428211e1cc1be4febf7281de601341e9350a47e038bdd991",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/libc-493a94fefedc8ae4/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.995877+00:00",
+      "path": "native-module/target/release/.fingerprint/libc-493a94fefedc8ae4/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "64ac90ab4e9c8e55d94cafb8494769b8b7ad5f423faff65496a17433d497c4d2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/memchr-8e05bccc52a9648b/lib-memchr.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.996065+00:00",
+      "path": "native-module/target/release/.fingerprint/memchr-8e05bccc52a9648b/lib-memchr.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "f96232fde5a184c05ac0e93b503ee1bf5cf9ffc2c88ae88ddf16cbc121fbf28f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/napi-build-54bfb509c3a1cfa2/lib-napi_build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.996234+00:00",
+      "path": "native-module/target/release/.fingerprint/napi-build-54bfb509c3a1cfa2/lib-napi_build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "f72627006705365bec4f0b956aed6ec5f2daa6c53c1fa88709e3f1cf8ee969c1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/napi-dc17a172072e69a7/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.996524+00:00",
+      "path": "native-module/target/release/.fingerprint/napi-dc17a172072e69a7/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "09b866d366957b91c682f9a22499034f4536f4dcdb703d85850480ae337f2631",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/napi-derive-1b1c6432be9a3eb5/lib-napi_derive.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.996777+00:00",
+      "path": "native-module/target/release/.fingerprint/napi-derive-1b1c6432be9a3eb5/lib-napi_derive.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b8eed05480d3999822e6156bb477f8e039133d8d7309d10978f957e46b7a9980",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/napi-derive-backend-06808ec59fc5831d/lib-napi_derive_backend.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.997019+00:00",
+      "path": "native-module/target/release/.fingerprint/napi-derive-backend-06808ec59fc5831d/lib-napi_derive_backend.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "32d041b630c532859a973825c1573e5dcd4728be9f1445806a2566938ecf3a65",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/napi-derive-backend-9c4bc59a8866e39a/lib-napi_derive_backend.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.997243+00:00",
+      "path": "native-module/target/release/.fingerprint/napi-derive-backend-9c4bc59a8866e39a/lib-napi_derive_backend.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "98d2edf3b5ff7fe5e1cc3fd38523d73830e7f92d24b75a6260ddfdd346f4990e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/napi-derive-df383d5ba4e1d9d2/lib-napi_derive.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.997474+00:00",
+      "path": "native-module/target/release/.fingerprint/napi-derive-df383d5ba4e1d9d2/lib-napi_derive.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5de1cc1f6aea6ad8641e3999e5a56d861d44ec05b0ac4b4d74d6031ef720192e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/native-tls-04b02aa629fd0967/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.997673+00:00",
+      "path": "native-module/target/release/.fingerprint/native-tls-04b02aa629fd0967/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "29c37786d44882202018902d422f774f4c304d6f8e2a51e58d1b782f38e15a83",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/num-traits-ddb89c7305fcc4a5/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.997871+00:00",
+      "path": "native-module/target/release/.fingerprint/num-traits-ddb89c7305fcc4a5/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "4fc829ca2f36a8dd0e3094557181aa3b99c1a9c2ff8b4d4d0c867f172a0834de",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/num-traits-e7f91fe6cb0da675/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.998057+00:00",
+      "path": "native-module/target/release/.fingerprint/num-traits-e7f91fe6cb0da675/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a996f42706a288adc2021ab3d85fd39145c176473fffadb85156df8fcb66ac64",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/once_cell-2afcbd1daf9e3394/lib-once_cell.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.998254+00:00",
+      "path": "native-module/target/release/.fingerprint/once_cell-2afcbd1daf9e3394/lib-once_cell.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "92378c4162c15b6aa69dac7b066bfe780f0896c058ea64c43e3f14fd48478c3c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/proc-macro2-2acdf553701a53ad/run-build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.998451+00:00",
+      "path": "native-module/target/release/.fingerprint/proc-macro2-2acdf553701a53ad/run-build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "bb7a3e1ed05e42a979e620da03b729ccca67a0b4c59c8d443194b4449c4fc456",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/proc-macro2-7e9c9be0ebdfc812/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.998657+00:00",
+      "path": "native-module/target/release/.fingerprint/proc-macro2-7e9c9be0ebdfc812/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "35d0f65a30d22e4d3e662048a3591f1bbe0841af74dce2ca72b153278f9d5a5e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/proc-macro2-9c006f001fffeefb/lib-proc_macro2.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.998860+00:00",
+      "path": "native-module/target/release/.fingerprint/proc-macro2-9c006f001fffeefb/lib-proc_macro2.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "77bedb911f9a8691a804a7032e1111d401873091b9a253c1afbf437aca1023f5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/proc-macro2-b32490db0bdc7286/lib-proc_macro2.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.999067+00:00",
+      "path": "native-module/target/release/.fingerprint/proc-macro2-b32490db0bdc7286/lib-proc_macro2.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "f3c0c5f38e5618dfd1dbe7cedf532941c9f0b361c0b59516ef41ba6eba19809c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/quote-01f9bb60f00190e6/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.999256+00:00",
+      "path": "native-module/target/release/.fingerprint/quote-01f9bb60f00190e6/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "17a96f70b9468439769fcac37d78c09336340165c3d72a71b55a20f22ae5ffd2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/quote-b629ad00473c5c31/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.999438+00:00",
+      "path": "native-module/target/release/.fingerprint/quote-b629ad00473c5c31/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5219364228bcf27c9d1bedabd3e43170f4ed643dd9aeaea9156d6a05bab2d99b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/quote-c0c9534ab09bcc23/run-build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.999613+00:00",
+      "path": "native-module/target/release/.fingerprint/quote-c0c9534ab09bcc23/run-build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ab429ca5147d94fde734c49541fdae6e69b5e93bd4d700e4defe3e1e4c23292a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/quote-c1df40a348a457a7/run-build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:42.999798+00:00",
+      "path": "native-module/target/release/.fingerprint/quote-c1df40a348a457a7/run-build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a47609a1ec2dc429246134ec5e476ad25aa4f1d8852719c2f2f35efda2b6a171",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/quote-d25b7cc3b83588a9/lib-quote.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.000022+00:00",
+      "path": "native-module/target/release/.fingerprint/quote-d25b7cc3b83588a9/lib-quote.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "9778930cafa8f791b3c37c68a2898423d8c60d4914d83c106d3f5cfcd7da0153",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/quote-d9ef1d8a31833ee2/lib-quote.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.000253+00:00",
+      "path": "native-module/target/release/.fingerprint/quote-d9ef1d8a31833ee2/lib-quote.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d7c3c9fb7f460bacb58a2ecf13f1e5e07bf94e07b16312059991f88c0cd76bbd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/regex-772458687e9ca4ac/lib-regex.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.000556+00:00",
+      "path": "native-module/target/release/.fingerprint/regex-772458687e9ca4ac/lib-regex.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ce70a6097f92e06c7ece93c13ac451fed0888d46985d1f78cd2d517771b259ca",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/regex-automata-030c1a71414bd09c/lib-regex_automata.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.000905+00:00",
+      "path": "native-module/target/release/.fingerprint/regex-automata-030c1a71414bd09c/lib-regex_automata.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "fc0c5f2d1d2f0aa0fbaf335a82f652c8993decda7321222a438e44508b18cc52",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/regex-syntax-91006f1627c764e2/lib-regex_syntax.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.001128+00:00",
+      "path": "native-module/target/release/.fingerprint/regex-syntax-91006f1627c764e2/lib-regex_syntax.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5186963c7f087a169be94595a19d4a42f3dd23cccaf0d1e72080dcb92516a188",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/semver-501a42469de523e3/lib-semver.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.001321+00:00",
+      "path": "native-module/target/release/.fingerprint/semver-501a42469de523e3/lib-semver.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "dcc45bcc81c93de40901aec91894a29fa1f69c9b68eb700b8c1a9e9973091065",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/semver-d88d1fdf311e2586/lib-semver.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.001500+00:00",
+      "path": "native-module/target/release/.fingerprint/semver-d88d1fdf311e2586/lib-semver.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "2f0b52c5e38b141d62f13227eb36712dadb7890ad6f69159bb44891cb21fae0c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/serde-95a8902092b9e849/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.001707+00:00",
+      "path": "native-module/target/release/.fingerprint/serde-95a8902092b9e849/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5b81ed1c52642d0d201825735567ab1ad2060caf9175bb95b60ba6d86d07abfd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/serde-cf80b3a421c7cc47/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.001904+00:00",
+      "path": "native-module/target/release/.fingerprint/serde-cf80b3a421c7cc47/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c1eb8fe92c12fdd4e87e0ccaff3ec23565a2dd0ef0486ecb0fb528a677cbb423",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/serde_core-c4e61283fcece774/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.002091+00:00",
+      "path": "native-module/target/release/.fingerprint/serde_core-c4e61283fcece774/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8220d6363e6837b32af9faf886285104ac1963320f246210c141685ae9826c4e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/serde_derive-eac91dc971b26401/lib-serde_derive.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.002290+00:00",
+      "path": "native-module/target/release/.fingerprint/serde_derive-eac91dc971b26401/lib-serde_derive.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "554fbdb9af6ac0a52d7a2586798b892e200462ab2054e6ed6b2f8be4db57548c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/serde_json-489c94db1d079fb6/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.002484+00:00",
+      "path": "native-module/target/release/.fingerprint/serde_json-489c94db1d079fb6/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "66876b198a3c8b6657cb712758150dbd4678d33f940b8cf370a6f64894c8c97c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/serde_json-c9036808183e5c72/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.002690+00:00",
+      "path": "native-module/target/release/.fingerprint/serde_json-c9036808183e5c72/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d5871651b8374319cc4f8483e999bc0f2b79c6b074b61e80aabade221b3727b9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/shlex-b04b117b873ba459/lib-shlex.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.002874+00:00",
+      "path": "native-module/target/release/.fingerprint/shlex-b04b117b873ba459/lib-shlex.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "27aaf48052cf07b5581875fc929ac8a577f7a2768cdcecbb9be55d766413034e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/syn-293ae6a05ca1b95f/lib-syn.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.003118+00:00",
+      "path": "native-module/target/release/.fingerprint/syn-293ae6a05ca1b95f/lib-syn.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b1d300bb692c85ef18a84cae7d48dc5f5db840f88ab59a15bfb97666871113cb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/syn-326d10f34a921883/lib-syn.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.003351+00:00",
+      "path": "native-module/target/release/.fingerprint/syn-326d10f34a921883/lib-syn.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "19a583b4678f9a8ded6f276da70a601a470327bdb5cc79a65d811fcfc63a88ab",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/syn-3edce00022d0bc4d/run-build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.003509+00:00",
+      "path": "native-module/target/release/.fingerprint/syn-3edce00022d0bc4d/run-build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5bc57dba9c8debe54b40d8787e897119c7977181d940c99fd8702e6972f749ba",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/syn-4c3dce4adafeb8f9/lib-syn.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.003753+00:00",
+      "path": "native-module/target/release/.fingerprint/syn-4c3dce4adafeb8f9/lib-syn.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c0ea3a4771747b45e577f34220c22138398044598ef89bbf4d225b4182fbc66c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/syn-d82f796e0fb447de/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.003973+00:00",
+      "path": "native-module/target/release/.fingerprint/syn-d82f796e0fb447de/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "750fd296fa9b4de25b32c8681be4e67d0391f202c46831f039b9e41fb9c3387d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/synstructure-077adf9508a8ed17/lib-synstructure.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.004175+00:00",
+      "path": "native-module/target/release/.fingerprint/synstructure-077adf9508a8ed17/lib-synstructure.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "788c81ddd8dc06db536ec458099caadbee9c5eb4574651c578f0f6b2a201ad63",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/synstructure-9106f7de4cc53357/lib-synstructure.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.004370+00:00",
+      "path": "native-module/target/release/.fingerprint/synstructure-9106f7de4cc53357/lib-synstructure.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "88c8fc4c4c38150bfc11400352845c2a4e3c7405b8fed6c76d0ffc8a9b954b7b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/tracing-attributes-48b50846f945e897/lib-tracing_attributes.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.004614+00:00",
+      "path": "native-module/target/release/.fingerprint/tracing-attributes-48b50846f945e897/lib-tracing_attributes.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a89224527e734b90ea44c2193050efd9b51237705a6f62f625569bd8cd54027a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/tracing-attributes-594ab06c55b3c04a/lib-tracing_attributes.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.004831+00:00",
+      "path": "native-module/target/release/.fingerprint/tracing-attributes-594ab06c55b3c04a/lib-tracing_attributes.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e323bfa728f59d249d3797d4a333e2d711e3bc8e025559645402b993812e7305",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/typenum-e7a4492b525de6ee/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.005021+00:00",
+      "path": "native-module/target/release/.fingerprint/typenum-e7a4492b525de6ee/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "38979a6e87869a8e04119c5e408c8e72dd43f12e5d835a60a426519da2cccaf2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/unicode-ident-4ee5db6783f06d49/lib-unicode_ident.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.005194+00:00",
+      "path": "native-module/target/release/.fingerprint/unicode-ident-4ee5db6783f06d49/lib-unicode_ident.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "1e78b6220bc5ad7560029b50751d8a4449a755ba194286eff2e6c7017c170a78",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/unicode-ident-c7d0e60b5469e9ec/lib-unicode_ident.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.005361+00:00",
+      "path": "native-module/target/release/.fingerprint/unicode-ident-c7d0e60b5469e9ec/lib-unicode_ident.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8522f2212b8d8b1da4db999927cc7da135244ccbfb169271a47eab89cfa6924c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/unicode-segmentation-581417a5af7b242e/lib-unicode_segmentation.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.005530+00:00",
+      "path": "native-module/target/release/.fingerprint/unicode-segmentation-581417a5af7b242e/lib-unicode_segmentation.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e22afe2dea63d1361402b2268138e4668ebf1e2eabfd39e2274aaf5d7c3ba33e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/unicode-segmentation-c853f62de75267eb/lib-unicode_segmentation.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.005721+00:00",
+      "path": "native-module/target/release/.fingerprint/unicode-segmentation-c853f62de75267eb/lib-unicode_segmentation.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "95a84484823941a38d463588347d4f45b70faa3fd5711198866fbc9b4887e560",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/version_check-75290a5d21a10a3b/lib-version_check.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.005894+00:00",
+      "path": "native-module/target/release/.fingerprint/version_check-75290a5d21a10a3b/lib-version_check.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b36799b7976de48bee0073f2512ea2f6ff11efb3c795a2fcff3414beb7d4e811",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/webrtc-vad-46c1ec7640aa1bb5/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.006072+00:00",
+      "path": "native-module/target/release/.fingerprint/webrtc-vad-46c1ec7640aa1bb5/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a8e8352ca5798c1f51e3b539df7c2022f59b3fbb5e012decfb243e820c3b49bb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/webrtc-vad-e0ce6031906eb356/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.006245+00:00",
+      "path": "native-module/target/release/.fingerprint/webrtc-vad-e0ce6031906eb356/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "57fbcddc4757822a9243c5a70fbf0b087f47833fa67ac93fea873e84c3f066fb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/lib-windows_implement.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.006433+00:00",
+      "path": "native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/lib-windows_implement.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "807e895db4bb8fa3c58da099a1cc6797bc053e4ca1020d35d454bbef5e5b3865",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/lib-windows_implement.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.006619+00:00",
+      "path": "native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/lib-windows_implement.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b0b6996cfd8446a99fe6babdf79afd197e17653f8b7f76a445b7dc9d9c83f3d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/lib-windows_interface.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.006827+00:00",
+      "path": "native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/lib-windows_interface.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "9644e160e53998846643083e18b11daa4120641bf71b2e531264e1cce3710ab1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/lib-windows_interface.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.007014+00:00",
+      "path": "native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/lib-windows_interface.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "516f8bf3badeec72757206aaab8bbae75f5135e2324e5c3478d591a599096881",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/windows_x86_64_msvc-17f685874710de12/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.007188+00:00",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-17f685874710de12/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "0144546e20cd64a52476b91ff42e48db27e366d4c2daa27d1666b0cd34288d18",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/windows_x86_64_msvc-d2fedce17f031367/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.007356+00:00",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-d2fedce17f031367/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "f19979c94a1a2026cf9cdcf3759c2d97bc832bf3201aa8b6a1b3fae1ddd587af",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/windows_x86_64_msvc-f8446bfacc4f5f49/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.007537+00:00",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-f8446bfacc4f5f49/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8931402d8e0ed5755d60611f87a0b090750d2f31ad544723cb21fc3e721a4385",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/yoke-derive-1ca79ca8ee610fee/lib-yoke_derive.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.007758+00:00",
+      "path": "native-module/target/release/.fingerprint/yoke-derive-1ca79ca8ee610fee/lib-yoke_derive.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "42d3d2bce3078a800b92a2f988204007de789a4816f0f54bc7e0582b596099ea",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/yoke-derive-c4c43d6effa9e311/lib-yoke_derive.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.007956+00:00",
+      "path": "native-module/target/release/.fingerprint/yoke-derive-c4c43d6effa9e311/lib-yoke_derive.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "0210a5a375791c77e1a799e55697938c8394caf8a4d1cdb14aaef47326c2b684",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/zerocopy-6801d8731f043b99/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.008147+00:00",
+      "path": "native-module/target/release/.fingerprint/zerocopy-6801d8731f043b99/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "4c2a176b7064147d5fa78d56886da1eb67cb5620bc6475ea0fcbe2609089c0d6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/zerofrom-derive-7206e688aa2d246a/lib-zerofrom_derive.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.008341+00:00",
+      "path": "native-module/target/release/.fingerprint/zerofrom-derive-7206e688aa2d246a/lib-zerofrom_derive.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ececf51cedd7b03716017de2d7634957710e43d199f649e6b91d5f819c53f6f9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/zerofrom-derive-f462c2c84f1368a9/lib-zerofrom_derive.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.008533+00:00",
+      "path": "native-module/target/release/.fingerprint/zerofrom-derive-f462c2c84f1368a9/lib-zerofrom_derive.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "019cf0dff9b7fded2bce1701e00c1b5074ac4877cadb6416e3cb2d2365c8fac2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/zerovec-derive-9b3399b3b91a3e43/lib-zerovec_derive.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.008757+00:00",
+      "path": "native-module/target/release/.fingerprint/zerovec-derive-9b3399b3b91a3e43/lib-zerovec_derive.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "0ec8091700ef64d5e3e42ddf1ca9f64d9e9479975a329c5ab450c013a9292ebd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/zerovec-derive-fd248d929bdcaaa7/lib-zerovec_derive.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.008957+00:00",
+      "path": "native-module/target/release/.fingerprint/zerovec-derive-fd248d929bdcaaa7/lib-zerovec_derive.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "2fa15a26cd87ebb1657fb480aa8cf26535f78a7d0703251c4c71aa85c70620c5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/release/.fingerprint/zmij-7af9eed5a26f91c2/build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.009128+00:00",
+      "path": "native-module/target/release/.fingerprint/zmij-7af9eed5a26f91c2/build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "90db94bd1a6d60757edb2a5fce73f3953aae3e34b5890969900e305f0e4e2d12",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-34e752ce0967b2c1/run-build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.009324+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-34e752ce0967b2c1/run-build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "42c52767a40150e22917324d0fb8f25f4271feb7514a30a7becf618969c2d2b3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-3e1e7bf21fb16331/lib-anyhow.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.009529+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-3e1e7bf21fb16331/lib-anyhow.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e9535c59b950a24129282551f4f8f5ca042c664796301f31acd00d1ce52b7e45",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-dc5e3a4c4ac45f3b/lib-anyhow.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.009763+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-dc5e3a4c4ac45f3b/lib-anyhow.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "2c69cb4ecf426ff3a2fd75d60abfb30cc970d6401d73ef8c8c7f35c9aa676799",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-fa58b7141524917c/run-build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.009960+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-fa58b7141524917c/run-build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a56cdd23a975dc8bb712f6bf73fedf3c73c44f8fb3d2d58e2f34c7b72c7a5541",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/atomic-waker-e749fa6def0b2cfa/lib-atomic_waker.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.010162+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/atomic-waker-e749fa6def0b2cfa/lib-atomic_waker.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b4cbd37eca34121f472c6c985f64950e942df75e2589bc441e670ce3fbd92714",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/base64-066e4ed9e6ba5570/lib-base64.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.010355+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/base64-066e4ed9e6ba5570/lib-base64.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "db1efd5bdef31c81a0c01e99fcc6b1798dd42e20d9270b5c5161d3dbd6847400",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bitflags-32a302481bef3be6/lib-bitflags.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.010550+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bitflags-32a302481bef3be6/lib-bitflags.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "34a227853b6fb68280a7083f3d579595f837bbbb6334662fcaca5931fbe22410",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bitflags-78b02feeae122979/lib-bitflags.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.010760+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bitflags-78b02feeae122979/lib-bitflags.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "542ee6d27718697defe28c66a72b033ff3710f562b02a4c138e473ecaf38c31d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/block-buffer-e79112d0c84c94cd/lib-block_buffer.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.010952+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/block-buffer-e79112d0c84c94cd/lib-block_buffer.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d02a5ec07dffc4df81e949de09a49a512769cd59974b583445bcd4ae9f0af9c2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/block-buffer-f591ac74c99ff830/lib-block_buffer.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.011144+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/block-buffer-f591ac74c99ff830/lib-block_buffer.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "73e5feac93f9db9a3b6849d3e2e77c23f8ad5514597c9a70a5c5cb3530e243a1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bytemuck-b0c88afbabe3c7b9/lib-bytemuck.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.011400+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bytemuck-b0c88afbabe3c7b9/lib-bytemuck.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "33bf9da61b13e15f82e40051d98e943f1643ba07eb4a8a3c4b1f52652f629fae",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bytes-0a2e31ff2a41bd09/lib-bytes.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.011592+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bytes-0a2e31ff2a41bd09/lib-bytes.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "3e590eefedaded3a49e939775085c9f43d24d2a3a61fff6d954ee3e90df10ecd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bytes-8224181433c659ce/lib-bytes.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.011808+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/bytes-8224181433c659ce/lib-bytes.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "374ca0b2a85e7102136b57b08f7b2c047681b2cc5613afcc825a76db5849c2c2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/cfg-if-226b754b6291725b/lib-cfg_if.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.012000+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/cfg-if-226b754b6291725b/lib-cfg_if.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e66c802deecc0b60ea8335dad13faee3a560feed1752889f8bd6e2d022fd23c7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/cpal-2e6bd87c6cbc1230/lib-cpal.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.012220+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/cpal-2e6bd87c6cbc1230/lib-cpal.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d4402e28c2c2a9c539020206866f7c5e3e8c1c9c9c501d0871606dc8d186248e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/cpal-77200e38614bea0f/run-build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.012394+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/cpal-77200e38614bea0f/run-build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "42ff046c30871d35232c6a9667c226db4e4ba0a39afc1f5df92d8d9f04797ae5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/cpufeatures-72f05e54cd0462b5/lib-cpufeatures.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.012577+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/cpufeatures-72f05e54cd0462b5/lib-cpufeatures.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c7a63933012faabec71d8ba74cbac0ddc797c7a30fd9fab42d358a52a8329397",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/crossbeam-utils-0ca28b9f295ca07a/lib-crossbeam_utils.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.012819+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/crossbeam-utils-0ca28b9f295ca07a/lib-crossbeam_utils.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d741b915eb6f27fae1e7352f9c44ebea96a8b98e4a98efedf661425ebf86026d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/crossbeam-utils-5e0b691d85efd76e/run-build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.013004+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/crossbeam-utils-5e0b691d85efd76e/run-build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "eb98a017c6b25cff803effe656dfb4dadc502afc716a2712003747749f83502d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/crypto-common-06b71b147210f63e/lib-crypto_common.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.013209+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/crypto-common-06b71b147210f63e/lib-crypto_common.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "afbc7ed360b13cd04ea05d71258f5f99938d0b63a8f2811c5bd9dd726608ac7c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/crypto-common-ec70ff3d8e0187ee/lib-crypto_common.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.013412+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/crypto-common-ec70ff3d8e0187ee/lib-crypto_common.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "41d45805e9d9fd62fd5dac161e25b3464750d362e715ad029498cad9b2a63f3d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/ctor-8262c6d12edad5ed/lib-ctor.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.013644+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/ctor-8262c6d12edad5ed/lib-ctor.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "3dffcca478b4d2cc3355c276ea271556ad4fd0f85edb84fbc152d7aea6fed459",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/dasp_sample-57ed12b718c726fb/lib-dasp_sample.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.013860+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/dasp_sample-57ed12b718c726fb/lib-dasp_sample.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b1abb51f3ab9d4253ac482d949215751cd594f1a5fc7a78586be4ad632a58837",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/digest-d02a95c651bc6526/lib-digest.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.014092+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/digest-d02a95c651bc6526/lib-digest.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c04caee132c9dc1cbc1bf0e06d874e359c5ec7cd0a992ec08bf724e33b4b82f4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/digest-fdb48be0265e7481/lib-digest.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.014315+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/digest-fdb48be0265e7481/lib-digest.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d034c26c4f0d19788393dad2c57abccce424c034defccd2eca7bcebc4297b61f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/dtor-ebc34dcb9852e99e/lib-dtor.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.014517+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/dtor-ebc34dcb9852e99e/lib-dtor.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "61d58585ef37158b36436f079e0e99412c368a72ff55e35394def3518e208b99",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/encoding_rs-7b852666ed6c691b/lib-encoding_rs.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.014776+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/encoding_rs-7b852666ed6c691b/lib-encoding_rs.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "dbe5b3539933c2467817a212a3ca091251f33eae22ef73c7ec0816309fd6d604",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/equivalent-c0f63c909c40281b/lib-equivalent.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.014960+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/equivalent-c0f63c909c40281b/lib-equivalent.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8490a9aeb403c87e97e011ddd4d269d9fafd48e5448c213fd5cf5de3126415db",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/fnv-bafb36164dc27446/lib-fnv.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.015146+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/fnv-bafb36164dc27446/lib-fnv.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8ec3c0c55345394ebbb3340dae26dae9639ae5996c2efc73c718412e16cc40b7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/form_urlencoded-00f3a77ca60279d2/lib-form_urlencoded.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.015346+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/form_urlencoded-00f3a77ca60279d2/lib-form_urlencoded.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5f575eea1a3c97f7927703b8a70f6b1fec8678f929b367c3767aacb0324d0aaf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-b9c75eb8b5a64cdd/lib-futures.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.015623+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-b9c75eb8b5a64cdd/lib-futures.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b915986b35f22a3eac4276025527db77f23ffeedb89bd1ff59034562f1d6159e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-channel-5ae1480a10e85c1c/lib-futures_channel.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.015860+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-channel-5ae1480a10e85c1c/lib-futures_channel.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "265f45d3292565e7ee0b0a9b47a94670c89bcd6c9cfa0470af31d3a58f25ba85",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-core-8906e8c040148e73/lib-futures_core.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.016065+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-core-8906e8c040148e73/lib-futures_core.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "2c3fb7f940441db1f13576af5f5cf25f1ce49a247e5774e2f3d19d47a242421c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-executor-3a9bc9880259df89/lib-futures_executor.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.016278+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-executor-3a9bc9880259df89/lib-futures_executor.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "33cbdcf4d4dc4e2f56b1a584a91e257288c56fa15289738f95705429e9783da0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-io-41b04d9c9eb8a054/lib-futures_io.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.016469+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-io-41b04d9c9eb8a054/lib-futures_io.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "f2b31e994989702245608362dad0f5df7ea4f3b43d0e3c126d1ea40f676bcbc0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-sink-437d17fbc01bc135/lib-futures_sink.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.016677+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-sink-437d17fbc01bc135/lib-futures_sink.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "7c64e495491b6870991ae27cecf5a335459ff0a0c91b692a368ed654ee5a2dd1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-task-253bc0aebcbc0529/lib-futures_task.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.016885+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-task-253bc0aebcbc0529/lib-futures_task.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b6ef2c44501355ecef3197a0aaf2a69b01a3c9ed4c9d5e8380bcdf35e9a1a4ec",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-util-b8ccdea839bb2a7b/lib-futures_util.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.017219+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-util-b8ccdea839bb2a7b/lib-futures_util.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c16878f128e3aa5e3bb19d9b5377dd6a3ee4e8c31cdbc8c0c90df04086ce7c9a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-util-cc25a9abe27065e1/lib-futures_util.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.017524+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-util-cc25a9abe27065e1/lib-futures_util.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "6c0d03edb93a165e7bdf869f00361f8866b2e762ac8ca95875d89ec85fbd040b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/generic-array-2ad90ead008e1235/run-build-script-build-script-build.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1,
+      "mapped_at": "2026-12-15T18:24:43.017714+00:00",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/generic-array-2ad90ead008e1235/run-build-script-build-script-build.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ae42e210933ec25f1f505356a165416652996a62666355e1d985a3d09ad017d0",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "MAPPED",
       "symbols": []
