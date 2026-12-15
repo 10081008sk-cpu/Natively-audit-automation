@@ -131,12 +131,13 @@ def main():
     findings = []
     for row in batch:
         rel = row["path"]
-        p = (SOURCE / rel).resolve()
+        raw_path = SOURCE / rel
+        p = raw_path.resolve()
         result = {"path": rel, "source_commit": source_commit, "expected_sha256": row.get("sha256", ""), "expected_bytes": int(row.get("bytes") or 0), "inspected_at": datetime.now(timezone.utc).isoformat(), "scanner_version": SCANNER_VERSION}
-        if not p.is_relative_to(SOURCE):
-            result.update(status="PATH_ESCAPES_SOURCE", format="untrusted path", notes=["Resolved path escapes source root."])
-        elif p.is_symlink():
+        if raw_path.is_symlink():
             result.update(status="SYMLINK_REQUIRES_REVIEW", format="symbolic link", notes=["Link target not followed for format inspection."])
+        elif not p.is_relative_to(SOURCE):
+            result.update(status="PATH_ESCAPES_SOURCE", format="untrusted path", notes=["Resolved path escapes source root."])
         elif not p.is_file():
             result.update(status="MISSING_OR_NOT_REGULAR_FILE", format="unknown", notes=["Path is missing or not a regular file."])
         else:
@@ -172,6 +173,16 @@ def main():
         for rel, rec in sorted(records.items()):
             writer.writerow({**rec, "notes":"; ".join(rec.get("notes", []))})
     REPORT.write_text(json.dumps({"source_commit":source_commit,"batch_start":start,"batch_end":next_index,"total_blocked":len(blocked),"complete":complete,"findings":findings},indent=2)+"\n",encoding="utf-8")
+    tracker = Path("AUDIT/MASTER_AUDIT_TRACKER.md")
+    if tracker.exists():
+        base = tracker.read_text(encoding="utf-8").split("\n## Format-aware inspection\n", 1)[0]
+        status_counts = {}
+        for rec in records.values():
+            key = rec.get("status", "UNKNOWN")
+            status_counts[key] = status_counts.get(key, 0) + 1
+        section = ["", "## Format-aware inspection", "", f"- Blocked files in scope: {len(blocked)}", f"- Inspected in this cycle: {len(records)} / {len(blocked)}", f"- Current batch cursor: {next_index} / {len(blocked)}", f"- Inspection complete: {complete}", "- This stage identifies formats and extracts limited metadata; it does not mark files AUDITED.", "", "### Format inspection statuses", ""]
+        section.extend([f"- {k}: {v}" for k, v in sorted(status_counts.items())])
+        tracker.write_text(base + "\n" + "\n".join(section) + "\n", encoding="utf-8")
     print(f"format_aware_processed={len(batch)} range={start}:{next_index} total_blocked={len(blocked)} complete={complete}")
 
 if __name__ == "__main__":
