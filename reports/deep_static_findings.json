@@ -40266,11 +40266,164 @@
       "sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 107,
+      "path": "tests/fixtures/screen/generateOcrFixtures.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "a2f3f0b86b9fc6c8b59885989135890b343d6a42fe91a1644438e61124cdf191",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 120,
+      "path": "tests/fixtures/screen/generateOcrFixtures.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "a2f3f0b86b9fc6c8b59885989135890b343d6a42fe91a1644438e61124cdf191",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 21,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 44,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 62,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+      "severity": "LOW",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 68,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_WRITE_OR_DELETE",
+      "severity": "MEDIUM",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 69,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_WRITE_OR_DELETE",
+      "severity": "MEDIUM",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 88,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_WRITE_OR_DELETE",
+      "severity": "MEDIUM",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 89,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_WRITE_OR_DELETE",
+      "severity": "MEDIUM",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 4,
+      "path": "tests/utils/profileIntelligenceSeeder.mjs",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "69ceb680410a91113f49f96a7be44be442860c62c2bd3abded8f5753f75284d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 5,
+      "path": "tests/utils/profileIntelligenceSeeder.mjs",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "69ceb680410a91113f49f96a7be44be442860c62c2bd3abded8f5753f75284d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 13,
+      "path": "tests/utils/profileIntelligenceSeeder.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "69ceb680410a91113f49f96a7be44be442860c62c2bd3abded8f5753f75284d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 16,
+      "path": "tests/utils/profileIntelligenceSeeder.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "69ceb680410a91113f49f96a7be44be442860c62c2bd3abded8f5753f75284d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 14,
+      "path": "tests/utils/referenceFileFactory.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 86,
+      "path": "tests/utils/referenceFileFactory.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 95,
+      "path": "tests/utils/referenceFileFactory.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 23,
+      "path": "tsconfig.json",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "bef975f73b75794c048fe0a70b07a8c5ca3968e8447d6643803c70dec5cfaa1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
     }
   ],
-  "heuristic_indicator_count": 4474,
-  "pending_text_files": 69,
-  "rules_reviewed_count": 800,
+  "heuristic_indicator_count": 4491,
+  "pending_text_files": 0,
+  "rules_reviewed_count": 869,
   "scanner_version": 1,
   "semantic_audit_complete": false,
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
