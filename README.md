@@ -1,35 +1,39 @@
 # Natively Audit Automation
 
-This repository runs a bounded, resumable **static-analysis and inventory pipeline** against the public source repository:
+This repository runs a bounded, resumable, read-only audit pipeline against:
 
 - Source: `10081008sk-cpu/Natively-source-code-`
 - Ref: `source-audit-NativelyTrial-1`
 - Source root: `natively-source/Natively Source Code/`
 
-It never writes to the Natively source repository. It stores checkpoints and reports here.
+All checkpoints, findings, and reports are stored in this automation repository. The source checkout uses `persist-credentials: false`; no workflow step writes to the source repository.
 
-## What it does
+## Review stages
 
-1. Reconciles the source tree and records the exact source commit.
-2. Processes a bounded batch of files on each run, persisting file hashes and static-review status.
-3. Flags heuristic indicators for human review without copying secret values into reports.
-4. Preserves progress across scheduled runs and supports manual dispatch.
+1. **Inventory and legacy static scan** — records source commit, path, SHA-256, size, and a small set of deterministic indicators.
+2. **Format-aware inspection** — identifies blocked/binary formats and records bounded metadata. It does not deeply audit native binaries or model files.
+3. **Incremental expanded text-rule review** — runs a broader deterministic ruleset over eligible text files, recording exact file paths, line numbers, hashes, severity labels, and unverified heuristic indicators. Its separate checkpoint is `state/deep_review_state.json`; it does not overwrite the legacy checkpoint.
+4. **Semgrep security scan** — runs separately on its own schedule and stores a report artifact.
 
-**Important:** `STATIC_REVIEWED` means the file was read by the deterministic scanner. It does not mean a human/AI semantic audit is complete. The worker does not trace cross-file behavior, validate exploitability, run the app, or mark files `AUDITED`. A full independent audit still requires source-level reasoning, tests and category gates.
+A heuristic match is not a confirmed vulnerability. Every finding still needs contextual review, caller/callee tracing, and validation. None of these automated stages alone constitutes a complete semantic audit. No file is automatically marked `AUDITED`.
 
-## Schedule and controls
+## Scheduling and recovery
 
-GitHub Actions is configured to request a run every five minutes (`*/5 * * * *`) on the default `main` branch and can also be started from **Actions → Natively Audit Batch → Run workflow**. GitHub-hosted scheduled events are best-effort: they may be delayed or dropped, so the cron expression is not a five-minute execution guarantee. Each successful batch processes up to 200 files and commits its checkpoint to this automation repository. The workflow's manual-dispatch guard does not suppress scheduled events. This is recurring batch automation, not a continuously running process or a guarantee of uninterrupted 24/7 execution.
+- GitHub Actions requests the main batch every five minutes (`*/5 * * * *`); GitHub scheduled events are best-effort and may be delayed or dropped.
+- The Apps Script backup trigger can dispatch the workflow when GitHub cron does not run. Its recurring execution history must be checked in the Apps Script **Executions** page; this repository cannot inspect that account-side history.
+- Manual dispatch remains available from **Actions → Natively Audit Batch → Run workflow**.
+- A preflight guard skips redundant manual/backup dispatches when a successful batch completed within the previous nine minutes.
+- Runs are serialized with `cancel-in-progress: false`. Each successful run commits its checkpoint and reports to this automation repository and uploads a 90-day artifact.
+- This is recurring batch processing, not a continuously running process or a guarantee of uninterrupted 24/7 service.
 
-## First setup
+## Checkpoint preservation
 
-1. Open **Settings → Actions → General** in this repository.
-2. Under Workflow permissions, select **Read and write permissions** and save. The workflow needs this to commit checkpoints to this repository only.
-3. Open **Actions** and enable workflows if GitHub asks.
-4. Run **Natively Audit Batch** manually once and inspect its logs/artifacts.
+The original `state/audit_state.json`, `state/format_aware_state.json`, manifests, and history files are retained. Expanded text review uses a new independent checkpoint so it can start without resetting the existing 1,807 static-reviewed records or the 850 format-aware inspections. A changed source hash causes that path to be queued again in the relevant stage.
 
-No AI API key is used. No secrets are required. Do not add API keys or source credentials to this public repository.
+## First setup and permissions
 
-## Scope and safety
+In this repository, open **Settings → Actions → General → Workflow permissions** and enable read/write permissions so Actions can commit checkpoints here. Keep the fine-grained token used by Apps Script scoped to this automation repository with Actions read/write permission; store it as an Apps Script Script Property named `GITHUB_TOKEN`. Never paste the token into chat or commit it to this public repository.
 
-The workflow checks out the public source repository read-only. All generated state and reports are committed only to this automation repository. It does not repair, format, delete, rename, or modify application files. Review every future workflow change before enabling it.
+## Meaning of completion
+
+A 100% inventory/hash pass is not a 100% source audit. Final completion requires every in-scope file to pass the appropriate text, format/native-binary, dependency, architecture, and cross-file review gates, with unresolved items explicitly listed. No AI provider receives source code through this pipeline.
