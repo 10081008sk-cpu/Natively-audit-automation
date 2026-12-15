@@ -4,13 +4,13 @@
 - Branch: source-audit-NativelyTrial-1
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Total inventory paths: 2922
-- Current inventory-cycle progress: 200 / 2922 (6.8%)
+- Current inventory-cycle progress: 400 / 2922 (13.7%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 0–200
-- Last run (UTC): 2026-12-15T14:44:09.697259+00:00
+- Last batch: 200–400
+- Last run (UTC): 2026-12-15T14:51:20.092734+00:00
 - Inventory cycle complete: False
 - Heuristic indicators: 7
 
@@ -33,13 +33,13 @@ A completed inventory cycle does not mean the full source-code audit is complete
 ## Format-aware inspection
 
 - Blocked files in scope: 1115
-- Inspected in this cycle: 700 / 1115
-- Current batch cursor: 700 / 1115
+- Inspected in this cycle: 725 / 1115
+- Current batch cursor: 725 / 1115
 - Inspection complete: False
 - This stage identifies formats and extracts limited metadata; it does not mark files AUDITED.
 
 ### Format inspection statuses
 
-- FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 374
+- FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 399
 - FORMAT_IDENTIFIED_METADATA_ONLY: 22
 - FORMAT_UNRESOLVED: 304
