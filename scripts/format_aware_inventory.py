@@ -167,7 +167,7 @@ def main():
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     with OUTPUT.open("w", newline="", encoding="utf-8") as f:
-        fields=["path","source_commit","expected_sha256","current_sha256","expected_bytes","current_bytes","format","status","inspected_at","notes"]
+        fields=["path","source_commit","expected_sha256","current_sha256","expected_bytes","current_bytes","format","status","inspected_at","notes","scanner_version"]
         writer=csv.DictWriter(f, fieldnames=fields)
         writer.writeheader()
         for rel, rec in sorted(records.items()):
