@@ -1,10 +1,10 @@
 {
   "complete": false,
-  "inspected_count": 250,
-  "last_batch_end": 250,
-  "last_batch_start": 225,
-  "last_run_at": "2026-12-15T12:21:27.479635+00:00",
-  "next_index": 250,
+  "inspected_count": 275,
+  "last_batch_end": 275,
+  "last_batch_start": 250,
+  "last_run_at": "2026-12-15T12:31:44.197519+00:00",
+  "next_index": 275,
   "records": {
     "assets/dashboard-preview.png": {
       "current_bytes": 1080054,
@@ -3668,6 +3668,372 @@
       "scanner_version": 1,
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/yoke_derive-1ca79ca8ee610fee.dll.exp": {
+      "current_bytes": 1393,
+      "current_sha256": "aef110cf53f20ad742b65282dd0de2d11a5aa27d4c7bd51c6dd6ac9f90c78abf",
+      "expected_bytes": 1393,
+      "expected_sha256": "aef110cf53f20ad742b65282dd0de2d11a5aa27d4c7bd51c6dd6ac9f90c78abf",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:31:44.169824+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/yoke_derive-1ca79ca8ee610fee.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/yoke_derive-1ca79ca8ee610fee.dll.lib": {
+      "current_bytes": 2396,
+      "current_sha256": "23ec03c46dbeae08c78138b8c5ec7a67337f0301d3c3a833b9f9802dee5f58b3",
+      "expected_bytes": 2396,
+      "expected_sha256": "23ec03c46dbeae08c78138b8c5ec7a67337f0301d3c3a833b9f9802dee5f58b3",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:31:44.170006+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/yoke_derive-1ca79ca8ee610fee.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/yoke_derive-1ca79ca8ee610fee.pdb": {
+      "current_bytes": 2912256,
+      "current_sha256": "06117319cd154362630e4713cb134fc1f49e5afd7822fce3725e85d9723d016d",
+      "expected_bytes": 2912256,
+      "expected_sha256": "06117319cd154362630e4713cb134fc1f49e5afd7822fce3725e85d9723d016d",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:31:44.170134+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/yoke_derive-1ca79ca8ee610fee.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/yoke_derive-c4c43d6effa9e311.dll": {
+      "current_bytes": 2173952,
+      "current_sha256": "8667c6cab282f66cdf98a4986eaab5219d247d8ca8d30a2c211d903c985d785a",
+      "expected_bytes": 2173952,
+      "expected_sha256": "8667c6cab282f66cdf98a4986eaab5219d247d8ca8d30a2c211d903c985d785a",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:31:44.173196+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/yoke_derive-c4c43d6effa9e311.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/yoke_derive-c4c43d6effa9e311.dll.exp": {
+      "current_bytes": 1393,
+      "current_sha256": "e8f6d8ba0a8f9e05102de08c555ec429c5263e2d447745be13393777316a3c3a",
+      "expected_bytes": 1393,
+      "expected_sha256": "e8f6d8ba0a8f9e05102de08c555ec429c5263e2d447745be13393777316a3c3a",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:31:44.175368+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/yoke_derive-c4c43d6effa9e311.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/yoke_derive-c4c43d6effa9e311.dll.lib": {
+      "current_bytes": 2396,
+      "current_sha256": "e331821089a43dd943578e9620206c41eb051929c3b3702c21b0a45f4e132a02",
+      "expected_bytes": 2396,
+      "expected_sha256": "e331821089a43dd943578e9620206c41eb051929c3b3702c21b0a45f4e132a02",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:31:44.175472+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/yoke_derive-c4c43d6effa9e311.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/yoke_derive-c4c43d6effa9e311.pdb": {
+      "current_bytes": 2895872,
+      "current_sha256": "a9dc905799ca700812a59764e08870c2e94529b4bb840a1458211c05e2850995",
+      "expected_bytes": 2895872,
+      "expected_sha256": "a9dc905799ca700812a59764e08870c2e94529b4bb840a1458211c05e2850995",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:31:44.175557+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/yoke_derive-c4c43d6effa9e311.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerofrom_derive-7206e688aa2d246a.dll": {
+      "current_bytes": 2412544,
+      "current_sha256": "2d0dee8b8e122f480b8b5f27cc532ce7d35ac2ccd83081166b9a59de1eabc777",
+      "expected_bytes": 2412544,
+      "expected_sha256": "2d0dee8b8e122f480b8b5f27cc532ce7d35ac2ccd83081166b9a59de1eabc777",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:31:44.178084+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/zerofrom_derive-7206e688aa2d246a.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerofrom_derive-7206e688aa2d246a.dll.exp": {
+      "current_bytes": 1417,
+      "current_sha256": "f36909be8c80997a5861f7949b5a5ec5d9425d434ae612267b4673042b038ffd",
+      "expected_bytes": 1417,
+      "expected_sha256": "f36909be8c80997a5861f7949b5a5ec5d9425d434ae612267b4673042b038ffd",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:31:44.180336+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/zerofrom_derive-7206e688aa2d246a.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerofrom_derive-7206e688aa2d246a.dll.lib": {
+      "current_bytes": 2464,
+      "current_sha256": "e1a4fa10abf2ecf58b0323d6b5373f667ff7f4262a36f452e8945a412be1bfd1",
+      "expected_bytes": 2464,
+      "expected_sha256": "e1a4fa10abf2ecf58b0323d6b5373f667ff7f4262a36f452e8945a412be1bfd1",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:31:44.180436+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/zerofrom_derive-7206e688aa2d246a.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerofrom_derive-7206e688aa2d246a.pdb": {
+      "current_bytes": 3018752,
+      "current_sha256": "1363bfe276add8d2c17cef5f74f2f1dcac75e0eaa3f75af3e85c5e71f9a4f971",
+      "expected_bytes": 3018752,
+      "expected_sha256": "1363bfe276add8d2c17cef5f74f2f1dcac75e0eaa3f75af3e85c5e71f9a4f971",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:31:44.180519+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/zerofrom_derive-7206e688aa2d246a.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerofrom_derive-f462c2c84f1368a9.dll": {
+      "current_bytes": 2411008,
+      "current_sha256": "5d7a026bdb7bc9dcb535269e9b4e0deb12b76ab49fa2ea64de0fe8d91bea9e89",
+      "expected_bytes": 2411008,
+      "expected_sha256": "5d7a026bdb7bc9dcb535269e9b4e0deb12b76ab49fa2ea64de0fe8d91bea9e89",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:31:44.183132+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/zerofrom_derive-f462c2c84f1368a9.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerofrom_derive-f462c2c84f1368a9.dll.exp": {
+      "current_bytes": 1417,
+      "current_sha256": "98b608f2b1054cc5211baeb934b012280b2132a952d335f306d7be6747393c6e",
+      "expected_bytes": 1417,
+      "expected_sha256": "98b608f2b1054cc5211baeb934b012280b2132a952d335f306d7be6747393c6e",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:31:44.185387+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/zerofrom_derive-f462c2c84f1368a9.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerofrom_derive-f462c2c84f1368a9.dll.lib": {
+      "current_bytes": 2464,
+      "current_sha256": "6ed3bfb586d5665d112b5d59a91280241b993b800c21e9b8039ae44d296eb782",
+      "expected_bytes": 2464,
+      "expected_sha256": "6ed3bfb586d5665d112b5d59a91280241b993b800c21e9b8039ae44d296eb782",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:31:44.185484+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/zerofrom_derive-f462c2c84f1368a9.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerofrom_derive-f462c2c84f1368a9.pdb": {
+      "current_bytes": 3018752,
+      "current_sha256": "69ed1de647c13b03be95957840c7054a1077a46f4b7cb430d31de4e3b03112df",
+      "expected_bytes": 3018752,
+      "expected_sha256": "69ed1de647c13b03be95957840c7054a1077a46f4b7cb430d31de4e3b03112df",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:31:44.185566+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/zerofrom_derive-f462c2c84f1368a9.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerovec_derive-9b3399b3b91a3e43.dll": {
+      "current_bytes": 2070016,
+      "current_sha256": "81346e4f74e62f1bc0deb69db6fcb5779e2624b40c2d3c64893b7cf277626117",
+      "expected_bytes": 2070016,
+      "expected_sha256": "81346e4f74e62f1bc0deb69db6fcb5779e2624b40c2d3c64893b7cf277626117",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:31:44.188147+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed."
+      ],
+      "path": "native-module/target/release/deps/zerovec_derive-9b3399b3b91a3e43.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerovec_derive-9b3399b3b91a3e43.dll.exp": {
+      "current_bytes": 1410,
+      "current_sha256": "0bb1ffb44f6db03245c223b33811c5e3ddf2439526e4db08fb765ca8baee387d",
+      "expected_bytes": 1410,
+      "expected_sha256": "0bb1ffb44f6db03245c223b33811c5e3ddf2439526e4db08fb765ca8baee387d",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:31:44.190114+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/zerovec_derive-9b3399b3b91a3e43.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerovec_derive-9b3399b3b91a3e43.dll.lib": {
+      "current_bytes": 2442,
+      "current_sha256": "1da9373e8fdba4f186f5f487b6e144b6b6920ac0211c77ed821470ed77bfa8f8",
+      "expected_bytes": 2442,
+      "expected_sha256": "1da9373e8fdba4f186f5f487b6e144b6b6920ac0211c77ed821470ed77bfa8f8",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:31:44.190215+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/zerovec_derive-9b3399b3b91a3e43.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerovec_derive-9b3399b3b91a3e43.pdb": {
+      "current_bytes": 2805760,
+      "current_sha256": "f476618e7f0e13355052597164f29fb1a95fd0a3b56c95c59cbcb7f2962c9cb3",
+      "expected_bytes": 2805760,
+      "expected_sha256": "f476618e7f0e13355052597164f29fb1a95fd0a3b56c95c59cbcb7f2962c9cb3",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:31:44.190319+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/zerovec_derive-9b3399b3b91a3e43.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerovec_derive-fd248d929bdcaaa7.dll": {
+      "current_bytes": 2070528,
+      "current_sha256": "f7ddd5ea400d8751ae4fbd6149cb4458e29f2508b4f3581daa9308e83f17ec3f",
+      "expected_bytes": 2070528,
+      "expected_sha256": "f7ddd5ea400d8751ae4fbd6149cb4458e29f2508b4f3581daa9308e83f17ec3f",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:31:44.192715+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed."
+      ],
+      "path": "native-module/target/release/deps/zerovec_derive-fd248d929bdcaaa7.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerovec_derive-fd248d929bdcaaa7.dll.exp": {
+      "current_bytes": 1410,
+      "current_sha256": "e75a808ff04b6477919d776b11d6f0ee522f290ac310e776e6497914f8d57fd4",
+      "expected_bytes": 1410,
+      "expected_sha256": "e75a808ff04b6477919d776b11d6f0ee522f290ac310e776e6497914f8d57fd4",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:31:44.194681+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/zerovec_derive-fd248d929bdcaaa7.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerovec_derive-fd248d929bdcaaa7.dll.lib": {
+      "current_bytes": 2442,
+      "current_sha256": "27dc4fc437ed0c5fa072007b7e6e02822dfeb96ebd838b55c82ce3876a57be6d",
+      "expected_bytes": 2442,
+      "expected_sha256": "27dc4fc437ed0c5fa072007b7e6e02822dfeb96ebd838b55c82ce3876a57be6d",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:31:44.194837+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/zerovec_derive-fd248d929bdcaaa7.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/zerovec_derive-fd248d929bdcaaa7.pdb": {
+      "current_bytes": 2805760,
+      "current_sha256": "08afbbb61a8db5ea30d4f7f28b47111593e8e810a1c673d7e8bf4d5fb11fda39",
+      "expected_bytes": 2805760,
+      "expected_sha256": "08afbbb61a8db5ea30d4f7f28b47111593e8e810a1c673d7e8bf4d5fb11fda39",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:31:44.194920+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/zerovec_derive-fd248d929bdcaaa7.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-3e1e7bf21fb16331/dep-lib-anyhow": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "format": "Unrecognized binary or data (extension=none)",
+      "inspected_at": "2026-12-15T12:31:44.197359+00:00",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-3e1e7bf21fb16331/dep-lib-anyhow",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_UNRESOLVED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-dc5e3a4c4ac45f3b/dep-lib-anyhow": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "format": "Unrecognized binary or data (extension=none)",
+      "inspected_at": "2026-12-15T12:31:44.197469+00:00",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/anyhow-dc5e3a4c4ac45f3b/dep-lib-anyhow",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_UNRESOLVED"
     }
   },
   "scanner_version": 1,
