@@ -1,8 +1,8 @@
 {
   "eligible_text_files": 869,
   "last_batch_processed": 100,
-  "last_run_at": "2026-12-15T15:26:22.635730+00:00",
-  "pending_text_files": 669,
+  "last_run_at": "2026-12-15T15:31:36.004178+00:00",
+  "pending_text_files": 569,
   "records": {
     ".github/FUNDING.yml": {
       "bytes": 906,
@@ -2654,6 +2654,261 @@
       "reviewed_at": "2026-12-15T15:26:22.571927+00:00",
       "scanner_version": 1,
       "sha256": "549bbc6f395e572bf956b0ee7d7ee05ab5a5f419f61383850a6b6e1db738894a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/SessionTracker.ts": {
+      "bytes": 23878,
+      "expected_sha256": "c19f38cc4be1afeb1d99c7d80012ef350fcd20289ff183365a978800ce20a019",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 603,
+      "path": "electron/SessionTracker.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.895403+00:00",
+      "scanner_version": 1,
+      "sha256": "c19f38cc4be1afeb1d99c7d80012ef350fcd20289ff183365a978800ce20a019",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/SettingsWindowHelper.ts": {
+      "bytes": 12788,
+      "expected_sha256": "ff1e3ff158220c64c041cef1f413afddb4ee405a965639e6e522a9e669855e78",
+      "findings": [
+        {
+          "line": 11,
+          "path": "electron/SettingsWindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "ff1e3ff158220c64c041cef1f413afddb4ee405a965639e6e522a9e669855e78",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 197,
+          "path": "electron/SettingsWindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "ff1e3ff158220c64c041cef1f413afddb4ee405a965639e6e522a9e669855e78",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 334,
+      "path": "electron/SettingsWindowHelper.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.900412+00:00",
+      "scanner_version": 1,
+      "sha256": "ff1e3ff158220c64c041cef1f413afddb4ee405a965639e6e522a9e669855e78",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/SilenceDetector.ts": {
+      "bytes": 2615,
+      "expected_sha256": "b8b17f6a37c4f7afffe8504496c753cd4e2c418f1cca3ba8773478417c6807cd",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 103,
+      "path": "electron/SilenceDetector.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.913890+00:00",
+      "scanner_version": 1,
+      "sha256": "b8b17f6a37c4f7afffe8504496c753cd4e2c418f1cca3ba8773478417c6807cd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/SpeakerDiarization.ts": {
+      "bytes": 2478,
+      "expected_sha256": "eace0ef70455581216166e5c6a552565cd0d19218ce0b03ef424966469748a90",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 80,
+      "path": "electron/SpeakerDiarization.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.914456+00:00",
+      "scanner_version": 1,
+      "sha256": "eace0ef70455581216166e5c6a552565cd0d19218ce0b03ef424966469748a90",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/ThemeManager.ts": {
+      "bytes": 2945,
+      "expected_sha256": "1dc2d4e8f47065e264e3a651ee9afe6697e565f0d98ccae9c174de8950949eef",
+      "findings": [
+        {
+          "line": 18,
+          "path": "electron/ThemeManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "1dc2d4e8f47065e264e3a651ee9afe6697e565f0d98ccae9c174de8950949eef",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 48,
+          "path": "electron/ThemeManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "1dc2d4e8f47065e264e3a651ee9afe6697e565f0d98ccae9c174de8950949eef",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 102,
+      "path": "electron/ThemeManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.976390+00:00",
+      "scanner_version": 1,
+      "sha256": "1dc2d4e8f47065e264e3a651ee9afe6697e565f0d98ccae9c174de8950949eef",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/WindowHelper.ts": {
+      "bytes": 34487,
+      "expected_sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+      "findings": [
+        {
+          "line": 17,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 218,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 244,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 245,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 248,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 249,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 252,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 253,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 263,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 264,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 369,
+          "path": "electron/WindowHelper.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 11,
+      "line_count": 888,
+      "path": "electron/WindowHelper.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.986443+00:00",
+      "scanner_version": 1,
+      "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/WindowManager.ts": {
+      "bytes": 13578,
+      "expected_sha256": "f94bffeabbe27a208eb1ee14d9e5fc95d34bcedfd0dac1a4f761cdd870ad84b1",
+      "findings": [
+        {
+          "line": 39,
+          "path": "electron/WindowManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "f94bffeabbe27a208eb1ee14d9e5fc95d34bcedfd0dac1a4f761cdd870ad84b1",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 71,
+          "path": "electron/WindowManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "f94bffeabbe27a208eb1ee14d9e5fc95d34bcedfd0dac1a4f761cdd870ad84b1",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 477,
+      "path": "electron/WindowManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.993670+00:00",
+      "scanner_version": 1,
+      "sha256": "f94bffeabbe27a208eb1ee14d9e5fc95d34bcedfd0dac1a4f761cdd870ad84b1",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "RULES_REVIEWED"
     },
@@ -9550,6 +9805,806 @@
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "RULES_REVIEWED"
     },
+    "electron/services/CalendarManager.ts": {
+      "bytes": 19098,
+      "expected_sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+      "findings": [
+        {
+          "line": 15,
+          "path": "electron/services/CalendarManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 142,
+          "path": "electron/services/CalendarManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 172,
+          "path": "electron/services/CalendarManager.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 239,
+          "path": "electron/services/CalendarManager.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 278,
+          "path": "electron/services/CalendarManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 402,
+          "path": "electron/services/CalendarManager.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 6,
+      "line_count": 493,
+      "path": "electron/services/CalendarManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.791591+00:00",
+      "scanner_version": 1,
+      "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/CodexCliService.ts": {
+      "bytes": 15572,
+      "expected_sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+      "findings": [
+        {
+          "line": 1,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 80,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 83,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 84,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 85,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 86,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 92,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 93,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 94,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 97,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 123,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 168,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 282,
+          "path": "electron/services/CodexCliService.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 13,
+      "line_count": 420,
+      "path": "electron/services/CodexCliService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.795750+00:00",
+      "scanner_version": 1,
+      "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/CredentialsManager.ts": {
+      "bytes": 24268,
+      "expected_sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+      "findings": [
+        {
+          "line": 10,
+          "path": "electron/services/CredentialsManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 516,
+          "path": "electron/services/CredentialsManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 520,
+          "path": "electron/services/CredentialsManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 555,
+          "path": "electron/services/CredentialsManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 590,
+          "path": "electron/services/CredentialsManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 602,
+          "path": "electron/services/CredentialsManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 6,
+      "line_count": 615,
+      "path": "electron/services/CredentialsManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.804174+00:00",
+      "scanner_version": 1,
+      "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/ErrorNotificationService.ts": {
+      "bytes": 9727,
+      "expected_sha256": "5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb",
+      "findings": [
+        {
+          "line": 108,
+          "path": "electron/services/ErrorNotificationService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 249,
+          "path": "electron/services/ErrorNotificationService.ts",
+          "rule": "UNSAFE_HTML_SINK",
+          "severity": "MEDIUM",
+          "sha256": "5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 257,
+          "path": "electron/services/ErrorNotificationService.ts",
+          "rule": "IPC_RENDERER_CALL",
+          "severity": "LOW",
+          "sha256": "5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 341,
+      "path": "electron/services/ErrorNotificationService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.814147+00:00",
+      "scanner_version": 1,
+      "sha256": "5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/ImeDetector.ts": {
+      "bytes": 3307,
+      "expected_sha256": "08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf",
+      "findings": [
+        {
+          "line": 1,
+          "path": "electron/services/ImeDetector.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 19,
+          "path": "electron/services/ImeDetector.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 80,
+      "path": "electron/services/ImeDetector.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.816222+00:00",
+      "scanner_version": 1,
+      "sha256": "08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/InstallPingManager.ts": {
+      "bytes": 6516,
+      "expected_sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489",
+      "findings": [
+        {
+          "line": 51,
+          "path": "electron/services/InstallPingManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 52,
+          "path": "electron/services/InstallPingManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 75,
+          "path": "electron/services/InstallPingManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 105,
+          "path": "electron/services/InstallPingManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 151,
+          "path": "electron/services/InstallPingManager.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 5,
+      "line_count": 182,
+      "path": "electron/services/InstallPingManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.817034+00:00",
+      "scanner_version": 1,
+      "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/KeybindManager.ts": {
+      "bytes": 24147,
+      "expected_sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+      "findings": [
+        {
+          "line": 132,
+          "path": "electron/services/KeybindManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 222,
+          "path": "electron/services/KeybindManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 502,
+          "path": "electron/services/KeybindManager.ts",
+          "rule": "IPC_HANDLER_OR_EVENT",
+          "severity": "MEDIUM",
+          "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 506,
+          "path": "electron/services/KeybindManager.ts",
+          "rule": "IPC_HANDLER_OR_EVENT",
+          "severity": "MEDIUM",
+          "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 512,
+          "path": "electron/services/KeybindManager.ts",
+          "rule": "IPC_HANDLER_OR_EVENT",
+          "severity": "MEDIUM",
+          "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 5,
+      "line_count": 518,
+      "path": "electron/services/KeybindManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.818478+00:00",
+      "scanner_version": 1,
+      "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/KnowledgeBaseService.ts": {
+      "bytes": 10815,
+      "expected_sha256": "035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc",
+      "findings": [
+        {
+          "line": 58,
+          "path": "electron/services/KnowledgeBaseService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 59,
+          "path": "electron/services/KnowledgeBaseService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 409,
+          "path": "electron/services/KnowledgeBaseService.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 412,
+      "path": "electron/services/KnowledgeBaseService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.823689+00:00",
+      "scanner_version": 1,
+      "sha256": "035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/LastPromptOutputWriter.ts": {
+      "bytes": 5073,
+      "expected_sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d",
+      "findings": [
+        {
+          "line": 35,
+          "path": "electron/services/LastPromptOutputWriter.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 48,
+          "path": "electron/services/LastPromptOutputWriter.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 115,
+          "path": "electron/services/LastPromptOutputWriter.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 120,
+          "path": "electron/services/LastPromptOutputWriter.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 138,
+      "path": "electron/services/LastPromptOutputWriter.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.826106+00:00",
+      "scanner_version": 1,
+      "sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/ModeContextRetriever.ts": {
+      "bytes": 10206,
+      "expected_sha256": "ffe3e341e2b529e4b90a1e6f03bebdebe2e253c69bc686b196f15cd8caf0a322",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 251,
+      "path": "electron/services/ModeContextRetriever.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.827280+00:00",
+      "scanner_version": 1,
+      "sha256": "ffe3e341e2b529e4b90a1e6f03bebdebe2e253c69bc686b196f15cd8caf0a322",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/ModelVersionManager.ts": {
+      "bytes": 46174,
+      "expected_sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9",
+      "findings": [
+        {
+          "line": 332,
+          "path": "electron/services/ModelVersionManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 585,
+          "path": "electron/services/ModelVersionManager.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 611,
+          "path": "electron/services/ModelVersionManager.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 654,
+          "path": "electron/services/ModelVersionManager.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 696,
+          "path": "electron/services/ModelVersionManager.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 1088,
+          "path": "electron/services/ModelVersionManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 6,
+      "line_count": 1209,
+      "path": "electron/services/ModelVersionManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.829537+00:00",
+      "scanner_version": 1,
+      "sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/ModesManager.ts": {
+      "bytes": 23740,
+      "expected_sha256": "417ec85b25841abc2f83499f6adc10507051e7ea43a79c2aba86e1d6bf41ea32",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 542,
+      "path": "electron/services/ModesManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.845924+00:00",
+      "scanner_version": 1,
+      "sha256": "417ec85b25841abc2f83499f6adc10507051e7ea43a79c2aba86e1d6bf41ea32",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/OllamaManager.ts": {
+      "bytes": 6082,
+      "expected_sha256": "39eea9449902db839e05e9c1239238871682dd6e9b70b3afb468a762cecd1d4a",
+      "findings": [
+        {
+          "line": 2,
+          "path": "electron/services/OllamaManager.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "39eea9449902db839e05e9c1239238871682dd6e9b70b3afb468a762cecd1d4a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 48,
+          "path": "electron/services/OllamaManager.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "39eea9449902db839e05e9c1239238871682dd6e9b70b3afb468a762cecd1d4a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 68,
+          "path": "electron/services/OllamaManager.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "39eea9449902db839e05e9c1239238871682dd6e9b70b3afb468a762cecd1d4a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 162,
+      "path": "electron/services/OllamaManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.850901+00:00",
+      "scanner_version": 1,
+      "sha256": "39eea9449902db839e05e9c1239238871682dd6e9b70b3afb468a762cecd1d4a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/PhoneMirrorService.ts": {
+      "bytes": 19396,
+      "expected_sha256": "543472852715dbf690577eadeb76e118db853bb1a238c2a9bc2690ec34ab7a09",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 561,
+      "path": "electron/services/PhoneMirrorService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.861421+00:00",
+      "scanner_version": 1,
+      "sha256": "543472852715dbf690577eadeb76e118db853bb1a238c2a9bc2690ec34ab7a09",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/RateLimiter.ts": {
+      "bytes": 4573,
+      "expected_sha256": "7f4dd142b7ac8c7ec436a3837cc342d52bfab0125fbf198fb026fcfa00578abe",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 115,
+      "path": "electron/services/RateLimiter.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.867388+00:00",
+      "scanner_version": 1,
+      "sha256": "7f4dd142b7ac8c7ec436a3837cc342d52bfab0125fbf198fb026fcfa00578abe",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/SettingsManager.ts": {
+      "bytes": 8700,
+      "expected_sha256": "1b9dd91ca55bca5d99b9de18807827babb614348bded5fa9bd2422d3a98958fe",
+      "findings": [
+        {
+          "line": 94,
+          "path": "electron/services/SettingsManager.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "1b9dd91ca55bca5d99b9de18807827babb614348bded5fa9bd2422d3a98958fe",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 183,
+          "path": "electron/services/SettingsManager.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "1b9dd91ca55bca5d99b9de18807827babb614348bded5fa9bd2422d3a98958fe",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 189,
+      "path": "electron/services/SettingsManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.887396+00:00",
+      "scanner_version": 1,
+      "sha256": "1b9dd91ca55bca5d99b9de18807827babb614348bded5fa9bd2422d3a98958fe",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/StealthKeyboardManager.ts": {
+      "bytes": 17997,
+      "expected_sha256": "9bccea1fb5b6c4c61d75d47c8d14b2c9fbf9ff96f90958524d1f04ba2d0484c6",
+      "findings": [
+        {
+          "line": 11,
+          "path": "electron/services/StealthKeyboardManager.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "9bccea1fb5b6c4c61d75d47c8d14b2c9fbf9ff96f90958524d1f04ba2d0484c6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 13,
+          "path": "electron/services/StealthKeyboardManager.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "9bccea1fb5b6c4c61d75d47c8d14b2c9fbf9ff96f90958524d1f04ba2d0484c6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 306,
+          "path": "electron/services/StealthKeyboardManager.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "9bccea1fb5b6c4c61d75d47c8d14b2c9fbf9ff96f90958524d1f04ba2d0484c6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 392,
+      "path": "electron/services/StealthKeyboardManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.889353+00:00",
+      "scanner_version": 1,
+      "sha256": "9bccea1fb5b6c4c61d75d47c8d14b2c9fbf9ff96f90958524d1f04ba2d0484c6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
     "electron/services/__tests__/CodexCliService.test.mjs": {
       "bytes": 11535,
       "expected_sha256": "05bb558cb71ab41f55bf366cc1d3b73f7b834790b3b5f19b409af8a31fdf0d6c",
@@ -10856,9 +11911,2537 @@
       "sha256": "cc18ddbc62ae9417508e0bf7efd4a9807f7923004804de315169e41044af5778",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs": {
+      "bytes": 5850,
+      "expected_sha256": "02803888b57d8c3f4ed7bd4390e52fe7786235dd2f6511374de8906c5e3b0bd6",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 127,
+      "path": "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.760649+00:00",
+      "scanner_version": 1,
+      "sha256": "02803888b57d8c3f4ed7bd4390e52fe7786235dd2f6511374de8906c5e3b0bd6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/ModeUploadHardening.test.mjs": {
+      "bytes": 5536,
+      "expected_sha256": "398f88eeea4c955779bbebd23133d97e578f2df0070f3ed5a10f2689e7099635",
+      "findings": [
+        {
+          "line": 20,
+          "path": "electron/services/__tests__/ModeUploadHardening.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "398f88eeea4c955779bbebd23133d97e578f2df0070f3ed5a10f2689e7099635",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 103,
+      "path": "electron/services/__tests__/ModeUploadHardening.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.762046+00:00",
+      "scanner_version": 1,
+      "sha256": "398f88eeea4c955779bbebd23133d97e578f2df0070f3ed5a10f2689e7099635",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/ModesManager.test.mjs": {
+      "bytes": 11824,
+      "expected_sha256": "42173edba0ce25e996a4801d201ebd4ed54f935ceec272450f41688f90dee280",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/ModesManager.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "42173edba0ce25e996a4801d201ebd4ed54f935ceec272450f41688f90dee280",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 9,
+          "path": "electron/services/__tests__/ModesManager.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "42173edba0ce25e996a4801d201ebd4ed54f935ceec272450f41688f90dee280",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 296,
+      "path": "electron/services/__tests__/ModesManager.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.755004+00:00",
+      "scanner_version": 1,
+      "sha256": "42173edba0ce25e996a4801d201ebd4ed54f935ceec272450f41688f90dee280",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/NativelyApiE2E.test.mjs": {
+      "bytes": 2261,
+      "expected_sha256": "36244a1b53271f6443aefd8023accbdbaf7681f1466bcb6bf4bc8f214d087b71",
+      "findings": [
+        {
+          "line": 37,
+          "path": "electron/services/__tests__/NativelyApiE2E.test.mjs",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "36244a1b53271f6443aefd8023accbdbaf7681f1466bcb6bf4bc8f214d087b71",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 42,
+          "path": "electron/services/__tests__/NativelyApiE2E.test.mjs",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "36244a1b53271f6443aefd8023accbdbaf7681f1466bcb6bf4bc8f214d087b71",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 49,
+      "path": "electron/services/__tests__/NativelyApiE2E.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.763322+00:00",
+      "scanner_version": 1,
+      "sha256": "36244a1b53271f6443aefd8023accbdbaf7681f1466bcb6bf4bc8f214d087b71",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/OcrRealFixtures.test.mjs": {
+      "bytes": 5283,
+      "expected_sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+      "findings": [
+        {
+          "line": 25,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 26,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 27,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 32,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 38,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 67,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 82,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 94,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 107,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 117,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 120,
+          "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 11,
+      "line_count": 129,
+      "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.763908+00:00",
+      "scanner_version": 1,
+      "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/PostCallSummarySafety.test.mjs": {
+      "bytes": 4445,
+      "expected_sha256": "663b3b2fa14b1e64fb109f023217de231d28d0d9b3f72f81bf75d12d9701bf9c",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/PostCallSummarySafety.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "663b3b2fa14b1e64fb109f023217de231d28d0d9b3f72f81bf75d12d9701bf9c",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 9,
+          "path": "electron/services/__tests__/PostCallSummarySafety.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "663b3b2fa14b1e64fb109f023217de231d28d0d9b3f72f81bf75d12d9701bf9c",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 41,
+          "path": "electron/services/__tests__/PostCallSummarySafety.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "663b3b2fa14b1e64fb109f023217de231d28d0d9b3f72f81bf75d12d9701bf9c",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 96,
+      "path": "electron/services/__tests__/PostCallSummarySafety.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.765138+00:00",
+      "scanner_version": 1,
+      "sha256": "663b3b2fa14b1e64fb109f023217de231d28d0d9b3f72f81bf75d12d9701bf9c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/PostCallWorkflow.test.mjs": {
+      "bytes": 5251,
+      "expected_sha256": "e212e2fa8a84622768e180060335aeae21b3387b684356a75e023079e1e05efe",
+      "findings": [
+        {
+          "line": 7,
+          "path": "electron/services/__tests__/PostCallWorkflow.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "e212e2fa8a84622768e180060335aeae21b3387b684356a75e023079e1e05efe",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 128,
+      "path": "electron/services/__tests__/PostCallWorkflow.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.766102+00:00",
+      "scanner_version": 1,
+      "sha256": "e212e2fa8a84622768e180060335aeae21b3387b684356a75e023079e1e05efe",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/ProfileIntelligenceGate.test.mjs": {
+      "bytes": 3738,
+      "expected_sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 10,
+          "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 19,
+          "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 51,
+          "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 52,
+          "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 65,
+          "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 70,
+          "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 82,
+          "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 8,
+      "line_count": 92,
+      "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.767198+00:00",
+      "scanner_version": 1,
+      "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/PromptAssembler.test.mjs": {
+      "bytes": 16281,
+      "expected_sha256": "b2241fb2e079481de28f68af89f513da8d4a6a0367d1fc4c5a79eb3e492e8fe0",
+      "findings": [
+        {
+          "line": 10,
+          "path": "electron/services/__tests__/PromptAssembler.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "b2241fb2e079481de28f68af89f513da8d4a6a0367d1fc4c5a79eb3e492e8fe0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 11,
+          "path": "electron/services/__tests__/PromptAssembler.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "b2241fb2e079481de28f68af89f513da8d4a6a0367d1fc4c5a79eb3e492e8fe0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 14,
+          "path": "electron/services/__tests__/PromptAssembler.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "b2241fb2e079481de28f68af89f513da8d4a6a0367d1fc4c5a79eb3e492e8fe0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 19,
+          "path": "electron/services/__tests__/PromptAssembler.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "b2241fb2e079481de28f68af89f513da8d4a6a0367d1fc4c5a79eb3e492e8fe0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 404,
+      "path": "electron/services/__tests__/PromptAssembler.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.768031+00:00",
+      "scanner_version": 1,
+      "sha256": "b2241fb2e079481de28f68af89f513da8d4a6a0367d1fc4c5a79eb3e492e8fe0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/ProviderGatewayPolicy.test.mjs": {
+      "bytes": 6080,
+      "expected_sha256": "f2c2636e2a899c806b8814ef7780ae721e4a02d0556398fdcc4be886f6a4ce6b",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "f2c2636e2a899c806b8814ef7780ae721e4a02d0556398fdcc4be886f6a4ce6b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 9,
+          "path": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "f2c2636e2a899c806b8814ef7780ae721e4a02d0556398fdcc4be886f6a4ce6b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 12,
+          "path": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "f2c2636e2a899c806b8814ef7780ae721e4a02d0556398fdcc4be886f6a4ce6b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 146,
+      "path": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.771148+00:00",
+      "scanner_version": 1,
+      "sha256": "f2c2636e2a899c806b8814ef7780ae721e4a02d0556398fdcc4be886f6a4ce6b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/ProviderRouting.test.mjs": {
+      "bytes": 9472,
+      "expected_sha256": "b3d968a8293388c3654790e0347ba84b7f2d2b4d1126b64b62745c8679920dc7",
+      "findings": [
+        {
+          "line": 10,
+          "path": "electron/services/__tests__/ProviderRouting.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "b3d968a8293388c3654790e0347ba84b7f2d2b4d1126b64b62745c8679920dc7",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 16,
+          "path": "electron/services/__tests__/ProviderRouting.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "b3d968a8293388c3654790e0347ba84b7f2d2b4d1126b64b62745c8679920dc7",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 294,
+      "path": "electron/services/__tests__/ProviderRouting.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.772392+00:00",
+      "scanner_version": 1,
+      "sha256": "b3d968a8293388c3654790e0347ba84b7f2d2b4d1126b64b62745c8679920dc7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/RedactForLog.test.mjs": {
+      "bytes": 4449,
+      "expected_sha256": "1cd3632fb3da20b9c1b511f64ec3cf31630fc9933d28e197bfe2afff749ea9f0",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/RedactForLog.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "1cd3632fb3da20b9c1b511f64ec3cf31630fc9933d28e197bfe2afff749ea9f0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 9,
+          "path": "electron/services/__tests__/RedactForLog.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "1cd3632fb3da20b9c1b511f64ec3cf31630fc9933d28e197bfe2afff749ea9f0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 12,
+          "path": "electron/services/__tests__/RedactForLog.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "1cd3632fb3da20b9c1b511f64ec3cf31630fc9933d28e197bfe2afff749ea9f0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 106,
+      "path": "electron/services/__tests__/RedactForLog.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.774302+00:00",
+      "scanner_version": 1,
+      "sha256": "1cd3632fb3da20b9c1b511f64ec3cf31630fc9933d28e197bfe2afff749ea9f0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/RetentionAndHybridRag.test.mjs": {
+      "bytes": 4635,
+      "expected_sha256": "f12ee08fe66709b8df13453c0b6db3de484056889f5565c5cd52b6ac50a7b258",
+      "findings": [
+        {
+          "line": 13,
+          "path": "electron/services/__tests__/RetentionAndHybridRag.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "f12ee08fe66709b8df13453c0b6db3de484056889f5565c5cd52b6ac50a7b258",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 14,
+          "path": "electron/services/__tests__/RetentionAndHybridRag.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "f12ee08fe66709b8df13453c0b6db3de484056889f5565c5cd52b6ac50a7b258",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 79,
+      "path": "electron/services/__tests__/RetentionAndHybridRag.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.775310+00:00",
+      "scanner_version": 1,
+      "sha256": "f12ee08fe66709b8df13453c0b6db3de484056889f5565c5cd52b6ac50a7b258",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/RetentionUiReachability.test.mjs": {
+      "bytes": 2521,
+      "expected_sha256": "56ee085ec76ec9919bd4b388d85488f63fb991eb9546381369cbfe2e7e58b5fe",
+      "findings": [
+        {
+          "line": 7,
+          "path": "electron/services/__tests__/RetentionUiReachability.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "56ee085ec76ec9919bd4b388d85488f63fb991eb9546381369cbfe2e7e58b5fe",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/RetentionUiReachability.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "56ee085ec76ec9919bd4b388d85488f63fb991eb9546381369cbfe2e7e58b5fe",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 47,
+      "path": "electron/services/__tests__/RetentionUiReachability.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.776309+00:00",
+      "scanner_version": 1,
+      "sha256": "56ee085ec76ec9919bd4b388d85488f63fb991eb9546381369cbfe2e7e58b5fe",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/ScreenContextService.test.mjs": {
+      "bytes": 7913,
+      "expected_sha256": "4ac0d37272029ae015ff35fe9d4b82b4410b0f0614aebe2dd4e8c56f6178d2d2",
+      "findings": [
+        {
+          "line": 26,
+          "path": "electron/services/__tests__/ScreenContextService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "4ac0d37272029ae015ff35fe9d4b82b4410b0f0614aebe2dd4e8c56f6178d2d2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 27,
+          "path": "electron/services/__tests__/ScreenContextService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "4ac0d37272029ae015ff35fe9d4b82b4410b0f0614aebe2dd4e8c56f6178d2d2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 31,
+          "path": "electron/services/__tests__/ScreenContextService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "4ac0d37272029ae015ff35fe9d4b82b4410b0f0614aebe2dd4e8c56f6178d2d2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 32,
+          "path": "electron/services/__tests__/ScreenContextService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "4ac0d37272029ae015ff35fe9d4b82b4410b0f0614aebe2dd4e8c56f6178d2d2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 188,
+      "path": "electron/services/__tests__/ScreenContextService.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.776883+00:00",
+      "scanner_version": 1,
+      "sha256": "4ac0d37272029ae015ff35fe9d4b82b4410b0f0614aebe2dd4e8c56f6178d2d2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/ScreenUnderstandingMode.test.mjs": {
+      "bytes": 10854,
+      "expected_sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5",
+      "findings": [
+        {
+          "line": 26,
+          "path": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 27,
+          "path": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 33,
+          "path": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 278,
+      "path": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.778519+00:00",
+      "scanner_version": 1,
+      "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/ScreenUnderstandingService.test.mjs": {
+      "bytes": 5664,
+      "expected_sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f",
+      "findings": [
+        {
+          "line": 22,
+          "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 23,
+          "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 27,
+          "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 148,
+      "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.780733+00:00",
+      "scanner_version": 1,
+      "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/SensitiveLogRedaction.test.mjs": {
+      "bytes": 4862,
+      "expected_sha256": "0dc9da83dd0846933db5ff72c511aa6ce78b1c24291f3ac392c8f6e4e0d6c57f",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0dc9da83dd0846933db5ff72c511aa6ce78b1c24291f3ac392c8f6e4e0d6c57f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 11,
+          "path": "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0dc9da83dd0846933db5ff72c511aa6ce78b1c24291f3ac392c8f6e4e0d6c57f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 86,
+      "path": "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.781921+00:00",
+      "scanner_version": 1,
+      "sha256": "0dc9da83dd0846933db5ff72c511aa6ce78b1c24291f3ac392c8f6e4e0d6c57f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/SsrfProtection.test.mjs": {
+      "bytes": 5869,
+      "expected_sha256": "d602dfc799f654509b2fd8c1f2b2f2e572fca58a9a88cf608fdb1aac8c443960",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/SsrfProtection.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "d602dfc799f654509b2fd8c1f2b2f2e572fca58a9a88cf608fdb1aac8c443960",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 11,
+          "path": "electron/services/__tests__/SsrfProtection.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "d602dfc799f654509b2fd8c1f2b2f2e572fca58a9a88cf608fdb1aac8c443960",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 134,
+      "path": "electron/services/__tests__/SsrfProtection.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.782985+00:00",
+      "scanner_version": 1,
+      "sha256": "d602dfc799f654509b2fd8c1f2b2f2e572fca58a9a88cf608fdb1aac8c443960",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/SttApiKeyRedaction.test.mjs": {
+      "bytes": 6348,
+      "expected_sha256": "3ffc8d1eec23f6c2bf65e2c5ee04d1fc58d844d19b2035a91a4944fb73dad334",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3ffc8d1eec23f6c2bf65e2c5ee04d1fc58d844d19b2035a91a4944fb73dad334",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 11,
+          "path": "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3ffc8d1eec23f6c2bf65e2c5ee04d1fc58d844d19b2035a91a4944fb73dad334",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 117,
+      "path": "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.784223+00:00",
+      "scanner_version": 1,
+      "sha256": "3ffc8d1eec23f6c2bf65e2c5ee04d1fc58d844d19b2035a91a4944fb73dad334",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/TelemetryEmissionSites.test.mjs": {
+      "bytes": 5268,
+      "expected_sha256": "e4f97ee4cb57f64c8f5a925c82607cdf2c0fd85cfdcf950d71cf35a7601ea6b5",
+      "findings": [
+        {
+          "line": 18,
+          "path": "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "e4f97ee4cb57f64c8f5a925c82607cdf2c0fd85cfdcf950d71cf35a7601ea6b5",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 21,
+          "path": "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "e4f97ee4cb57f64c8f5a925c82607cdf2c0fd85cfdcf950d71cf35a7601ea6b5",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 99,
+      "path": "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.785585+00:00",
+      "scanner_version": 1,
+      "sha256": "e4f97ee4cb57f64c8f5a925c82607cdf2c0fd85cfdcf950d71cf35a7601ea6b5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/TelemetryService.test.mjs": {
+      "bytes": 6278,
+      "expected_sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 12,
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 22,
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 37,
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 47,
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
+          "rule": "POSSIBLE_CREDENTIAL_LITERAL",
+          "severity": "HIGH",
+          "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 82,
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 106,
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 133,
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 150,
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 9,
+      "line_count": 163,
+      "path": "electron/services/__tests__/TelemetryService.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.786774+00:00",
+      "scanner_version": 1,
+      "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/TestDiscovery.test.mjs": {
+      "bytes": 1334,
+      "expected_sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0",
+      "findings": [
+        {
+          "line": 9,
+          "path": "electron/services/__tests__/TestDiscovery.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 14,
+          "path": "electron/services/__tests__/TestDiscovery.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 28,
+      "path": "electron/services/__tests__/TestDiscovery.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.788063+00:00",
+      "scanner_version": 1,
+      "sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/TrialIpcRedaction.test.mjs": {
+      "bytes": 1902,
+      "expected_sha256": "59e0078c8bfed77ff2d12aaf86e5419d12785e97fb601e448f9a650ad26e00a8",
+      "findings": [
+        {
+          "line": 8,
+          "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "59e0078c8bfed77ff2d12aaf86e5419d12785e97fb601e448f9a650ad26e00a8",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 11,
+          "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "59e0078c8bfed77ff2d12aaf86e5419d12785e97fb601e448f9a650ad26e00a8",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 40,
+      "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.788409+00:00",
+      "scanner_version": 1,
+      "sha256": "59e0078c8bfed77ff2d12aaf86e5419d12785e97fb601e448f9a650ad26e00a8",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/__tests__/VisionProviderFallbackChain.test.mjs": {
+      "bytes": 13533,
+      "expected_sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+      "findings": [
+        {
+          "line": 17,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 18,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 21,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 26,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 35,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 36,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 44,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 357,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 362,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 366,
+          "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 10,
+      "line_count": 369,
+      "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.788871+00:00",
+      "scanner_version": 1,
+      "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/context/ContextPacket.ts": {
+      "bytes": 445,
+      "expected_sha256": "d9020e172d6b94ea8a1ff06f9efa5807cd3fc9dbfe8fd71295bb5ec137344b26",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 15,
+      "path": "electron/services/context/ContextPacket.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.799251+00:00",
+      "scanner_version": 1,
+      "sha256": "d9020e172d6b94ea8a1ff06f9efa5807cd3fc9dbfe8fd71295bb5ec137344b26",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/context/PromptAssembler.ts": {
+      "bytes": 19149,
+      "expected_sha256": "403dc2e7ddc15f4a5f8187f0102ee7400246d9e52f1e5347b95ee0e0aa11c44a",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 465,
+      "path": "electron/services/context/PromptAssembler.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.799435+00:00",
+      "scanner_version": 1,
+      "sha256": "403dc2e7ddc15f4a5f8187f0102ee7400246d9e52f1e5347b95ee0e0aa11c44a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/context/TrustLevels.ts": {
+      "bytes": 3070,
+      "expected_sha256": "93e8957907dd33e808dabee6f4bb97bb1b765d304635842ba125ccfa78d3500f",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 91,
+      "path": "electron/services/context/TrustLevels.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.803428+00:00",
+      "scanner_version": 1,
+      "sha256": "93e8957907dd33e808dabee6f4bb97bb1b765d304635842ba125ccfa78d3500f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/dynamic-actions/DynamicAction.ts": {
+      "bytes": 947,
+      "expected_sha256": "a0c6fd172bf4ba596f2a5bcf54a60e2a64f1f4c2578022d7a10e2707482d88af",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 32,
+      "path": "electron/services/dynamic-actions/DynamicAction.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.809166+00:00",
+      "scanner_version": 1,
+      "sha256": "a0c6fd172bf4ba596f2a5bcf54a60e2a64f1f4c2578022d7a10e2707482d88af",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/dynamic-actions/DynamicActionDetector.ts": {
+      "bytes": 15281,
+      "expected_sha256": "235927b2be96afefd540a600b71b91d999cb6af765a186b25c59aaa9a9a3446f",
+      "findings": [
+        {
+          "line": 330,
+          "path": "electron/services/dynamic-actions/DynamicActionDetector.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "235927b2be96afefd540a600b71b91d999cb6af765a186b25c59aaa9a9a3446f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 352,
+      "path": "electron/services/dynamic-actions/DynamicActionDetector.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.809442+00:00",
+      "scanner_version": 1,
+      "sha256": "235927b2be96afefd540a600b71b91d999cb6af765a186b25c59aaa9a9a3446f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/dynamic-actions/DynamicActionEngine.ts": {
+      "bytes": 3470,
+      "expected_sha256": "702e9d30f6105301b2c2099d5e83b938da3252e40428189a26a0b0d4ed7f4b32",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 104,
+      "path": "electron/services/dynamic-actions/DynamicActionEngine.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.812791+00:00",
+      "scanner_version": 1,
+      "sha256": "702e9d30f6105301b2c2099d5e83b938da3252e40428189a26a0b0d4ed7f4b32",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/dynamic-actions/DynamicActionStore.ts": {
+      "bytes": 2296,
+      "expected_sha256": "092004f0b6a83467950fc702b38931ed0c949b15f60c74f558af0dd8a3c420ef",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 72,
+      "path": "electron/services/dynamic-actions/DynamicActionStore.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.813589+00:00",
+      "scanner_version": 1,
+      "sha256": "092004f0b6a83467950fc702b38931ed0c949b15f60c74f558af0dd8a3c420ef",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/modes/ModeHybridRetriever.ts": {
+      "bytes": 29045,
+      "expected_sha256": "3c013bf6389b2972810348cb2051861073d8422dedc8ee42637824245103e3a8",
+      "findings": [
+        {
+          "line": 120,
+          "path": "electron/services/modes/ModeHybridRetriever.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "3c013bf6389b2972810348cb2051861073d8422dedc8ee42637824245103e3a8",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 754,
+      "path": "electron/services/modes/ModeHybridRetriever.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.839650+00:00",
+      "scanner_version": 1,
+      "sha256": "3c013bf6389b2972810348cb2051861073d8422dedc8ee42637824245103e3a8",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/phoneMirrorClient.ts": {
+      "bytes": 41252,
+      "expected_sha256": "872e261b7cb8fdaea9240754280f757907e49b60a2f3abb4b81e786e9363a994",
+      "findings": [
+        {
+          "line": 313,
+          "path": "electron/services/phoneMirrorClient.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "872e261b7cb8fdaea9240754280f757907e49b60a2f3abb4b81e786e9363a994",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 653,
+          "path": "electron/services/phoneMirrorClient.ts",
+          "rule": "UNSAFE_HTML_SINK",
+          "severity": "MEDIUM",
+          "sha256": "872e261b7cb8fdaea9240754280f757907e49b60a2f3abb4b81e786e9363a994",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 684,
+          "path": "electron/services/phoneMirrorClient.ts",
+          "rule": "UNSAFE_HTML_SINK",
+          "severity": "MEDIUM",
+          "sha256": "872e261b7cb8fdaea9240754280f757907e49b60a2f3abb4b81e786e9363a994",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 841,
+      "path": "electron/services/phoneMirrorClient.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.852247+00:00",
+      "scanner_version": 1,
+      "sha256": "872e261b7cb8fdaea9240754280f757907e49b60a2f3abb4b81e786e9363a994",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/post-call/PostCallWorkflow.ts": {
+      "bytes": 8053,
+      "expected_sha256": "b1df4cb37b150798a1e0ee0c01ee1045659982ed50e203cfd9583b2e9c57795f",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 207,
+      "path": "electron/services/post-call/PostCallWorkflow.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.865612+00:00",
+      "scanner_version": 1,
+      "sha256": "b1df4cb37b150798a1e0ee0c01ee1045659982ed50e203cfd9583b2e9c57795f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/screen/ImageHashService.ts": {
+      "bytes": 2777,
+      "expected_sha256": "a4734a7404d6ea6ee1715ba4c07f97a89288271b3e6db95bffebde53d216bf91",
+      "findings": [
+        {
+          "line": 53,
+          "path": "electron/services/screen/ImageHashService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "a4734a7404d6ea6ee1715ba4c07f97a89288271b3e6db95bffebde53d216bf91",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 72,
+      "path": "electron/services/screen/ImageHashService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.868572+00:00",
+      "scanner_version": 1,
+      "sha256": "a4734a7404d6ea6ee1715ba4c07f97a89288271b3e6db95bffebde53d216bf91",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/screen/ImageOptimizer.ts": {
+      "bytes": 10723,
+      "expected_sha256": "0c1ea8cefcdd11b08608f168ef86067e5c86f1d2c4daccde9a57bda3f2ca5b2b",
+      "findings": [
+        {
+          "line": 109,
+          "path": "electron/services/screen/ImageOptimizer.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0c1ea8cefcdd11b08608f168ef86067e5c86f1d2c4daccde9a57bda3f2ca5b2b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 147,
+          "path": "electron/services/screen/ImageOptimizer.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0c1ea8cefcdd11b08608f168ef86067e5c86f1d2c4daccde9a57bda3f2ca5b2b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 211,
+          "path": "electron/services/screen/ImageOptimizer.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0c1ea8cefcdd11b08608f168ef86067e5c86f1d2c4daccde9a57bda3f2ca5b2b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 212,
+          "path": "electron/services/screen/ImageOptimizer.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "0c1ea8cefcdd11b08608f168ef86067e5c86f1d2c4daccde9a57bda3f2ca5b2b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 267,
+          "path": "electron/services/screen/ImageOptimizer.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "0c1ea8cefcdd11b08608f168ef86067e5c86f1d2c4daccde9a57bda3f2ca5b2b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 285,
+          "path": "electron/services/screen/ImageOptimizer.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "0c1ea8cefcdd11b08608f168ef86067e5c86f1d2c4daccde9a57bda3f2ca5b2b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 6,
+      "line_count": 309,
+      "path": "electron/services/screen/ImageOptimizer.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.869293+00:00",
+      "scanner_version": 1,
+      "sha256": "0c1ea8cefcdd11b08608f168ef86067e5c86f1d2c4daccde9a57bda3f2ca5b2b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/screen/OcrProvider.ts": {
+      "bytes": 9089,
+      "expected_sha256": "96c5c9a15b1beed55c33bbb9e7510ef8711c01b4cadddbc5b9f4c5c8b4439538",
+      "findings": [
+        {
+          "line": 124,
+          "path": "electron/services/screen/OcrProvider.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "96c5c9a15b1beed55c33bbb9e7510ef8711c01b4cadddbc5b9f4c5c8b4439538",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 136,
+          "path": "electron/services/screen/OcrProvider.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "96c5c9a15b1beed55c33bbb9e7510ef8711c01b4cadddbc5b9f4c5c8b4439538",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 197,
+          "path": "electron/services/screen/OcrProvider.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "96c5c9a15b1beed55c33bbb9e7510ef8711c01b4cadddbc5b9f4c5c8b4439538",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 198,
+          "path": "electron/services/screen/OcrProvider.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "96c5c9a15b1beed55c33bbb9e7510ef8711c01b4cadddbc5b9f4c5c8b4439538",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 204,
+          "path": "electron/services/screen/OcrProvider.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "96c5c9a15b1beed55c33bbb9e7510ef8711c01b4cadddbc5b9f4c5c8b4439538",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 5,
+      "line_count": 293,
+      "path": "electron/services/screen/OcrProvider.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.871627+00:00",
+      "scanner_version": 1,
+      "sha256": "96c5c9a15b1beed55c33bbb9e7510ef8711c01b4cadddbc5b9f4c5c8b4439538",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/screen/OcrProviderManager.ts": {
+      "bytes": 6268,
+      "expected_sha256": "d65471a03db4ab741ef2aa453f43cf2be990340d3f2eb2d30299042ac07e64da",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 187,
+      "path": "electron/services/screen/OcrProviderManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.873658+00:00",
+      "scanner_version": 1,
+      "sha256": "d65471a03db4ab741ef2aa453f43cf2be990340d3f2eb2d30299042ac07e64da",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/screen/ScreenContextService.ts": {
+      "bytes": 6565,
+      "expected_sha256": "77294b87cd7d646136e92550f0c2ab1c4e89444c9dc4980cd450cd3be9523036",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 191,
+      "path": "electron/services/screen/ScreenContextService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.875081+00:00",
+      "scanner_version": 1,
+      "sha256": "77294b87cd7d646136e92550f0c2ab1c4e89444c9dc4980cd450cd3be9523036",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/screen/ScreenUnderstandingService.ts": {
+      "bytes": 18775,
+      "expected_sha256": "3be0bf5a2ad4e8e8716060c620206aa4f451ef9ca8f63debce97fb464199e1ca",
+      "findings": [
+        {
+          "line": 374,
+          "path": "electron/services/screen/ScreenUnderstandingService.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "3be0bf5a2ad4e8e8716060c620206aa4f451ef9ca8f63debce97fb464199e1ca",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 508,
+      "path": "electron/services/screen/ScreenUnderstandingService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.876597+00:00",
+      "scanner_version": 1,
+      "sha256": "3be0bf5a2ad4e8e8716060c620206aa4f451ef9ca8f63debce97fb464199e1ca",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/screen/VisionProviderFallbackChain.ts": {
+      "bytes": 14309,
+      "expected_sha256": "66da4893116affc272e0036f36a16aac12f15dd0f33864673d9dd87f7dbea4d7",
+      "findings": [
+        {
+          "line": 160,
+          "path": "electron/services/screen/VisionProviderFallbackChain.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "66da4893116affc272e0036f36a16aac12f15dd0f33864673d9dd87f7dbea4d7",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 371,
+      "path": "electron/services/screen/VisionProviderFallbackChain.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.881754+00:00",
+      "scanner_version": 1,
+      "sha256": "66da4893116affc272e0036f36a16aac12f15dd0f33864673d9dd87f7dbea4d7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/screen/VisionProviderRegistry.ts": {
+      "bytes": 12136,
+      "expected_sha256": "f84398934273342a8d8d68a4005deb7ea286d43978edc74f5d2f5350caa1a167",
+      "findings": [
+        {
+          "line": 234,
+          "path": "electron/services/screen/VisionProviderRegistry.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "f84398934273342a8d8d68a4005deb7ea286d43978edc74f5d2f5350caa1a167",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 235,
+          "path": "electron/services/screen/VisionProviderRegistry.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "f84398934273342a8d8d68a4005deb7ea286d43978edc74f5d2f5350caa1a167",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 237,
+          "path": "electron/services/screen/VisionProviderRegistry.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "f84398934273342a8d8d68a4005deb7ea286d43978edc74f5d2f5350caa1a167",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 291,
+          "path": "electron/services/screen/VisionProviderRegistry.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "f84398934273342a8d8d68a4005deb7ea286d43978edc74f5d2f5350caa1a167",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 328,
+      "path": "electron/services/screen/VisionProviderRegistry.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.884843+00:00",
+      "scanner_version": 1,
+      "sha256": "f84398934273342a8d8d68a4005deb7ea286d43978edc74f5d2f5350caa1a167",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/screen/visionPrompts.ts": {
+      "bytes": 5571,
+      "expected_sha256": "3f276ea824f51d4bde3f6c3f6b4218ef45f3bc7535d319919ac0b87fe01f1da1",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 110,
+      "path": "electron/services/screen/visionPrompts.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.880484+00:00",
+      "scanner_version": 1,
+      "sha256": "3f276ea824f51d4bde3f6c3f6b4218ef45f3bc7535d319919ac0b87fe01f1da1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/services/telemetry/TelemetryService.ts": {
+      "bytes": 7651,
+      "expected_sha256": "ccc082ff00f4340179fe47284b13567114c89bab3c1d2c5fa106be09fada831a",
+      "findings": [
+        {
+          "line": 107,
+          "path": "electron/services/telemetry/TelemetryService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "ccc082ff00f4340179fe47284b13567114c89bab3c1d2c5fa106be09fada831a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 124,
+          "path": "electron/services/telemetry/TelemetryService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "ccc082ff00f4340179fe47284b13567114c89bab3c1d2c5fa106be09fada831a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 219,
+      "path": "electron/services/telemetry/TelemetryService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.893657+00:00",
+      "scanner_version": 1,
+      "sha256": "ccc082ff00f4340179fe47284b13567114c89bab3c1d2c5fa106be09fada831a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/sidecar/OrchestrationSidecarWorker.ts": {
+      "bytes": 17239,
+      "expected_sha256": "8b3d2eafb60ffb4f0ade132ced18412b69d37b6a3c994569d31470f709295a1c",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 622,
+      "path": "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.904489+00:00",
+      "scanner_version": 1,
+      "sha256": "8b3d2eafb60ffb4f0ade132ced18412b69d37b6a3c994569d31470f709295a1c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/sidecar/audioRingBuffer.ts": {
+      "bytes": 7142,
+      "expected_sha256": "c5117f6443b16d7b7f0a40c8ebdcfa9f2fa368abfcfad30ee269cc1b421a76b2",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 215,
+      "path": "electron/sidecar/audioRingBuffer.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.903049+00:00",
+      "scanner_version": 1,
+      "sha256": "c5117f6443b16d7b7f0a40c8ebdcfa9f2fa368abfcfad30ee269cc1b421a76b2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/sidecar/sidecarIntegration.ts": {
+      "bytes": 5880,
+      "expected_sha256": "98a097b725d2879a3a2980285d2f159dfdf314baadf2b6e74524569e8ac4f55b",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 189,
+      "path": "electron/sidecar/sidecarIntegration.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.908064+00:00",
+      "scanner_version": 1,
+      "sha256": "98a097b725d2879a3a2980285d2f159dfdf314baadf2b6e74524569e8ac4f55b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/sidecar/sttSidecarWorker.ts": {
+      "bytes": 23012,
+      "expected_sha256": "2eb42dc7780602a37fde1cd7f480dd337424bec8fe53498c2fd77410a09c70ea",
+      "findings": [
+        {
+          "line": 377,
+          "path": "electron/sidecar/sttSidecarWorker.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "2eb42dc7780602a37fde1cd7f480dd337424bec8fe53498c2fd77410a09c70ea",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 378,
+          "path": "electron/sidecar/sttSidecarWorker.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "2eb42dc7780602a37fde1cd7f480dd337424bec8fe53498c2fd77410a09c70ea",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 379,
+          "path": "electron/sidecar/sttSidecarWorker.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "2eb42dc7780602a37fde1cd7f480dd337424bec8fe53498c2fd77410a09c70ea",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 411,
+          "path": "electron/sidecar/sttSidecarWorker.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "2eb42dc7780602a37fde1cd7f480dd337424bec8fe53498c2fd77410a09c70ea",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 787,
+      "path": "electron/sidecar/sttSidecarWorker.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.909276+00:00",
+      "scanner_version": 1,
+      "sha256": "2eb42dc7780602a37fde1cd7f480dd337424bec8fe53498c2fd77410a09c70ea",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/speechPreload.ts": {
+      "bytes": 386,
+      "expected_sha256": "149e6e1c4e974603b83d8eaf5988f37289232d13b829a63e10ae323ce7e00516",
+      "findings": [
+        {
+          "line": 5,
+          "path": "electron/speechPreload.ts",
+          "rule": "IPC_RENDERER_CALL",
+          "severity": "LOW",
+          "sha256": "149e6e1c4e974603b83d8eaf5988f37289232d13b829a63e10ae323ce7e00516",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 7,
+          "path": "electron/speechPreload.ts",
+          "rule": "IPC_RENDERER_CALL",
+          "severity": "LOW",
+          "sha256": "149e6e1c4e974603b83d8eaf5988f37289232d13b829a63e10ae323ce7e00516",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 9,
+          "path": "electron/speechPreload.ts",
+          "rule": "IPC_RENDERER_CALL",
+          "severity": "LOW",
+          "sha256": "149e6e1c4e974603b83d8eaf5988f37289232d13b829a63e10ae323ce7e00516",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 10,
+      "path": "electron/speechPreload.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.915018+00:00",
+      "scanner_version": 1,
+      "sha256": "149e6e1c4e974603b83d8eaf5988f37289232d13b829a63e10ae323ce7e00516",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/__tests__/evalHarnessPatterns.test.mjs": {
+      "bytes": 17613,
+      "expected_sha256": "f40107469fee3f5e11955cb8d318d552b6f7a4b26422181fe0ea32b989cdb6b9",
+      "findings": [
+        {
+          "line": 5,
+          "path": "electron/test/__tests__/evalHarnessPatterns.test.mjs",
+          "rule": "DYNAMIC_CODE_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "f40107469fee3f5e11955cb8d318d552b6f7a4b26422181fe0ea32b989cdb6b9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 309,
+          "path": "electron/test/__tests__/evalHarnessPatterns.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "f40107469fee3f5e11955cb8d318d552b6f7a4b26422181fe0ea32b989cdb6b9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 365,
+      "path": "electron/test/__tests__/evalHarnessPatterns.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.915173+00:00",
+      "scanner_version": 1,
+      "sha256": "f40107469fee3f5e11955cb8d318d552b6f7a4b26422181fe0ea32b989cdb6b9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/erp-1hour-real.test.ts": {
+      "bytes": 33388,
+      "expected_sha256": "44e128324a545cd06e181ccc40d04466f82ad07b7ac6f0c03cc4ee84284f1d3f",
+      "findings": [
+        {
+          "line": 26,
+          "path": "electron/test/erp-1hour-real.test.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "44e128324a545cd06e181ccc40d04466f82ad07b7ac6f0c03cc4ee84284f1d3f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 454,
+      "path": "electron/test/erp-1hour-real.test.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.918900+00:00",
+      "scanner_version": 1,
+      "sha256": "44e128324a545cd06e181ccc40d04466f82ad07b7ac6f0c03cc4ee84284f1d3f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/erp-3hour-stress.test.ts": {
+      "bytes": 80409,
+      "expected_sha256": "bee656531916948a71400a63051dd2d7f30c3febbc6cf6a81eda65a9a942e11a",
+      "findings": [
+        {
+          "line": 236,
+          "path": "electron/test/erp-3hour-stress.test.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "bee656531916948a71400a63051dd2d7f30c3febbc6cf6a81eda65a9a942e11a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 1054,
+      "path": "electron/test/erp-3hour-stress.test.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.926181+00:00",
+      "scanner_version": 1,
+      "sha256": "bee656531916948a71400a63051dd2d7f30c3febbc6cf6a81eda65a9a942e11a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/erp-mode-stress.test.ts": {
+      "bytes": 37539,
+      "expected_sha256": "44061b0274de95bdfad4f28968e96163ae64100a2f35b732d66ad025197be1eb",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 501,
+      "path": "electron/test/erp-mode-stress.test.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.943374+00:00",
+      "scanner_version": 1,
+      "sha256": "44061b0274de95bdfad4f28968e96163ae64100a2f35b732d66ad025197be1eb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/erp-mode-stress.ts": {
+      "bytes": 22972,
+      "expected_sha256": "7c27953c6a3accafcfb27eb114daadfa01e31ddbc736d1ac8c986aaeb07520f9",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 397,
+      "path": "electron/test/erp-mode-stress.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.951371+00:00",
+      "scanner_version": 1,
+      "sha256": "7c27953c6a3accafcfb27eb114daadfa01e31ddbc736d1ac8c986aaeb07520f9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/input-fuzzing.test.ts": {
+      "bytes": 14291,
+      "expected_sha256": "e8c90c1a97c30056cdb05a20de98dd79c5b6f1c4026048057ff51be8c978edc7",
+      "findings": [
+        {
+          "line": 15,
+          "path": "electron/test/input-fuzzing.test.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "e8c90c1a97c30056cdb05a20de98dd79c5b6f1c4026048057ff51be8c978edc7",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 281,
+      "path": "electron/test/input-fuzzing.test.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.956369+00:00",
+      "scanner_version": 1,
+      "sha256": "e8c90c1a97c30056cdb05a20de98dd79c5b6f1c4026048057ff51be8c978edc7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/memory-leak-long-session.test.ts": {
+      "bytes": 9483,
+      "expected_sha256": "05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51",
+      "findings": [
+        {
+          "line": 22,
+          "path": "electron/test/memory-leak-long-session.test.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 49,
+          "path": "electron/test/memory-leak-long-session.test.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 71,
+          "path": "electron/test/memory-leak-long-session.test.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 113,
+          "path": "electron/test/memory-leak-long-session.test.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 134,
+          "path": "electron/test/memory-leak-long-session.test.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 158,
+          "path": "electron/test/memory-leak-long-session.test.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 6,
+      "line_count": 192,
+      "path": "electron/test/memory-leak-long-session.test.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.959362+00:00",
+      "scanner_version": 1,
+      "sha256": "05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/modes-live-response-eval.ts": {
+      "bytes": 50880,
+      "expected_sha256": "9a8cf934f19b64aabbbd7b593ed8e1f8d37169ec8d383634c05becc564acf368",
+      "findings": [
+        {
+          "line": 12,
+          "path": "electron/test/modes-live-response-eval.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "9a8cf934f19b64aabbbd7b593ed8e1f8d37169ec8d383634c05becc564acf368",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 856,
+      "path": "electron/test/modes-live-response-eval.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.961333+00:00",
+      "scanner_version": 1,
+      "sha256": "9a8cf934f19b64aabbbd7b593ed8e1f8d37169ec8d383634c05becc564acf368",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/preload.cjs": {
+      "bytes": 931,
+      "expected_sha256": "36664459c2f310f71db7e8255ea9d1353a5a0333b8c5a2e7e4f33cd852241b93",
+      "findings": [
+        {
+          "line": 10,
+          "path": "electron/test/preload.cjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "36664459c2f310f71db7e8255ea9d1353a5a0333b8c5a2e7e4f33cd852241b93",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 28,
+      "path": "electron/test/preload.cjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.972311+00:00",
+      "scanner_version": 1,
+      "sha256": "36664459c2f310f71db7e8255ea9d1353a5a0333b8c5a2e7e4f33cd852241b93",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/tcc-edge-cases.test.ts": {
+      "bytes": 12584,
+      "expected_sha256": "516afb1b796acb1b087d78654c3022e539ed774b9381f9467a9fbd804a990b23",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 362,
+      "path": "electron/test/tcc-edge-cases.test.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.972672+00:00",
+      "scanner_version": 1,
+      "sha256": "516afb1b796acb1b087d78654c3022e539ed774b9381f9467a9fbd804a990b23",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/test/what-to-answer-latency.test.ts": {
+      "bytes": 4550,
+      "expected_sha256": "e87f7261be89baef055b04351ff0708615968e1a953ad268a4ad48328613d259",
+      "findings": [
+        {
+          "line": 18,
+          "path": "electron/test/what-to-answer-latency.test.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "e87f7261be89baef055b04351ff0708615968e1a953ad268a4ad48328613d259",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 124,
+      "path": "electron/test/what-to-answer-latency.test.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.975361+00:00",
+      "scanner_version": 1,
+      "sha256": "e87f7261be89baef055b04351ff0708615968e1a953ad268a4ad48328613d259",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/tsconfig.json": {
+      "bytes": 796,
+      "expected_sha256": "54f78e8085aeac92357d84f55217ea4f76efe90afad142935894af1d4e56415b",
+      "findings": [
+        {
+          "line": 21,
+          "path": "electron/tsconfig.json",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "54f78e8085aeac92357d84f55217ea4f76efe90afad142935894af1d4e56415b",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 38,
+      "path": "electron/tsconfig.json",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.977090+00:00",
+      "scanner_version": 1,
+      "sha256": "54f78e8085aeac92357d84f55217ea4f76efe90afad142935894af1d4e56415b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/update/ReleaseNotesManager.ts": {
+      "bytes": 6674,
+      "expected_sha256": "9ce379b980ae964fbe95209cc0542e9d793578a0b104f1af46c3b9753ff87c30",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 178,
+      "path": "electron/update/ReleaseNotesManager.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.977320+00:00",
+      "scanner_version": 1,
+      "sha256": "9ce379b980ae964fbe95209cc0542e9d793578a0b104f1af46c3b9753ff87c30",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/utils/__tests__/validateImagePath.test.mjs": {
+      "bytes": 3359,
+      "expected_sha256": "3a8d0cd9aea8308dd5b2c1fd93311c1de7398f8486ef5ad4853ef2e0a958c4f9",
+      "findings": [
+        {
+          "line": 19,
+          "path": "electron/utils/__tests__/validateImagePath.test.mjs",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3a8d0cd9aea8308dd5b2c1fd93311c1de7398f8486ef5ad4853ef2e0a958c4f9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 78,
+      "path": "electron/utils/__tests__/validateImagePath.test.mjs",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.978818+00:00",
+      "scanner_version": 1,
+      "sha256": "3a8d0cd9aea8308dd5b2c1fd93311c1de7398f8486ef5ad4853ef2e0a958c4f9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/utils/curlUtils.ts": {
+      "bytes": 12592,
+      "expected_sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+      "findings": [
+        {
+          "line": 1,
+          "path": "electron/utils/curlUtils.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 14,
+          "path": "electron/utils/curlUtils.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 15,
+          "path": "electron/utils/curlUtils.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 19,
+          "path": "electron/utils/curlUtils.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 20,
+          "path": "electron/utils/curlUtils.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 24,
+          "path": "electron/utils/curlUtils.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 28,
+          "path": "electron/utils/curlUtils.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 285,
+          "path": "electron/utils/curlUtils.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 286,
+          "path": "electron/utils/curlUtils.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 9,
+      "line_count": 352,
+      "path": "electron/utils/curlUtils.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.979618+00:00",
+      "scanner_version": 1,
+      "sha256": "0f9664c995680561ac96be7437f01950ab8e08fea9216d29f6dfd95339620288",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/utils/emailUtils.ts": {
+      "bytes": 4235,
+      "expected_sha256": "28af9ec9750db616fe77346b54db0d329ca2fa9aab27fef8e9f002d3e0f9131e",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 137,
+      "path": "electron/utils/emailUtils.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.982473+00:00",
+      "scanner_version": 1,
+      "sha256": "28af9ec9750db616fe77346b54db0d329ca2fa9aab27fef8e9f002d3e0f9131e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/utils/modelFetcher.ts": {
+      "bytes": 6185,
+      "expected_sha256": "60cab6124e0668b5dd7111994519e249a3cfbaa04e9f96d1711755e7de1c5408",
+      "findings": [
+        {
+          "line": 40,
+          "path": "electron/utils/modelFetcher.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "60cab6124e0668b5dd7111994519e249a3cfbaa04e9f96d1711755e7de1c5408",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 67,
+          "path": "electron/utils/modelFetcher.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "60cab6124e0668b5dd7111994519e249a3cfbaa04e9f96d1711755e7de1c5408",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 93,
+          "path": "electron/utils/modelFetcher.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "60cab6124e0668b5dd7111994519e249a3cfbaa04e9f96d1711755e7de1c5408",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 129,
+          "path": "electron/utils/modelFetcher.ts",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "60cab6124e0668b5dd7111994519e249a3cfbaa04e9f96d1711755e7de1c5408",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 164,
+      "path": "electron/utils/modelFetcher.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.983471+00:00",
+      "scanner_version": 1,
+      "sha256": "60cab6124e0668b5dd7111994519e249a3cfbaa04e9f96d1711755e7de1c5408",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/utils/redactForLog.ts": {
+      "bytes": 6060,
+      "expected_sha256": "d07df80bf7d781619cac78c437c6f7160124381cdb958962a47cd6ce83f86b7c",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 142,
+      "path": "electron/utils/redactForLog.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.984864+00:00",
+      "scanner_version": 1,
+      "sha256": "d07df80bf7d781619cac78c437c6f7160124381cdb958962a47cd6ce83f86b7c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "electron/verboseLog.ts": {
+      "bytes": 450,
+      "expected_sha256": "ec03e64a16e1acfb59583f2d6735be7ace1dc8e4f86a84bf9e53e523d89af8d2",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 14,
+      "path": "electron/verboseLog.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.986278+00:00",
+      "scanner_version": 1,
+      "sha256": "ec03e64a16e1acfb59583f2d6735be7ace1dc8e4f86a84bf9e53e523d89af8d2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "index.html": {
+      "bytes": 1389,
+      "expected_sha256": "ab64c967de9b1d98fd9ff3ee5f0777801e2692fdea2b0ce4365009113971adb2",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 26,
+      "path": "index.html",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.996625+00:00",
+      "scanner_version": 1,
+      "sha256": "ab64c967de9b1d98fd9ff3ee5f0777801e2692fdea2b0ce4365009113971adb2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "native-module/.cargo/config.toml": {
+      "bytes": 210,
+      "expected_sha256": "59ba1a07cdf5c21f5379def211d1ed451570f4e544698f9e2579fc667e3d5306",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 5,
+      "path": "native-module/.cargo/config.toml",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.997021+00:00",
+      "scanner_version": 1,
+      "sha256": "59ba1a07cdf5c21f5379def211d1ed451570f4e544698f9e2579fc667e3d5306",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "native-module/Cargo.toml": {
+      "bytes": 1826,
+      "expected_sha256": "830b0e080a6ce5fcd6b8078176ffd33c7af0847a89ceaa013c8698b1a922f7a5",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 49,
+      "path": "native-module/Cargo.toml",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.997142+00:00",
+      "scanner_version": 1,
+      "sha256": "830b0e080a6ce5fcd6b8078176ffd33c7af0847a89ceaa013c8698b1a922f7a5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "native-module/index.d.ts": {
+      "bytes": 3497,
+      "expected_sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+      "findings": [
+        {
+          "line": 23,
+          "path": "native-module/index.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 25,
+          "path": "native-module/index.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 26,
+          "path": "native-module/index.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 29,
+          "path": "native-module/index.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 49,
+          "path": "native-module/index.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 58,
+          "path": "native-module/index.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 67,
+          "path": "native-module/index.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 78,
+          "path": "native-module/index.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 8,
+      "line_count": 82,
+      "path": "native-module/index.d.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.997605+00:00",
+      "scanner_version": 1,
+      "sha256": "650a3e245d497b2b8781718781dabb50bca2b16b0d63a86deb6b5d468dd2a2c0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "native-module/index.js": {
+      "bytes": 25339,
+      "expected_sha256": "66c594c6d2fded2fbfac0c190f0aa33bb1c3a32c44eb70ebe3f6feb47621013f",
+      "findings": [
+        {
+          "line": 56,
+          "path": "native-module/index.js",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "66c594c6d2fded2fbfac0c190f0aa33bb1c3a32c44eb70ebe3f6feb47621013f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 56,
+          "path": "native-module/index.js",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "66c594c6d2fded2fbfac0c190f0aa33bb1c3a32c44eb70ebe3f6feb47621013f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 599,
+      "path": "native-module/index.js",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:35.998440+00:00",
+      "scanner_version": 1,
+      "sha256": "66c594c6d2fded2fbfac0c190f0aa33bb1c3a32c44eb70ebe3f6feb47621013f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "native-module/package-lock.json": {
+      "bytes": 741,
+      "expected_sha256": "fe475de1e181f686f42d2f8217213e156847ab6faec91f26e2196c29b08f5c11",
+      "findings": [
+        {
+          "line": 17,
+          "path": "native-module/package-lock.json",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "fe475de1e181f686f42d2f8217213e156847ab6faec91f26e2196c29b08f5c11",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 30,
+      "path": "native-module/package-lock.json",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:36.003821+00:00",
+      "scanner_version": 1,
+      "sha256": "fe475de1e181f686f42d2f8217213e156847ab6faec91f26e2196c29b08f5c11",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "native-module/package.json": {
+      "bytes": 191,
+      "expected_sha256": "1f5fc57c8337918ff9d448767e40e0f34209cc8c7b239f52213a367a19faab6d",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 10,
+      "path": "native-module/package.json",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:31:36.004061+00:00",
+      "scanner_version": 1,
+      "sha256": "1f5fc57c8337918ff9d448767e40e0f34209cc8c7b239f52213a367a19faab6d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
     }
   },
-  "rules_reviewed_count": 200,
+  "rules_reviewed_count": 300,
   "scanner_version": 1,
   "schema": 1,
   "semantic_audit_complete": false,
