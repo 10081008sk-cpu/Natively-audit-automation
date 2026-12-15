@@ -16,8 +16,8 @@ on:
         required: false
         default: "200"
   schedule:
-    # Standard five-minute cadence. GitHub-hosted schedules are best-effort.
-    - cron: "3/5 * * * *"
+    # Request a run every five minutes; GitHub-hosted schedules are best-effort.
+    - cron: "*/5 * * * *"
 
 permissions:
   actions: read
