@@ -16,6 +16,7 @@ MANIFEST = ROOT / "AUDIT/FILE_AUDIT_MANIFEST.csv"
 BASELINE = ROOT / "state/audit_baseline.json"
 ATTESTATIONS = ROOT / "AUDIT/REVIEW_AREA_ATTESTATIONS.json"
 REPORT = ROOT / "AUDIT/FINAL_AUDIT_GATE.json"
+ARCHITECTURE_REPORT = ROOT / "reports/architecture_evidence.json"
 ALLOWED_DISPOSITIONS = {"HUMAN_REVIEWED", "FORMAT_REVIEWED", "EXCLUDED_WITH_REASON"}
 REQUIRED_AREAS = {
     "electron_main_preload_browserwindow", "ipc_authorization_validation",
@@ -64,7 +65,7 @@ def create_baseline(source_root: Path, source_commit: str, manifest_path: Path) 
 
 
 def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
-             source_root: Path, source_commit: str) -> dict:
+             source_root: Path, source_commit: str, architecture: dict | None = None) -> dict:
     blockers = []
     baseline_entries = baseline.get("entries", {})
     baseline_commit = baseline.get("source_commit")
@@ -118,6 +119,19 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
 
     if set(attestations.get("required_areas", [])) != REQUIRED_AREAS:
         blockers.append("Review-area attestation template does not match required review areas.")
+    architecture = architecture if architecture is not None else load_json(ARCHITECTURE_REPORT)
+    architecture_complete = (
+        architecture.get("source_commit") == source_commit
+        and architecture.get("stage_complete") is True
+        and architecture.get("pending_files") == 0
+    )
+    if not architecture:
+        blockers.append("Architecture evidence map is missing.")
+    elif architecture.get("source_commit") != source_commit:
+        blockers.append("Architecture evidence map source commit does not match the live source.")
+    elif architecture.get("stage_complete") is not True or architecture.get("pending_files") != 0:
+        blockers.append("Architecture evidence mapping is incomplete; pending files remain.")
+
     signed = attestations.get("attestations", {})
     for area in sorted(REQUIRED_AREAS):
         item = signed.get(area, {})
@@ -135,6 +149,9 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
             1 for row in manifest_rows
             if row.get("audit_disposition") in ALLOWED_DISPOSITIONS and row.get("audit_evidence", "").strip()
         ),
+        "architecture_evidence_complete": architecture_complete,
+        "architecture_mapped_files": architecture.get("mapped_files", 0),
+        "architecture_pending_files": architecture.get("pending_files", None),
         "required_review_areas": len(REQUIRED_AREAS),
         "signed_review_areas": sum(
             1 for area in REQUIRED_AREAS
@@ -162,7 +179,7 @@ def main() -> None:
         BASELINE.write_text(json.dumps(baseline, indent=2, sort_keys=True) + "\n", encoding="utf-8")
         print("Created baseline candidate. It is NOT approved; explicit review is required.")
     attestations = load_json(ATTESTATIONS)
-    result = evaluate(rows, baseline, attestations, SOURCE, source_commit)
+    result = evaluate(rows, baseline, attestations, SOURCE, source_commit, load_json(ARCHITECTURE_REPORT))
     result["generated_at_utc"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")

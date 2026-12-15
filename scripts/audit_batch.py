@@ -11,7 +11,7 @@ REPORT = Path("reports/static_findings.json")
 SUMMARY = Path("reports/LATEST_RUN.md")
 MANIFEST = Path("AUDIT/FILE_AUDIT_MANIFEST.csv")
 TRACKER = Path("AUDIT/MASTER_AUDIT_TRACKER.md")
-BATCH_SIZE = max(1, min(int(os.environ.get("BATCH_SIZE", "200")), 200))
+BATCH_SIZE = max(1, min(int(os.environ.get("BATCH_SIZE", "400")), 400))
 SCANNER_VERSION = 1
 
 RULES = [

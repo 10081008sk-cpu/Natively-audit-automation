@@ -20,6 +20,10 @@ class CompletionGateTests(unittest.TestCase):
             "path": "a.txt", "source_commit": "abc123", "sha256": self.digest,
             "audit_disposition": "HUMAN_REVIEWED", "audit_evidence": "review.md#L1-L4",
         }
+        self.architecture = {
+            "source_commit": "abc123", "stage_complete": True,
+            "pending_files": 0, "mapped_files": 1,
+        }
         self.attestations = {
             "required_areas": sorted(REQUIRED_AREAS),
             "attestations": {
@@ -33,9 +37,15 @@ class CompletionGateTests(unittest.TestCase):
         self.temp.cleanup()
 
     def test_complete_evidence_passes(self):
-        result = evaluate([self.row], self.baseline, self.attestations, self.source, "abc123")
+        result = evaluate([self.row], self.baseline, self.attestations, self.source, "abc123", self.architecture)
         self.assertEqual(result["status"], "PASS")
         self.assertEqual(result["blocker_count"], 0)
+
+    def test_incomplete_architecture_map_blocks(self):
+        architecture = dict(self.architecture, stage_complete=False, pending_files=1)
+        result = evaluate([self.row], self.baseline, self.attestations, self.source, "abc123", architecture)
+        self.assertEqual(result["status"], "BLOCKED")
+        self.assertTrue(any("Architecture evidence mapping is incomplete" in item for item in result["blockers"]))
 
     def test_missing_disposition_blocks(self):
         row = dict(self.row, audit_disposition="")
