@@ -65,7 +65,7 @@ def create_baseline(source_root: Path, source_commit: str, manifest_path: Path) 
 
 
 def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
-             source_root: Path, source_commit: str) -> dict:
+             source_root: Path, source_commit: str, architecture: dict | None = None) -> dict:
     blockers = []
     baseline_entries = baseline.get("entries", {})
     baseline_commit = baseline.get("source_commit")
@@ -119,7 +119,7 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
 
     if set(attestations.get("required_areas", [])) != REQUIRED_AREAS:
         blockers.append("Review-area attestation template does not match required review areas.")
-    architecture = load_json(ARCHITECTURE_REPORT)
+    architecture = architecture if architecture is not None else load_json(ARCHITECTURE_REPORT)
     architecture_complete = (
         architecture.get("source_commit") == source_commit
         and architecture.get("stage_complete") is True
@@ -179,7 +179,7 @@ def main() -> None:
         BASELINE.write_text(json.dumps(baseline, indent=2, sort_keys=True) + "\n", encoding="utf-8")
         print("Created baseline candidate. It is NOT approved; explicit review is required.")
     attestations = load_json(ATTESTATIONS)
-    result = evaluate(rows, baseline, attestations, SOURCE, source_commit)
+    result = evaluate(rows, baseline, attestations, SOURCE, source_commit, load_json(ARCHITECTURE_REPORT))
     result["generated_at_utc"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
