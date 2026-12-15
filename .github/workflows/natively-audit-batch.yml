@@ -161,9 +161,10 @@ jobs:
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-          BATCH_SIZE: ${{ github.event.inputs.batch_size || '200' }}
-          FORMAT_BATCH_SIZE: "25"
-          DEEP_BATCH_SIZE: "100"
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || '400' }}
+          FORMAT_BATCH_SIZE: "100"
+          DEEP_BATCH_SIZE: "200"
+          ARCHITECTURE_BATCH_SIZE: "150"
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -211,6 +212,7 @@ jobs:
             state/audit_state.json
             state/format_aware_state.json
             state/deep_review_state.json
+            state/architecture_evidence_state.json
             reports/
             AUDIT/
           if-no-files-found: error
