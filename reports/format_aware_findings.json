@@ -1,16 +1,16 @@
 {
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-  "batch_start": 375,
-  "batch_end": 400,
+  "batch_start": 400,
+  "batch_end": 425,
   "total_blocked": 1115,
   "complete": false,
   "findings": [
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/num-integer-86a26a3e8be84bc5/dep-lib-num_integer",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/rustls-pki-types-fe723d9ba3bc4d4c/dep-lib-rustls_pki_types",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.941907+00:00",
+      "inspected_at": "2026-12-15T13:31:46.682667+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -21,11 +21,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/num-integer-b89a0cb0d3ae9fd3/dep-lib-num_integer",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/ryu-153cd763d60e3ff8/dep-lib-ryu",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.942270+00:00",
+      "inspected_at": "2026-12-15T13:31:46.682967+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -36,11 +36,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/num-traits-d485694698238bc7/dep-lib-num_traits",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/schannel-ad3dba0a1e548c57/dep-lib-schannel",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.942512+00:00",
+      "inspected_at": "2026-12-15T13:31:46.683147+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -51,11 +51,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/num-traits-d68984ba4ca5e44b/dep-lib-num_traits",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/schannel-cb88a990d5b22d59/dep-lib-schannel",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.942730+00:00",
+      "inspected_at": "2026-12-15T13:31:46.683300+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -66,11 +66,56 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/once_cell-00dc9394459c7900/dep-lib-once_cell",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/serde-1a3aa531eb3ff712/dep-lib-serde",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "90afec60d027eb2bbf70504738017b105783a66d5d123ea4db28d4c734f37c1e",
+      "expected_bytes": 94,
+      "inspected_at": "2026-12-15T13:31:46.683450+00:00",
+      "scanner_version": 1,
+      "current_sha256": "90afec60d027eb2bbf70504738017b105783a66d5d123ea4db28d4c734f37c1e",
+      "current_bytes": 94,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/serde-ffe8b830ef6357c2/dep-lib-serde",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "94806681e036720eceb5743b53686e9fe5ea6623ae459eafb4091026088e8de5",
+      "expected_bytes": 94,
+      "inspected_at": "2026-12-15T13:31:46.683596+00:00",
+      "scanner_version": 1,
+      "current_sha256": "94806681e036720eceb5743b53686e9fe5ea6623ae459eafb4091026088e8de5",
+      "current_bytes": 94,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/serde_core-de6a92c612b5040a/dep-lib-serde_core",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "43b138b46c0672f0731dcd01a44489575aa59b25befd248586ffdd7a010d49e5",
+      "expected_bytes": 99,
+      "inspected_at": "2026-12-15T13:31:46.683767+00:00",
+      "scanner_version": 1,
+      "current_sha256": "43b138b46c0672f0731dcd01a44489575aa59b25befd248586ffdd7a010d49e5",
+      "current_bytes": 99,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/serde_json-5349bc5a0b8b431a/dep-lib-serde_json",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.942973+00:00",
+      "inspected_at": "2026-12-15T13:31:46.683921+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -81,11 +126,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/once_cell-7ef23394bd91554b/dep-lib-once_cell",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/serde_json-bb56ca77b2468d71/dep-lib-serde_json",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.943189+00:00",
+      "inspected_at": "2026-12-15T13:31:46.684068+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -96,11 +141,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/percent-encoding-f334164d0583aba4/dep-lib-percent_encoding",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/serde_urlencoded-06f23de2c4079e42/dep-lib-serde_urlencoded",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.943394+00:00",
+      "inspected_at": "2026-12-15T13:31:46.684210+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -111,11 +156,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/pin-project-lite-9cfb6e22fa1b79db/dep-lib-pin_project_lite",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/serde_urlencoded-9143af82f9913405/dep-lib-serde_urlencoded",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.943604+00:00",
+      "inspected_at": "2026-12-15T13:31:46.684351+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -126,11 +171,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/pin-project-lite-fcfe420c39b27d3b/dep-lib-pin_project_lite",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/sha2-27a835fd0ca43af3/dep-lib-sha2",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.943805+00:00",
+      "inspected_at": "2026-12-15T13:31:46.684492+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -141,11 +186,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/pin-utils-c69fdead693c7bc6/dep-lib-pin_utils",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/sha2-c28669bd32c69dbc/dep-lib-sha2",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.944061+00:00",
+      "inspected_at": "2026-12-15T13:31:46.684631+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -156,11 +201,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/potential_utf-572d325b978df383/dep-lib-potential_utf",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/slab-2980d21430a31745/dep-lib-slab",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.944268+00:00",
+      "inspected_at": "2026-12-15T13:31:46.684788+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -171,11 +216,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/potential_utf-d8dbe647ea87901d/dep-lib-potential_utf",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/slab-2aba48c06866f279/dep-lib-slab",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.944467+00:00",
+      "inspected_at": "2026-12-15T13:31:46.684928+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -186,11 +231,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/ppv-lite86-71df77d568422cd3/dep-lib-ppv_lite86",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/smallvec-320c2af0219f2021/dep-lib-smallvec",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.944672+00:00",
+      "inspected_at": "2026-12-15T13:31:46.685064+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -201,11 +246,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/primal-check-5de5fd5bb3a12d09/dep-lib-primal_check",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/socket2-c7e528788d0e6305/dep-lib-socket2",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.944899+00:00",
+      "inspected_at": "2026-12-15T13:31:46.685204+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -216,11 +261,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/rand-94d304b9ab8a6770/dep-lib-rand",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/socket2-da0d0e3825a188e0/dep-lib-socket2",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.945105+00:00",
+      "inspected_at": "2026-12-15T13:31:46.685342+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -231,11 +276,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/rand_chacha-0bd9a9a77f1043e8/dep-lib-rand_chacha",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/stable_deref_trait-ed87b72428c15c15/dep-lib-stable_deref_trait",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.945313+00:00",
+      "inspected_at": "2026-12-15T13:31:46.685485+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -246,11 +291,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/rand_core-7a7e49a7de5056bc/dep-lib-rand_core",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/strength_reduce-5850f4cf8325bdf2/dep-lib-strength_reduce",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.945514+00:00",
+      "inspected_at": "2026-12-15T13:31:46.685624+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -261,11 +306,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/realfft-07aec456a4a67d71/dep-lib-realfft",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/sync_wrapper-dbc1eabb5438a496/dep-lib-sync_wrapper",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.945712+00:00",
+      "inspected_at": "2026-12-15T13:31:46.685779+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -276,11 +321,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/reqwest-902c5fb54f17831b/dep-lib-reqwest",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/tinystr-9b5c5aa32eedb4c1/dep-lib-tinystr",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.945972+00:00",
+      "inspected_at": "2026-12-15T13:31:46.685918+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -291,11 +336,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/reqwest-eaed205e339351a2/dep-lib-reqwest",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/tinystr-d77e8c8c7f04ab0a/dep-lib-tinystr",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.946195+00:00",
+      "inspected_at": "2026-12-15T13:31:46.686053+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -306,11 +351,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/ringbuf-d3588107fcc24556/dep-lib-ringbuf",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/tokio-0194637d615fbee7/dep-lib-tokio",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.946394+00:00",
+      "inspected_at": "2026-12-15T13:31:46.686190+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
@@ -321,56 +366,11 @@
       "status": "FORMAT_UNRESOLVED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/rubato-d6cdc3fcce97626a/dep-lib-rubato",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/tokio-1dbad3c8e6502858/dep-lib-tokio",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.946600+00:00",
-      "scanner_version": 1,
-      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
-      "current_bytes": 14,
-      "format": "Unrecognized binary or data (extension=none)",
-      "notes": [
-        "Manual format identification required."
-      ],
-      "status": "FORMAT_UNRESOLVED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/rustc-hash-e42bf2c38c4c05b7/dep-lib-rustc_hash",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
-      "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.946797+00:00",
-      "scanner_version": 1,
-      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
-      "current_bytes": 14,
-      "format": "Unrecognized binary or data (extension=none)",
-      "notes": [
-        "Manual format identification required."
-      ],
-      "status": "FORMAT_UNRESOLVED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/rustfft-65e920823346503f/dep-lib-rustfft",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
-      "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.947048+00:00",
-      "scanner_version": 1,
-      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
-      "current_bytes": 14,
-      "format": "Unrecognized binary or data (extension=none)",
-      "notes": [
-        "Manual format identification required."
-      ],
-      "status": "FORMAT_UNRESOLVED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/rustls-pki-types-334a7fb004480451/dep-lib-rustls_pki_types",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
-      "expected_bytes": 14,
-      "inspected_at": "2026-12-15T13:21:24.947253+00:00",
+      "inspected_at": "2026-12-15T13:31:46.686326+00:00",
       "scanner_version": 1,
       "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
       "current_bytes": 14,
