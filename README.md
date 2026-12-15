@@ -37,3 +37,9 @@ In this repository, open **Settings → Actions → General → Workflow permiss
 ## Meaning of completion
 
 A 100% inventory/hash pass is not a 100% source audit. Final completion requires every in-scope file to pass the appropriate text, format/native-binary, dependency, architecture, and cross-file review gates, with unresolved items explicitly listed. No AI provider receives source code through this pipeline.
+
+## Evidence-based 100% completion gate
+
+The strict completion standard is in `AUDIT/100_PERCENT_COMPLETION_STANDARD.md`. Every batch now runs `scripts/audit_completion_gate.py` and writes `AUDIT/FINAL_AUDIT_GATE.json`. The first run creates `state/audit_baseline.json` as a candidate from the checked-out source and manifest hashes; it is deliberately NOT approved automatically. A human must review and explicitly approve the fixed baseline before it can pass. Any source commit/path/hash drift blocks the gate.
+
+The gate requires every manifest path to have an evidence-backed disposition (`HUMAN_REVIEWED`, `FORMAT_REVIEWED`, or `EXCLUDED_WITH_REASON`) and all 12 review-area attestations in `AUDIT/REVIEW_AREA_ATTESTATIONS.json`. Empty templates are intentionally blockers. Automated pattern scans, hash checks, format labels, and a green Actions run never count as semantic audit sign-off. The gate reports BLOCKED while evidence is missing; this does not stop the recurring collection batches. A PASS means the defined audit checklist is complete for that frozen snapshot, not that zero defects are guaranteed.
