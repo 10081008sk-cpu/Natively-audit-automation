@@ -9,15 +9,16 @@ on:
       - ".github/workflows/natively-audit-batch.yml"
       - "scripts/audit_batch.py"
       - "scripts/format_aware_inventory.py"
+      - "scripts/deep_static_review.py"
       - "state/history/**"
   workflow_dispatch:
     inputs:
       batch_size:
-        description: "Files to read in this run (1-200)"
+        description: "Inventory files to process in this run (1-200)"
         required: false
         default: "200"
   schedule:
-    # Request a run every five minutes; GitHub-hosted schedules are best-effort.
+    # GitHub cron is best-effort; Apps Script dispatch remains the backup trigger.
     - cron: "*/5 * * * *"
 
 permissions:
@@ -77,11 +78,11 @@ jobs:
               core.notice("Backup dispatch skipped: a successful batch completed less than 9 minutes ago.");
             }
 
-  static-batch:
+  audit-batch:
     needs: preflight
     if: needs.preflight.outputs.run_batch == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     permissions:
       contents: write
     steps:
@@ -109,7 +110,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run bounded static batch
+      - name: Validate audit scripts compile
+        run: python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py
+
+      - name: Run bounded inventory and legacy static scan
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
@@ -123,7 +127,14 @@ jobs:
           FORMAT_BATCH_SIZE: "25"
         run: python scripts/format_aware_inventory.py
 
-      - name: Commit checkpoint and reports
+      - name: Run incremental expanded text-rule review
+        env:
+          SOURCE_DIR: source/natively-source/Natively Source Code
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
+          DEEP_BATCH_SIZE: "100"
+        run: python scripts/deep_static_review.py
+
+      - name: Commit checkpoint and reports to automation repository only
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
@@ -132,9 +143,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No checkpoint changes to commit."
           else
-            git commit -m "chore(audit): save resumable static checkpoint"
-            # Reconcile unrelated automation-repository updates before pushing.
-            # Never force-push; a genuine same-file conflict must fail visibly.
+            git commit -m "chore(audit): save resumable audit-stage checkpoints"
             git fetch origin main
             git rebase origin/main
             git push origin HEAD:main
@@ -146,6 +155,9 @@ jobs:
           name: natively-audit-batch-${{ github.run_number }}
           path: |
             state/audit_state.json
+            state/format_aware_state.json
+            state/deep_review_state.json
             reports/
+            AUDIT/
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
