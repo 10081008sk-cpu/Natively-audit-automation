@@ -11,14 +11,15 @@ on:
       - "scripts/format_aware_inventory.py"
       - "scripts/deep_static_review.py"
       - "scripts/audit_completion_gate.py"
+      - "scripts/architecture_evidence.py"
       - "AUDIT/**"
       - "state/history/**"
   workflow_dispatch:
     inputs:
       batch_size:
-        description: "Inventory files to process in this run (1-200)"
+        description: "Inventory files to process in this run (1-400)"
         required: false
-        default: "200"
+        default: "400"
   schedule:
     # GitHub cron is best-effort; Apps Script dispatch remains the backup trigger.
     - cron: "*/5 * * * *"
@@ -90,7 +91,7 @@ jobs:
     needs: preflight
     if: needs.preflight.outputs.run_batch == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
@@ -119,28 +120,35 @@ jobs:
           python-version: "3.12"
 
       - name: Validate audit scripts compile
-        run: python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/audit_completion_gate.py
+        run: python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py
 
       - name: Run bounded inventory and legacy static scan
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-          BATCH_SIZE: ${{ github.event.inputs.batch_size || '200' }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || '400' }}
         run: python scripts/audit_batch.py
 
       - name: Run format-aware inspection of blocked files
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-          FORMAT_BATCH_SIZE: "25"
+          FORMAT_BATCH_SIZE: "100"
         run: python scripts/format_aware_inventory.py
 
       - name: Run incremental expanded text-rule review
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-          DEEP_BATCH_SIZE: "100"
+          DEEP_BATCH_SIZE: "200"
         run: python scripts/deep_static_review.py
+ 
+      - name: Build resumable architecture and cross-file evidence map
+        env:
+          SOURCE_DIR: source/natively-source/Natively Source Code
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
+          ARCHITECTURE_BATCH_SIZE: "150"
+        run: python scripts/architecture_evidence.py
 
       - name: Evaluate evidence-based final completion gate
         env:
@@ -170,6 +178,7 @@ jobs:
               python scripts/audit_batch.py
               python scripts/format_aware_inventory.py
               python scripts/deep_static_review.py
+              python scripts/architecture_evidence.py
               python scripts/audit_completion_gate.py
             fi
 
