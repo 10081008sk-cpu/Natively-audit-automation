@@ -1,228 +1,19 @@
 {
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-  "batch_start": 825,
-  "batch_end": 850,
+  "batch_start": 850,
+  "batch_end": 875,
   "total_blocked": 1115,
   "complete": false,
   "findings": [
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/liburl-4498ee894f2cebf9.rmeta",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-e68ff69e96a5bf37.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "196296d7aae2263133994edffa7928b2bda9cb9c25fadc415dde3d9a6b7f2b7d",
-      "expected_bytes": 402461,
-      "inspected_at": "2026-12-15T15:14:08.492253+00:00",
+      "expected_sha256": "20dcea04ed1f3e7a121d2c0538e88013c94f1212f7b245b50503c55a070f9243",
+      "expected_bytes": 12666372,
+      "inspected_at": "2026-12-15T15:21:22.987966+00:00",
       "scanner_version": 1,
-      "current_sha256": "196296d7aae2263133994edffa7928b2bda9cb9c25fadc415dde3d9a6b7f2b7d",
-      "current_bytes": 402461,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/liburl-9ea480f5e1b4b62f.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "c30bf78a8766ad7eed281d5e5c25b4f11387b15b8025c4ec882ed9b3a5b78eec",
-      "expected_bytes": 763662,
-      "inspected_at": "2026-12-15T15:14:08.493104+00:00",
-      "scanner_version": 1,
-      "current_sha256": "c30bf78a8766ad7eed281d5e5c25b4f11387b15b8025c4ec882ed9b3a5b78eec",
-      "current_bytes": 763662,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed."
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/liburl-9ea480f5e1b4b62f.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "2bc359b3d31f4c06d3526d7226cd5343ae2a4b5d76066fbee35c5ca8c47b76d7",
-      "expected_bytes": 402461,
-      "inspected_at": "2026-12-15T15:14:08.494449+00:00",
-      "scanner_version": 1,
-      "current_sha256": "2bc359b3d31f4c06d3526d7226cd5343ae2a4b5d76066fbee35c5ca8c47b76d7",
-      "current_bytes": 402461,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libutf8_iter-3d483fab118f4c4c.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "74819890c5d697af5e14d93af6d09382fa96b6cbf3025bf9c07066c32937deb3",
-      "expected_bytes": 64814,
-      "inspected_at": "2026-12-15T15:14:08.494995+00:00",
-      "scanner_version": 1,
-      "current_sha256": "74819890c5d697af5e14d93af6d09382fa96b6cbf3025bf9c07066c32937deb3",
-      "current_bytes": 64814,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed."
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libutf8_iter-3d483fab118f4c4c.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "2fa069f39060306ef9ab658b0937b18d98ac9b888fddfa564f09803bafa02637",
-      "expected_bytes": 60152,
-      "inspected_at": "2026-12-15T15:14:08.495320+00:00",
-      "scanner_version": 1,
-      "current_sha256": "2fa069f39060306ef9ab658b0937b18d98ac9b888fddfa564f09803bafa02637",
-      "current_bytes": 60152,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwant-488b42e4960d456b.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "2d9b45947fb6212fd126e35dad6942008857f271d65029efeffa32a52264899e",
-      "expected_bytes": 44174,
-      "inspected_at": "2026-12-15T15:14:08.495576+00:00",
-      "scanner_version": 1,
-      "current_sha256": "2d9b45947fb6212fd126e35dad6942008857f271d65029efeffa32a52264899e",
-      "current_bytes": 44174,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed."
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwant-488b42e4960d456b.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "00c73fa4ac4cd82f25525cb8d9d2a2d2c5911ccb4147496f9bd6baf4a3090831",
-      "expected_bytes": 34098,
-      "inspected_at": "2026-12-15T15:14:08.495817+00:00",
-      "scanner_version": 1,
-      "current_sha256": "00c73fa4ac4cd82f25525cb8d9d2a2d2c5911ccb4147496f9bd6baf4a3090831",
-      "current_bytes": 34098,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwasapi-a4a7c69a65b1e820.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "9c6a4be7a2e641c860f567794d2b155a98ac3c2f0b17c80bf4e7cf93aaa009a1",
-      "expected_bytes": 445320,
-      "inspected_at": "2026-12-15T15:14:08.496095+00:00",
-      "scanner_version": 1,
-      "current_sha256": "9c6a4be7a2e641c860f567794d2b155a98ac3c2f0b17c80bf4e7cf93aaa009a1",
-      "current_bytes": 445320,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed."
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwasapi-a4a7c69a65b1e820.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "d396ea3f7c5f1fcfabed8921186dbdbf2eca5191bf7eca97920ba8e1664cd8a4",
-      "expected_bytes": 174103,
-      "inspected_at": "2026-12-15T15:14:08.496615+00:00",
-      "scanner_version": 1,
-      "current_sha256": "d396ea3f7c5f1fcfabed8921186dbdbf2eca5191bf7eca97920ba8e1664cd8a4",
-      "current_bytes": 174103,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwasapi-ad9e9284e757a020.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "a37cd395976a1ab94f2ef6d6f0b42399f8abd091b8113fc3ddbfcc6697fd7b47",
-      "expected_bytes": 419256,
-      "inspected_at": "2026-12-15T15:14:08.497051+00:00",
-      "scanner_version": 1,
-      "current_sha256": "a37cd395976a1ab94f2ef6d6f0b42399f8abd091b8113fc3ddbfcc6697fd7b47",
-      "current_bytes": 419256,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed."
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwasapi-ad9e9284e757a020.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "ac117d57fc062046a63ba27c826162b6feb62688f3bac33b3243926caa99bbfa",
-      "expected_bytes": 155209,
-      "inspected_at": "2026-12-15T15:14:08.497553+00:00",
-      "scanner_version": 1,
-      "current_sha256": "ac117d57fc062046a63ba27c826162b6feb62688f3bac33b3243926caa99bbfa",
-      "current_bytes": 155209,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwebrtc_vad-5c932ef7c915dec7.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "062e7cd6f43df6dbca152d0df8bba93a905d13019e1ec74b0a812c0fa07085da",
-      "expected_bytes": 119384,
-      "inspected_at": "2026-12-15T15:14:08.497977+00:00",
-      "scanner_version": 1,
-      "current_sha256": "062e7cd6f43df6dbca152d0df8bba93a905d13019e1ec74b0a812c0fa07085da",
-      "current_bytes": 119384,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed."
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwebrtc_vad-5c932ef7c915dec7.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "4f8ee8d6779d9ffc07e1ff0dba350c8f694fc4e0cbff4c27b2c462344c9cf1aa",
-      "expected_bytes": 58062,
-      "inspected_at": "2026-12-15T15:14:08.498270+00:00",
-      "scanner_version": 1,
-      "current_sha256": "4f8ee8d6779d9ffc07e1ff0dba350c8f694fc4e0cbff4c27b2c462344c9cf1aa",
-      "current_bytes": 58062,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwebrtc_vad-7434d8908ff7bcd0.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "b9638f2dcfd2237af49726876440283d1486b7b526e4ca34e5eba33fc2e4219c",
-      "expected_bytes": 119384,
-      "inspected_at": "2026-12-15T15:14:08.498567+00:00",
-      "scanner_version": 1,
-      "current_sha256": "b9638f2dcfd2237af49726876440283d1486b7b526e4ca34e5eba33fc2e4219c",
-      "current_bytes": 119384,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed."
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwebrtc_vad-7434d8908ff7bcd0.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "8c81810df8b80ffb2dc12add06dfe0aa962db2520cac57407df21933cbbabc3d",
-      "expected_bytes": 58062,
-      "inspected_at": "2026-12-15T15:14:08.498852+00:00",
-      "scanner_version": 1,
-      "current_sha256": "8c81810df8b80ffb2dc12add06dfe0aa962db2520cac57407df21933cbbabc3d",
-      "current_bytes": 58062,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwidestring-29d57cebc9cdd7a3.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "a07a9a923dc4aa71c04ffb3ebde4555aef182b1d52017fa53e974116185de8b4",
-      "expected_bytes": 2703428,
-      "inspected_at": "2026-12-15T15:14:08.499175+00:00",
-      "scanner_version": 1,
-      "current_sha256": "a07a9a923dc4aa71c04ffb3ebde4555aef182b1d52017fa53e974116185de8b4",
-      "current_bytes": 2703428,
+      "current_sha256": "20dcea04ed1f3e7a121d2c0538e88013c94f1212f7b245b50503c55a070f9243",
+      "current_bytes": 12666372,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed.",
@@ -231,14 +22,14 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwidestring-29d57cebc9cdd7a3.rmeta",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-e68ff69e96a5bf37.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "d8f04623e4b15b4c03e103b372d16217aa75830b74a820d9f8d9a82dba3b7abc",
-      "expected_bytes": 2550843,
-      "inspected_at": "2026-12-15T15:14:08.502057+00:00",
+      "expected_sha256": "481a00470e7701156c433773b075207b9b5628dc15e11ef6e41e312decef7519",
+      "expected_bytes": 11236703,
+      "inspected_at": "2026-12-15T15:21:23.000557+00:00",
       "scanner_version": 1,
-      "current_sha256": "d8f04623e4b15b4c03e103b372d16217aa75830b74a820d9f8d9a82dba3b7abc",
-      "current_bytes": 2550843,
+      "current_sha256": "481a00470e7701156c433773b075207b9b5628dc15e11ef6e41e312decef7519",
+      "current_bytes": 11236703,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [
         "oversized_for_original_text_scanner"
@@ -246,14 +37,238 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-133fa8d7ad61f4f2.rlib",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_core-3890f1c703043a1b.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "7599052da49c4c45c4252c7139b835c84045674c31e9d240d95f24e93c632fa9",
-      "expected_bytes": 5219304,
-      "inspected_at": "2026-12-15T15:14:08.505465+00:00",
+      "expected_sha256": "eaa69538ff2be15bad176343877311a4aa85d334e20c3df7cc24ceb4b8d562fe",
+      "expected_bytes": 1751198,
+      "inspected_at": "2026-12-15T15:21:23.010883+00:00",
       "scanner_version": 1,
-      "current_sha256": "7599052da49c4c45c4252c7139b835c84045674c31e9d240d95f24e93c632fa9",
-      "current_bytes": 5219304,
+      "current_sha256": "eaa69538ff2be15bad176343877311a4aa85d334e20c3df7cc24ceb4b8d562fe",
+      "current_bytes": 1751198,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_core-3890f1c703043a1b.rmeta",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "4b0557a7e3d1f1475ea73ae7e47534c815b845100f98b5fc6decc7c7d80aaa2a",
+      "expected_bytes": 1339170,
+      "inspected_at": "2026-12-15T15:21:23.013323+00:00",
+      "scanner_version": 1,
+      "current_sha256": "4b0557a7e3d1f1475ea73ae7e47534c815b845100f98b5fc6decc7c7d80aaa2a",
+      "current_bytes": 1339170,
+      "format": "Rust compiler metadata (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_core-80789c2fd6a7b876.rlib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "702eff776f371474b2d4880df7bc0af35769c98ef40f05c9e649af378830feb8",
+      "expected_bytes": 1526462,
+      "inspected_at": "2026-12-15T15:21:23.015181+00:00",
+      "scanner_version": 1,
+      "current_sha256": "702eff776f371474b2d4880df7bc0af35769c98ef40f05c9e649af378830feb8",
+      "current_bytes": 1526462,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_core-80789c2fd6a7b876.rmeta",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "9284dcd3d43de49ab4decd440e9da334411e9f0d3c25bea3e91a33cbf8d8fd5b",
+      "expected_bytes": 1057295,
+      "inspected_at": "2026-12-15T15:21:23.017345+00:00",
+      "scanner_version": 1,
+      "current_sha256": "9284dcd3d43de49ab4decd440e9da334411e9f0d3c25bea3e91a33cbf8d8fd5b",
+      "current_bytes": 1057295,
+      "format": "Rust compiler metadata (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_core-b147394ec879abe4.rlib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "959db09a091a5624372335de00c6f8924aa7970884c72b5bb6534ec256d4be4d",
+      "expected_bytes": 1531812,
+      "inspected_at": "2026-12-15T15:21:23.018848+00:00",
+      "scanner_version": 1,
+      "current_sha256": "959db09a091a5624372335de00c6f8924aa7970884c72b5bb6534ec256d4be4d",
+      "current_bytes": 1531812,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_core-b147394ec879abe4.rmeta",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "84511538c9297cc551eb38835eac13a5e94bd7157e895894488386ef96ec7814",
+      "expected_bytes": 1063404,
+      "inspected_at": "2026-12-15T15:21:23.020969+00:00",
+      "scanner_version": 1,
+      "current_sha256": "84511538c9297cc551eb38835eac13a5e94bd7157e895894488386ef96ec7814",
+      "current_bytes": 1063404,
+      "format": "Rust compiler metadata (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_link-5d0a612312c5f9a6.rlib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "34869a559364ae4f7292c6e0120b8739bfba79a79016b7fbd432166bf7078f11",
+      "expected_bytes": 4952,
+      "inspected_at": "2026-12-15T15:21:23.022481+00:00",
+      "scanner_version": 1,
+      "current_sha256": "34869a559364ae4f7292c6e0120b8739bfba79a79016b7fbd432166bf7078f11",
+      "current_bytes": 4952,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_link-5d0a612312c5f9a6.rmeta",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "79008f35d57437908be26f4286ad8350acd7d189633f668243e4dc08bf80b926",
+      "expected_bytes": 4143,
+      "inspected_at": "2026-12-15T15:21:23.022684+00:00",
+      "scanner_version": 1,
+      "current_sha256": "79008f35d57437908be26f4286ad8350acd7d189633f668243e4dc08bf80b926",
+      "current_bytes": 4143,
+      "format": "Rust compiler metadata (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_registry-dbeaf5a78dec2052.rlib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "e8e5681f354cb248d5723f1352ff179f4588a392c457249e7d751d5bd1967e7e",
+      "expected_bytes": 283392,
+      "inspected_at": "2026-12-15T15:21:23.022877+00:00",
+      "scanner_version": 1,
+      "current_sha256": "e8e5681f354cb248d5723f1352ff179f4588a392c457249e7d751d5bd1967e7e",
+      "current_bytes": 283392,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_registry-dbeaf5a78dec2052.rmeta",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "05da625754c4d37e4745b3ff4f9fdf1fad6c65b16f4b938930f5468ecb864b26",
+      "expected_bytes": 230746,
+      "inspected_at": "2026-12-15T15:21:23.023352+00:00",
+      "scanner_version": 1,
+      "current_sha256": "05da625754c4d37e4745b3ff4f9fdf1fad6c65b16f4b938930f5468ecb864b26",
+      "current_bytes": 230746,
+      "format": "Rust compiler metadata (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_result-1a844d6d0e532ed0.rlib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "1a8edcd1cb98067e73b2df8c49356b9eba6320693663f6eb67bddba3947859aa",
+      "expected_bytes": 97732,
+      "inspected_at": "2026-12-15T15:21:23.023735+00:00",
+      "scanner_version": 1,
+      "current_sha256": "1a8edcd1cb98067e73b2df8c49356b9eba6320693663f6eb67bddba3947859aa",
+      "current_bytes": 97732,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_result-1a844d6d0e532ed0.rmeta",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "0b2d939032350a3c6b34a9c4ac469ba7d9164fa1596cb44c2371ab228f412e7a",
+      "expected_bytes": 70950,
+      "inspected_at": "2026-12-15T15:21:23.024001+00:00",
+      "scanner_version": 1,
+      "current_sha256": "0b2d939032350a3c6b34a9c4ac469ba7d9164fa1596cb44c2371ab228f412e7a",
+      "current_bytes": 70950,
+      "format": "Rust compiler metadata (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_result-916fa07ba95e882b.rlib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "20ecda2176bc06696ba8f323f9db42c80b4ab947b609474221328e5e2fcc410b",
+      "expected_bytes": 136752,
+      "inspected_at": "2026-12-15T15:21:23.024262+00:00",
+      "scanner_version": 1,
+      "current_sha256": "20ecda2176bc06696ba8f323f9db42c80b4ab947b609474221328e5e2fcc410b",
+      "current_bytes": 136752,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_result-916fa07ba95e882b.rmeta",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "62b2e18a040605fcb6eea8b6df2025b45181cb8b1548b1910c941a5cf6674136",
+      "expected_bytes": 101149,
+      "inspected_at": "2026-12-15T15:21:23.024555+00:00",
+      "scanner_version": 1,
+      "current_sha256": "62b2e18a040605fcb6eea8b6df2025b45181cb8b1548b1910c941a5cf6674136",
+      "current_bytes": 101149,
+      "format": "Rust compiler metadata (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_strings-1df57d8ccaf5255e.rlib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "2aa67eb197b007aad9479dd1a8e07f9879fc1463c0cae1a8696d7d4db62d75fb",
+      "expected_bytes": 286358,
+      "inspected_at": "2026-12-15T15:21:23.024815+00:00",
+      "scanner_version": 1,
+      "current_sha256": "2aa67eb197b007aad9479dd1a8e07f9879fc1463c0cae1a8696d7d4db62d75fb",
+      "current_bytes": 286358,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_strings-1df57d8ccaf5255e.rmeta",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "d72b5b42c7d3d234dd5c22423602264c32b4e57705f23ba4dbaa726ca8b226ec",
+      "expected_bytes": 178660,
+      "inspected_at": "2026-12-15T15:21:23.025292+00:00",
+      "scanner_version": 1,
+      "current_sha256": "d72b5b42c7d3d234dd5c22423602264c32b4e57705f23ba4dbaa726ca8b226ec",
+      "current_bytes": 178660,
+      "format": "Rust compiler metadata (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_sys-89a31d36ff3944c0.rlib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "d73d170a73ed585b2691fd99d65f226150f1f996dd50780834cc7be57eb29804",
+      "expected_bytes": 25060164,
+      "inspected_at": "2026-12-15T15:21:23.025629+00:00",
+      "scanner_version": 1,
+      "current_sha256": "d73d170a73ed585b2691fd99d65f226150f1f996dd50780834cc7be57eb29804",
+      "current_bytes": 25060164,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed.",
@@ -262,14 +277,14 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-133fa8d7ad61f4f2.rmeta",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_sys-89a31d36ff3944c0.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "2a2bc3427c2dc47776202ce82ad7a175cb4d3b608f7647286bcf7ac101872560",
-      "expected_bytes": 4581179,
-      "inspected_at": "2026-12-15T15:14:08.510327+00:00",
+      "expected_sha256": "c5cb2d05c39c44eb9c05cb04c644864aa669ef9913107ac2ac8ce219de54b737",
+      "expected_bytes": 24330481,
+      "inspected_at": "2026-12-15T15:21:23.046704+00:00",
       "scanner_version": 1,
-      "current_sha256": "2a2bc3427c2dc47776202ce82ad7a175cb4d3b608f7647286bcf7ac101872560",
-      "current_bytes": 4581179,
+      "current_sha256": "c5cb2d05c39c44eb9c05cb04c644864aa669ef9913107ac2ac8ce219de54b737",
+      "current_bytes": 24330481,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [
         "oversized_for_original_text_scanner"
@@ -277,14 +292,14 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-6dfd7082528f516d.rlib",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_sys-9e9bb5f7a949d590.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "f5a35d0bbc5905bb08e8713c760a9ecd47ebc95531621aa24bfeae036be87e7f",
-      "expected_bytes": 46828626,
-      "inspected_at": "2026-12-15T15:14:08.515491+00:00",
+      "expected_sha256": "9dd77ef19660de3df66499f54cd536c92b3e594d3dbaa2a179822a6287e3f58e",
+      "expected_bytes": 5732926,
+      "inspected_at": "2026-12-15T15:21:23.067474+00:00",
       "scanner_version": 1,
-      "current_sha256": "f5a35d0bbc5905bb08e8713c760a9ecd47ebc95531621aa24bfeae036be87e7f",
-      "current_bytes": 46828626,
+      "current_sha256": "9dd77ef19660de3df66499f54cd536c92b3e594d3dbaa2a179822a6287e3f58e",
+      "current_bytes": 5732926,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed.",
@@ -293,14 +308,14 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-6dfd7082528f516d.rmeta",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_sys-9e9bb5f7a949d590.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "e08a1d5032c4f3e444977f506991e36e6ef1021a33f880ef6e3d5c86fb9ea30d",
-      "expected_bytes": 42279706,
-      "inspected_at": "2026-12-15T15:14:08.550402+00:00",
+      "expected_sha256": "b59004f9937b6b77379951f813bced73802ed92d7131d005cc6dfb29fe5c2794",
+      "expected_bytes": 5729758,
+      "inspected_at": "2026-12-15T15:21:23.073421+00:00",
       "scanner_version": 1,
-      "current_sha256": "e08a1d5032c4f3e444977f506991e36e6ef1021a33f880ef6e3d5c86fb9ea30d",
-      "current_bytes": 42279706,
+      "current_sha256": "b59004f9937b6b77379951f813bced73802ed92d7131d005cc6dfb29fe5c2794",
+      "current_bytes": 5729758,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [
         "oversized_for_original_text_scanner"
@@ -308,64 +323,45 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-9a858fc67946e536.rlib",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_targets-3d6fc8c48b4d914b.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "245121668658d287cbe781a2d1e7aa66fc66308813b7b6a357c084aecc5f836a",
-      "expected_bytes": 40717988,
-      "inspected_at": "2026-12-15T15:14:08.588611+00:00",
+      "expected_sha256": "06e1f20415bb2fa8b15b648925a2c9d3faedfb2c918bcd6f3feac088a37803cb",
+      "expected_bytes": 5158,
+      "inspected_at": "2026-12-15T15:21:23.079281+00:00",
       "scanner_version": 1,
-      "current_sha256": "245121668658d287cbe781a2d1e7aa66fc66308813b7b6a357c084aecc5f836a",
-      "current_bytes": 40717988,
+      "current_sha256": "06e1f20415bb2fa8b15b648925a2c9d3faedfb2c918bcd6f3feac088a37803cb",
+      "current_bytes": 5158,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
-        "Archive members require bounded listing; never extracted or executed.",
-        "oversized_for_original_text_scanner"
+        "Archive members require bounded listing; never extracted or executed."
       ],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-9a858fc67946e536.rmeta",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_targets-3d6fc8c48b4d914b.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "36be799ea5755dbf265e99cb45a90da27ab4b485f876e165e0c65cb41283fe25",
-      "expected_bytes": 37572239,
-      "inspected_at": "2026-12-15T15:14:08.618810+00:00",
+      "expected_sha256": "1a30ddf6d020697cb321c60716acdde16a42466b43303e01b18f9a396c5d8533",
+      "expected_bytes": 4326,
+      "inspected_at": "2026-12-15T15:21:23.079501+00:00",
       "scanner_version": 1,
-      "current_sha256": "36be799ea5755dbf265e99cb45a90da27ab4b485f876e165e0c65cb41283fe25",
-      "current_bytes": 37572239,
+      "current_sha256": "1a30ddf6d020697cb321c60716acdde16a42466b43303e01b18f9a396c5d8533",
+      "current_bytes": 4326,
       "format": "Rust compiler metadata (extension identified)",
-      "notes": [
-        "oversized_for_original_text_scanner"
-      ],
+      "notes": [],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-d2c6c91877e12ce0.rlib",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows_targets-9fd172774a5e9b4b.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "06323c6cd1d2661bf8a46f1f53f4c9a6f9b416f0b5f5b1f08c49f2af0adc4412",
-      "expected_bytes": 48040430,
-      "inspected_at": "2026-12-15T15:14:08.652604+00:00",
+      "expected_sha256": "a7893c0f1c11ee3f73a4f43545367b0ab1559db67c2ab915cd5dee75a1f6d605",
+      "expected_bytes": 3260,
+      "inspected_at": "2026-12-15T15:21:23.079693+00:00",
       "scanner_version": 1,
-      "current_sha256": "06323c6cd1d2661bf8a46f1f53f4c9a6f9b416f0b5f5b1f08c49f2af0adc4412",
-      "current_bytes": 48040430,
+      "current_sha256": "a7893c0f1c11ee3f73a4f43545367b0ab1559db67c2ab915cd5dee75a1f6d605",
+      "current_bytes": 3260,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
-        "Archive members require bounded listing; never extracted or executed.",
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libwindows-d2c6c91877e12ce0.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "c331e3e8685c9187e75f6c6dfed69ba8a95b58f9612872efc2312d3ec85d0704",
-      "expected_bytes": 43312171,
-      "inspected_at": "2026-12-15T15:14:08.688511+00:00",
-      "scanner_version": 1,
-      "current_sha256": "c331e3e8685c9187e75f6c6dfed69ba8a95b58f9612872efc2312d3ec85d0704",
-      "current_bytes": 43312171,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [
-        "oversized_for_original_text_scanner"
+        "Archive members require bounded listing; never extracted or executed."
       ],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     }
