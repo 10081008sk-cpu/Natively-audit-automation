@@ -4,13 +4,13 @@
 - Branch: source-audit-NativelyTrial-1
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Total inventory paths: 2922
-- Current inventory-cycle progress: 400 / 2922 (13.7%)
+- Current inventory-cycle progress: 600 / 2922 (20.5%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 200–400
-- Last run (UTC): 2026-12-15T15:54:14.081334+00:00
+- Last batch: 400–600
+- Last run (UTC): 2026-12-15T16:01:58.018309+00:00
 - Inventory cycle complete: False
 - Heuristic indicators: 7
 
@@ -33,15 +33,15 @@ A completed inventory cycle does not mean the full source-code audit is complete
 ## Format-aware inspection
 
 - Blocked files in scope: 1115
-- Inspected in this cycle: 1100 / 1115
-- Current batch cursor: 1100 / 1115
-- Inspection complete: False
+- Inspected in this cycle: 1115 / 1115
+- Current batch cursor: 1115 / 1115
+- Inspection complete: True
 - This stage identifies formats and extracts limited metadata; it does not mark files AUDITED.
 
 ### Format inspection statuses
 
 - FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 600
-- FORMAT_IDENTIFIED_METADATA_ONLY: 195
+- FORMAT_IDENTIFIED_METADATA_ONLY: 210
 - FORMAT_UNRESOLVED: 305
 
 ## Incremental rule-based review
@@ -50,6 +50,6 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Reviewed by version 1 ruleset: 869
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
-- Last batch processed: 69
-- Last run (UTC): 2026-12-15T15:54:14.600955+00:00
+- Last batch processed: 0
+- Last run (UTC): 2026-12-15T16:01:58.282092+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.

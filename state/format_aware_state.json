@@ -1,10 +1,10 @@
 {
-  "complete": false,
-  "inspected_count": 1100,
-  "last_batch_end": 1100,
-  "last_batch_start": 1075,
-  "last_run_at": "2026-12-15T15:54:14.435396+00:00",
-  "next_index": 1100,
+  "complete": true,
+  "inspected_count": 1115,
+  "last_batch_end": 1115,
+  "last_batch_start": 1100,
+  "last_run_at": "2026-12-15T16:01:58.201766+00:00",
+  "next_index": 1115,
   "records": {
     "assets/dashboard-preview.png": {
       "current_bytes": 1080054,
@@ -13518,6 +13518,36 @@
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
+    "src/UI_comp/calender.png": {
+      "current_bytes": 1025844,
+      "current_sha256": "030b7c4263d1e6f3d477c727668c047d8f2bc4795f2cd46a4bfa8334b51ca81d",
+      "expected_bytes": 1025844,
+      "expected_sha256": "030b7c4263d1e6f3d477c727668c047d8f2bc4795f2cd46a4bfa8334b51ca81d",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.199028+00:00",
+      "notes": [
+        "dimensions=1500x1200"
+      ],
+      "path": "src/UI_comp/calender.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/UI_comp/mainui.png": {
+      "current_bytes": 1350900,
+      "current_sha256": "565d79d5415d6d83e5d29a698a1de69bb51757d12477370bf46c7d6a29d09a8b",
+      "expected_bytes": 1350900,
+      "expected_sha256": "565d79d5415d6d83e5d29a698a1de69bb51757d12477370bf46c7d6a29d09a8b",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.200006+00:00",
+      "notes": [
+        "dimensions=1536x1024"
+      ],
+      "path": "src/UI_comp/mainui.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
     "src/assets/dashboard-preview.png": {
       "current_bytes": 1080054,
       "current_sha256": "fcf8875f6c44a7ce8c1304eefc8949a533adceacfcf6876532f9a590d37663de",
@@ -15756,6 +15786,201 @@
         "dimensions=128x128"
       ],
       "path": "src/icons/natively.iconset/icon_128x128.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_128x128@2x.png": {
+      "current_bytes": 68722,
+      "current_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "expected_bytes": 68722,
+      "expected_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.196601+00:00",
+      "notes": [
+        "dimensions=256x256"
+      ],
+      "path": "src/icons/natively.iconset/icon_128x128@2x.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_16x16.png": {
+      "current_bytes": 933,
+      "current_sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "expected_bytes": 933,
+      "expected_sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.196903+00:00",
+      "notes": [
+        "dimensions=16x16"
+      ],
+      "path": "src/icons/natively.iconset/icon_16x16.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_16x16@2x.png": {
+      "current_bytes": 2573,
+      "current_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "expected_bytes": 2573,
+      "expected_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.197029+00:00",
+      "notes": [
+        "dimensions=32x32"
+      ],
+      "path": "src/icons/natively.iconset/icon_16x16@2x.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_256x256.png": {
+      "current_bytes": 68722,
+      "current_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "expected_bytes": 68722,
+      "expected_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.197136+00:00",
+      "notes": [
+        "dimensions=256x256"
+      ],
+      "path": "src/icons/natively.iconset/icon_256x256.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_256x256@2x.png": {
+      "current_bytes": 274607,
+      "current_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "expected_bytes": 274607,
+      "expected_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.197294+00:00",
+      "notes": [
+        "dimensions=512x512"
+      ],
+      "path": "src/icons/natively.iconset/icon_256x256@2x.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_32x32.png": {
+      "current_bytes": 2573,
+      "current_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "expected_bytes": 2573,
+      "expected_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.197652+00:00",
+      "notes": [
+        "dimensions=32x32"
+      ],
+      "path": "src/icons/natively.iconset/icon_32x32.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_32x32@2x.png": {
+      "current_bytes": 7102,
+      "current_sha256": "7ce68b76fe64153476bc31d8bee626893c28d1ce52b09efd3dba063fc4a5a8e2",
+      "expected_bytes": 7102,
+      "expected_sha256": "7ce68b76fe64153476bc31d8bee626893c28d1ce52b09efd3dba063fc4a5a8e2",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.197750+00:00",
+      "notes": [
+        "dimensions=64x64"
+      ],
+      "path": "src/icons/natively.iconset/icon_32x32@2x.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_512x512.png": {
+      "current_bytes": 274607,
+      "current_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "expected_bytes": 274607,
+      "expected_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.197849+00:00",
+      "notes": [
+        "dimensions=512x512"
+      ],
+      "path": "src/icons/natively.iconset/icon_512x512.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_512x512@2x.png": {
+      "current_bytes": 1014402,
+      "current_sha256": "f0a26a8b13b38511b4eacd27e0eaf42f91f75581a058abea0ed039df71b59107",
+      "expected_bytes": 1014402,
+      "expected_sha256": "f0a26a8b13b38511b4eacd27e0eaf42f91f75581a058abea0ed039df71b59107",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.198092+00:00",
+      "notes": [
+        "dimensions=1024x1024"
+      ],
+      "path": "src/icons/natively.iconset/icon_512x512@2x.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "tests/fixtures/screen/ocr_code_problem.png": {
+      "current_bytes": 28320,
+      "current_sha256": "c7bcf33e0ac716c4f59f852e20860cef03a5e0d1096ed4b586a43a9d7ef8e61c",
+      "expected_bytes": 28320,
+      "expected_sha256": "c7bcf33e0ac716c4f59f852e20860cef03a5e0d1096ed4b586a43a9d7ef8e61c",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.201321+00:00",
+      "notes": [
+        "dimensions=1100x480"
+      ],
+      "path": "tests/fixtures/screen/ocr_code_problem.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "tests/fixtures/screen/ocr_error_log.png": {
+      "current_bytes": 22940,
+      "current_sha256": "ecbb0db6d2c6cd82e5e7dadd499dc9cbc894c3afb16bf0e2a5f6b42b46136d1b",
+      "expected_bytes": 22940,
+      "expected_sha256": "ecbb0db6d2c6cd82e5e7dadd499dc9cbc894c3afb16bf0e2a5f6b42b46136d1b",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.201467+00:00",
+      "notes": [
+        "dimensions=1100x320"
+      ],
+      "path": "tests/fixtures/screen/ocr_error_log.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "tests/fixtures/screen/ocr_simple_text.png": {
+      "current_bytes": 14384,
+      "current_sha256": "cb9bb22e276ec7b406ce3b13fc70f38dabb9e8e37c2e1071309f7244296481bc",
+      "expected_bytes": 14384,
+      "expected_sha256": "cb9bb22e276ec7b406ce3b13fc70f38dabb9e8e37c2e1071309f7244296481bc",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.201599+00:00",
+      "notes": [
+        "dimensions=900x240"
+      ],
+      "path": "tests/fixtures/screen/ocr_simple_text.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "tests/fixtures/screen/ocr_table.png": {
+      "current_bytes": 13517,
+      "current_sha256": "1a8252cee460fa78412e70a4726dbaa29aacdde424f4cdbdb3b8f2bfc41c56b9",
+      "expected_bytes": 13517,
+      "expected_sha256": "1a8252cee460fa78412e70a4726dbaa29aacdde424f4cdbdb3b8f2bfc41c56b9",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T16:01:58.201710+00:00",
+      "notes": [
+        "dimensions=900x320"
+      ],
+      "path": "tests/fixtures/screen/ocr_table.png",
       "scanner_version": 1,
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
