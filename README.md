@@ -19,7 +19,7 @@ It never writes to the Natively source repository. It stores checkpoints and rep
 
 ## Schedule and controls
 
-GitHub Actions runs every hour (GitHub may delay scheduled jobs) and can also be started from **Actions → Natively Audit Batch → Run workflow**. Each run handles a limited batch and saves its checkpoint. This is recurring batch automation, not a continuously running process or a guarantee of uninterrupted 24/7 execution.
+GitHub Actions is configured to request a run every five minutes (`*/5 * * * *`) on the default `main` branch and can also be started from **Actions → Natively Audit Batch → Run workflow**. GitHub-hosted scheduled events are best-effort: they may be delayed or dropped, so the cron expression is not a five-minute execution guarantee. Each successful batch processes up to 200 files and commits its checkpoint to this automation repository. The workflow's manual-dispatch guard does not suppress scheduled events. This is recurring batch automation, not a continuously running process or a guarantee of uninterrupted 24/7 execution.
 
 ## First setup
 
