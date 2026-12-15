@@ -1,10 +1,10 @@
 {
   "complete": false,
-  "inspected_count": 225,
-  "last_batch_end": 225,
-  "last_batch_start": 200,
-  "last_run_at": "2026-12-15T12:11:19.112726+00:00",
-  "next_index": 225,
+  "inspected_count": 250,
+  "last_batch_end": 250,
+  "last_batch_start": 225,
+  "last_run_at": "2026-12-15T12:21:27.479635+00:00",
+  "next_index": 250,
   "records": {
     "assets/dashboard-preview.png": {
       "current_bytes": 1080054,
@@ -3299,6 +3299,372 @@
         "oversized_for_original_text_scanner"
       ],
       "path": "native-module/target/release/deps/serde_derive-eac91dc971b26401.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/tracing_attributes-48b50846f945e897.dll": {
+      "current_bytes": 2206720,
+      "current_sha256": "2edd035db442d9b0f7fa915d1b8a9e2045abc9b098a0769cf7d2de5761f12575",
+      "expected_bytes": 2206720,
+      "expected_sha256": "2edd035db442d9b0f7fa915d1b8a9e2045abc9b098a0769cf7d2de5761f12575",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:21:27.434183+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/tracing_attributes-48b50846f945e897.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/tracing_attributes-48b50846f945e897.dll.exp": {
+      "current_bytes": 1430,
+      "current_sha256": "cf3518eb3c7bddb369d24910753a0ce955d36258a56436d1e3849fe183e5707f",
+      "expected_bytes": 1430,
+      "expected_sha256": "cf3518eb3c7bddb369d24910753a0ce955d36258a56436d1e3849fe183e5707f",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:21:27.437815+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/tracing_attributes-48b50846f945e897.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/tracing_attributes-48b50846f945e897.dll.lib": {
+      "current_bytes": 2506,
+      "current_sha256": "1210cd902640f88da82a8736d2f2d7d3cd03b86fa79008610b8e2de340b2be9c",
+      "expected_bytes": 2506,
+      "expected_sha256": "1210cd902640f88da82a8736d2f2d7d3cd03b86fa79008610b8e2de340b2be9c",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:21:27.438076+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/tracing_attributes-48b50846f945e897.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/tracing_attributes-48b50846f945e897.pdb": {
+      "current_bytes": 3035136,
+      "current_sha256": "1e16b11e6d3f3495502e77d084fb5e41748a26c0a06988c99bc2eb2eacf0979a",
+      "expected_bytes": 3035136,
+      "expected_sha256": "1e16b11e6d3f3495502e77d084fb5e41748a26c0a06988c99bc2eb2eacf0979a",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:21:27.438298+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/tracing_attributes-48b50846f945e897.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/tracing_attributes-594ab06c55b3c04a.dll": {
+      "current_bytes": 2205696,
+      "current_sha256": "a83192742bec2cb9ecda53a36b5404f5bd63f49b790b3deae2597baacb6335e6",
+      "expected_bytes": 2205696,
+      "expected_sha256": "a83192742bec2cb9ecda53a36b5404f5bd63f49b790b3deae2597baacb6335e6",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:21:27.442361+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/tracing_attributes-594ab06c55b3c04a.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/tracing_attributes-594ab06c55b3c04a.dll.exp": {
+      "current_bytes": 1434,
+      "current_sha256": "aea59d266a353a1d399db5a19c455327714f36781cf00f4889fbe188d4f1e06c",
+      "expected_bytes": 1434,
+      "expected_sha256": "aea59d266a353a1d399db5a19c455327714f36781cf00f4889fbe188d4f1e06c",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:21:27.445785+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/tracing_attributes-594ab06c55b3c04a.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/tracing_attributes-594ab06c55b3c04a.dll.lib": {
+      "current_bytes": 2510,
+      "current_sha256": "31166f02ebb061a3289ba57ff5f89bcff02896dd03c8249aa54c57c1d0cf1bc7",
+      "expected_bytes": 2510,
+      "expected_sha256": "31166f02ebb061a3289ba57ff5f89bcff02896dd03c8249aa54c57c1d0cf1bc7",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:21:27.446023+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/tracing_attributes-594ab06c55b3c04a.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/tracing_attributes-594ab06c55b3c04a.pdb": {
+      "current_bytes": 3026944,
+      "current_sha256": "e378a3b5ce33b012a602c74fa67f5d65e7713d7ccb5b30b5a7979dd508649952",
+      "expected_bytes": 3026944,
+      "expected_sha256": "e378a3b5ce33b012a602c74fa67f5d65e7713d7ccb5b30b5a7979dd508649952",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:21:27.446241+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/tracing_attributes-594ab06c55b3c04a.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_implement-11b070de8f21396c.dll": {
+      "current_bytes": 1550336,
+      "current_sha256": "6fdc0ff408a0570b549ecbb38ccc6fb273ea94b4078bc276fa9b7d9dcfb4ba80",
+      "expected_bytes": 1550336,
+      "expected_sha256": "6fdc0ff408a0570b549ecbb38ccc6fb273ea94b4078bc276fa9b7d9dcfb4ba80",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:21:27.450244+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed."
+      ],
+      "path": "native-module/target/release/deps/windows_implement-11b070de8f21396c.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_implement-11b070de8f21396c.dll.exp": {
+      "current_bytes": 1431,
+      "current_sha256": "e9a58f7febf62407aede1d0add6833d4dbfcac80f62f4fe18d57615aa67411de",
+      "expected_bytes": 1431,
+      "expected_sha256": "e9a58f7febf62407aede1d0add6833d4dbfcac80f62f4fe18d57615aa67411de",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:21:27.452763+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/windows_implement-11b070de8f21396c.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_implement-11b070de8f21396c.dll.lib": {
+      "current_bytes": 2498,
+      "current_sha256": "85c2b84fe508e23636e782ff845180bcbea8997083ac6f0c4efe540f0c48d420",
+      "expected_bytes": 2498,
+      "expected_sha256": "85c2b84fe508e23636e782ff845180bcbea8997083ac6f0c4efe540f0c48d420",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:21:27.453001+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/windows_implement-11b070de8f21396c.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_implement-11b070de8f21396c.pdb": {
+      "current_bytes": 2437120,
+      "current_sha256": "4eed530348525b84c1fb0cbee2496fd8824794185c7455f1eb2bde2f33ebd850",
+      "expected_bytes": 2437120,
+      "expected_sha256": "4eed530348525b84c1fb0cbee2496fd8824794185c7455f1eb2bde2f33ebd850",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:21:27.453236+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/windows_implement-11b070de8f21396c.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_implement-2f6cb460e1c4f0f1.dll": {
+      "current_bytes": 1570304,
+      "current_sha256": "fd66d2531e1072ed27ab3539207d2ab3a087bbab62a201c59abc3b9b45abcf12",
+      "expected_bytes": 1570304,
+      "expected_sha256": "fd66d2531e1072ed27ab3539207d2ab3a087bbab62a201c59abc3b9b45abcf12",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:21:27.456798+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed."
+      ],
+      "path": "native-module/target/release/deps/windows_implement-2f6cb460e1c4f0f1.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_implement-2f6cb460e1c4f0f1.dll.exp": {
+      "current_bytes": 1431,
+      "current_sha256": "ed9a3ead0749b875a9654fe46352c0086b193b468f077177015c6838294e949e",
+      "expected_bytes": 1431,
+      "expected_sha256": "ed9a3ead0749b875a9654fe46352c0086b193b468f077177015c6838294e949e",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:21:27.459284+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/windows_implement-2f6cb460e1c4f0f1.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_implement-2f6cb460e1c4f0f1.dll.lib": {
+      "current_bytes": 2498,
+      "current_sha256": "164e725f3234b2a1a83b140b57e193111bbdb9261bf6436aad3d7f3b90e819dd",
+      "expected_bytes": 2498,
+      "expected_sha256": "164e725f3234b2a1a83b140b57e193111bbdb9261bf6436aad3d7f3b90e819dd",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:21:27.459509+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/windows_implement-2f6cb460e1c4f0f1.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_implement-2f6cb460e1c4f0f1.pdb": {
+      "current_bytes": 2461696,
+      "current_sha256": "d6056ffcda88dfd0076228c3df73b40d13ab66dc9e68bd87239302cacfefe5f5",
+      "expected_bytes": 2461696,
+      "expected_sha256": "d6056ffcda88dfd0076228c3df73b40d13ab66dc9e68bd87239302cacfefe5f5",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:21:27.459738+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/windows_implement-2f6cb460e1c4f0f1.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_interface-5b27014a107728d3.dll": {
+      "current_bytes": 1601536,
+      "current_sha256": "9e0fab838f1855307c4c25ccc3809e12c56b5819ffa0cbdf43e2a5b3dc3dbe74",
+      "expected_bytes": 1601536,
+      "expected_sha256": "9e0fab838f1855307c4c25ccc3809e12c56b5819ffa0cbdf43e2a5b3dc3dbe74",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:21:27.463249+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed."
+      ],
+      "path": "native-module/target/release/deps/windows_interface-5b27014a107728d3.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_interface-5b27014a107728d3.dll.exp": {
+      "current_bytes": 1431,
+      "current_sha256": "a1511083d8b528a56f7900f1f9e0ead7f8083979913b1c071a5f4e5b2636e4b1",
+      "expected_bytes": 1431,
+      "expected_sha256": "a1511083d8b528a56f7900f1f9e0ead7f8083979913b1c071a5f4e5b2636e4b1",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:21:27.465839+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/windows_interface-5b27014a107728d3.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_interface-5b27014a107728d3.dll.lib": {
+      "current_bytes": 2498,
+      "current_sha256": "7ac25fb061e8e5f75be3f6215a76f1762197ee02006523d9c1391f74abc2e31a",
+      "expected_bytes": 2498,
+      "expected_sha256": "7ac25fb061e8e5f75be3f6215a76f1762197ee02006523d9c1391f74abc2e31a",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:21:27.466066+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/windows_interface-5b27014a107728d3.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_interface-5b27014a107728d3.pdb": {
+      "current_bytes": 2461696,
+      "current_sha256": "e0e394a6ad224f200cd13f75a6731e41f86c3a19b297ce22f09f38368ee4994d",
+      "expected_bytes": 2461696,
+      "expected_sha256": "e0e394a6ad224f200cd13f75a6731e41f86c3a19b297ce22f09f38368ee4994d",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:21:27.466269+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/windows_interface-5b27014a107728d3.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_interface-eee02392a1aa05d5.dll": {
+      "current_bytes": 1624064,
+      "current_sha256": "57b57096d278566214d87334b3e4d78fa427a0b052962f845499e8823ea13b44",
+      "expected_bytes": 1624064,
+      "expected_sha256": "57b57096d278566214d87334b3e4d78fa427a0b052962f845499e8823ea13b44",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:21:27.469811+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed."
+      ],
+      "path": "native-module/target/release/deps/windows_interface-eee02392a1aa05d5.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_interface-eee02392a1aa05d5.dll.exp": {
+      "current_bytes": 1431,
+      "current_sha256": "ee120a4003037a90c5edfae6f9399a41b70097d7f5512484668edda0c54d00e2",
+      "expected_bytes": 1431,
+      "expected_sha256": "ee120a4003037a90c5edfae6f9399a41b70097d7f5512484668edda0c54d00e2",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T12:21:27.472385+00:00",
+      "notes": [],
+      "path": "native-module/target/release/deps/windows_interface-eee02392a1aa05d5.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_interface-eee02392a1aa05d5.dll.lib": {
+      "current_bytes": 2498,
+      "current_sha256": "ce28c99d5fdc383ad87d9cde55b13beb232b4695cc9ace22eb1115141fba9bfe",
+      "expected_bytes": 2498,
+      "expected_sha256": "ce28c99d5fdc383ad87d9cde55b13beb232b4695cc9ace22eb1115141fba9bfe",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T12:21:27.472600+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/release/deps/windows_interface-eee02392a1aa05d5.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/windows_interface-eee02392a1aa05d5.pdb": {
+      "current_bytes": 2494464,
+      "current_sha256": "c72264dd904cc7d6b2faf37db6c8cd152fe9082fba608a6ebb0023dd44d18047",
+      "expected_bytes": 2494464,
+      "expected_sha256": "c72264dd904cc7d6b2faf37db6c8cd152fe9082fba608a6ebb0023dd44d18047",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T12:21:27.472842+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/windows_interface-eee02392a1aa05d5.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/deps/yoke_derive-1ca79ca8ee610fee.dll": {
+      "current_bytes": 2195968,
+      "current_sha256": "8674a56bde69750f59ea477f327e70857b27bd70f8539d637905b4fb6c2ef12a",
+      "expected_bytes": 2195968,
+      "expected_sha256": "8674a56bde69750f59ea477f327e70857b27bd70f8539d637905b4fb6c2ef12a",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T12:21:27.476377+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/release/deps/yoke_derive-1ca79ca8ee610fee.dll",
       "scanner_version": 1,
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
