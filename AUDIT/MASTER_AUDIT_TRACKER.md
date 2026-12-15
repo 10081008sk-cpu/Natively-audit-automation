@@ -8,8 +8,8 @@
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 400–600
-- Last run (UTC): 2026-12-15T05:41:20.682704+00:00
+- Last batch: 600–800
+- Last run (UTC): 2026-12-15T05:51:23.904082+00:00
 - Inventory cycle complete: False
 - Heuristic indicators: 7
 
