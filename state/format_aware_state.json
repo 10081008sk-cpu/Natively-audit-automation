@@ -1,10 +1,10 @@
 {
   "complete": false,
-  "inspected_count": 900,
-  "last_batch_end": 900,
-  "last_batch_start": 875,
-  "last_run_at": "2026-12-15T15:23:43.859200+00:00",
-  "next_index": 900,
+  "inspected_count": 925,
+  "last_batch_end": 925,
+  "last_batch_start": 900,
+  "last_run_at": "2026-12-15T15:26:22.193706+00:00",
+  "next_index": 925,
   "records": {
     "assets/dashboard-preview.png": {
       "current_bytes": 1080054,
@@ -13070,6 +13070,370 @@
       "inspected_at": "2026-12-15T15:23:43.858867+00:00",
       "notes": [],
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzeroize-f709b4ad6135402b.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerotrie-2c998bcbd9ecb447.rlib": {
+      "current_bytes": 497828,
+      "current_sha256": "7466f7a52d96fa7d83f6f582db59eca9155e2e2a6697f0720ca8fb87422414f6",
+      "expected_bytes": 497828,
+      "expected_sha256": "7466f7a52d96fa7d83f6f582db59eca9155e2e2a6697f0720ca8fb87422414f6",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T15:26:22.094900+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerotrie-2c998bcbd9ecb447.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerotrie-2c998bcbd9ecb447.rmeta": {
+      "current_bytes": 479664,
+      "current_sha256": "0dca6b2bf1928467a02ee93f107e5e4502f3275806bfa004d36c6842d16d88fb",
+      "expected_bytes": 479664,
+      "expected_sha256": "0dca6b2bf1928467a02ee93f107e5e4502f3275806bfa004d36c6842d16d88fb",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T15:26:22.095681+00:00",
+      "notes": [],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerotrie-2c998bcbd9ecb447.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerotrie-b41e60ca6c871da8.rlib": {
+      "current_bytes": 490298,
+      "current_sha256": "7bcdb70e2351c2605d5ddb626ffb5e3cd2e73fe00d5ed5f05ee3406b9d7c3239",
+      "expected_bytes": 490298,
+      "expected_sha256": "7bcdb70e2351c2605d5ddb626ffb5e3cd2e73fe00d5ed5f05ee3406b9d7c3239",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T15:26:22.096252+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerotrie-b41e60ca6c871da8.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerotrie-b41e60ca6c871da8.rmeta": {
+      "current_bytes": 472483,
+      "current_sha256": "1290199c249edf2df400625fa50b97acce440579d79aeb4fbcfcf94deb4de4e5",
+      "expected_bytes": 472483,
+      "expected_sha256": "1290199c249edf2df400625fa50b97acce440579d79aeb4fbcfcf94deb4de4e5",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T15:26:22.096693+00:00",
+      "notes": [],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerotrie-b41e60ca6c871da8.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerovec-9c6e0ff542b9073f.rlib": {
+      "current_bytes": 1264906,
+      "current_sha256": "5fae03816e2a8d8daee90d0b337591bbf10c4ae50e2e16f73d51afd6f38544a3",
+      "expected_bytes": 1264906,
+      "expected_sha256": "5fae03816e2a8d8daee90d0b337591bbf10c4ae50e2e16f73d51afd6f38544a3",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T15:26:22.097073+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerovec-9c6e0ff542b9073f.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerovec-9c6e0ff542b9073f.rmeta": {
+      "current_bytes": 1260803,
+      "current_sha256": "635eea361aa8de5684d310b2315394e4236a0fc175518613a05e240cb3dd6f0b",
+      "expected_bytes": 1260803,
+      "expected_sha256": "635eea361aa8de5684d310b2315394e4236a0fc175518613a05e240cb3dd6f0b",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T15:26:22.098200+00:00",
+      "notes": [],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerovec-9c6e0ff542b9073f.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerovec-bb7bd69ce743c295.rlib": {
+      "current_bytes": 1312766,
+      "current_sha256": "18c15b7163762de33647627d9d20fc93605d6e9b38241b787477a58d0aeaa389",
+      "expected_bytes": 1312766,
+      "expected_sha256": "18c15b7163762de33647627d9d20fc93605d6e9b38241b787477a58d0aeaa389",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T15:26:22.099437+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerovec-bb7bd69ce743c295.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerovec-bb7bd69ce743c295.rmeta": {
+      "current_bytes": 1308665,
+      "current_sha256": "8d7e288feb4cc7172ae2726e77aa6494b325118283673531ee8cfaebdf8c49c0",
+      "expected_bytes": 1308665,
+      "expected_sha256": "8d7e288feb4cc7172ae2726e77aa6494b325118283673531ee8cfaebdf8c49c0",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T15:26:22.100741+00:00",
+      "notes": [],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzerovec-bb7bd69ce743c295.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzmij-a61ae4babc7bccb7.rlib": {
+      "current_bytes": 391636,
+      "current_sha256": "d1a6cbd86542ccf0f9c09e32f707c1ab847933a69d2a9f23c8c6f078433bcdb2",
+      "expected_bytes": 391636,
+      "expected_sha256": "d1a6cbd86542ccf0f9c09e32f707c1ab847933a69d2a9f23c8c6f078433bcdb2",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T15:26:22.102016+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzmij-a61ae4babc7bccb7.rlib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libzmij-a61ae4babc7bccb7.rmeta": {
+      "current_bytes": 373702,
+      "current_sha256": "f7cd0d0517b680063a47fe7d5adea14083e380a630492141419102a761dd5fde",
+      "expected_bytes": 373702,
+      "expected_sha256": "f7cd0d0517b680063a47fe7d5adea14083e380a630492141419102a761dd5fde",
+      "format": "Rust compiler metadata (extension identified)",
+      "inspected_at": "2026-12-15T15:26:22.102443+00:00",
+      "notes": [],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libzmij-a61ae4babc7bccb7.rmeta",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.dll": {
+      "current_bytes": 3508736,
+      "current_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "expected_bytes": 3508736,
+      "expected_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T15:26:22.102775+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.dll.exp": {
+      "current_bytes": 1151,
+      "current_sha256": "b93a8b3d00acf3759b4cd04f19fca939c2383e0dfa878d437d378a8cb8c16a7a",
+      "expected_bytes": 1151,
+      "expected_sha256": "b93a8b3d00acf3759b4cd04f19fca939c2383e0dfa878d437d378a8cb8c16a7a",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T15:26:22.105472+00:00",
+      "notes": [],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.dll.lib": {
+      "current_bytes": 1942,
+      "current_sha256": "fa9e23279ff71ff2004a9504a70f04ed7933e0a934080ae889e3065c56979402",
+      "expected_bytes": 1942,
+      "expected_sha256": "fa9e23279ff71ff2004a9504a70f04ed7933e0a934080ae889e3065c56979402",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T15:26:22.105612+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.pdb": {
+      "current_bytes": 2928640,
+      "current_sha256": "a56d28a3046b20727f4cb69a58146155d355313bd531840fc3568229ea99611f",
+      "expected_bytes": 2928640,
+      "expected_sha256": "a56d28a3046b20727f4cb69a58146155d355313bd531840fc3568229ea99611f",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T15:26:22.105726+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.dll": {
+      "current_bytes": 3508736,
+      "current_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "expected_bytes": 3508736,
+      "expected_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T15:26:22.108145+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.dll",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.dll.exp": {
+      "current_bytes": 1151,
+      "current_sha256": "b93a8b3d00acf3759b4cd04f19fca939c2383e0dfa878d437d378a8cb8c16a7a",
+      "expected_bytes": 1151,
+      "expected_sha256": "b93a8b3d00acf3759b4cd04f19fca939c2383e0dfa878d437d378a8cb8c16a7a",
+      "format": "Native static-library/linker artifact (extension identified)",
+      "inspected_at": "2026-12-15T15:26:22.110969+00:00",
+      "notes": [],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.dll.exp",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.dll.lib": {
+      "current_bytes": 1942,
+      "current_sha256": "fa9e23279ff71ff2004a9504a70f04ed7933e0a934080ae889e3065c56979402",
+      "expected_bytes": 1942,
+      "expected_sha256": "fa9e23279ff71ff2004a9504a70f04ed7933e0a934080ae889e3065c56979402",
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "inspected_at": "2026-12-15T15:26:22.111086+00:00",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.dll.lib",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.pdb": {
+      "current_bytes": 2928640,
+      "current_sha256": "a56d28a3046b20727f4cb69a58146155d355313bd531840fc3568229ea99611f",
+      "expected_bytes": 2928640,
+      "expected_sha256": "a56d28a3046b20727f4cb69a58146155d355313bd531840fc3568229ea99611f",
+      "format": "Microsoft PDB debug database",
+      "inspected_at": "2026-12-15T15:26:22.111193+00:00",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.pdb",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "renderer/public/favicon.ico": {
+      "current_bytes": 3870,
+      "current_sha256": "3d10f7da6c603178340081668c4ac5b3ae9743ca9a262ab0fcd312fbb9f48bdd",
+      "expected_bytes": 3870,
+      "expected_sha256": "3d10f7da6c603178340081668c4ac5b3ae9743ca9a262ab0fcd312fbb9f48bdd",
+      "format": "Windows ICO image",
+      "inspected_at": "2026-12-15T15:26:22.113623+00:00",
+      "notes": [],
+      "path": "renderer/public/favicon.ico",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "renderer/public/logo192.png": {
+      "current_bytes": 5347,
+      "current_sha256": "c386396ec70db3608075b5fbfaac4ab1ccaa86ba05a68ab393ec551eb66c3e00",
+      "expected_bytes": 5347,
+      "expected_sha256": "c386396ec70db3608075b5fbfaac4ab1ccaa86ba05a68ab393ec551eb66c3e00",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T15:26:22.113731+00:00",
+      "notes": [
+        "dimensions=192x192"
+      ],
+      "path": "renderer/public/logo192.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "renderer/public/logo512.png": {
+      "current_bytes": 9664,
+      "current_sha256": "9ea4f4da7050c0cc408926f6a39c253624e9babb1d43c7977cd821445a60b461",
+      "expected_bytes": 9664,
+      "expected_sha256": "9ea4f4da7050c0cc408926f6a39c253624e9babb1d43c7977cd821445a60b461",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T15:26:22.113838+00:00",
+      "notes": [
+        "dimensions=512x512"
+      ],
+      "path": "renderer/public/logo512.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "resources/models/Xenova/all-MiniLM-L6-v2/onnx/model.onnx": {
+      "current_bytes": 90387606,
+      "current_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "expected_bytes": 90387606,
+      "expected_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "format": "ONNX model (extension identified; graph not parsed)",
+      "inspected_at": "2026-12-15T15:26:22.131255+00:00",
+      "notes": [
+        "Requires ONNX protobuf/graph inspection; weights not executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "resources/models/Xenova/all-MiniLM-L6-v2/onnx/model.onnx",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "resources/models/Xenova/all-MiniLM-L6-v2/onnx/model_quantized.onnx": {
+      "current_bytes": 22972370,
+      "current_sha256": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+      "expected_bytes": 22972370,
+      "expected_sha256": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+      "format": "ONNX model (extension identified; graph not parsed)",
+      "inspected_at": "2026-12-15T15:26:22.180487+00:00",
+      "notes": [
+        "Requires ONNX protobuf/graph inspection; weights not executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "resources/models/Xenova/all-MiniLM-L6-v2/onnx/model_quantized.onnx",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "resources/models/sherpa-multilingual-auto/base-encoder.int8.onnx": {
+      "current_bytes": 29120534,
+      "current_sha256": "0b8fb1304b6109976038efff5ace81720e00386f3ff6b54ee8c75291ca0a1e11",
+      "expected_bytes": 29120534,
+      "expected_sha256": "0b8fb1304b6109976038efff5ace81720e00386f3ff6b54ee8c75291ca0a1e11",
+      "format": "ONNX model (extension identified; graph not parsed)",
+      "inspected_at": "2026-12-15T15:26:22.113950+00:00",
+      "notes": [
+        "Requires ONNX protobuf/graph inspection; weights not executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "resources/models/sherpa-multilingual-auto/base-encoder.int8.onnx",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "resources/models/sherpa-multilingual-auto/silero_vad.onnx": {
+      "current_bytes": 643854,
+      "current_sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+      "expected_bytes": 643854,
+      "expected_sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+      "format": "ONNX model (extension identified; graph not parsed)",
+      "inspected_at": "2026-12-15T15:26:22.130520+00:00",
+      "notes": [
+        "Requires ONNX protobuf/graph inspection; weights not executed."
+      ],
+      "path": "resources/models/sherpa-multilingual-auto/silero_vad.onnx",
       "scanner_version": 1,
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
