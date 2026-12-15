@@ -1,0 +1,383 @@
+{
+  "complete": false,
+  "inspected_count": 25,
+  "last_batch_end": 25,
+  "last_batch_start": 0,
+  "last_run_at": "2026-12-15T10:50:00.778721+00:00",
+  "next_index": 25,
+  "records": {
+    "assets/dashboard-preview.png": {
+      "current_bytes": 1080054,
+      "current_sha256": "fcf8875f6c44a7ce8c1304eefc8949a533adceacfcf6876532f9a590d37663de",
+      "expected_bytes": 1080054,
+      "expected_sha256": "fcf8875f6c44a7ce8c1304eefc8949a533adceacfcf6876532f9a590d37663de",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.684155+00:00",
+      "notes": [
+        "dimensions=2402x1596"
+      ],
+      "path": "assets/dashboard-preview.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/fakeicon/mac/activity.png": {
+      "current_bytes": 136229,
+      "current_sha256": "73df02489f10d59899e7a7710ef209b7a2e1ffecc828a430e086d92a9f56fded",
+      "expected_bytes": 136229,
+      "expected_sha256": "73df02489f10d59899e7a7710ef209b7a2e1ffecc828a430e086d92a9f56fded",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.685334+00:00",
+      "notes": [
+        "dimensions=400x400"
+      ],
+      "path": "assets/fakeicon/mac/activity.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/fakeicon/mac/settings.png": {
+      "current_bytes": 212993,
+      "current_sha256": "6dbe90d5e18102357e2869b8759e396a05b97a1da030f606dcd42ac96b1438a1",
+      "expected_bytes": 212993,
+      "expected_sha256": "6dbe90d5e18102357e2869b8759e396a05b97a1da030f606dcd42ac96b1438a1",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.685569+00:00",
+      "notes": [
+        "dimensions=494x505"
+      ],
+      "path": "assets/fakeicon/mac/settings.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/fakeicon/mac/terminal.png": {
+      "current_bytes": 57276,
+      "current_sha256": "4f1674a8a14834a46158a718e772210fbad40db1ffd450c66e1d5edccf8fc8cc",
+      "expected_bytes": 57276,
+      "expected_sha256": "4f1674a8a14834a46158a718e772210fbad40db1ffd450c66e1d5edccf8fc8cc",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.685824+00:00",
+      "notes": [
+        "dimensions=400x400"
+      ],
+      "path": "assets/fakeicon/mac/terminal.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/fakeicon/win/activity.png": {
+      "current_bytes": 42657,
+      "current_sha256": "13ec70c325c38d2e750704b9e813a20c5f8fc7ef11775aa1281179fa4dca5e37",
+      "expected_bytes": 42657,
+      "expected_sha256": "13ec70c325c38d2e750704b9e813a20c5f8fc7ef11775aa1281179fa4dca5e37",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.685967+00:00",
+      "notes": [
+        "dimensions=256x256"
+      ],
+      "path": "assets/fakeicon/win/activity.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/fakeicon/win/settings.png": {
+      "current_bytes": 8975,
+      "current_sha256": "e9759755b8c8ed399c21d32526e2eb8d761b67ae6ec62fac3662c23f6f5b486f",
+      "expected_bytes": 8975,
+      "expected_sha256": "e9759755b8c8ed399c21d32526e2eb8d761b67ae6ec62fac3662c23f6f5b486f",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.686086+00:00",
+      "notes": [
+        "dimensions=256x256"
+      ],
+      "path": "assets/fakeicon/win/settings.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/fakeicon/win/terminal.png": {
+      "current_bytes": 23418,
+      "current_sha256": "9655be9e77cec9767b32f023c18203d9d14d6114145e5b588126640cf7630b8f",
+      "expected_bytes": 23418,
+      "expected_sha256": "9655be9e77cec9767b32f023c18203d9d14d6114145e5b588126640cf7630b8f",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.686186+00:00",
+      "notes": [
+        "dimensions=256x256"
+      ],
+      "path": "assets/fakeicon/win/terminal.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icon.icns": {
+      "current_bytes": 1702000,
+      "current_sha256": "798d5a398c516cbf0fa82311de20d35530e50cfbcd766fb711ee9dd8809358f4",
+      "expected_bytes": 1702000,
+      "expected_sha256": "798d5a398c516cbf0fa82311de20d35530e50cfbcd766fb711ee9dd8809358f4",
+      "format": "Apple ICNS image",
+      "inspected_at": "2026-12-15T10:50:00.686284+00:00",
+      "notes": [],
+      "path": "assets/icon.icns",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icon.png": {
+      "current_bytes": 274607,
+      "current_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "expected_bytes": 274607,
+      "expected_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.687741+00:00",
+      "notes": [
+        "dimensions=512x512"
+      ],
+      "path": "assets/icon.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/iconTemplate.png": {
+      "current_bytes": 929,
+      "current_sha256": "129750ea87d63de9b885d9ea9d7be99bd0a8e47e3445dd4300bbdd711cb61e51",
+      "expected_bytes": 929,
+      "expected_sha256": "129750ea87d63de9b885d9ea9d7be99bd0a8e47e3445dd4300bbdd711cb61e51",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.691638+00:00",
+      "notes": [
+        "dimensions=22x22"
+      ],
+      "path": "assets/iconTemplate.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icons/mac/icon.icns": {
+      "current_bytes": 1702000,
+      "current_sha256": "798d5a398c516cbf0fa82311de20d35530e50cfbcd766fb711ee9dd8809358f4",
+      "expected_bytes": 1702000,
+      "expected_sha256": "798d5a398c516cbf0fa82311de20d35530e50cfbcd766fb711ee9dd8809358f4",
+      "format": "Apple ICNS image",
+      "inspected_at": "2026-12-15T10:50:00.688053+00:00",
+      "notes": [],
+      "path": "assets/icons/mac/icon.icns",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icons/png/icon_1024x1024.png": {
+      "current_bytes": 1014402,
+      "current_sha256": "f0a26a8b13b38511b4eacd27e0eaf42f91f75581a058abea0ed039df71b59107",
+      "expected_bytes": 1014402,
+      "expected_sha256": "f0a26a8b13b38511b4eacd27e0eaf42f91f75581a058abea0ed039df71b59107",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.689560+00:00",
+      "notes": [
+        "dimensions=1024x1024"
+      ],
+      "path": "assets/icons/png/icon_1024x1024.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icons/png/icon_128x128.png": {
+      "current_bytes": 20405,
+      "current_sha256": "e8628758dfe0cc0e44f048c13ca6f088653d507568fde694d2f981681cc72a30",
+      "expected_bytes": 20405,
+      "expected_sha256": "e8628758dfe0cc0e44f048c13ca6f088653d507568fde694d2f981681cc72a30",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.690554+00:00",
+      "notes": [
+        "dimensions=128x128"
+      ],
+      "path": "assets/icons/png/icon_128x128.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icons/png/icon_16x16.png": {
+      "current_bytes": 933,
+      "current_sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "expected_bytes": 933,
+      "expected_sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.690674+00:00",
+      "notes": [
+        "dimensions=16x16"
+      ],
+      "path": "assets/icons/png/icon_16x16.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icons/png/icon_256x256.png": {
+      "current_bytes": 68722,
+      "current_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "expected_bytes": 68722,
+      "expected_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.690766+00:00",
+      "notes": [
+        "dimensions=256x256"
+      ],
+      "path": "assets/icons/png/icon_256x256.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icons/png/icon_32x32.png": {
+      "current_bytes": 2573,
+      "current_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "expected_bytes": 2573,
+      "expected_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.690899+00:00",
+      "notes": [
+        "dimensions=32x32"
+      ],
+      "path": "assets/icons/png/icon_32x32.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icons/png/icon_512x512.png": {
+      "current_bytes": 274607,
+      "current_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "expected_bytes": 274607,
+      "expected_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.690988+00:00",
+      "notes": [
+        "dimensions=512x512"
+      ],
+      "path": "assets/icons/png/icon_512x512.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icons/png/icon_64x64.png": {
+      "current_bytes": 7102,
+      "current_sha256": "7ce68b76fe64153476bc31d8bee626893c28d1ce52b09efd3dba063fc4a5a8e2",
+      "expected_bytes": 7102,
+      "expected_sha256": "7ce68b76fe64153476bc31d8bee626893c28d1ce52b09efd3dba063fc4a5a8e2",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.691248+00:00",
+      "notes": [
+        "dimensions=64x64"
+      ],
+      "path": "assets/icons/png/icon_64x64.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/icons/win/icon.ico": {
+      "current_bytes": 361102,
+      "current_sha256": "9aa9d93f3981f68cbf46a684298a31f499bfa38f0ed03a2e670b31ea420812fd",
+      "expected_bytes": 361102,
+      "expected_sha256": "9aa9d93f3981f68cbf46a684298a31f499bfa38f0ed03a2e670b31ea420812fd",
+      "format": "Windows ICO image",
+      "inspected_at": "2026-12-15T10:50:00.691345+00:00",
+      "notes": [],
+      "path": "assets/icons/win/icon.ico",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/model.onnx": {
+      "current_bytes": 90387606,
+      "current_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "expected_bytes": 90387606,
+      "expected_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "format": "ONNX model (extension identified; graph not parsed)",
+      "inspected_at": "2026-12-15T10:50:00.691716+00:00",
+      "notes": [
+        "Requires ONNX protobuf/graph inspection; weights not executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "assets/model.onnx",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "assets/natively-ai-meeting-assistant-demo.gif": {
+      "current_bytes": 70214302,
+      "current_sha256": "dddff092887be66763426a462b6fd38c0c46729125fa480fcfb3468d5b3a19a1",
+      "expected_bytes": 70214302,
+      "expected_sha256": "dddff092887be66763426a462b6fd38c0c46729125fa480fcfb3468d5b3a19a1",
+      "format": "GIF image",
+      "inspected_at": "2026-12-15T10:50:00.737925+00:00",
+      "notes": [
+        "dimensions=900x583",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "assets/natively-ai-meeting-assistant-demo.gif",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/natively.icns": {
+      "current_bytes": 2096479,
+      "current_sha256": "749fd716f54ed068a8f03f0152f54e7522a7a65ac66b27df2b7cb6a0f77c1a54",
+      "expected_bytes": 2096479,
+      "expected_sha256": "749fd716f54ed068a8f03f0152f54e7522a7a65ac66b27df2b7cb6a0f77c1a54",
+      "format": "Apple ICNS image",
+      "inspected_at": "2026-12-15T10:50:00.773928+00:00",
+      "notes": [],
+      "path": "assets/natively.icns",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "assets/pumpfun-card.png": {
+      "current_bytes": 316277,
+      "current_sha256": "52e5eac7416284896e0d8c9b99bd9668c4b964931aa86ec3b3b7d5f2a5f77b5f",
+      "expected_bytes": 316277,
+      "expected_sha256": "52e5eac7416284896e0d8c9b99bd9668c4b964931aa86ec3b3b7d5f2a5f77b5f",
+      "format": "PNG image",
+      "inspected_at": "2026-12-15T10:50:00.775796+00:00",
+      "notes": [
+        "dimensions=1200x630"
+      ],
+      "path": "assets/pumpfun-card.png",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "native-module/index.win32-x64-msvc.node": {
+      "current_bytes": 3508736,
+      "current_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "expected_bytes": 3508736,
+      "expected_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "format": "Windows PE executable or DLL",
+      "inspected_at": "2026-12-15T10:50:00.776098+00:00",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "path": "native-module/index.win32-x64-msvc.node",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/dep-lib-aho_corasick": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "format": "Unrecognized binary or data (extension=none)",
+      "inspected_at": "2026-12-15T10:50:00.778656+00:00",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "path": "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/dep-lib-aho_corasick",
+      "scanner_version": 1,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "FORMAT_UNRESOLVED"
+    }
+  },
+  "scanner_version": 1,
+  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+  "total_blocked": 1115
+}

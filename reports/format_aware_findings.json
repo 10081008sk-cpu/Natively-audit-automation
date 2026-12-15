@@ -1,0 +1,56 @@
+{
+  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+  "batch_start": 0,
+  "batch_end": 25,
+  "total_blocked": 1115,
+  "complete": false,
+  "findings": [
+    {
+      "path": "assets/model.onnx",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "expected_bytes": 90387606,
+      "inspected_at": "2026-12-15T10:50:00.691716+00:00",
+      "scanner_version": 1,
+      "current_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "current_bytes": 90387606,
+      "format": "ONNX model (extension identified; graph not parsed)",
+      "notes": [
+        "Requires ONNX protobuf/graph inspection; weights not executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/index.win32-x64-msvc.node",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "expected_bytes": 3508736,
+      "inspected_at": "2026-12-15T10:50:00.776098+00:00",
+      "scanner_version": 1,
+      "current_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "current_bytes": 3508736,
+      "format": "Windows PE executable or DLL",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/dep-lib-aho_corasick",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-15T10:50:00.778656+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    }
+  ]
+}

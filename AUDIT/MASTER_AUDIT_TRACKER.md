@@ -4,12 +4,13 @@
 - Branch: source-audit-NativelyTrial-1
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Total inventory paths: 2922
-- Static-reviewed and hash-verified: 1807
+- Current inventory-cycle progress: 800 / 2922 (27.4%)
+- Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 400–600
-- Last run (UTC): 2026-12-15T10:41:21.080563+00:00
+- Last batch: 600–800
+- Last run (UTC): 2026-12-15T10:50:00.533316+00:00
 - Inventory cycle complete: False
 - Heuristic indicators: 7
 
@@ -27,3 +28,18 @@ PENDING_REVALIDATION records are excluded from reviewed totals until their curre
 No file is automatically promoted to AI_REVIEWED, HUMAN_VERIFIED, or AUDITED.
 Binary and oversized files are hash-verified but need format-aware review.
 A completed inventory cycle does not mean the full source-code audit is complete.
+
+
+## Format-aware inspection
+
+- Blocked files in scope: 1115
+- Inspected in this cycle: 25 / 1115
+- Current batch cursor: 25 / 1115
+- Inspection complete: False
+- This stage identifies formats and extracts limited metadata; it does not mark files AUDITED.
+
+### Format inspection statuses
+
+- FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 2
+- FORMAT_IDENTIFIED_METADATA_ONLY: 22
+- FORMAT_UNRESOLVED: 1
