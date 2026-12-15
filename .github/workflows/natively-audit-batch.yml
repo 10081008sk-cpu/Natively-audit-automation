@@ -65,14 +65,20 @@ jobs:
                 Date.parse(b.completed_at) - Date.parse(a.completed_at)
               )[0];
 
+            const activeRun = data.workflow_runs.find(run =>
+              run.id !== context.runId &&
+              (run.status === "queued" || run.status === "in_progress")
+            );
             const ageMs = previousSuccess
               ? Date.now() - Date.parse(previousSuccess.completed_at)
               : Number.POSITIVE_INFINITY;
             const thresholdMs = 9 * 60 * 1000;
-            const shouldRun = ageMs >= thresholdMs;
+            const shouldRun = !activeRun && ageMs >= thresholdMs;
 
             core.setOutput("run_batch", String(shouldRun));
-            if (shouldRun) {
+            if (activeRun) {
+              core.notice(`Backup dispatch skipped: workflow run ${activeRun.id} is already queued or running.`);
+            } else if (shouldRun) {
               core.notice("Backup dispatch accepted: no successful batch in the last 9 minutes.");
             } else {
               core.notice("Backup dispatch skipped: a successful batch completed less than 9 minutes ago.");
@@ -134,22 +140,52 @@ jobs:
           DEEP_BATCH_SIZE: "100"
         run: python scripts/deep_static_review.py
 
-      - name: Commit checkpoint and reports to automation repository only
+      - name: Commit checkpoint with stale-run recovery
         shell: bash
+        env:
+          SOURCE_DIR: source/natively-source/Natively Source Code
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || '200' }}
+          FORMAT_BATCH_SIZE: "25"
+          DEEP_BATCH_SIZE: "100"
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state reports AUDIT
-          if git diff --cached --quiet; then
-            echo "No checkpoint changes to commit."
-          else
+
+          for attempt in 1 2 3; do
+            if [ "$attempt" -gt 1 ]; then
+              echo "Retry $attempt: reload the newest saved checkpoint and rerun this bounded batch."
+              git rebase --abort >/dev/null 2>&1 || true
+              git fetch origin main
+              git reset --hard origin/main
+              python scripts/audit_batch.py
+              python scripts/format_aware_inventory.py
+              python scripts/deep_static_review.py
+            fi
+
+            git add state reports AUDIT
+            if git diff --cached --quiet; then
+              echo "No checkpoint changes to commit."
+              exit 0
+            fi
+
             git commit -m "chore(audit): save resumable audit-stage checkpoints"
             git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
-          fi
+            if git rebase origin/main; then
+              if git push origin HEAD:main; then
+                echo "Checkpoint and reports saved to automation repository."
+                exit 0
+              fi
+            fi
+            echo "Checkpoint push conflicted or raced with another run; retrying safely."
+          done
+
+          echo "Could not save checkpoint after three safe attempts." >&2
+          exit 1
 
       - name: Upload batch reports
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: natively-audit-batch-${{ github.run_number }}
