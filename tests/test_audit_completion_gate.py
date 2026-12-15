@@ -1,0 +1,66 @@
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts.audit_completion_gate import REQUIRED_AREAS, evaluate
+
+
+class CompletionGateTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.source = Path(self.temp.name)
+        (self.source / "a.txt").write_text("example", encoding="utf-8")
+        self.digest = __import__("hashlib").sha256(b"example").hexdigest()
+        self.baseline = {
+            "source_commit": "abc123",
+            "baseline_status": "APPROVED",
+            "entries": {"a.txt": {"sha256": self.digest}},
+        }
+        self.row = {
+            "path": "a.txt", "source_commit": "abc123", "sha256": self.digest,
+            "audit_disposition": "HUMAN_REVIEWED", "audit_evidence": "review.md#L1-L4",
+        }
+        self.attestations = {
+            "required_areas": sorted(REQUIRED_AREAS),
+            "attestations": {
+                area: {"status": "VERIFIED", "reviewer": "reviewer",
+                       "date": "2026-12-15", "evidence": "review.md"}
+                for area in REQUIRED_AREAS
+            },
+        }
+
+    def tearDown(self):
+        self.temp.cleanup()
+
+    def test_complete_evidence_passes(self):
+        result = evaluate([self.row], self.baseline, self.attestations, self.source, "abc123")
+        self.assertEqual(result["status"], "PASS")
+        self.assertEqual(result["blocker_count"], 0)
+
+    def test_missing_disposition_blocks(self):
+        row = dict(self.row, audit_disposition="")
+        result = evaluate([row], self.baseline, self.attestations, self.source, "abc123")
+        self.assertEqual(result["status"], "BLOCKED")
+        self.assertTrue(any("disposition" in item for item in result["blockers"]))
+
+    def test_changed_live_hash_blocks(self):
+        (self.source / "a.txt").write_text("changed", encoding="utf-8")
+        result = evaluate([self.row], self.baseline, self.attestations, self.source, "abc123")
+        self.assertEqual(result["status"], "BLOCKED")
+        self.assertTrue(any("Live source hash" in item for item in result["blockers"]))
+
+    def test_unapproved_baseline_blocks(self):
+        baseline = dict(self.baseline, baseline_status="CANDIDATE_REQUIRES_REVIEW_APPROVAL")
+        result = evaluate([self.row], baseline, self.attestations, self.source, "abc123")
+        self.assertEqual(result["status"], "BLOCKED")
+        self.assertTrue(any("not been explicitly approved" in item for item in result["blockers"]))
+
+    def test_missing_area_signoff_blocks(self):
+        attestations = {"required_areas": sorted(REQUIRED_AREAS), "attestations": {}}
+        result = evaluate([self.row], self.baseline, attestations, self.source, "abc123")
+        self.assertEqual(result["status"], "BLOCKED")
+        self.assertTrue(any("review-area sign-off" in item for item in result["blockers"]))
+
+
+if __name__ == "__main__":
+    unittest.main()
