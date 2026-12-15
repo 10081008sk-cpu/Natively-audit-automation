@@ -1,47 +1,32 @@
 {
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-  "batch_start": 175,
-  "batch_end": 200,
+  "batch_start": 200,
+  "batch_end": 225,
   "total_blocked": 1115,
   "complete": false,
   "findings": [
     {
-      "path": "native-module/target/release/deps/libproc_macro2-b32490db0bdc7286.rlib",
+      "path": "native-module/target/release/deps/libsynstructure-077adf9508a8ed17.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "53d776c5082d24f65e8b2d7cd4f066bd053f94e902ee61448b4e75e1aaf67f00",
-      "expected_bytes": 1231054,
-      "inspected_at": "2026-12-15T12:02:15.818332+00:00",
+      "expected_sha256": "91363d102c65a0b859836d9926efbde71af3a44fce66b69aeaf985d1e0af7cb5",
+      "expected_bytes": 234594,
+      "inspected_at": "2026-12-15T12:11:19.084930+00:00",
       "scanner_version": 1,
-      "current_sha256": "53d776c5082d24f65e8b2d7cd4f066bd053f94e902ee61448b4e75e1aaf67f00",
-      "current_bytes": 1231054,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed."
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/release/deps/libproc_macro2-b32490db0bdc7286.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "7d14b8c6d1c4c8bce8eb0e5b1cb1fe61d12ce1fa3411e7c859c5d29656cf007e",
-      "expected_bytes": 342547,
-      "inspected_at": "2026-12-15T12:02:15.820170+00:00",
-      "scanner_version": 1,
-      "current_sha256": "7d14b8c6d1c4c8bce8eb0e5b1cb1fe61d12ce1fa3411e7c859c5d29656cf007e",
-      "current_bytes": 342547,
+      "current_sha256": "91363d102c65a0b859836d9926efbde71af3a44fce66b69aeaf985d1e0af7cb5",
+      "current_bytes": 234594,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libquote-d25b7cc3b83588a9.rlib",
+      "path": "native-module/target/release/deps/libsynstructure-9106f7de4cc53357.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "b244ffd4110917c32c795ff3073ec08e3e2fae297ce7bd3c0cd02218569364f9",
-      "expected_bytes": 515950,
-      "inspected_at": "2026-12-15T12:02:15.820781+00:00",
+      "expected_sha256": "adbe357d16579722a084b50f0d882a3153608512a8f614e46f6b43d586e66947",
+      "expected_bytes": 1331856,
+      "inspected_at": "2026-12-15T12:11:19.085467+00:00",
       "scanner_version": 1,
-      "current_sha256": "b244ffd4110917c32c795ff3073ec08e3e2fae297ce7bd3c0cd02218569364f9",
-      "current_bytes": 515950,
+      "current_sha256": "adbe357d16579722a084b50f0d882a3153608512a8f614e46f6b43d586e66947",
+      "current_bytes": 1331856,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed."
@@ -49,27 +34,27 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libquote-d25b7cc3b83588a9.rmeta",
+      "path": "native-module/target/release/deps/libsynstructure-9106f7de4cc53357.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "c64e260ce53f1f47e4a86681545d9df179a2e6fd05e648be5fc650863739bd67",
-      "expected_bytes": 269991,
-      "inspected_at": "2026-12-15T12:02:15.821483+00:00",
+      "expected_sha256": "9935ad025689a002f41be3dfd7c419d0dc38901a14a673787ec7791c5121c084",
+      "expected_bytes": 234594,
+      "inspected_at": "2026-12-15T12:11:19.086995+00:00",
       "scanner_version": 1,
-      "current_sha256": "c64e260ce53f1f47e4a86681545d9df179a2e6fd05e648be5fc650863739bd67",
-      "current_bytes": 269991,
+      "current_sha256": "9935ad025689a002f41be3dfd7c419d0dc38901a14a673787ec7791c5121c084",
+      "current_bytes": 234594,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libquote-d9ef1d8a31833ee2.rlib",
+      "path": "native-module/target/release/deps/libunicode_ident-4ee5db6783f06d49.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "d86ae14f9141c6d244ac0a2e099f7501c9e72f74ca3451acaf523f05a511e3f5",
-      "expected_bytes": 517530,
-      "inspected_at": "2026-12-15T12:02:15.821879+00:00",
+      "expected_sha256": "aa6b7af39ff7a11cbe40e67514dc3beeb514e01e36f65dfad5ca72a2731ddcd0",
+      "expected_bytes": 49784,
+      "inspected_at": "2026-12-15T12:11:19.087388+00:00",
       "scanner_version": 1,
-      "current_sha256": "d86ae14f9141c6d244ac0a2e099f7501c9e72f74ca3451acaf523f05a511e3f5",
-      "current_bytes": 517530,
+      "current_sha256": "aa6b7af39ff7a11cbe40e67514dc3beeb514e01e36f65dfad5ca72a2731ddcd0",
+      "current_bytes": 49784,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed."
@@ -77,27 +62,27 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libquote-d9ef1d8a31833ee2.rmeta",
+      "path": "native-module/target/release/deps/libunicode_ident-4ee5db6783f06d49.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "e6021df8546f525f39d40a299020b53ec826801cae21226ff05923acd9d2ed7c",
-      "expected_bytes": 271571,
-      "inspected_at": "2026-12-15T12:02:15.822450+00:00",
+      "expected_sha256": "a334e9483eed065c8107ae3380d1681a30dcbb80c38c97692e1db47ead8f03fb",
+      "expected_bytes": 32993,
+      "inspected_at": "2026-12-15T12:11:19.087569+00:00",
       "scanner_version": 1,
-      "current_sha256": "e6021df8546f525f39d40a299020b53ec826801cae21226ff05923acd9d2ed7c",
-      "current_bytes": 271571,
+      "current_sha256": "a334e9483eed065c8107ae3380d1681a30dcbb80c38c97692e1db47ead8f03fb",
+      "current_bytes": 32993,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libregex-772458687e9ca4ac.rlib",
+      "path": "native-module/target/release/deps/libunicode_ident-c7d0e60b5469e9ec.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "b8ed44bec6c3c4e48deee77dafae5d3084ff3f36d8be641a320882933758788f",
-      "expected_bytes": 1032788,
-      "inspected_at": "2026-12-15T12:02:15.822873+00:00",
+      "expected_sha256": "df905877e7c76c49cfe93dbb6b40e4ae5e1bbedd104053330279288abba667d3",
+      "expected_bytes": 51186,
+      "inspected_at": "2026-12-15T12:11:19.087738+00:00",
       "scanner_version": 1,
-      "current_sha256": "b8ed44bec6c3c4e48deee77dafae5d3084ff3f36d8be641a320882933758788f",
-      "current_bytes": 1032788,
+      "current_sha256": "df905877e7c76c49cfe93dbb6b40e4ae5e1bbedd104053330279288abba667d3",
+      "current_bytes": 51186,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed."
@@ -105,89 +90,27 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libregex-772458687e9ca4ac.rmeta",
+      "path": "native-module/target/release/deps/libunicode_ident-c7d0e60b5469e9ec.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "1be479a2c83870628a37fcd2554d06fcfd69b1990bd667575d5efff32a3c701f",
-      "expected_bytes": 663480,
-      "inspected_at": "2026-12-15T12:02:15.824151+00:00",
+      "expected_sha256": "4c961b183b85dd91d4e03f8f82e3821f03b8fd0bbdbee5860896fc138b1e09cd",
+      "expected_bytes": 34203,
+      "inspected_at": "2026-12-15T12:11:19.087910+00:00",
       "scanner_version": 1,
-      "current_sha256": "1be479a2c83870628a37fcd2554d06fcfd69b1990bd667575d5efff32a3c701f",
-      "current_bytes": 663480,
+      "current_sha256": "4c961b183b85dd91d4e03f8f82e3821f03b8fd0bbdbee5860896fc138b1e09cd",
+      "current_bytes": 34203,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libregex_automata-030c1a71414bd09c.rlib",
+      "path": "native-module/target/release/deps/libunicode_segmentation-581417a5af7b242e.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "40923c67869240a026c2aaf0011c9dfc25c35af97e7e7964fc67cfb1d48c6ab6",
-      "expected_bytes": 8203098,
-      "inspected_at": "2026-12-15T12:02:15.825017+00:00",
+      "expected_sha256": "5534efd21f0d265b72b0493fbe035761959b60b32a1d9ab0ab24d314f571aa63",
+      "expected_bytes": 1219956,
+      "inspected_at": "2026-12-15T12:11:19.088068+00:00",
       "scanner_version": 1,
-      "current_sha256": "40923c67869240a026c2aaf0011c9dfc25c35af97e7e7964fc67cfb1d48c6ab6",
-      "current_bytes": 8203098,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed.",
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/release/deps/libregex_automata-030c1a71414bd09c.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "6d59d47605c11dbacde95157e818018c235e598aa36fcd61013358e7bb5ae62e",
-      "expected_bytes": 3269617,
-      "inspected_at": "2026-12-15T12:02:15.831755+00:00",
-      "scanner_version": 1,
-      "current_sha256": "6d59d47605c11dbacde95157e818018c235e598aa36fcd61013358e7bb5ae62e",
-      "current_bytes": 3269617,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/release/deps/libregex_syntax-91006f1627c764e2.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "805451cb6ef0039936940a8a7c5fb78c7a95d7be1314cd8abbf201f9baf603ed",
-      "expected_bytes": 8621526,
-      "inspected_at": "2026-12-15T12:02:15.835187+00:00",
-      "scanner_version": 1,
-      "current_sha256": "805451cb6ef0039936940a8a7c5fb78c7a95d7be1314cd8abbf201f9baf603ed",
-      "current_bytes": 8621526,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed.",
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/release/deps/libregex_syntax-91006f1627c764e2.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "3c4f48b0826dc7af41b1e9784bc1cc46bfa82f018e040ff63867b41587606fc8",
-      "expected_bytes": 4599366,
-      "inspected_at": "2026-12-15T12:02:15.842390+00:00",
-      "scanner_version": 1,
-      "current_sha256": "3c4f48b0826dc7af41b1e9784bc1cc46bfa82f018e040ff63867b41587606fc8",
-      "current_bytes": 4599366,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/release/deps/libsemver-501a42469de523e3.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "baf68fa5ae196fb710516c565438655b51a3c6db08af844cbd5cdfd73cccb854",
-      "expected_bytes": 385260,
-      "inspected_at": "2026-12-15T12:02:15.846724+00:00",
-      "scanner_version": 1,
-      "current_sha256": "baf68fa5ae196fb710516c565438655b51a3c6db08af844cbd5cdfd73cccb854",
-      "current_bytes": 385260,
+      "current_sha256": "5534efd21f0d265b72b0493fbe035761959b60b32a1d9ab0ab24d314f571aa63",
+      "current_bytes": 1219956,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed."
@@ -195,27 +118,27 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libsemver-501a42469de523e3.rmeta",
+      "path": "native-module/target/release/deps/libunicode_segmentation-581417a5af7b242e.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "9878c8d57b325fc39267ab27d9dd457eb2bc024b3772388bc61c93e6c74baa6f",
-      "expected_bytes": 130164,
-      "inspected_at": "2026-12-15T12:02:15.847380+00:00",
+      "expected_sha256": "92d26c3494a511fb93012a0102332bc351dc922554165e63def0edb8e73553f9",
+      "expected_bytes": 1029280,
+      "inspected_at": "2026-12-15T12:11:19.089353+00:00",
       "scanner_version": 1,
-      "current_sha256": "9878c8d57b325fc39267ab27d9dd457eb2bc024b3772388bc61c93e6c74baa6f",
-      "current_bytes": 130164,
+      "current_sha256": "92d26c3494a511fb93012a0102332bc351dc922554165e63def0edb8e73553f9",
+      "current_bytes": 1029280,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libsemver-d88d1fdf311e2586.rlib",
+      "path": "native-module/target/release/deps/libunicode_segmentation-c853f62de75267eb.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "cfbe043eceea076c51fa91147d869b9e140d3dbd49f92c95d4f2422fc9b8fa71",
-      "expected_bytes": 384920,
-      "inspected_at": "2026-12-15T12:02:15.847688+00:00",
+      "expected_sha256": "3ce86effd248b4c53616863aab11295bb1ba3975f9af3bba3b1e6f4a8a2eb271",
+      "expected_bytes": 1292938,
+      "inspected_at": "2026-12-15T12:11:19.090501+00:00",
       "scanner_version": 1,
-      "current_sha256": "cfbe043eceea076c51fa91147d869b9e140d3dbd49f92c95d4f2422fc9b8fa71",
-      "current_bytes": 384920,
+      "current_sha256": "3ce86effd248b4c53616863aab11295bb1ba3975f9af3bba3b1e6f4a8a2eb271",
+      "current_bytes": 1292938,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed."
@@ -223,27 +146,27 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libsemver-d88d1fdf311e2586.rmeta",
+      "path": "native-module/target/release/deps/libunicode_segmentation-c853f62de75267eb.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "62ea0753afab35531ea228ae7ce4665076b1e711b1e0f7e6edee3bc5c8e977ab",
-      "expected_bytes": 130243,
-      "inspected_at": "2026-12-15T12:02:15.848188+00:00",
+      "expected_sha256": "350d88f340897434561ab2c023d39628a3b04e50eb8d9c9d0e1c8a8942d7ffb5",
+      "expected_bytes": 1089523,
+      "inspected_at": "2026-12-15T12:11:19.091928+00:00",
       "scanner_version": 1,
-      "current_sha256": "62ea0753afab35531ea228ae7ce4665076b1e711b1e0f7e6edee3bc5c8e977ab",
-      "current_bytes": 130243,
+      "current_sha256": "350d88f340897434561ab2c023d39628a3b04e50eb8d9c9d0e1c8a8942d7ffb5",
+      "current_bytes": 1089523,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libshlex-b04b117b873ba459.rlib",
+      "path": "native-module/target/release/deps/libversion_check-75290a5d21a10a3b.rlib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "c55922707665abf3fcb929bc92a85e377f54136c2a58e8908be0a130239f8749",
-      "expected_bytes": 147756,
-      "inspected_at": "2026-12-15T12:02:15.848485+00:00",
+      "expected_sha256": "a2fdaf8a8a200c9b4ec5580bb816ad4e59a30c18759803f24d2d46436efb165d",
+      "expected_bytes": 472790,
+      "inspected_at": "2026-12-15T12:11:19.093113+00:00",
       "scanner_version": 1,
-      "current_sha256": "c55922707665abf3fcb929bc92a85e377f54136c2a58e8908be0a130239f8749",
-      "current_bytes": 147756,
+      "current_sha256": "a2fdaf8a8a200c9b4ec5580bb816ad4e59a30c18759803f24d2d46436efb165d",
+      "current_bytes": 472790,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed."
@@ -251,123 +174,192 @@
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libshlex-b04b117b873ba459.rmeta",
+      "path": "native-module/target/release/deps/libversion_check-75290a5d21a10a3b.rmeta",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "6b07f84571043ffce9a4c64c7704ffdf66468bc3c47405dd09b4169d8fc43d01",
-      "expected_bytes": 53059,
-      "inspected_at": "2026-12-15T12:02:15.848785+00:00",
+      "expected_sha256": "0c98a316e80af341ce9d448962129a7f2cb8fe9f891a4938ba10ea9edd58c445",
+      "expected_bytes": 74278,
+      "inspected_at": "2026-12-15T12:11:19.093699+00:00",
       "scanner_version": 1,
-      "current_sha256": "6b07f84571043ffce9a4c64c7704ffdf66468bc3c47405dd09b4169d8fc43d01",
-      "current_bytes": 53059,
+      "current_sha256": "0c98a316e80af341ce9d448962129a7f2cb8fe9f891a4938ba10ea9edd58c445",
+      "current_bytes": 74278,
       "format": "Rust compiler metadata (extension identified)",
       "notes": [],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libsyn-293ae6a05ca1b95f.rlib",
+      "path": "native-module/target/release/deps/napi_derive-1b1c6432be9a3eb5.dll",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "c8fa5fc76cd6e7b6b01fb588422a38f2f5a938f543b87de85057eabc44654edc",
-      "expected_bytes": 12899844,
-      "inspected_at": "2026-12-15T12:02:15.849021+00:00",
+      "expected_sha256": "7140ec01d63b8fa8152c36c56f8ce96203923311b760e242b96483f14c321a3e",
+      "expected_bytes": 3071488,
+      "inspected_at": "2026-12-15T12:11:19.093889+00:00",
       "scanner_version": 1,
-      "current_sha256": "c8fa5fc76cd6e7b6b01fb588422a38f2f5a938f543b87de85057eabc44654edc",
-      "current_bytes": 12899844,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "current_sha256": "7140ec01d63b8fa8152c36c56f8ce96203923311b760e242b96483f14c321a3e",
+      "current_bytes": 3071488,
+      "format": "Windows PE executable or DLL",
       "notes": [
-        "Archive members require bounded listing; never extracted or executed.",
+        "Requires import-table/signature inspection; never executed.",
         "oversized_for_original_text_scanner"
       ],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libsyn-293ae6a05ca1b95f.rmeta",
+      "path": "native-module/target/release/deps/napi_derive-1b1c6432be9a3eb5.dll.exp",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "363e31e88479e1eaa0d04bbbc5e25c722d73a664b1124f464143af9edd91f18d",
-      "expected_bytes": 4936437,
-      "inspected_at": "2026-12-15T12:02:15.859136+00:00",
+      "expected_sha256": "0694a37f9dd0ba3d40d80651c74c8fd8fc72866b7c099fc417c3c1d3eb7a1ae3",
+      "expected_bytes": 1393,
+      "inspected_at": "2026-12-15T12:11:19.096578+00:00",
       "scanner_version": 1,
-      "current_sha256": "363e31e88479e1eaa0d04bbbc5e25c722d73a664b1124f464143af9edd91f18d",
-      "current_bytes": 4936437,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [
-        "oversized_for_original_text_scanner"
-      ],
+      "current_sha256": "0694a37f9dd0ba3d40d80651c74c8fd8fc72866b7c099fc417c3c1d3eb7a1ae3",
+      "current_bytes": 1393,
+      "format": "Native static-library/linker artifact (extension identified)",
+      "notes": [],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
     {
-      "path": "native-module/target/release/deps/libsyn-326d10f34a921883.rlib",
+      "path": "native-module/target/release/deps/napi_derive-1b1c6432be9a3eb5.dll.lib",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "584c7256ef2afc07edd2200bc023e8a53529c627b597abfc17a9cb3b8cf0dcef",
-      "expected_bytes": 8839344,
-      "inspected_at": "2026-12-15T12:02:15.863772+00:00",
+      "expected_sha256": "be27413851a1d3dc7a014a9b7b6a80afff233fa6490fec08aed8b0603c6b295a",
+      "expected_bytes": 2396,
+      "inspected_at": "2026-12-15T12:11:19.096728+00:00",
       "scanner_version": 1,
-      "current_sha256": "584c7256ef2afc07edd2200bc023e8a53529c627b597abfc17a9cb3b8cf0dcef",
-      "current_bytes": 8839344,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed.",
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/release/deps/libsyn-326d10f34a921883.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "f5eeb2e8828fdf7912e70e308715f8b4986be174ab35fba2136590d5f22546cf",
-      "expected_bytes": 2588458,
-      "inspected_at": "2026-12-15T12:02:15.871152+00:00",
-      "scanner_version": 1,
-      "current_sha256": "f5eeb2e8828fdf7912e70e308715f8b4986be174ab35fba2136590d5f22546cf",
-      "current_bytes": 2588458,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/release/deps/libsyn-4c3dce4adafeb8f9.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "fb104f890fd19894a87e3daf6c2459b7792f94ecc11eb09ec2bff37064ab7036",
-      "expected_bytes": 12910624,
-      "inspected_at": "2026-12-15T12:02:15.874148+00:00",
-      "scanner_version": 1,
-      "current_sha256": "fb104f890fd19894a87e3daf6c2459b7792f94ecc11eb09ec2bff37064ab7036",
-      "current_bytes": 12910624,
-      "format": "Unix ar archive (likely Rust .rlib or static library)",
-      "notes": [
-        "Archive members require bounded listing; never extracted or executed.",
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/release/deps/libsyn-4c3dce4adafeb8f9.rmeta",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "d0f79fcc5ceb68a1cf10b66fb3e701c8d78a7895d341b06d1ecce7eff719b745",
-      "expected_bytes": 4937577,
-      "inspected_at": "2026-12-15T12:02:15.884325+00:00",
-      "scanner_version": 1,
-      "current_sha256": "d0f79fcc5ceb68a1cf10b66fb3e701c8d78a7895d341b06d1ecce7eff719b745",
-      "current_bytes": 4937577,
-      "format": "Rust compiler metadata (extension identified)",
-      "notes": [
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "native-module/target/release/deps/libsynstructure-077adf9508a8ed17.rlib",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "8aac15b0be23276853c25cdaba19ff9d625aff2aa9568104a89bbf8a0dd66f2b",
-      "expected_bytes": 1331780,
-      "inspected_at": "2026-12-15T12:02:15.888933+00:00",
-      "scanner_version": 1,
-      "current_sha256": "8aac15b0be23276853c25cdaba19ff9d625aff2aa9568104a89bbf8a0dd66f2b",
-      "current_bytes": 1331780,
+      "current_sha256": "be27413851a1d3dc7a014a9b7b6a80afff233fa6490fec08aed8b0603c6b295a",
+      "current_bytes": 2396,
       "format": "Unix ar archive (likely Rust .rlib or static library)",
       "notes": [
         "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/deps/napi_derive-1b1c6432be9a3eb5.pdb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "c6b0713a1149f7742f156df107b0cd0cd79c85650309eed26a0e90510df5349c",
+      "expected_bytes": 3444736,
+      "inspected_at": "2026-12-15T12:11:19.096863+00:00",
+      "scanner_version": 1,
+      "current_sha256": "c6b0713a1149f7742f156df107b0cd0cd79c85650309eed26a0e90510df5349c",
+      "current_bytes": 3444736,
+      "format": "Microsoft PDB debug database",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/deps/napi_derive-df383d5ba4e1d9d2.dll",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "d086d7fc1e11561041504716e3e6ece98d71cc651e7cdf4ac2aeccc0ed339308",
+      "expected_bytes": 3120128,
+      "inspected_at": "2026-12-15T12:11:19.099820+00:00",
+      "scanner_version": 1,
+      "current_sha256": "d086d7fc1e11561041504716e3e6ece98d71cc651e7cdf4ac2aeccc0ed339308",
+      "current_bytes": 3120128,
+      "format": "Windows PE executable or DLL",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/deps/napi_derive-df383d5ba4e1d9d2.dll.exp",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "0226377730acc252f470c82cca15d416f912e442faa49c1c7838ffa2ca01c0ba",
+      "expected_bytes": 1393,
+      "inspected_at": "2026-12-15T12:11:19.102622+00:00",
+      "scanner_version": 1,
+      "current_sha256": "0226377730acc252f470c82cca15d416f912e442faa49c1c7838ffa2ca01c0ba",
+      "current_bytes": 1393,
+      "format": "Native static-library/linker artifact (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/deps/napi_derive-df383d5ba4e1d9d2.dll.lib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "184957a08d78020b17ecd09b340a1f0f59a383bdbf658dab6f3078ad108df246",
+      "expected_bytes": 2396,
+      "inspected_at": "2026-12-15T12:11:19.102774+00:00",
+      "scanner_version": 1,
+      "current_sha256": "184957a08d78020b17ecd09b340a1f0f59a383bdbf658dab6f3078ad108df246",
+      "current_bytes": 2396,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/deps/napi_derive-df383d5ba4e1d9d2.pdb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "d5ac723aacaf77708bb8e5465eedcb185626b50d3fc8e4f410856fd51a93a18f",
+      "expected_bytes": 3436544,
+      "inspected_at": "2026-12-15T12:11:19.102909+00:00",
+      "scanner_version": 1,
+      "current_sha256": "d5ac723aacaf77708bb8e5465eedcb185626b50d3fc8e4f410856fd51a93a18f",
+      "current_bytes": 3436544,
+      "format": "Microsoft PDB debug database",
+      "notes": [
+        "oversized_for_original_text_scanner"
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/deps/serde_derive-eac91dc971b26401.dll",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "a53d6c21b875f7a4191477c5e58cd585a20a3bd35c3601ca616fe6dd308a7a0e",
+      "expected_bytes": 2783744,
+      "inspected_at": "2026-12-15T12:11:19.106007+00:00",
+      "scanner_version": 1,
+      "current_sha256": "a53d6c21b875f7a4191477c5e58cd585a20a3bd35c3601ca616fe6dd308a7a0e",
+      "current_bytes": 2783744,
+      "format": "Windows PE executable or DLL",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/deps/serde_derive-eac91dc971b26401.dll.exp",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "e26c5934663d38464d2aebe316efc05adcc3ca5462377faab75aee211ff64851",
+      "expected_bytes": 1400,
+      "inspected_at": "2026-12-15T12:11:19.109097+00:00",
+      "scanner_version": 1,
+      "current_sha256": "e26c5934663d38464d2aebe316efc05adcc3ca5462377faab75aee211ff64851",
+      "current_bytes": 1400,
+      "format": "Native static-library/linker artifact (extension identified)",
+      "notes": [],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/deps/serde_derive-eac91dc971b26401.dll.lib",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "5878b3c1a4fa589ec56921231ae9dd18e9a5996a41ffe5bcf46d170785a959b4",
+      "expected_bytes": 2408,
+      "inspected_at": "2026-12-15T12:11:19.109372+00:00",
+      "scanner_version": 1,
+      "current_sha256": "5878b3c1a4fa589ec56921231ae9dd18e9a5996a41ffe5bcf46d170785a959b4",
+      "current_bytes": 2408,
+      "format": "Unix ar archive (likely Rust .rlib or static library)",
+      "notes": [
+        "Archive members require bounded listing; never extracted or executed."
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/deps/serde_derive-eac91dc971b26401.pdb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "7243ad1aba33495164c8a5172fe9d28d92ee4b8529fe966f32f8dcd2c222c5ca",
+      "expected_bytes": 3067904,
+      "inspected_at": "2026-12-15T12:11:19.109622+00:00",
+      "scanner_version": 1,
+      "current_sha256": "7243ad1aba33495164c8a5172fe9d28d92ee4b8529fe966f32f8dcd2c222c5ca",
+      "current_bytes": 3067904,
+      "format": "Microsoft PDB debug database",
+      "notes": [
+        "oversized_for_original_text_scanner"
       ],
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     }
