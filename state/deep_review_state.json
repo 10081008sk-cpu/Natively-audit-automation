@@ -1,8 +1,8 @@
 {
   "eligible_text_files": 869,
   "last_batch_processed": 100,
-  "last_run_at": "2026-12-15T15:44:34.557520+00:00",
-  "pending_text_files": 169,
+  "last_run_at": "2026-12-15T15:51:28.087798+00:00",
+  "pending_text_files": 69,
   "records": {
     ".github/FUNDING.yml": {
       "bytes": 906,
@@ -48614,6 +48614,179 @@
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "RULES_REVIEWED"
     },
+    "src/App.tsx": {
+      "bytes": 34745,
+      "expected_sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+      "findings": [
+        {
+          "line": 30,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 124,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 210,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 211,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 215,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 220,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 328,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 330,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 331,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 595,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 792,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 795,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 797,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 798,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 803,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 808,
+          "path": "src/App.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 16,
+      "line_count": 815,
+      "path": "src/App.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.310809+00:00",
+      "scanner_version": 1,
+      "sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/UI_comp/NativelyInterfaceStandalone.html": {
+      "bytes": 39512,
+      "expected_sha256": "265d9368e01e3073db4217c57a885f9b6c9c0818846fe14163d909f7c75c7a32",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 634,
+      "path": "src/UI_comp/NativelyInterfaceStandalone.html",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.068610+00:00",
+      "scanner_version": 1,
+      "sha256": "265d9368e01e3073db4217c57a885f9b6c9c0818846fe14163d909f7c75c7a32",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
     "src/_pages/Debug.tsx": {
       "bytes": 14770,
       "expected_sha256": "6db9f986d725793b2000e66841a94348f438fc378e423f9fdc0b2458b1635665",
@@ -48665,9 +48838,2856 @@
       "sha256": "f0cfb65ad47388cedb662a9ed25a8066c7e03872211342fd22d265f1399054d1",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "RULES_REVIEWED"
+    },
+    "src/components/AboutSection.tsx": {
+      "bytes": 23236,
+      "expected_sha256": "b7b610a8ba801def03d3f9708f34159b39b62178f5090c9c9d9f532631ce3d23",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 372,
+      "path": "src/components/AboutSection.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.339261+00:00",
+      "scanner_version": 1,
+      "sha256": "b7b610a8ba801def03d3f9708f34159b39b62178f5090c9c9d9f532631ce3d23",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/BrowserFallback.tsx": {
+      "bytes": 5962,
+      "expected_sha256": "7484ea6f0cf405f1eb4c8dbc22e4b75e88b8939e52a1c96486af9a75d9da1f57",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 89,
+      "path": "src/components/BrowserFallback.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.350282+00:00",
+      "scanner_version": 1,
+      "sha256": "7484ea6f0cf405f1eb4c8dbc22e4b75e88b8939e52a1c96486af9a75d9da1f57",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ChatLayout.tsx": {
+      "bytes": 8786,
+      "expected_sha256": "6b555498dc350e3836b87a64f56c293d0e37814fcdb59cdcaecf16041009e9a4",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 222,
+      "path": "src/components/ChatLayout.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.353315+00:00",
+      "scanner_version": 1,
+      "sha256": "6b555498dc350e3836b87a64f56c293d0e37814fcdb59cdcaecf16041009e9a4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/Cropper.tsx": {
+      "bytes": 12626,
+      "expected_sha256": "7e749ae3c8b2f0faa95c081ac4492e2b7f7613baa242b43d0b8b69da86513303",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 294,
+      "path": "src/components/Cropper.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.357597+00:00",
+      "scanner_version": 1,
+      "sha256": "7e749ae3c8b2f0faa95c081ac4492e2b7f7613baa242b43d0b8b69da86513303",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/EditableTextBlock.tsx": {
+      "bytes": 5145,
+      "expected_sha256": "c77805c1b3e57374d62855f79d5792bc7d5a498b216edbb9d6f49b1cd4c3c70f",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 150,
+      "path": "src/components/EditableTextBlock.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.367666+00:00",
+      "scanner_version": 1,
+      "sha256": "c77805c1b3e57374d62855f79d5792bc7d5a498b216edbb9d6f49b1cd4c3c70f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ErrorBoundary.tsx": {
+      "bytes": 8955,
+      "expected_sha256": "17d152fce256b5b22846d4337218018c1497cc3b2c7ad4fd8738d0335dc00779",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 253,
+      "path": "src/components/ErrorBoundary.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.370077+00:00",
+      "scanner_version": 1,
+      "sha256": "17d152fce256b5b22846d4337218018c1497cc3b2c7ad4fd8738d0335dc00779",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/FeatureSpotlight.tsx": {
+      "bytes": 18675,
+      "expected_sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+      "findings": [
+        {
+          "line": 11,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 28,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 65,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 127,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 129,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 179,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 182,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 183,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 194,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 226,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 237,
+          "path": "src/components/FeatureSpotlight.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 11,
+      "line_count": 352,
+      "path": "src/components/FeatureSpotlight.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.374149+00:00",
+      "scanner_version": 1,
+      "sha256": "7426f325c6adcfa9a96237456ff3c25025d99fe82ecde57d27828672699cacc2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/FollowUpEmailModal.tsx": {
+      "bytes": 14421,
+      "expected_sha256": "cc22a0ee173f4372b7e919f2e05edf9b41d2b120c46e85e07ca74fab37b0c2aa",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 285,
+      "path": "src/components/FollowUpEmailModal.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.383167+00:00",
+      "scanner_version": 1,
+      "sha256": "cc22a0ee173f4372b7e919f2e05edf9b41d2b120c46e85e07ca74fab37b0c2aa",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/GlobalChatOverlay.tsx": {
+      "bytes": 17062,
+      "expected_sha256": "4579e2dc35fd4b46e3aac6ed584b1d46f178362933e83f989df69e96e845ed5d",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 408,
+      "path": "src/components/GlobalChatOverlay.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.390225+00:00",
+      "scanner_version": 1,
+      "sha256": "4579e2dc35fd4b46e3aac6ed584b1d46f178362933e83f989df69e96e845ed5d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/KnowledgeBaseTab.tsx": {
+      "bytes": 18547,
+      "expected_sha256": "9f420af196aa81462ffc8705ae1f86cbb24d2665d61a59b9f2092da2979882f9",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 418,
+      "path": "src/components/KnowledgeBaseTab.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.397979+00:00",
+      "scanner_version": 1,
+      "sha256": "9f420af196aa81462ffc8705ae1f86cbb24d2665d61a59b9f2092da2979882f9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/Launcher.tsx": {
+      "bytes": 85509,
+      "expected_sha256": "50cf2c6a766901c0719f8390a455ce4058a84693d8fb60149841369384d15147",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 1207,
+      "path": "src/components/Launcher.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.406330+00:00",
+      "scanner_version": 1,
+      "sha256": "50cf2c6a766901c0719f8390a455ce4058a84693d8fb60149841369384d15147",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/LocalWhisperModelPanel.tsx": {
+      "bytes": 22374,
+      "expected_sha256": "23d2bd2d8768d8d3d97b1925238a913304d367567bbb7bbc0e6469f245398c1f",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 396,
+      "path": "src/components/LocalWhisperModelPanel.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.448217+00:00",
+      "scanner_version": 1,
+      "sha256": "23d2bd2d8768d8d3d97b1925238a913304d367567bbb7bbc0e6469f245398c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/MeetingChatOverlay.tsx": {
+      "bytes": 24014,
+      "expected_sha256": "9bd022dbee08f8ecf56179a13b48d60da94be68c27c7dcf67cfd0a63b2c41e42",
+      "findings": [
+        {
+          "line": 115,
+          "path": "src/components/MeetingChatOverlay.tsx",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "9bd022dbee08f8ecf56179a13b48d60da94be68c27c7dcf67cfd0a63b2c41e42",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 549,
+      "path": "src/components/MeetingChatOverlay.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.457709+00:00",
+      "scanner_version": 1,
+      "sha256": "9bd022dbee08f8ecf56179a13b48d60da94be68c27c7dcf67cfd0a63b2c41e42",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/MeetingDetails.tsx": {
+      "bytes": 42585,
+      "expected_sha256": "2ea6e3c5d43a4a21d6dc5b4a24f4c91065054c10fc24f962b5bb10e256ef0639",
+      "findings": [
+        {
+          "line": 551,
+          "path": "src/components/MeetingDetails.tsx",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "2ea6e3c5d43a4a21d6dc5b4a24f4c91065054c10fc24f962b5bb10e256ef0639",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 654,
+      "path": "src/components/MeetingDetails.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.467380+00:00",
+      "scanner_version": 1,
+      "sha256": "2ea6e3c5d43a4a21d6dc5b4a24f4c91065054c10fc24f962b5bb10e256ef0639",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ModelSelectorWindow.tsx": {
+      "bytes": 9057,
+      "expected_sha256": "ce9d63d2021abcce23d204f2ac742e166d62c52e187670435f2d6139e232c1bc",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 200,
+      "path": "src/components/ModelSelectorWindow.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.485337+00:00",
+      "scanner_version": 1,
+      "sha256": "ce9d63d2021abcce23d204f2ac742e166d62c52e187670435f2d6139e232c1bc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/NativelyInterface.tsx": {
+      "bytes": 121528,
+      "expected_sha256": "24387f4d47f462ee5c319f72371a7f9e39b4d478728f8f5ea11e35c2608f3643",
+      "findings": [
+        {
+          "line": 20,
+          "path": "src/components/NativelyInterface.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "24387f4d47f462ee5c319f72371a7f9e39b4d478728f8f5ea11e35c2608f3643",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 1801,
+      "path": "src/components/NativelyInterface.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.489157+00:00",
+      "scanner_version": 1,
+      "sha256": "24387f4d47f462ee5c319f72371a7f9e39b4d478728f8f5ea11e35c2608f3643",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/NativelyInterfaceCard.tsx": {
+      "bytes": 11513,
+      "expected_sha256": "3d2639e3cd0d6c330f2b0f5d25455f17d197ba4bca46011f3bea507b29ff5ab5",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 209,
+      "path": "src/components/NativelyInterfaceCard.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.545205+00:00",
+      "scanner_version": 1,
+      "sha256": "3d2639e3cd0d6c330f2b0f5d25455f17d197ba4bca46011f3bea507b29ff5ab5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/NativelyLogoMark.tsx": {
+      "bytes": 1631,
+      "expected_sha256": "569e3a56ca2dd9f8fb4bb07bfb9ed5a446ec2a028475d70ab12b312f50dad688",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 65,
+      "path": "src/components/NativelyLogoMark.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.550870+00:00",
+      "scanner_version": 1,
+      "sha256": "569e3a56ca2dd9f8fb4bb07bfb9ed5a446ec2a028475d70ab12b312f50dad688",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/NativelyQuotaBanner.tsx": {
+      "bytes": 5711,
+      "expected_sha256": "fc66dda1321f0a6a6ad0d5cb8ea8700a9041851bbef7f1bd823947d249c7854c",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 130,
+      "path": "src/components/NativelyQuotaBanner.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.551861+00:00",
+      "scanner_version": 1,
+      "sha256": "fc66dda1321f0a6a6ad0d5cb8ea8700a9041851bbef7f1bd823947d249c7854c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ProfileIntelligenceSettings.tsx": {
+      "bytes": 112135,
+      "expected_sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+      "findings": [
+        {
+          "line": 6,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 52,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 361,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 364,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 365,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 368,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 369,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 372,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 376,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 380,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 383,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 395,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 398,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 402,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 433,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 437,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 505,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 508,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 520,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 521,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 523,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 525,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 593,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 1460,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 1480,
+          "path": "src/components/ProfileIntelligenceSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 25,
+      "line_count": 1486,
+      "path": "src/components/ProfileIntelligenceSettings.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.564108+00:00",
+      "scanner_version": 1,
+      "sha256": "67e73cbb183f8ee414e253791e33029080d4e8bc66aceaf1871640782755c8c0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/Queue/QueueCommands.tsx": {
+      "bytes": 13834,
+      "expected_sha256": "607a8d044e88709dba8393a8fd5b600dd3cd6d967175587855ef3499641d3339",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 347,
+      "path": "src/components/Queue/QueueCommands.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.618948+00:00",
+      "scanner_version": 1,
+      "sha256": "607a8d044e88709dba8393a8fd5b600dd3cd6d967175587855ef3499641d3339",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/Queue/ScreenshotItem.tsx": {
+      "bytes": 1733,
+      "expected_sha256": "c9192c22a6a96c09a67feb699e3b834cccdc0d99011e4b2a44c9ca2ca7752b55",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 65,
+      "path": "src/components/Queue/ScreenshotItem.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.625155+00:00",
+      "scanner_version": 1,
+      "sha256": "c9192c22a6a96c09a67feb699e3b834cccdc0d99011e4b2a44c9ca2ca7752b55",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/Queue/ScreenshotQueue.tsx": {
+      "bytes": 855,
+      "expected_sha256": "f6b3480a999c4bd53c2160dc05e84b50d6d1517c18f656e94849c6033c2ce196",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 40,
+      "path": "src/components/Queue/ScreenshotQueue.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.626101+00:00",
+      "scanner_version": 1,
+      "sha256": "f6b3480a999c4bd53c2160dc05e84b50d6d1517c18f656e94849c6033c2ce196",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/SettingsOverlay.tsx": {
+      "bytes": 91498,
+      "expected_sha256": "826433b824b7f6e21b995af6a173a23c17d64ef657ea634f69e1713a5e855bd2",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 1624,
+      "path": "src/components/SettingsOverlay.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.778474+00:00",
+      "scanner_version": 1,
+      "sha256": "826433b824b7f6e21b995af6a173a23c17d64ef657ea634f69e1713a5e855bd2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/SettingsPopup.tsx": {
+      "bytes": 22637,
+      "expected_sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "findings": [
+        {
+          "line": 15,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 55,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 56,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 57,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 58,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 304,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 307,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 308,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 310,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 314,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 322,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 323,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 325,
+          "path": "src/components/SettingsPopup.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 13,
+      "line_count": 418,
+      "path": "src/components/SettingsPopup.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.819735+00:00",
+      "scanner_version": 1,
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/Solutions/SolutionCommands.tsx": {
+      "bytes": 11613,
+      "expected_sha256": "d249c7584adcd9c11f6b0f44c78b4641f765cabadd46da710bc8a5d096b885aa",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 259,
+      "path": "src/components/Solutions/SolutionCommands.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.829947+00:00",
+      "scanner_version": 1,
+      "sha256": "d249c7584adcd9c11f6b0f44c78b4641f765cabadd46da710bc8a5d096b885aa",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/StartupSequence.tsx": {
+      "bytes": 18273,
+      "expected_sha256": "a8b572436c23a3b170876fa9b423d2d0de899b0590190493d165db2a2c90900d",
+      "findings": [
+        {
+          "line": 31,
+          "path": "src/components/StartupSequence.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "a8b572436c23a3b170876fa9b423d2d0de899b0590190493d165db2a2c90900d",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 282,
+      "path": "src/components/StartupSequence.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.835337+00:00",
+      "scanner_version": 1,
+      "sha256": "a8b572436c23a3b170876fa9b423d2d0de899b0590190493d165db2a2c90900d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/SuggestionOverlay.tsx": {
+      "bytes": 6110,
+      "expected_sha256": "b6505155bc100ae846f6309a1568d3d91579b8ac4b93d14701d74d286ba69df3",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 160,
+      "path": "src/components/SuggestionOverlay.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.844393+00:00",
+      "scanner_version": 1,
+      "sha256": "b6505155bc100ae846f6309a1568d3d91579b8ac4b93d14701d74d286ba69df3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/SupportToaster.tsx": {
+      "bytes": 11940,
+      "expected_sha256": "9e7202a57b73c80b515657434d7e6bd29310053e9ba05e500a91dfd604a56e34",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 220,
+      "path": "src/components/SupportToaster.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.847331+00:00",
+      "scanner_version": 1,
+      "sha256": "9e7202a57b73c80b515657434d7e6bd29310053e9ba05e500a91dfd604a56e34",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/TopSearchPill.tsx": {
+      "bytes": 21028,
+      "expected_sha256": "418c43f2ed4077d2947becd6b6b91e2bdb539377331905da68ea8de5c343bc48",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 438,
+      "path": "src/components/TopSearchPill.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.853112+00:00",
+      "scanner_version": 1,
+      "sha256": "418c43f2ed4077d2947becd6b6b91e2bdb539377331905da68ea8de5c343bc48",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/UpdateBanner.tsx": {
+      "bytes": 5262,
+      "expected_sha256": "30aae43bd30e9a21fce39007e0ade153902569d86946d1c5191c8308f411186e",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 129,
+      "path": "src/components/UpdateBanner.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.918619+00:00",
+      "scanner_version": 1,
+      "sha256": "30aae43bd30e9a21fce39007e0ade153902569d86946d1c5191c8308f411186e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/UpdateModal.tsx": {
+      "bytes": 20717,
+      "expected_sha256": "59d63ddc787e6bc54361465db849a3712005fd515817a569d6e1bb9293476410",
+      "findings": [
+        {
+          "line": 146,
+          "path": "src/components/UpdateModal.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "59d63ddc787e6bc54361465db849a3712005fd515817a569d6e1bb9293476410",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 226,
+          "path": "src/components/UpdateModal.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "59d63ddc787e6bc54361465db849a3712005fd515817a569d6e1bb9293476410",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 2,
+      "line_count": 375,
+      "path": "src/components/UpdateModal.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.921089+00:00",
+      "scanner_version": 1,
+      "sha256": "59d63ddc787e6bc54361465db849a3712005fd515817a569d6e1bb9293476410",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/WindowControls.tsx": {
+      "bytes": 3008,
+      "expected_sha256": "b12d16d5ae3e12db4b891edc99b1d003796c7b7003f5c55e53c60b8d1b8663ce",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 77,
+      "path": "src/components/WindowControls.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.931419+00:00",
+      "scanner_version": 1,
+      "sha256": "b12d16d5ae3e12db4b891edc99b1d003796c7b7003f5c55e53c60b8d1b8663ce",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/dynamic-actions/DynamicActionBar.tsx": {
+      "bytes": 4478,
+      "expected_sha256": "cec8202898c00e3b387296fa64ba1898b8ef81aeb8202dea60ff710afcd5f1a1",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 115,
+      "path": "src/components/dynamic-actions/DynamicActionBar.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.363580+00:00",
+      "scanner_version": 1,
+      "sha256": "cec8202898c00e3b387296fa64ba1898b8ef81aeb8202dea60ff710afcd5f1a1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/dynamic-actions/DynamicActionCard.tsx": {
+      "bytes": 3624,
+      "expected_sha256": "cbe5f8abc94451131eccd1487ec804f3e6de06cd78d8a6c1194f3f90d0fa4936",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 93,
+      "path": "src/components/dynamic-actions/DynamicActionCard.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.365822+00:00",
+      "scanner_version": 1,
+      "sha256": "cbe5f8abc94451131eccd1487ec804f3e6de06cd78d8a6c1194f3f90d0fa4936",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/onboarding/PermissionsToaster.tsx": {
+      "bytes": 16915,
+      "expected_sha256": "dd47731703c789f0fc125c8a75cf14fb9ab16ff616e8358ee0d1148cb5d9b900",
+      "findings": [
+        {
+          "line": 5,
+          "path": "src/components/onboarding/PermissionsToaster.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "dd47731703c789f0fc125c8a75cf14fb9ab16ff616e8358ee0d1148cb5d9b900",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 355,
+      "path": "src/components/onboarding/PermissionsToaster.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.554750+00:00",
+      "scanner_version": 1,
+      "sha256": "dd47731703c789f0fc125c8a75cf14fb9ab16ff616e8358ee0d1148cb5d9b900",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/AIProvidersSettings.tsx": {
+      "bytes": 56052,
+      "expected_sha256": "5c4b49ac50e6e8c4b5771460bf1674809c21ff119758995ae087ae1dc0b4d887",
+      "findings": [
+        {
+          "line": 4,
+          "path": "src/components/settings/AIProvidersSettings.tsx",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "5c4b49ac50e6e8c4b5771460bf1674809c21ff119758995ae087ae1dc0b4d887",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 894,
+          "path": "src/components/settings/AIProvidersSettings.tsx",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "5c4b49ac50e6e8c4b5771460bf1674809c21ff119758995ae087ae1dc0b4d887",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 946,
+          "path": "src/components/settings/AIProvidersSettings.tsx",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "5c4b49ac50e6e8c4b5771460bf1674809c21ff119758995ae087ae1dc0b4d887",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 956,
+          "path": "src/components/settings/AIProvidersSettings.tsx",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "5c4b49ac50e6e8c4b5771460bf1674809c21ff119758995ae087ae1dc0b4d887",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 1047,
+      "path": "src/components/settings/AIProvidersSettings.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.626638+00:00",
+      "scanner_version": 1,
+      "sha256": "5c4b49ac50e6e8c4b5771460bf1674809c21ff119758995ae087ae1dc0b4d887",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/ExecutionEnginesSettings.tsx": {
+      "bytes": 15890,
+      "expected_sha256": "73e20926664134dfb35d184f7959ce0a1c43b885de05ae8e5d3fa23face62833",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 322,
+      "path": "src/components/settings/ExecutionEnginesSettings.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.651936+00:00",
+      "scanner_version": 1,
+      "sha256": "73e20926664134dfb35d184f7959ce0a1c43b885de05ae8e5d3fa23face62833",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/HelpSettings.tsx": {
+      "bytes": 137088,
+      "expected_sha256": "59b77e695c15f3e3bd4f7bda2b319dbe651ee46dd613a4394f2990140b19c6c9",
+      "findings": [
+        {
+          "line": 1202,
+          "path": "src/components/settings/HelpSettings.tsx",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "59b77e695c15f3e3bd4f7bda2b319dbe651ee46dd613a4394f2990140b19c6c9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 1498,
+          "path": "src/components/settings/HelpSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "59b77e695c15f3e3bd4f7bda2b319dbe651ee46dd613a4394f2990140b19c6c9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 1598,
+          "path": "src/components/settings/HelpSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "59b77e695c15f3e3bd4f7bda2b319dbe651ee46dd613a4394f2990140b19c6c9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 1636,
+          "path": "src/components/settings/HelpSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "59b77e695c15f3e3bd4f7bda2b319dbe651ee46dd613a4394f2990140b19c6c9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 1790,
+      "path": "src/components/settings/HelpSettings.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.659190+00:00",
+      "scanner_version": 1,
+      "sha256": "59b77e695c15f3e3bd4f7bda2b319dbe651ee46dd613a4394f2990140b19c6c9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/ModesSettings.tsx": {
+      "bytes": 425,
+      "expected_sha256": "1016927d898cdaec9f9ecdd22cc94361b6ac01e9550f3ccd23af45e40bd30615",
+      "findings": [
+        {
+          "line": 4,
+          "path": "src/components/settings/ModesSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1016927d898cdaec9f9ecdd22cc94361b6ac01e9550f3ccd23af45e40bd30615",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 5,
+          "path": "src/components/settings/ModesSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1016927d898cdaec9f9ecdd22cc94361b6ac01e9550f3ccd23af45e40bd30615",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 8,
+          "path": "src/components/settings/ModesSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1016927d898cdaec9f9ecdd22cc94361b6ac01e9550f3ccd23af45e40bd30615",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 11,
+          "path": "src/components/settings/ModesSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "1016927d898cdaec9f9ecdd22cc94361b6ac01e9550f3ccd23af45e40bd30615",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 11,
+      "path": "src/components/settings/ModesSettings.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.724276+00:00",
+      "scanner_version": 1,
+      "sha256": "1016927d898cdaec9f9ecdd22cc94361b6ac01e9550f3ccd23af45e40bd30615",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/NativelyApiSettings.tsx": {
+      "bytes": 49359,
+      "expected_sha256": "795101eeedf86a4b6a6809f86409faaa2149433897ab8df5da8e895ce357e8ec",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 857,
+      "path": "src/components/settings/NativelyApiSettings.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.724799+00:00",
+      "scanner_version": 1,
+      "sha256": "795101eeedf86a4b6a6809f86409faaa2149433897ab8df5da8e895ce357e8ec",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/NativelyProSettings.tsx": {
+      "bytes": 24076,
+      "expected_sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+      "findings": [
+        {
+          "line": 27,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 28,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 33,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 50,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 75,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 79,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 100,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 114,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 120,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 122,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 129,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 132,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 229,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 241,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 264,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 326,
+          "path": "src/components/settings/NativelyProSettings.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 16,
+      "line_count": 366,
+      "path": "src/components/settings/NativelyProSettings.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.747448+00:00",
+      "scanner_version": 1,
+      "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/PhoneMirrorSettings.tsx": {
+      "bytes": 14527,
+      "expected_sha256": "923d211e7b91516957cde9d7c9f38ecc6340314eb996f145bc5b698fca2091ee",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 266,
+      "path": "src/components/settings/PhoneMirrorSettings.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.758895+00:00",
+      "scanner_version": 1,
+      "sha256": "923d211e7b91516957cde9d7c9f38ecc6340314eb996f145bc5b698fca2091ee",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/ProviderCard.tsx": {
+      "bytes": 12771,
+      "expected_sha256": "aa10d9293dd4ec0ca6955e4029f5a8574bf89130b5229c091bd11297708b519a",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 269,
+      "path": "src/components/settings/ProviderCard.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.765899+00:00",
+      "scanner_version": 1,
+      "sha256": "aa10d9293dd4ec0ca6955e4029f5a8574bf89130b5229c091bd11297708b519a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/Sidebar.tsx": {
+      "bytes": 2786,
+      "expected_sha256": "c1f45902cae048dcefdf2820c3e8cdf21adc65e24731c005fb644f6258c635b5",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 49,
+      "path": "src/components/settings/Sidebar.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.771820+00:00",
+      "scanner_version": 1,
+      "sha256": "c1f45902cae048dcefdf2820c3e8cdf21adc65e24731c005fb644f6258c635b5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/settings/WhisperSettings.tsx": {
+      "bytes": 11442,
+      "expected_sha256": "0a80cfd0e482ec72de4a53706214e82409730782ae873ffe40e675ef552a6b88",
+      "findings": [
+        {
+          "line": 126,
+          "path": "src/components/settings/WhisperSettings.tsx",
+          "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+          "severity": "LOW",
+          "sha256": "0a80cfd0e482ec72de4a53706214e82409730782ae873ffe40e675ef552a6b88",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 270,
+      "path": "src/components/settings/WhisperSettings.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.773305+00:00",
+      "scanner_version": 1,
+      "sha256": "0a80cfd0e482ec72de4a53706214e82409730782ae873ffe40e675ef552a6b88",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/trial/FreeTrialBanner.tsx": {
+      "bytes": 5496,
+      "expected_sha256": "90aef3f68e2b8f37050166294b8cfb69a7d3a8776594bf5ac929e73324c46f93",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 136,
+      "path": "src/components/trial/FreeTrialBanner.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.863075+00:00",
+      "scanner_version": 1,
+      "sha256": "90aef3f68e2b8f37050166294b8cfb69a7d3a8776594bf5ac929e73324c46f93",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/trial/FreeTrialModal.tsx": {
+      "bytes": 26220,
+      "expected_sha256": "a5de5d0b311930491e8cbecf74c7909731266e0c7239c30cdca6c60c79f82fe1",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 558,
+      "path": "src/components/trial/FreeTrialModal.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.865820+00:00",
+      "scanner_version": 1,
+      "sha256": "a5de5d0b311930491e8cbecf74c7909731266e0c7239c30cdca6c60c79f82fe1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/trial/TrialPromoToaster.tsx": {
+      "bytes": 16614,
+      "expected_sha256": "64dafb616e57502f35a3a04caa7442170c85e41a7d8051acebd87eb01c934d31",
+      "findings": [
+        {
+          "line": 5,
+          "path": "src/components/trial/TrialPromoToaster.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "64dafb616e57502f35a3a04caa7442170c85e41a7d8051acebd87eb01c934d31",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 334,
+      "path": "src/components/trial/TrialPromoToaster.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.877650+00:00",
+      "scanner_version": 1,
+      "sha256": "64dafb616e57502f35a3a04caa7442170c85e41a7d8051acebd87eb01c934d31",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/ChannelCard.tsx": {
+      "bytes": 6670,
+      "expected_sha256": "88967be9fffc209c61db80e7bc9c09300f3fb0183c1b2308ccedb1c02f7d4578",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 151,
+      "path": "src/components/ui/ChannelCard.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.885614+00:00",
+      "scanner_version": 1,
+      "sha256": "88967be9fffc209c61db80e7bc9c09300f3fb0183c1b2308ccedb1c02f7d4578",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/ConnectCalendarButton.tsx": {
+      "bytes": 9588,
+      "expected_sha256": "79e7f584c04d0b74db72b4c723fe7cd41909cd2e689d44a93b4fca71b29457cc",
+      "findings": [
+        {
+          "line": 64,
+          "path": "src/components/ui/ConnectCalendarButton.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "79e7f584c04d0b74db72b4c723fe7cd41909cd2e689d44a93b4fca71b29457cc",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 1,
+      "line_count": 212,
+      "path": "src/components/ui/ConnectCalendarButton.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.888864+00:00",
+      "scanner_version": 1,
+      "sha256": "79e7f584c04d0b74db72b4c723fe7cd41909cd2e689d44a93b4fca71b29457cc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/GlassEffectLayer.tsx": {
+      "bytes": 5262,
+      "expected_sha256": "ee7a60f19908686610223b2667e97d6e1df61ffc06ca82c03d1e3c36b8253cc6",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 127,
+      "path": "src/components/ui/GlassEffectLayer.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.894535+00:00",
+      "scanner_version": 1,
+      "sha256": "ee7a60f19908686610223b2667e97d6e1df61ffc06ca82c03d1e3c36b8253cc6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/KeyBadge.tsx": {
+      "bytes": 1864,
+      "expected_sha256": "ececb7e7999b24a7f46f740be39c98594e02e08eec6e3eeb652cef25152479d7",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 51,
+      "path": "src/components/ui/KeyBadge.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.897107+00:00",
+      "scanner_version": 1,
+      "sha256": "ececb7e7999b24a7f46f740be39c98594e02e08eec6e3eeb652cef25152479d7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/KeyRecorder.tsx": {
+      "bytes": 3748,
+      "expected_sha256": "6f67b8cd52d1286f61ba2c556f621178699aaae45ff6cdcdedcc741fe1a37167",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 95,
+      "path": "src/components/ui/KeyRecorder.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.898170+00:00",
+      "scanner_version": 1,
+      "sha256": "6f67b8cd52d1286f61ba2c556f621178699aaae45ff6cdcdedcc741fe1a37167",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/ModelSelector.tsx": {
+      "bytes": 13172,
+      "expected_sha256": "ed1df58e427d1367c7d5ed494378bd6a3bf21a8d4445e9bb84c3ad08f3e131ae",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 253,
+      "path": "src/components/ui/ModelSelector.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.900056+00:00",
+      "scanner_version": 1,
+      "sha256": "ed1df58e427d1367c7d5ed494378bd6a3bf21a8d4445e9bb84c3ad08f3e131ae",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/RollingTranscript.tsx": {
+      "bytes": 18541,
+      "expected_sha256": "2ce0260f3b0d62486d04303742b33a62de1b5a73a437aa45cb6468ee776ccc01",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 319,
+      "path": "src/components/ui/RollingTranscript.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.906407+00:00",
+      "scanner_version": 1,
+      "sha256": "2ce0260f3b0d62486d04303742b33a62de1b5a73a437aa45cb6468ee776ccc01",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/TopPill.tsx": {
+      "bytes": 3154,
+      "expected_sha256": "aba3efbe5a6d85f762b6e781dd99bbe5f64918387cf923b4c7ab49ad32a99ea5",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 98,
+      "path": "src/components/ui/TopPill.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.917068+00:00",
+      "scanner_version": 1,
+      "sha256": "aba3efbe5a6d85f762b6e781dd99bbe5f64918387cf923b4c7ab49ad32a99ea5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/card.tsx": {
+      "bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 0,
+      "path": "src/components/ui/card.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.885424+00:00",
+      "scanner_version": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/dialog.tsx": {
+      "bytes": 1405,
+      "expected_sha256": "d3eaab2195ff501e65ee35e5e61f1589a4d799faa499efcc359118d8aa046dbe",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 46,
+      "path": "src/components/ui/dialog.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.893750+00:00",
+      "scanner_version": 1,
+      "sha256": "d3eaab2195ff501e65ee35e5e61f1589a4d799faa499efcc359118d8aa046dbe",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/components/ui/toast.tsx": {
+      "bytes": 3413,
+      "expected_sha256": "28c956ee85cc78dccd07f47634d3c0e406fc7aa451ddffb4dd521da126729329",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 120,
+      "path": "src/components/ui/toast.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.915464+00:00",
+      "scanner_version": 1,
+      "sha256": "28c956ee85cc78dccd07f47634d3c0e406fc7aa451ddffb4dd521da126729329",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/config/languages.ts": {
+      "bytes": 921,
+      "expected_sha256": "97b0fd104477e2485e01233c0da02cd875618f84cf2bad4a2782388db9fc874d",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 34,
+      "path": "src/config/languages.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.932999+00:00",
+      "scanner_version": 1,
+      "sha256": "97b0fd104477e2485e01233c0da02cd875618f84cf2bad4a2782388db9fc874d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/config/stt.constants.ts": {
+      "bytes": 5018,
+      "expected_sha256": "57860533a8e9bf55533c2460952296b61b4c1b6247547c8748f82a300a6820d5",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 142,
+      "path": "src/config/stt.constants.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.933583+00:00",
+      "scanner_version": 1,
+      "sha256": "57860533a8e9bf55533c2460952296b61b4c1b6247547c8748f82a300a6820d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/config/urls.ts": {
+      "bytes": 811,
+      "expected_sha256": "d90a97846f9486d97b5e1bbf5e562f1486ecc8628a8528629263e11ef0cc3d2f",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 19,
+      "path": "src/config/urls.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.935917+00:00",
+      "scanner_version": 1,
+      "sha256": "d90a97846f9486d97b5e1bbf5e562f1486ecc8628a8528629263e11ef0cc3d2f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/font/Inter-4.1/LICENSE.txt": {
+      "bytes": 4380,
+      "expected_sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "findings": [
+        {
+          "line": 3,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 4,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 8,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 12,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 23,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 24,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 29,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 57,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 74,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 75,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 76,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 80,
+          "path": "src/font/Inter-4.1/LICENSE.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 12,
+      "line_count": 92,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.939379+00:00",
+      "scanner_version": 1,
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/font/Inter-4.1/help.txt": {
+      "bytes": 5813,
+      "expected_sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "findings": [
+        {
+          "line": 11,
+          "path": "src/font/Inter-4.1/help.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 146,
+          "path": "src/font/Inter-4.1/help.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 149,
+          "path": "src/font/Inter-4.1/help.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 150,
+          "path": "src/font/Inter-4.1/help.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 155,
+          "path": "src/font/Inter-4.1/help.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 156,
+          "path": "src/font/Inter-4.1/help.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 160,
+          "path": "src/font/Inter-4.1/help.txt",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 7,
+      "line_count": 165,
+      "path": "src/font/Inter-4.1/help.txt",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.936478+00:00",
+      "scanner_version": 1,
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/font/Inter-4.1/web/inter.css": {
+      "bytes": 10510,
+      "expected_sha256": "868d674eb57814ea39415af15132b4077ccdc081b1c8e15cf31e652e12bf3cc9",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 148,
+      "path": "src/font/Inter-4.1/web/inter.css",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.941528+00:00",
+      "scanner_version": 1,
+      "sha256": "868d674eb57814ea39415af15132b4077ccdc081b1c8e15cf31e652e12bf3cc9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/hooks/useLazyLoad.ts": {
+      "bytes": 1016,
+      "expected_sha256": "204694b0d59b68f6466e7abcc94a18084aadd8ff1f1716fe57da2cbaf93933e1",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 39,
+      "path": "src/hooks/useLazyLoad.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.946329+00:00",
+      "scanner_version": 1,
+      "sha256": "204694b0d59b68f6466e7abcc94a18084aadd8ff1f1716fe57da2cbaf93933e1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/hooks/useResolvedTheme.ts": {
+      "bytes": 1149,
+      "expected_sha256": "1b62779cde9374b00903459f17438bf06c6dfd24bc118e2a7b4d7578d38ba95b",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 34,
+      "path": "src/hooks/useResolvedTheme.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.946921+00:00",
+      "scanner_version": 1,
+      "sha256": "1b62779cde9374b00903459f17438bf06c6dfd24bc118e2a7b4d7578d38ba95b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/hooks/useShortcuts.ts": {
+      "bytes": 13945,
+      "expected_sha256": "701dbc869671ee2519540d6b37e269865872eaeb7ceaa45e184a712cf7302dcf",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 318,
+      "path": "src/hooks/useShortcuts.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.947590+00:00",
+      "scanner_version": 1,
+      "sha256": "701dbc869671ee2519540d6b37e269865872eaeb7ceaa45e184a712cf7302dcf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/hooks/useStreamBuffer.ts": {
+      "bytes": 1987,
+      "expected_sha256": "46f22d4db83077d6996fc9d46f89eddd3b9ab998d46796b7f64fdd6849889a78",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 59,
+      "path": "src/hooks/useStreamBuffer.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.953815+00:00",
+      "scanner_version": 1,
+      "sha256": "46f22d4db83077d6996fc9d46f89eddd3b9ab998d46796b7f64fdd6849889a78",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/index.css": {
+      "bytes": 34134,
+      "expected_sha256": "4780ad074937640b5bc49126ef6a71dc5bfa5f947c88834f282db0ce19270afc",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 1159,
+      "path": "src/index.css",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.954866+00:00",
+      "scanner_version": 1,
+      "sha256": "4780ad074937640b5bc49126ef6a71dc5bfa5f947c88834f282db0ce19270afc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/lib/analytics/analytics.service.ts": {
+      "bytes": 7562,
+      "expected_sha256": "546917aa8312d13016cc26d1633aac86547444a25ee2c73c174d905ee7f502a0",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 259,
+      "path": "src/lib/analytics/analytics.service.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.974174+00:00",
+      "scanner_version": 1,
+      "sha256": "546917aa8312d13016cc26d1633aac86547444a25ee2c73c174d905ee7f502a0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/lib/curl-validator.ts": {
+      "bytes": 1074,
+      "expected_sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "findings": [
+        {
+          "line": 1,
+          "path": "src/lib/curl-validator.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 9,
+          "path": "src/lib/curl-validator.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 10,
+          "path": "src/lib/curl-validator.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 14,
+          "path": "src/lib/curl-validator.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 15,
+          "path": "src/lib/curl-validator.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 18,
+          "path": "src/lib/curl-validator.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 23,
+          "path": "src/lib/curl-validator.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 26,
+          "path": "src/lib/curl-validator.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 8,
+      "line_count": 41,
+      "path": "src/lib/curl-validator.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.978968+00:00",
+      "scanner_version": 1,
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/lib/featureFlags.ts": {
+      "bytes": 568,
+      "expected_sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+      "findings": [
+        {
+          "line": 4,
+          "path": "src/lib/featureFlags.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 6,
+          "path": "src/lib/featureFlags.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 8,
+          "path": "src/lib/featureFlags.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 9,
+          "path": "src/lib/featureFlags.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 14,
+          "path": "src/lib/featureFlags.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 5,
+      "line_count": 16,
+      "path": "src/lib/featureFlags.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.979684+00:00",
+      "scanner_version": 1,
+      "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/lib/glassDisplacementMap.ts": {
+      "bytes": 6060,
+      "expected_sha256": "954d176f36fd79d68ced10cb28f036a5172238c9972f25ff15baa5a8fe532800",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 2,
+      "path": "src/lib/glassDisplacementMap.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.980100+00:00",
+      "scanner_version": 1,
+      "sha256": "954d176f36fd79d68ced10cb28f036a5172238c9972f25ff15baa5a8fe532800",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/lib/meetingInterfaceTheme.ts": {
+      "bytes": 454,
+      "expected_sha256": "c8597902ead7bfa7528d4f066e1e8fac6aebcc1350b30a0232973c4dddcdea7f",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 12,
+      "path": "src/lib/meetingInterfaceTheme.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.982283+00:00",
+      "scanner_version": 1,
+      "sha256": "c8597902ead7bfa7528d4f066e1e8fac6aebcc1350b30a0232973c4dddcdea7f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/lib/overlayAppearance.ts": {
+      "bytes": 8057,
+      "expected_sha256": "6f87505ec43ce7d65e10142d5036a998b6afa00ad4218492ea2e712b31fbea1e",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 170,
+      "path": "src/lib/overlayAppearance.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.982676+00:00",
+      "scanner_version": 1,
+      "sha256": "6f87505ec43ce7d65e10142d5036a998b6afa00ad4218492ea2e712b31fbea1e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/lib/sttErrorMapper.ts": {
+      "bytes": 4982,
+      "expected_sha256": "190bfc7409bd8d3ceebdec54f3b6c39761dc0a8b18e9c94aaac1013b07d55c60",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 158,
+      "path": "src/lib/sttErrorMapper.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.986289+00:00",
+      "scanner_version": 1,
+      "sha256": "190bfc7409bd8d3ceebdec54f3b6c39761dc0a8b18e9c94aaac1013b07d55c60",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/lib/utils.ts": {
+      "bytes": 123,
+      "expected_sha256": "94a85b9a68173d8b4ee964e6a55c661c564f1d57a3dbcec199d4939815f3537a",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 5,
+      "path": "src/lib/utils.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.988649+00:00",
+      "scanner_version": 1,
+      "sha256": "94a85b9a68173d8b4ee964e6a55c661c564f1d57a3dbcec199d4939815f3537a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main.tsx": {
+      "bytes": 2283,
+      "expected_sha256": "8a7932f730ecd450443640bda8f414c859629114a107d7bd61f382766d650929",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 65,
+      "path": "src/main.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.988873+00:00",
+      "scanner_version": 1,
+      "sha256": "8a7932f730ecd450443640bda8f414c859629114a107d7bd61f382766d650929",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main/db/database.ts": {
+      "bytes": 18528,
+      "expected_sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+      "findings": [
+        {
+          "line": 104,
+          "path": "src/main/db/database.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 252,
+          "path": "src/main/db/database.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 276,
+          "path": "src/main/db/database.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 559,
+          "path": "src/main/db/database.ts",
+          "rule": "SHELL_OR_PROCESS_EXECUTION",
+          "severity": "HIGH",
+          "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 607,
+      "path": "src/main/db/database.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.990040+00:00",
+      "scanner_version": 1,
+      "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main/services/CircuitBreaker.ts": {
+      "bytes": 4466,
+      "expected_sha256": "1c943b5af333c21b414c4f05f87947aff48184c0d47a1ccc0e8f8858c4da2721",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 175,
+      "path": "src/main/services/CircuitBreaker.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.997906+00:00",
+      "scanner_version": 1,
+      "sha256": "1c943b5af333c21b414c4f05f87947aff48184c0d47a1ccc0e8f8858c4da2721",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main/services/IntelligentRouter.ts": {
+      "bytes": 15031,
+      "expected_sha256": "37df2b86d07ac7e110c5859e0e459bba8ec30ecca913267c127aa8da9dd542e1",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 476,
+      "path": "src/main/services/IntelligentRouter.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:27.999996+00:00",
+      "scanner_version": 1,
+      "sha256": "37df2b86d07ac7e110c5859e0e459bba8ec30ecca913267c127aa8da9dd542e1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main/services/KnowledgeBase.ts": {
+      "bytes": 15887,
+      "expected_sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+      "findings": [
+        {
+          "line": 43,
+          "path": "src/main/services/KnowledgeBase.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 71,
+          "path": "src/main/services/KnowledgeBase.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 480,
+          "path": "src/main/services/KnowledgeBase.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 481,
+          "path": "src/main/services/KnowledgeBase.ts",
+          "rule": "FILESYSTEM_WRITE_OR_DELETE",
+          "severity": "MEDIUM",
+          "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 4,
+      "line_count": 533,
+      "path": "src/main/services/KnowledgeBase.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.006420+00:00",
+      "scanner_version": 1,
+      "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main/services/KnowledgeBaseParser.ts": {
+      "bytes": 19053,
+      "expected_sha256": "d3e13c2647c6f9df8c8fef084ade8c1f163c25f9d515f5744370f626358122ee",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 612,
+      "path": "src/main/services/KnowledgeBaseParser.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.014130+00:00",
+      "scanner_version": 1,
+      "sha256": "d3e13c2647c6f9df8c8fef084ade8c1f163c25f9d515f5744370f626358122ee",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main/services/NLPMatcher.ts": {
+      "bytes": 14701,
+      "expected_sha256": "cc5ad43475fdc441edc5158174cadb3adccf059f2414df4f6d7926cd7c027459",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 455,
+      "path": "src/main/services/NLPMatcher.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.022712+00:00",
+      "scanner_version": 1,
+      "sha256": "cc5ad43475fdc441edc5158174cadb3adccf059f2414df4f6d7926cd7c027459",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main/services/OrchestratorService.ts": {
+      "bytes": 20051,
+      "expected_sha256": "a087081c6c0a8716f10d9d3f86fafc39cb911de2d086c3c5515aada8cf1a7c32",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 661,
+      "path": "src/main/services/OrchestratorService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.029281+00:00",
+      "scanner_version": 1,
+      "sha256": "a087081c6c0a8716f10d9d3f86fafc39cb911de2d086c3c5515aada8cf1a7c32",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main/services/SherpaAutoService.ts": {
+      "bytes": 11348,
+      "expected_sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "findings": [
+        {
+          "line": 123,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 124,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 128,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 129,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 132,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 135,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 137,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 153,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 183,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 184,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 188,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 212,
+          "path": "src/main/services/SherpaAutoService.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 12,
+      "line_count": 363,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.037619+00:00",
+      "scanner_version": 1,
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/main/services/SpeechProviderValidator.ts": {
+      "bytes": 21816,
+      "expected_sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854",
+      "findings": [
+        {
+          "line": 8,
+          "path": "src/main/services/SpeechProviderValidator.ts",
+          "rule": "CURL_OR_EXTERNAL_COMMAND",
+          "severity": "MEDIUM",
+          "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 225,
+          "path": "src/main/services/SpeechProviderValidator.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 242,
+          "path": "src/main/services/SpeechProviderValidator.ts",
+          "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+          "severity": "LOW",
+          "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 784,
+      "path": "src/main/services/SpeechProviderValidator.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.042636+00:00",
+      "scanner_version": 1,
+      "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/premium/index.tsx": {
+      "bytes": 4014,
+      "expected_sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "findings": [
+        {
+          "line": 2,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 4,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 5,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 15,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 28,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 30,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 34,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 38,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 42,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 46,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 50,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 54,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 58,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 62,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 66,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 70,
+          "path": "src/premium/index.tsx",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 16,
+      "line_count": 112,
+      "path": "src/premium/index.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.051840+00:00",
+      "scanner_version": 1,
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/types/audio.ts": {
+      "bytes": 70,
+      "expected_sha256": "4be857a7b79be3c78580af0fbdbfe36d9a8458fcb2eb7150897a3bdcf25c864b",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 4,
+      "path": "src/types/audio.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.053582+00:00",
+      "scanner_version": 1,
+      "sha256": "4be857a7b79be3c78580af0fbdbfe36d9a8458fcb2eb7150897a3bdcf25c864b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/types/electron.d.ts": {
+      "bytes": 34820,
+      "expected_sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
+      "findings": [
+        {
+          "line": 423,
+          "path": "src/types/electron.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 426,
+          "path": "src/types/electron.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        },
+        {
+          "line": 429,
+          "path": "src/types/electron.d.ts",
+          "rule": "LICENSE_OR_PREMIUM_GATE",
+          "severity": "MEDIUM",
+          "sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
+          "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+          "triage": "UNVERIFIED_HEURISTIC"
+        }
+      ],
+      "heuristic_indicator_count": 3,
+      "line_count": 512,
+      "path": "src/types/electron.d.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.053783+00:00",
+      "scanner_version": 1,
+      "sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/types/index.tsx": {
+      "bytes": 314,
+      "expected_sha256": "fcda1cb70f86cf564963cd62dda483af327c8f59d4f489073e807e30afe81010",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 15,
+      "path": "src/types/index.tsx",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.066514+00:00",
+      "scanner_version": 1,
+      "sha256": "fcda1cb70f86cf564963cd62dda483af327c8f59d4f489073e807e30afe81010",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/types/rehype-katex.d.ts": {
+      "bytes": 90,
+      "expected_sha256": "a76928316b64166da5094bd8aa4cb421650537be05de0079b756c97e0bbf11b1",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 4,
+      "path": "src/types/rehype-katex.d.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.066787+00:00",
+      "scanner_version": 1,
+      "sha256": "a76928316b64166da5094bd8aa4cb421650537be05de0079b756c97e0bbf11b1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/types/sherpa-onnx-node.d.ts": {
+      "bytes": 2915,
+      "expected_sha256": "a710eafd385265116fcc95e7f16cb913a6b980438720ca0e18e2f57e91d466f3",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 114,
+      "path": "src/types/sherpa-onnx-node.d.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.066955+00:00",
+      "scanner_version": 1,
+      "sha256": "a710eafd385265116fcc95e7f16cb913a6b980438720ca0e18e2f57e91d466f3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/types/solutions.ts": {
+      "bytes": 792,
+      "expected_sha256": "1215de71db3a306f4f44907e3465ace32d8169ce581ede7f8c7d88084cd8033e",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 32,
+      "path": "src/types/solutions.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.068151+00:00",
+      "scanner_version": 1,
+      "sha256": "1215de71db3a306f4f44907e3465ace32d8169ce581ede7f8c7d88084cd8033e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/utils/keyboardUtils.ts": {
+      "bytes": 3483,
+      "expected_sha256": "8fc6aeddf9ac939d0cff1360881785b0eaeac4f17a787e0fc5964a1ec49912df",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 106,
+      "path": "src/utils/keyboardUtils.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.085203+00:00",
+      "scanner_version": 1,
+      "sha256": "8fc6aeddf9ac939d0cff1360881785b0eaeac4f17a787e0fc5964a1ec49912df",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
+    },
+    "src/utils/modelUtils.ts": {
+      "bytes": 2196,
+      "expected_sha256": "10386b115fbbb2094b2136dd067c2f6ebf1948848c4e9545a80b865de1684f82",
+      "findings": [],
+      "heuristic_indicator_count": 0,
+      "line_count": 65,
+      "path": "src/utils/modelUtils.ts",
+      "review_stage": "RULE_BASED_STATIC_REVIEW",
+      "reviewed_at": "2026-12-15T15:51:28.086740+00:00",
+      "scanner_version": 1,
+      "sha256": "10386b115fbbb2094b2136dd067c2f6ebf1948848c4e9545a80b865de1684f82",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "RULES_REVIEWED"
     }
   },
-  "rules_reviewed_count": 700,
+  "rules_reviewed_count": 800,
   "scanner_version": 1,
   "schema": 1,
   "semantic_audit_complete": false,
