@@ -1,0 +1,34 @@
+name: Audit Automation Validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/**"
+  push:
+    branches: [audit-speedup-evidence-mapping]
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout automation repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile audit scripts
+        run: python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py
+      - name: Run architecture evidence tests
+        run: python -m unittest discover -s tests -v
