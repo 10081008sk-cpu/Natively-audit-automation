@@ -1,7 +1,10 @@
 {
+  "architecture_evidence_complete": false,
+  "architecture_mapped_files": 150,
+  "architecture_pending_files": 719,
   "baseline_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
   "baseline_inventory_count": 2922,
-  "blocker_count": 5857,
+  "blocker_count": 5858,
   "blockers": [
     "Baseline has not been explicitly approved for this audit cycle.",
     "Missing acceptable audit disposition: .env.example",
@@ -5848,6 +5851,7 @@
     "Missing review evidence reference: vite.config.mts",
     "Missing acceptable audit disposition: worker-script/node/index.js",
     "Missing review evidence reference: worker-script/node/index.js",
+    "Architecture evidence mapping is incomplete; pending files remain.",
     "Missing evidence-backed review-area sign-off: audio_stt_models_native_binaries",
     "Missing evidence-backed review-area sign-off: authentication_licensing_entitlements",
     "Missing evidence-backed review-area sign-off: build_test_packaging_release",
@@ -5862,7 +5866,7 @@
     "Missing evidence-backed review-area sign-off: regression_validation"
   ],
   "file_dispositions_complete": 0,
-  "generated_at_utc": "2026-12-15T18:14:16.777700+00:00",
+  "generated_at_utc": "2026-12-15T18:18:45.745247+00:00",
   "live_hashes_verified": 2922,
   "manifest_path_count": 2922,
   "required_review_areas": 12,
