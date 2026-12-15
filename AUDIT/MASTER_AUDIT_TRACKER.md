@@ -4,13 +4,13 @@
 - Branch: source-audit-NativelyTrial-1
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Total inventory paths: 2922
-- Current inventory-cycle progress: 800 / 2922 (27.4%)
+- Current inventory-cycle progress: 1000 / 2922 (34.2%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 600–800
-- Last run (UTC): 2026-12-15T18:24:42.471984+00:00
+- Last batch: 800–1000
+- Last run (UTC): 2026-12-15T18:31:42.002811+00:00
 - Inventory cycle complete: False
 - Heuristic indicators: 7
 
@@ -51,19 +51,19 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-15T18:24:42.796916+00:00
+- Last run (UTC): 2026-12-15T18:31:42.390308+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
 
 - Eligible text files: 869
-- Mapped files: 450
-- Pending files: 419
+- Mapped files: 600
+- Pending files: 269
 - Processed but unresolved files: 0
 - Local import edges: 430
 - Candidate cross-file call edges: 1893
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 150
-- Last run (UTC): 2026-12-15T18:24:43.040636+00:00
+- Last run (UTC): 2026-12-15T18:31:42.622377+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
