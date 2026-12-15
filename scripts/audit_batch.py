@@ -93,7 +93,8 @@ def write_tracker(files, records, commit, state, findings):
         "- Branch: source-audit-NativelyTrial-1",
         f"- Source commit: {commit}",
         f"- Total inventory paths: {len(files)}",
-        f"- Static-reviewed and hash-verified: {static_count}",
+        f"- Current inventory-cycle progress: {state.get('next_index', 0)} / {len(files)} ({(100 * state.get('next_index', 0) / len(files)) if files else 100:.1f}%)",
+        f"- Static-reviewed and hash-verified (cumulative status): {static_count}",
         f"- Blocked from text scanning and hash-verified: {blocked_total}",
         f"- Pending revalidation: {pending}",
         f"- Not started: {not_started}",
@@ -223,6 +224,8 @@ def main():
 
     state.update({
         "source_commit": commit, "total_files": len(files), "next_index": next_index,
+        "inventory_cycle_processed_count": next_index,
+        "inventory_cycle_progress_percent": round((100 * next_index / len(files)), 1) if files else 100.0,
         "last_batch_start": start, "last_batch_end": next_index,
         "last_run_at": datetime.now(timezone.utc).isoformat(),
         "inventory_complete": complete, "files": records,
@@ -240,6 +243,7 @@ def main():
     SUMMARY.write_text(
         "# Latest automated batch\n\n"
         f"- Source commit: {commit}\n- Files in source root: {len(files)}\n"
+        f"- Current inventory-cycle progress: {next_index}/{len(files)} ({(100 * next_index / len(files)) if files else 100:.1f}%)\n"
         f"- Batch processed: {processed} (indices {start}–{next_index})\n"
         f"- Hash revalidated and carried forward: {revalidated}\n"
         f"- Files rescanned: {rescanned}\n"
