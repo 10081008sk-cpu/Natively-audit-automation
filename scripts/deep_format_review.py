@@ -7,6 +7,7 @@ import hashlib
 import json
 import math
 import os
+import re
 import shutil
 import struct
 import subprocess
@@ -122,22 +123,19 @@ def inspect_one(rel: str, expected_sha: str, expected_bytes: int) -> dict:
         elif not file_info.get("available"):
             result["notes"].append("The 'file' utility is unavailable; only hash/header/entropy checks ran.")
 
-        # Never persist extracted strings: they may contain credentials or personal data.
-        strings = run_tool("strings", ["-a", "-n", "8"], path)
-        if strings.get("available") and not strings.get("timed_out"):
-            text = strings.pop("output", "")
-            result["strings_scan"] = {
-                "tool_available": True,
-                "visible_string_count": len(text.splitlines()),
-                "credential_keyword_indicators": sum(
-                    1 for line in text.lower().splitlines()
-                    if any(word in line for word in ("api_key", "access_token", "client_secret", "password", "private key"))
-                ),
-                "raw_strings_saved": False,
-                "truncated": strings.get("truncated", False),
-            }
-        else:
-            result["strings_scan"] = {"tool_available": strings.get("available", False), "timed_out": strings.get("timed_out", False), "raw_strings_saved": False}
+        # Inspect printable runs only in the bounded 1 MiB sample; never persist raw strings.
+        printable_runs = re.findall(rb"[\x20-\x7e]{8,}", head)
+        lowered_runs = [item.lower() for item in printable_runs]
+        result["strings_scan"] = {
+            "sampled_bytes": len(head),
+            "printable_run_count_in_sample": len(printable_runs),
+            "credential_keyword_indicators_in_sample": sum(
+                1 for item in lowered_runs
+                if any(word in item for word in (b"api_key", b"access_token", b"client_secret", b"password", b"private key"))
+            ),
+            "raw_strings_saved": False,
+            "full_file_strings_extracted": False,
+        }
 
         tool_names = [v for v in result["tools"].values() if isinstance(v, dict)]
         if file_info.get("available") and file_info.get("exit_code") == 0:
