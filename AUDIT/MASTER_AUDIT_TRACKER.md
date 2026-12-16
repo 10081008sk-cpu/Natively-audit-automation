@@ -7,13 +7,13 @@
 - Hash-verified inventory coverage: 2922 / 2922
 - Last full inventory pass completed (UTC): 2026-12-16T13:02:06.168651+00:00
 - Current inventory pass type: REVALIDATION
-- Current pass cursor: 800 / 2922 (27.4%)
+- Current pass cursor: 1200 / 2922 (41.1%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 400–800
-- Last run (UTC): 2026-12-16T13:09:02.115889+00:00
+- Last batch: 800–1200
+- Last run (UTC): 2026-12-16T13:09:53.507228+00:00
 - Current inventory pass complete: False
 - Heuristic indicators: 0
 - Evidence-backed file dispositions: 1
@@ -51,17 +51,6 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - FORMAT_IDENTIFIED_METADATA_ONLY: 210
 - FORMAT_UNRESOLVED: 305
 
-## Legacy report reconciliation — 2026-12-16
-
-- Historical reports reconciled: 6 (Module 02A, 03, 04, 04A, 04B, 04C); originals remain unchanged in `natively-private-work`.
-- Historical path references: 78; current source-manifest matches: 69; dependency/generated/backup references outside the manifest: 9.
-- `HISTORICAL_REVIEW_VERIFIED`: 17 paths (exact SHA-256 match).
-- `NEEDS_REVALIDATION`: 61 references, including 1 known SHA-256 mismatch and 9 references outside the current source manifest.
-- Additional unresolved reference: `preload/index.js` (two possible targets; excluded from the 78 until resolved).
-- Reconciliation details: `AUDIT/LEGACY_REPORT_RECONCILIATION.md`; path ledger: `AUDIT/LEGACY_PATH_RECONCILIATION.csv`.
-- Original findings and line references remain preserved in the linked reports; no old report was overwritten.
-- Source remains read-only. Approved baseline: `e28476ffbeb21698f44a8eaa726e90ba803cc84d`.
-
 ## Incremental rule-based review
 
 - Eligible text files: 869
@@ -69,7 +58,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T13:09:02.511720+00:00
+- Last run (UTC): 2026-12-16T13:09:54.302140+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -83,5 +72,5 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T13:09:02.678472+00:00
+- Last run (UTC): 2026-12-16T13:09:54.688838+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
