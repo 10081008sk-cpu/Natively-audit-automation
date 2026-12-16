@@ -281,6 +281,8 @@ def inspect_one(rel: str, expected_sha: str, expected_bytes: int) -> dict:
             result["status"] = "DEEP_STATIC_METADATA_CAPTURED"
         else:
             result["status"] = "DEEP_INSPECTION_LIMITED"
+        if result.get("onnx_metadata", {}).get("parse_error"):
+            result["status"] = "DEEP_INSPECTION_LIMITED"
         if any(t.get("timed_out") for t in tool_names):
             result["notes"].append("One or more metadata tools timed out; follow-up required.")
         result["notes"].append("Static metadata only. No binary was executed, loaded, extracted, or declared safe.")
