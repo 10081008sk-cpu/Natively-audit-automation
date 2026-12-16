@@ -171,10 +171,10 @@ function main() {
   }
 
   const known = new Set(eligible.map(row => row.path));
-  const symbolIndex = {};
+  const symbolIndex = Object.create(null);
   const importEdges = [];
   const unresolvedImports = [];
-  const ipcIndex = {};
+  const ipcIndex = Object.create(null);
   const callEdges = [];
   for (const [rel, rec] of Object.entries(records)) {
     if (rec.source_commit !== commit || !["AST_PARSED", "AST_PARSED_WITH_SYNTAX_DIAGNOSTICS"].includes(rec.status)) continue;
@@ -194,7 +194,7 @@ function main() {
       }
     }
   }
-  const duplicateIpc = {};
+  const duplicateIpc = Object.create(null);
   for (const [channel, refs] of Object.entries(ipcIndex)) {
     if (refs.filter(x => /ipcMain\.(handle|on|once)/.test(x.api)).length > 1) duplicateIpc[channel] = refs;
   }
