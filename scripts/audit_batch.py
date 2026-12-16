@@ -124,14 +124,17 @@ def write_tracker(files, records, commit, state, findings):
         "- Branch: source-audit-NativelyTrial-1",
         f"- Source commit: {commit}",
         f"- Total inventory paths: {len(files)}",
-        f"- Current inventory-cycle progress: {state.get('next_index', 0)} / {len(files)} ({(100 * state.get('next_index', 0) / len(files)) if files else 100:.1f}%)",
+        f"- Hash-verified inventory coverage: {static_count + blocked_total} / {len(files)}",
+        f"- Last full inventory pass completed (UTC): {state.get('last_full_inventory_completed_at', 'not yet')}",
+        f"- Current inventory pass type: {state.get('inventory_pass_type', 'INITIAL')}",
+        f"- Current pass cursor: {state.get('next_index', 0)} / {len(files)} ({(100 * state.get('next_index', 0) / len(files)) if files else 100:.1f}%)",
         f"- Static-reviewed and hash-verified (cumulative status): {static_count}",
         f"- Blocked from text scanning and hash-verified: {blocked_total}",
         f"- Pending revalidation: {pending}",
         f"- Not started: {not_started}",
         f"- Last batch: {state.get('last_batch_start')}–{state.get('last_batch_end')}",
         f"- Last run (UTC): {state.get('last_run_at')}",
-        f"- Inventory cycle complete: {state.get('inventory_complete')}",
+        f"- Current inventory pass complete: {state.get('inventory_complete')}",
         f"- Heuristic indicators: {len(findings.get('items', []))}",
         f"- Evidence-backed file dispositions: {sum(disposition_counts.values())}",
         f"- AI-reviewed files: {disposition_counts.get('AI_REVIEWED', 0)}",
@@ -195,14 +198,26 @@ def main():
                 rec["status"] = "PENDING_REVALIDATION"
         state = {
             "schema": 2, "source_commit": commit, "source_commit_history": prior_commits,
-            "files": records, "next_index": 0, "inventory_complete": False
+            "files": records, "next_index": 0, "inventory_complete": False,
+            "last_full_inventory_completed_at": None, "completed_inventory_cycles": 0,
+            "inventory_pass_type": "INITIAL"
         }
     else:
         state["schema"] = 2
         state["files"] = records
 
     saved_index = int(state.get("next_index", 0))
-    start = 0 if state.get("inventory_complete") and saved_index >= len(files) else min(saved_index, len(files))
+    previous_cycle_complete = bool(state.get("inventory_complete")) and saved_index >= len(files)
+    if previous_cycle_complete:
+        state["last_full_inventory_completed_at"] = (
+            state.get("last_full_inventory_completed_at") or state.get("last_run_at")
+        )
+        state["completed_inventory_cycles"] = max(1, int(state.get("completed_inventory_cycles", 0)))
+        state["inventory_pass_type"] = "REVALIDATION"
+    else:
+        state.setdefault("inventory_pass_type", "INITIAL")
+        state.setdefault("completed_inventory_cycles", 0)
+    start = 0 if previous_cycle_complete else min(saved_index, len(files))
     batch = files[start:start + BATCH_SIZE]
 
     findings = load_json(REPORT, {"schema": 1, "source_commit": commit, "items": []})
@@ -257,12 +272,22 @@ def main():
         status = records.get(rel, {}).get("status", "NOT_STARTED")
         counts[status] = counts.get(status, 0) + 1
 
+    run_at = datetime.now(timezone.utc).isoformat()
+    if complete:
+        state["completed_inventory_cycles"] = int(state.get("completed_inventory_cycles", 0)) + 1
+        state["last_full_inventory_completed_at"] = run_at
+        state["inventory_pass_type"] = "COMPLETE"
+    elif previous_cycle_complete or state.get("inventory_pass_type") == "REVALIDATION":
+        state["inventory_pass_type"] = "REVALIDATION"
+    else:
+        state["inventory_pass_type"] = "INITIAL"
+
     state.update({
         "source_commit": commit, "total_files": len(files), "next_index": next_index,
         "inventory_cycle_processed_count": next_index,
         "inventory_cycle_progress_percent": round((100 * next_index / len(files)), 1) if files else 100.0,
         "last_batch_start": start, "last_batch_end": next_index,
-        "last_run_at": datetime.now(timezone.utc).isoformat(),
+        "last_run_at": run_at,
         "inventory_complete": complete, "files": records,
         "static_reviewed_count": counts.get("STATIC_REVIEWED", 0),
         "blocked_count": sum(v for k, v in counts.items() if k.startswith("BLOCKED")),
@@ -278,7 +303,10 @@ def main():
     SUMMARY.write_text(
         "# Latest automated batch\n\n"
         f"- Source commit: {commit}\n- Files in source root: {len(files)}\n"
-        f"- Current inventory-cycle progress: {next_index}/{len(files)} ({(100 * next_index / len(files)) if files else 100:.1f}%)\n"
+        f"- Hash-verified inventory coverage: {static_count + blocked_total}/{len(files)}\n"
+        f"- Last full inventory pass completed (UTC): {state.get('last_full_inventory_completed_at', 'not yet')}\n"
+        f"- Current inventory pass: {state.get('inventory_pass_type', 'INITIAL')} {next_index}/{len(files)} ({(100 * next_index / len(files)) if files else 100:.1f}%)\n"
+        f"- Current pass complete: {complete}\n"
         f"- Batch processed: {processed} (indices {start}–{next_index})\n"
         f"- Hash revalidated and carried forward: {revalidated}\n"
         f"- Files rescanned: {rescanned}\n"
