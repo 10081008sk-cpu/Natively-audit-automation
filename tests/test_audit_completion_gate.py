@@ -19,6 +19,8 @@ class CompletionGateTests(unittest.TestCase):
         self.row = {
             "path": "a.txt", "source_commit": "abc123", "sha256": self.digest,
             "audit_disposition": "HUMAN_REVIEWED", "audit_evidence": "review.md#L1-L4",
+            "audit_reviewer": "reviewer", "audit_reviewed_at": "2026-12-16T12:00:00Z",
+            "audit_source_commit": "abc123", "audit_sha256": self.digest,
         }
         self.architecture = {
             "source_commit": "abc123", "stage_complete": True,
@@ -40,6 +42,14 @@ class CompletionGateTests(unittest.TestCase):
         result = evaluate([self.row], self.baseline, self.attestations, self.source, "abc123", self.architecture)
         self.assertEqual(result["status"], "PASS")
         self.assertEqual(result["blocker_count"], 0)
+
+    def test_ai_reviewed_files_are_counted_separately(self):
+        row = dict(self.row, audit_disposition="AI_REVIEWED", audit_reviewer="ChatGPT GPT-6")
+        result = evaluate([row], self.baseline, self.attestations, self.source, "abc123", self.architecture)
+        self.assertEqual(result["status"], "PASS")
+        self.assertEqual(result["ai_reviewed_files"], 1)
+        self.assertEqual(result["human_reviewed_files"], 0)
+        self.assertEqual(result["file_dispositions_complete"], 1)
 
     def test_incomplete_architecture_map_blocks(self):
         architecture = dict(self.architecture, stage_complete=False, pending_files=1)
