@@ -5,16 +5,16 @@
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Total inventory paths: 2922
 - Hash-verified inventory coverage: 2922 / 2922
-- Last full inventory pass completed (UTC): 2026-12-16T13:02:06.168651+00:00
-- Current inventory pass type: REVALIDATION
-- Current pass cursor: 2800 / 2922 (95.8%)
+- Last full inventory pass completed (UTC): 2026-12-16T13:21:05.096721+00:00
+- Current inventory pass type: COMPLETE
+- Current pass cursor: 2922 / 2922 (100.0%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 2400–2800
-- Last run (UTC): 2026-12-16T13:20:11.171056+00:00
-- Current inventory pass complete: False
+- Last batch: 2800–2922
+- Last run (UTC): 2026-12-16T13:21:05.096721+00:00
+- Current inventory pass complete: True
 - Heuristic indicators: 0
 - Evidence-backed file dispositions: 1
 - AI-reviewed files: 1
@@ -51,11 +51,6 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - FORMAT_IDENTIFIED_METADATA_ONLY: 210
 - FORMAT_UNRESOLVED: 305
 
-
-- Additional legacy findings register: 32 historical finding/observation/update entries; 7 baseline-backed VERIFIED* entries retained as historical evidence, 3 remain open, and 22 require revalidation. Details and line anchors: `AUDIT/LEGACY_FINDINGS_RECONCILIATION.md`.
-- The four historical source baselines (7411883, d0d77a, 92fe937, 411840ec) compare to approved `e28476ffbeb21698f44a8eaa726e90ba803cc84d` with only audit-document changes; no application source paths changed.
-- Premium submodule remains a blocking scope gap: `.gitmodules` declares it, but no root gitlink is in the approved tree and the remote is not accessible through the connected GitHub account.
-
 ## Incremental rule-based review
 
 - Eligible text files: 869
@@ -63,7 +58,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T13:20:11.668504+00:00
+- Last run (UTC): 2026-12-16T13:21:05.468915+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -77,5 +72,5 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T13:20:11.876151+00:00
+- Last run (UTC): 2026-12-16T13:21:05.709338+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
