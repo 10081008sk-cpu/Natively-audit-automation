@@ -9,8 +9,10 @@
     "electron/IntelligenceEngine.ts",
     "electron/IntelligenceManager.ts",
     "electron/IntentClassifier.ts",
+    "electron/MeetingPersistence.ts",
     "electron/ModelSelectorWindowHelper.ts",
     "electron/NativePipelineManager.ts",
+    "electron/ProcessingHelper.ts",
     "electron/ai-engine.ts",
     "electron/audio/AudioDevices.ts",
     "electron/audio/DeepgramStreamingSTT.ts",
@@ -102,7 +104,8 @@
     "electron/main/GlobalErrorHandler.ts",
     "electron/main/STTErrorHandler.ts",
     "electron/main/SafeIPC.ts",
-    "electron/main/SidecarManager.ts"
+    "electron/main/SidecarManager.ts",
+    "electron/onnx/EmbeddingEngine.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -946,11 +949,43 @@
       "completed_at": "2026-12-16T19:54:19.040591+00:00"
     },
     "electron/MeetingPersistence.ts": {
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T20:06:03.224625+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T20:01:14.247144+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__MeetingPersistence.ts.md",
+      "completed_at": "2026-12-16T20:02:35.364827+00:00"
+    },
+    "electron/onnx/EmbeddingEngine.ts": {
       "attempts": 1,
-      "last_attempt_at": "2026-12-16T19:56:14.247137+00:00",
+      "last_attempt_at": "2026-12-16T20:06:03.224693+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__onnx__EmbeddingEngine.ts.md",
+      "completed_at": "2026-12-16T20:03:02.434933+00:00"
+    },
+    "electron/ProcessingHelper.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:06:03.224705+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ProcessingHelper.ts.md",
+      "completed_at": "2026-12-16T20:03:59.483427+00:00"
+    },
+    "electron/premium/featureGate.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:06:03.224713+00:00",
       "status": "FAILED_RETRYABLE",
       "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-16T20:01:14.247144+00:00"
+      "retry_at": "2026-12-16T20:11:03.224719+00:00"
+    },
+    "electron/preload/index.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:06:03.224729+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-16T20:11:03.224732+00:00"
     }
   },
   "success_timestamps": [
@@ -1054,92 +1089,80 @@
     "2026-12-16T19:52:35.851518+00:00",
     "2026-12-16T19:54:11.225038+00:00",
     "2026-12-16T19:54:12.200437+00:00",
-    "2026-12-16T19:54:19.040591+00:00"
+    "2026-12-16T19:54:19.040591+00:00",
+    "2026-12-16T20:02:35.364827+00:00",
+    "2026-12-16T20:03:02.434933+00:00",
+    "2026-12-16T20:03:59.483427+00:00"
   ],
-  "last_run_at": "2026-12-16T19:56:14.282230+00:00",
+  "last_run_at": "2026-12-16T20:06:03.252746+00:00",
   "last_batch": [
     {
-      "path": "electron/NativePipelineManager.ts",
-      "status": "COMPLETE",
-      "sha256": "05d124191af42701a2823b130bf322252d63ef5c7a5f0dfdbaab3f1ad8df2a36",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__NativePipelineManager.ts.md",
-      "reviewed_at": "2026-12-16T19:52:35.851518+00:00",
-      "usage": {
-        "promptTokenCount": 16775,
-        "candidatesTokenCount": 813,
-        "totalTokenCount": 17588,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 16775
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
-      "path": "electron/main/STTErrorHandler.ts",
-      "status": "COMPLETE",
-      "sha256": "e19fd117fce22528243e88b96b62c24bbc74144e6c269d5858397859f9dd81e0",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__main__STTErrorHandler.ts.md",
-      "reviewed_at": "2026-12-16T19:54:11.225038+00:00",
-      "usage": {
-        "promptTokenCount": 38279,
-        "candidatesTokenCount": 700,
-        "totalTokenCount": 38979,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 38279
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
-      "path": "electron/ModelSelectorWindowHelper.ts",
-      "status": "COMPLETE",
-      "sha256": "0b354e17d2c5917d62420cfd63f3d91e37c4c409bd5149c0f5c3f2710c561f0f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__ModelSelectorWindowHelper.ts.md",
-      "reviewed_at": "2026-12-16T19:54:12.200437+00:00",
-      "usage": {
-        "promptTokenCount": 38725,
-        "candidatesTokenCount": 941,
-        "totalTokenCount": 39666,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 38725
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
-      "path": "electron/main/SidecarManager.ts",
-      "status": "COMPLETE",
-      "sha256": "a21ad4926a423e009b80547f17bd662ff5f63a1b4667876ad9f1aeca0a7b99b3",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__main__SidecarManager.ts.md",
-      "reviewed_at": "2026-12-16T19:54:19.040591+00:00",
-      "usage": {
-        "promptTokenCount": 30770,
-        "candidatesTokenCount": 840,
-        "totalTokenCount": 31610,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 30770
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
       "path": "electron/MeetingPersistence.ts",
+      "status": "COMPLETE",
+      "sha256": "1b7f861c3518c87bcd979892607c9f8350f7c209f76377d8f59acacbc6acad19",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__MeetingPersistence.ts.md",
+      "reviewed_at": "2026-12-16T20:02:35.364827+00:00",
+      "usage": {
+        "promptTokenCount": 40166,
+        "candidatesTokenCount": 1507,
+        "totalTokenCount": 41673,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 40166
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/onnx/EmbeddingEngine.ts",
+      "status": "COMPLETE",
+      "sha256": "fdeff5258ba913bc77e2e2bb45b7f7cff6829e74e69c1010c302bb23677e40e1",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__onnx__EmbeddingEngine.ts.md",
+      "reviewed_at": "2026-12-16T20:03:02.434933+00:00",
+      "usage": {
+        "promptTokenCount": 26900,
+        "candidatesTokenCount": 1300,
+        "totalTokenCount": 28200,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 26900
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/ProcessingHelper.ts",
+      "status": "COMPLETE",
+      "sha256": "1fd51be7aa2ec94f2f623c55d033b43fc5ca465be3625984501a2d69d6fe4128",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ProcessingHelper.ts.md",
+      "reviewed_at": "2026-12-16T20:03:59.483427+00:00",
+      "usage": {
+        "promptTokenCount": 41119,
+        "candidatesTokenCount": 1442,
+        "totalTokenCount": 42561,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 41119
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/premium/featureGate.ts",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "path": "electron/preload/index.ts",
       "status": "FAILED_RETRYABLE",
       "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     }
