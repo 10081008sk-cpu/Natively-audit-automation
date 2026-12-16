@@ -36,11 +36,21 @@ def compact_review(path: Path, evidence_path: Path) -> dict:
     marker = "## Structured review\n"
     if marker in content:
         payload = json.loads(content.split(marker, 1)[1].strip())
+        dependencies = payload.get("dependencies_and_callers", {})
+        if isinstance(dependencies, dict):
+            dependencies = {
+                "dependencies": dependencies.get("dependencies", [])[:10],
+                "callers": dependencies.get("callers", [])[:10],
+            }
+        elif isinstance(dependencies, list):
+            dependencies = dependencies[:10]
+        else:
+            dependencies = {"unparsed": str(dependencies)[:500]}
         result.update({
             "summary": str(payload.get("summary", ""))[:1200],
             "responsibilities": payload.get("responsibilities", [])[:8],
             "execution_flows": payload.get("execution_flows", [])[:8],
-            "dependencies_and_callers": payload.get("dependencies_and_callers", [])[:10],
+            "dependencies_and_callers": dependencies,
             "findings": payload.get("findings", [])[:20],
             "unresolved_questions": payload.get("unresolved_questions", [])[:10],
             "validation_not_run": payload.get("validation_not_run", [])[:10],
