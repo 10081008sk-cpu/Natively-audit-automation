@@ -1,0 +1,203 @@
+name: Natively Source Validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/natively-source-validation.yml"
+      - "AUDIT/eslint-baseline.cjs"
+  schedule:
+    - cron: "17 5 * * 1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: natively-source-validation
+  cancel-in-progress: false
+
+env:
+  SOURCE_COMMIT: e28476ffbeb21698f44a8eaa726e90ba803cc84d
+  SOURCE_DIR: ${{ github.workspace }}/source/natively-source/Natively Source Code
+  REPORT_DIR: ${{ github.workspace }}/reports
+
+jobs:
+  node-validation:
+    name: TypeScript, ESLint, npm audit and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout audit automation repository
+        uses: actions/checkout@v4
+
+      - name: Checkout approved Natively source read-only
+        uses: actions/checkout@v4
+        with:
+          repository: 10081008sk-cpu/Natively-source-code-
+          ref: e28476ffbeb21698f44a8eaa726e90ba803cc84d
+          path: source
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Verify approved source commit
+        shell: bash
+        run: |
+          actual="$(git -C source rev-parse HEAD)"
+          test "$actual" = "$SOURCE_COMMIT"
+          mkdir -p "$REPORT_DIR"
+          printf 'approved_source_commit=%s\nactual_source_commit=%s\n' "$SOURCE_COMMIT" "$actual" > "$REPORT_DIR/source-baseline.txt"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: source/natively-source/Natively Source Code/package-lock.json
+
+      - name: Install locked dependencies without project postinstall scripts
+        working-directory: ${{ env.SOURCE_DIR }}
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Run npm dependency vulnerability audit
+        working-directory: ${{ env.SOURCE_DIR }}
+        shell: bash
+        run: |
+          set +e
+          npm audit --json > "$REPORT_DIR/npm-audit.json"
+          rc=$?
+          echo "npm_audit_exit_code=$rc" >> "$REPORT_DIR/npm-audit-status.txt"
+          echo "npm audit exit code: $rc (JSON report retained even when advisories are found)." >> "$GITHUB_STEP_SUMMARY"
+          exit 0
+
+      - name: Run renderer and Electron TypeScript checks
+        working-directory: ${{ env.SOURCE_DIR }}
+        shell: bash
+        run: |
+          set +e
+          ./node_modules/.bin/tsc --noEmit -p tsconfig.json > "$REPORT_DIR/tsc-renderer.log" 2>&1
+          renderer_rc=$?
+          ./node_modules/.bin/tsc --noEmit -p electron/tsconfig.json > "$REPORT_DIR/tsc-electron.log" 2>&1
+          electron_rc=$?
+          printf 'renderer_tsc_exit_code=%s\nelectron_tsc_exit_code=%s\n' "$renderer_rc" "$electron_rc" > "$REPORT_DIR/typescript-status.txt"
+          echo "Renderer TypeScript exit: $renderer_rc; Electron TypeScript exit: $electron_rc." >> "$GITHUB_STEP_SUMMARY"
+          if [ "$renderer_rc" -ne 0 ] || [ "$electron_rc" -ne 0 ]; then exit 1; fi
+
+      - name: Install ESLint without changing source manifests
+        working-directory: ${{ env.SOURCE_DIR }}
+        run: npm install --no-save --ignore-scripts --package-lock=false eslint@8.57.1
+
+      - name: Run audit-only ESLint baseline
+        working-directory: ${{ env.SOURCE_DIR }}
+        shell: bash
+        run: |
+          set +e
+          ./node_modules/.bin/eslint --no-eslintrc \
+            --config "$GITHUB_WORKSPACE/AUDIT/eslint-baseline.cjs" \
+            --resolve-plugins-relative-to "$SOURCE_DIR" \
+            --ext .js,.ts,.tsx electron src services scripts \
+            > "$REPORT_DIR/eslint-baseline.log" 2>&1
+          rc=$?
+          echo "eslint_exit_code=$rc" > "$REPORT_DIR/eslint-status.txt"
+          echo "Audit-only ESLint baseline exit: $rc. This is not an existing project lint policy." >> "$GITHUB_STEP_SUMMARY"
+          if [ "$rc" -ne 0 ]; then exit 1; fi
+
+      - name: Run existing Node test suite
+        working-directory: ${{ env.SOURCE_DIR }}
+        shell: bash
+        run: |
+          set +e
+          npm test > "$REPORT_DIR/npm-test.log" 2>&1
+          rc=$?
+          echo "npm_test_exit_code=$rc" > "$REPORT_DIR/npm-test-status.txt"
+          echo "Existing npm test suite exit: $rc." >> "$GITHUB_STEP_SUMMARY"
+          if [ "$rc" -ne 0 ]; then exit 1; fi
+
+      - name: Upload Node validation reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: natively-node-validation-${{ github.run_number }}
+          path: reports/
+          if-no-files-found: warn
+          retention-days: 30
+
+  rust-dependency-audit:
+    name: Rust dependency vulnerability audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout approved Natively source read-only
+        uses: actions/checkout@v4
+        with:
+          repository: 10081008sk-cpu/Natively-source-code-
+          ref: e28476ffbeb21698f44a8eaa726e90ba803cc84d
+          path: source
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up stable Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install cargo-audit
+        run: cargo install cargo-audit --locked
+
+      - name: Audit Cargo.lock
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/natively-rust-audit"
+          set +e
+          cargo audit --file "source/natively-source/Natively Source Code/native-module/Cargo.lock" --json > "$RUNNER_TEMP/natively-rust-audit/cargo-audit.json"
+          rc=$?
+          echo "cargo_audit_exit_code=$rc" > "$RUNNER_TEMP/natively-rust-audit/status.txt"
+          echo "cargo audit exit: $rc." >> "$GITHUB_STEP_SUMMARY"
+          exit 0
+
+      - name: Upload Rust audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: natively-rust-dependency-audit-${{ github.run_number }}
+          path: ${{ runner.temp }}/natively-rust-audit/
+          if-no-files-found: warn
+          retention-days: 30
+
+  codeql:
+    name: CodeQL JavaScript and TypeScript analysis
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout approved Natively source read-only
+        uses: actions/checkout@v4
+        with:
+          repository: 10081008sk-cpu/Natively-source-code-
+          ref: e28476ffbeb21698f44a8eaa726e90ba803cc84d
+          path: source
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v4
+        with:
+          languages: javascript-typescript
+          build-mode: none
+          source-root: source/natively-source/Natively Source Code
+          ram: 4500
+          threads: 2
+
+      - name: Analyze with CodeQL without publishing alerts to the automation repository
+        id: codeql-analyze
+        uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:javascript-typescript"
+          upload: never
+          post-processed-sarif-path: ${{ runner.temp }}/natively-codeql-sarif
+
+      - name: Upload CodeQL SARIF as an artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: natively-codeql-sarif-${{ github.run_number }}
+          path: ${{ runner.temp }}/natively-codeql-sarif/
+          if-no-files-found: warn
+          retention-days: 30
