@@ -1,8 +1,8 @@
 {
-  "eligible_text_files": 733,
-  "last_batch_processed": 81,
-  "last_run_at": "2026-12-16T04:21:31.800686+00:00",
-  "mapped_files": 733,
+  "eligible_text_files": 771,
+  "last_batch_processed": 38,
+  "last_run_at": "2026-12-16T04:24:06.199131+00:00",
+  "mapped_files": 771,
   "pending_files": 0,
   "records": {
     ".github/FUNDING.yml": {
@@ -38437,6 +38437,1024 @@
         }
       ]
     },
+    "src/components/SettingsOverlay.tsx": {
+      "call_name_candidates": [
+        "O",
+        "Set",
+        "add",
+        "addEventListener",
+        "all",
+        "async",
+        "await",
+        "clampOverlayOpacity",
+        "clearInterval",
+        "confirm",
+        "contains",
+        "entries",
+        "error",
+        "fetchEvents",
+        "filter",
+        "find",
+        "forEach",
+        "format",
+        "from",
+        "getBadgeStyle",
+        "getDefaultOverlayOpacity",
+        "getElementById",
+        "getItem",
+        "getOverlayAppearance",
+        "includes",
+        "isFinite",
+        "load",
+        "loadCreds",
+        "localeCompare",
+        "map",
+        "max",
+        "min",
+        "onChange",
+        "parseFloat",
+        "querySelectorAll",
+        "remove",
+        "removeEventListener",
+        "resolve",
+        "round",
+        "setActiveTab",
+        "setAiResponseLanguage",
+        "setAvailableAiLanguages",
+        "setAvailableLanguages",
+        "setCalendarEvents",
+        "setCustomSttApiKey",
+        "setCustomSttApiKeyHeader",
+        "setCustomSttEndpoint",
+        "setCustomSttModel",
+        "setCustomSttPayloadType",
+        "setCustomSttResponsePath",
+        "setDeviceFallbackNotice",
+        "setGoogleServiceAccountPath",
+        "setGroqSttModel",
+        "setHasNativelyKey",
+        "setHasStoredCustomSttKey",
+        "setInputDevices",
+        "setInterval",
+        "setIsInterfaceThemeDropdownOpen",
+        "setIsOpen",
+        "setIsPreviewingOpacity",
+        "setIsThemeDropdownOpen",
+        "setItem",
+        "setMicLevel",
+        "setMockInterviewMode",
+        "setNoiseCancellationEnabled",
+        "setOnlyInterviewerMode",
+        "setOutputDevices",
+        "setOverlayOpacity",
+        "setPipelineDiag",
+        "setPreviewOverlayOpacity",
+        "setRecognitionLanguage",
+        "setSelectedInput",
+        "setSelectedOutput",
+        "setSelectedSttGroup",
+        "setStoredKeysStatus",
+        "setSttAzureRegion",
+        "setSttKeys",
+        "setSttOpenaiBaseUrl",
+        "setSttProvider",
+        "setSttSaved",
+        "setSttSaving",
+        "setSttTestError",
+        "setSttTestStatus",
+        "setThemeMode",
+        "setTimeout",
+        "setUpdateStatus",
+        "slice",
+        "some",
+        "sort",
+        "then",
+        "toggleEl",
+        "trim",
+        "u",
+        "useEffect",
+        "useMemo",
+        "useRef",
+        "useResolvedTheme",
+        "useShortcuts",
+        "useState",
+        "values"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "../../package.json"
+        },
+        {
+          "line": 3,
+          "specifier": "../lib/analytics/analytics.service"
+        },
+        {
+          "line": 4,
+          "specifier": "./AboutSection"
+        },
+        {
+          "line": 5,
+          "specifier": "./settings/HelpSettings"
+        },
+        {
+          "line": 6,
+          "specifier": "./settings/AIProvidersSettings"
+        },
+        {
+          "line": 7,
+          "specifier": "./settings/WhisperSettings"
+        },
+        {
+          "line": 8,
+          "specifier": "./settings/NativelyApiSettings"
+        },
+        {
+          "line": 9,
+          "specifier": "./settings/NativelyProSettings"
+        },
+        {
+          "line": 10,
+          "specifier": "./settings/PhoneMirrorSettings"
+        },
+        {
+          "line": 11,
+          "specifier": "./settings/ExecutionEnginesSettings"
+        },
+        {
+          "line": 12,
+          "specifier": "./LocalWhisperModelPanel"
+        },
+        {
+          "line": 13,
+          "specifier": "./NativelyLogoMark"
+        },
+        {
+          "line": 14,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 15,
+          "specifier": "../hooks/useShortcuts"
+        },
+        {
+          "line": 16,
+          "specifier": "../hooks/useResolvedTheme"
+        },
+        {
+          "line": 73,
+          "specifier": "../lib/meetingInterfaceTheme"
+        },
+        {
+          "line": 74,
+          "specifier": "./ui/KeyRecorder"
+        },
+        {
+          "line": 75,
+          "specifier": "./KnowledgeBaseTab"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 1624,
+      "mapped_at": "2026-12-16T04:24:06.102933+00:00",
+      "path": "src/components/SettingsOverlay.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "826433b824b7f6e21b995af6a173a23c17d64ef657ea634f69e1713a5e855bd2",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 80,
+          "name": "MockupNativelyInterface"
+        },
+        {
+          "kind": "interface",
+          "line": 150,
+          "name": "CustomSelectProps"
+        },
+        {
+          "kind": "function",
+          "line": 164,
+          "name": "handleClick"
+        },
+        {
+          "kind": "interface",
+          "line": 217,
+          "name": "ProviderOption"
+        },
+        {
+          "kind": "function",
+          "line": 233,
+          "name": "handleClick"
+        },
+        {
+          "kind": "function",
+          "line": 241,
+          "name": "getBadgeStyle"
+        },
+        {
+          "kind": "interface",
+          "line": 312,
+          "name": "KnowledgeBaseSettings"
+        },
+        {
+          "kind": "interface",
+          "line": 318,
+          "name": "SettingsOverlayProps"
+        },
+        {
+          "kind": "type",
+          "line": 326,
+          "name": "SttProviderType"
+        },
+        {
+          "kind": "function",
+          "line": 449,
+          "name": "loadCreds"
+        },
+        {
+          "kind": "function",
+          "line": 501,
+          "name": "format"
+        },
+        {
+          "kind": "function",
+          "line": 580,
+          "name": "load"
+        },
+        {
+          "kind": "function",
+          "line": 592,
+          "name": "handleOutside"
+        },
+        {
+          "kind": "function",
+          "line": 621,
+          "name": "fetchEvents"
+        },
+        {
+          "kind": "function",
+          "line": 630,
+          "name": "handleOpacityChange"
+        },
+        {
+          "kind": "function",
+          "line": 637,
+          "name": "startPreviewingOpacity"
+        },
+        {
+          "kind": "function",
+          "line": 640,
+          "name": "toggleEl"
+        },
+        {
+          "kind": "function",
+          "line": 652,
+          "name": "stopPreviewingOpacity"
+        },
+        {
+          "kind": "function",
+          "line": 654,
+          "name": "toggleEl"
+        },
+        {
+          "kind": "function",
+          "line": 668,
+          "name": "handleSttProviderChange"
+        },
+        {
+          "kind": "function",
+          "line": 675,
+          "name": "handleSttKeySubmit"
+        },
+        {
+          "kind": "function",
+          "line": 715,
+          "name": "handleRemoveSttKey"
+        },
+        {
+          "kind": "function",
+          "line": 734,
+          "name": "handleTestSttConnection"
+        },
+        {
+          "kind": "function",
+          "line": 767,
+          "name": "handleCustomSttSave"
+        }
+      ]
+    },
+    "src/components/SettingsPopup.tsx": {
+      "call_name_candidates": [
+        "Event",
+        "Groq",
+        "Mode",
+        "ResizeObserver",
+        "addEventListener",
+        "async",
+        "ceil",
+        "disconnect",
+        "dispatchEvent",
+        "error",
+        "getBoundingClientRect",
+        "getItem",
+        "getUndetectable",
+        "loadCredentials",
+        "loadProfile",
+        "map",
+        "mount",
+        "observe",
+        "onActionButtonModeChanged",
+        "onGroqFastTextChanged",
+        "onUndetectableChanged",
+        "openExternal",
+        "process",
+        "removeEventListener",
+        "setActionButtonModeState",
+        "setHasProfile",
+        "setHasStoredKey",
+        "setIsPremium",
+        "setIsUndetectable",
+        "setItem",
+        "setProfileMode",
+        "setShowTranscript",
+        "setUndetectable",
+        "setUseGroqFastText",
+        "then",
+        "unsubscribe",
+        "updateContentDimensions",
+        "useEffect",
+        "useLayoutEffect",
+        "useRef",
+        "useResolvedTheme",
+        "useShortcuts",
+        "useState",
+        "var",
+        "warn",
+        "windows"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../hooks/useShortcuts"
+        },
+        {
+          "line": 4,
+          "specifier": "../hooks/useResolvedTheme"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 418,
+      "mapped_at": "2026-12-16T04:24:06.108576+00:00",
+      "path": "src/components/SettingsPopup.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 6,
+          "name": "SettingsPopup"
+        },
+        {
+          "kind": "function",
+          "line": 22,
+          "name": "loadCredentials"
+        },
+        {
+          "kind": "function",
+          "line": 43,
+          "name": "handleFocus"
+        },
+        {
+          "kind": "function",
+          "line": 47,
+          "name": "loadProfile"
+        },
+        {
+          "kind": "function",
+          "line": 128,
+          "name": "handleStorage"
+        },
+        {
+          "kind": "interface",
+          "line": 387,
+          "name": "CustomGhostProps"
+        },
+        {
+          "kind": "function",
+          "line": 395,
+          "name": "CustomGhost"
+        }
+      ]
+    },
+    "src/components/Solutions/SolutionCommands.tsx": {
+      "call_name_candidates": [
+        "first",
+        "onTooltipVisibilityChange",
+        "quitApp",
+        "setIsTooltipVisible",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "react-icons/io5"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 259,
+      "mapped_at": "2026-12-16T04:24:06.111915+00:00",
+      "path": "src/components/Solutions/SolutionCommands.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d249c7584adcd9c11f6b0f44c78b4641f765cabadd46da710bc8a5d096b885aa",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "SolutionCommandsProps"
+        },
+        {
+          "kind": "function",
+          "line": 30,
+          "name": "handleMouseEnter"
+        },
+        {
+          "kind": "function",
+          "line": 34,
+          "name": "handleMouseLeave"
+        }
+      ]
+    },
+    "src/components/StartupSequence.tsx": {
+      "call_name_candidates": [
+        "Architecture",
+        "Gloss",
+        "Tokens",
+        "format",
+        "gradient",
+        "rgba",
+        "translateY",
+        "url"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 3,
+          "specifier": "../assets/logo.png"
+        },
+        {
+          "line": 4,
+          "specifier": "../font/Masterfont - Celeb MF Medium.otf?url"
+        },
+        {
+          "line": 5,
+          "specifier": "../font/Masterfont - Celeb MF Light.otf?url"
+        },
+        {
+          "line": 6,
+          "specifier": "../font/Inter-4.1/web/Inter-Medium.woff2?url"
+        },
+        {
+          "line": 7,
+          "specifier": "../font/Inter-4.1/web/Inter-Light.woff2?url"
+        },
+        {
+          "line": 9,
+          "specifier": "../assets/hero.webm"
+        },
+        {
+          "line": 10,
+          "specifier": "./NativelyInterfaceCard"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 282,
+      "mapped_at": "2026-12-16T04:24:06.116131+00:00",
+      "path": "src/components/StartupSequence.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a8b572436c23a3b170876fa9b423d2d0de899b0590190493d165db2a2c90900d",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 12,
+          "name": "StartupSequenceProps"
+        }
+      ]
+    },
+    "src/components/SuggestionOverlay.tsx": {
+      "call_name_candidates": [
+        "cleanup",
+        "forEach",
+        "log",
+        "onNativeAudioConnected",
+        "onNativeAudioDisconnected",
+        "onNativeAudioTranscript",
+        "onSuggestionError",
+        "onSuggestionGenerated",
+        "onSuggestionProcessingStart",
+        "push",
+        "round",
+        "setCurrentTranscript",
+        "setError",
+        "setIsConnected",
+        "setIsProcessing",
+        "setSuggestion",
+        "setTimeout",
+        "substring",
+        "transcript",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 160,
+      "mapped_at": "2026-12-16T04:24:06.117879+00:00",
+      "path": "src/components/SuggestionOverlay.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b6505155bc100ae846f6309a1568d3d91579b8ac4b93d14701d74d286ba69df3",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 3,
+          "name": "SuggestionOverlayProps"
+        },
+        {
+          "kind": "interface",
+          "line": 7,
+          "name": "Transcript"
+        },
+        {
+          "kind": "interface",
+          "line": 13,
+          "name": "GeneratedSuggestion"
+        }
+      ]
+    },
+    "src/components/SupportToaster.tsx": {
+      "call_name_candidates": [
+        "Container",
+        "Footer",
+        "Overlay",
+        "Section",
+        "addEventListener",
+        "async",
+        "checkStatus",
+        "cn",
+        "error",
+        "getDonationStatus",
+        "inset_0_1px_0_rgba",
+        "log",
+        "markDonationToastShown",
+        "now",
+        "open",
+        "openExternal",
+        "preventDefault",
+        "removeEventListener",
+        "setDonationComplete",
+        "setHasDonated",
+        "setIsButtonHovered",
+        "setIsVisible",
+        "setTimeout",
+        "url",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 2,
+          "specifier": "react"
+        },
+        {
+          "line": 3,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 4,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 5,
+          "specifier": "../lib/utils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 220,
+      "mapped_at": "2026-12-16T04:24:06.121001+00:00",
+      "path": "src/components/SupportToaster.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "9e7202a57b73c80b515657434d7e6bd29310053e9ba05e500a91dfd604a56e34",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 7,
+          "name": "SupportToasterProps"
+        },
+        {
+          "kind": "function",
+          "line": 19,
+          "name": "checkStatus"
+        },
+        {
+          "kind": "function",
+          "line": 45,
+          "name": "handleKeyDown"
+        },
+        {
+          "kind": "function",
+          "line": 61,
+          "name": "handleFocus"
+        },
+        {
+          "kind": "function",
+          "line": 77,
+          "name": "handleDismiss"
+        },
+        {
+          "kind": "function",
+          "line": 81,
+          "name": "handleSupport"
+        }
+      ]
+    },
+    "src/components/TopSearchPill.tsx": {
+      "call_name_candidates": [
+        "add",
+        "addEventListener",
+        "blur",
+        "clearTimeout",
+        "close",
+        "contains",
+        "createPortal",
+        "focus",
+        "fuzzyMatch",
+        "handleSelect",
+        "has",
+        "includes",
+        "map",
+        "match",
+        "max",
+        "min",
+        "onAIQuery",
+        "onLiteralSearch",
+        "onOpenMeeting",
+        "open",
+        "preventDefault",
+        "push",
+        "removeEventListener",
+        "searchMeetings",
+        "setQuery",
+        "setSelectedIndex",
+        "setState",
+        "setTimeout",
+        "toLocaleDateString",
+        "toLowerCase",
+        "trim",
+        "useCallback",
+        "useEffect",
+        "useMemo",
+        "useResolvedTheme",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "react-dom"
+        },
+        {
+          "line": 3,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 4,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 5,
+          "specifier": "../hooks/useResolvedTheme"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 438,
+      "mapped_at": "2026-12-16T04:24:06.126984+00:00",
+      "path": "src/components/TopSearchPill.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "418c43f2ed4077d2947becd6b6b91e2bdb539377331905da68ea8de5c343bc48",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 11,
+          "name": "PillState"
+        },
+        {
+          "kind": "interface",
+          "line": 13,
+          "name": "Meeting"
+        },
+        {
+          "kind": "interface",
+          "line": 20,
+          "name": "SearchResult"
+        },
+        {
+          "kind": "interface",
+          "line": 28,
+          "name": "TopSearchPillProps"
+        },
+        {
+          "kind": "function",
+          "line": 40,
+          "name": "fuzzyMatch"
+        },
+        {
+          "kind": "function",
+          "line": 53,
+          "name": "searchMeetings"
+        },
+        {
+          "kind": "function",
+          "line": 169,
+          "name": "handleKeyDown"
+        },
+        {
+          "kind": "function",
+          "line": 213,
+          "name": "handleClickOutside"
+        }
+      ]
+    },
+    "src/components/UpdateBanner.tsx": {
+      "call_name_candidates": [
+        "addEventListener",
+        "async",
+        "downloadUpdate",
+        "error",
+        "getArch",
+        "log",
+        "object",
+        "onDownloadProgress",
+        "onUpdateAvailable",
+        "onUpdateDownloaded",
+        "onUpdateError",
+        "openExternal",
+        "preventDefault",
+        "removeEventListener",
+        "replace",
+        "setDownloadProgress",
+        "setErrorMessage",
+        "setInstructionsArch",
+        "setIsVisible",
+        "setParsedNotes",
+        "setStatus",
+        "setUpdateInfo",
+        "testReleaseFetch",
+        "toLowerCase",
+        "unsubAvailable",
+        "unsubDownloaded",
+        "unsubError",
+        "unsubProgress",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "./UpdateModal"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 129,
+      "mapped_at": "2026-12-16T04:24:06.159198+00:00",
+      "path": "src/components/UpdateBanner.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "30aae43bd30e9a21fce39007e0ade153902569d86946d1c5191c8308f411186e",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 62,
+          "name": "handleKeyDown"
+        },
+        {
+          "kind": "function",
+          "line": 84,
+          "name": "handleInstall"
+        },
+        {
+          "kind": "function",
+          "line": 107,
+          "name": "handleDismiss"
+        }
+      ]
+    },
+    "src/components/UpdateModal.tsx": {
+      "call_name_candidates": [
+        "bottom",
+        "cancelAnimationFrame",
+        "clearTimeout",
+        "formatVersion",
+        "map",
+        "onInstall",
+        "replace",
+        "requestAnimationFrame",
+        "restartAndInstall",
+        "round",
+        "setCopied",
+        "setTimeout",
+        "startsWith",
+        "useEffect",
+        "useRef",
+        "useState",
+        "writeText"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "framer-motion"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 375,
+      "mapped_at": "2026-12-16T04:24:06.164802+00:00",
+      "path": "src/components/UpdateModal.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "59d63ddc787e6bc54361465db849a3712005fd515817a569d6e1bb9293476410",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "ReleaseNoteSection"
+        },
+        {
+          "kind": "interface",
+          "line": 9,
+          "name": "ParsedReleaseNotes"
+        },
+        {
+          "kind": "interface",
+          "line": 17,
+          "name": "UpdateModalProps"
+        },
+        {
+          "kind": "function",
+          "line": 29,
+          "name": "CopyBlock"
+        },
+        {
+          "kind": "function",
+          "line": 31,
+          "name": "handleCopy"
+        },
+        {
+          "kind": "function",
+          "line": 68,
+          "name": "formatVersion"
+        },
+        {
+          "kind": "function",
+          "line": 82,
+          "name": "handleUpdateClick"
+        },
+        {
+          "kind": "function",
+          "line": 86,
+          "name": "handleCopyCommand"
+        },
+        {
+          "kind": "function",
+          "line": 101,
+          "name": "scroll"
+        },
+        {
+          "kind": "function",
+          "line": 127,
+          "name": "handleUserScrollInteraction"
+        }
+      ]
+    },
+    "src/components/WindowControls.tsx": {
+      "call_name_candidates": [
+        "guard",
+        "macOS",
+        "onWindowMaximizedChanged",
+        "setIsMaximized",
+        "state",
+        "then",
+        "useEffect",
+        "useState",
+        "windowClose",
+        "windowIsMaximized",
+        "windowMaximize",
+        "windowMinimize"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../utils/platformUtils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 77,
+      "mapped_at": "2026-12-16T04:24:06.165663+00:00",
+      "path": "src/components/WindowControls.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b12d16d5ae3e12db4b891edc99b1d003796c7b7003f5c55e53c60b8d1b8663ce",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 37,
+          "name": "handleMinimize"
+        },
+        {
+          "kind": "function",
+          "line": 38,
+          "name": "handleMaximize"
+        },
+        {
+          "kind": "function",
+          "line": 39,
+          "name": "handleClose"
+        }
+      ]
+    },
     "src/components/dynamic-actions/DynamicActionBar.tsx": {
       "call_name_candidates": [
         "accept",
@@ -39383,6 +40401,1386 @@
           "kind": "function",
           "line": 98,
           "name": "openExternal"
+        }
+      ]
+    },
+    "src/components/settings/PhoneMirrorSettings.tsx": {
+      "call_name_candidates": [
+        "addresses",
+        "apply",
+        "async",
+        "connect",
+        "fn",
+        "map",
+        "onPhoneMirrorStatus",
+        "phone",
+        "phoneMirrorDisable",
+        "phoneMirrorEnable",
+        "phoneMirrorGetInfo",
+        "phoneMirrorRotateToken",
+        "phoneMirrorSetLan",
+        "refresh",
+        "setBusy",
+        "setCopied",
+        "setError",
+        "setInfo",
+        "setTimeout",
+        "slice",
+        "useCallback",
+        "useEffect",
+        "useState",
+        "writeText"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../../types/electron"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 266,
+      "mapped_at": "2026-12-16T04:24:06.073033+00:00",
+      "path": "src/components/settings/PhoneMirrorSettings.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "923d211e7b91516957cde9d7c9f38ecc6340314eb996f145bc5b698fca2091ee",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/components/settings/ProviderCard.tsx": {
+      "call_name_candidates": [
+        "addEventListener",
+        "async",
+        "clearTimeout",
+        "contains",
+        "error",
+        "fetchProviderModels",
+        "find",
+        "handleSelectModel",
+        "key",
+        "map",
+        "onKeyChange",
+        "onPreferredModelChange",
+        "onSaveKey",
+        "openExternal",
+        "removeEventListener",
+        "setFetchError",
+        "setFetchedModels",
+        "setIsDropdownOpen",
+        "setIsFetching",
+        "setProviderPreferredModel",
+        "setSelectedModel",
+        "setTimeout",
+        "some",
+        "trim",
+        "useEffect",
+        "useRef",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 269,
+      "mapped_at": "2026-12-16T04:24:06.077037+00:00",
+      "path": "src/components/settings/ProviderCard.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "aa10d9293dd4ec0ca6955e4029f5a8574bf89130b5229c091bd11297708b519a",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "FetchedModel"
+        },
+        {
+          "kind": "interface",
+          "line": 9,
+          "name": "ProviderCardProps"
+        },
+        {
+          "kind": "function",
+          "line": 77,
+          "name": "handleClickOutside"
+        },
+        {
+          "kind": "function",
+          "line": 86,
+          "name": "handleFetchModels"
+        },
+        {
+          "kind": "function",
+          "line": 126,
+          "name": "handleSelectModel"
+        }
+      ]
+    },
+    "src/components/settings/Sidebar.tsx": {
+      "call_name_candidates": [
+        "setActiveTab"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../NativelyLogoMark"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 49,
+      "mapped_at": "2026-12-16T04:24:06.077905+00:00",
+      "path": "src/components/settings/Sidebar.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c1f45902cae048dcefdf2820c3e8cdf21adc65e24731c005fb644f6258c635b5",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 5,
+          "name": "SidebarProps"
+        }
+      ]
+    },
+    "src/components/settings/WhisperSettings.tsx": {
+      "call_name_candidates": [
+        "API",
+        "Base",
+        "English",
+        "Large",
+        "Medium",
+        "Small",
+        "Text",
+        "Tiny",
+        "addEventListener",
+        "async",
+        "contains",
+        "fetch",
+        "find",
+        "getItem",
+        "map",
+        "onChange",
+        "parse",
+        "persist",
+        "removeEventListener",
+        "setConfig",
+        "setDownloadError",
+        "setDownloadStatus",
+        "setIsOpen",
+        "setItem",
+        "setSaved",
+        "setTimeout",
+        "stringify",
+        "timeout",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 270,
+      "mapped_at": "2026-12-16T04:24:06.080825+00:00",
+      "path": "src/components/settings/WhisperSettings.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "0a80cfd0e482ec72de4a53706214e82409730782ae873ffe40e675ef552a6b88",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 16,
+          "name": "WhisperConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 23,
+          "name": "ModelSelectProps"
+        },
+        {
+          "kind": "function",
+          "line": 35,
+          "name": "handleClickOutside"
+        },
+        {
+          "kind": "function",
+          "line": 98,
+          "name": "persist"
+        },
+        {
+          "kind": "function",
+          "line": 105,
+          "name": "handleDownloadModel"
+        },
+        {
+          "kind": "function",
+          "line": 123,
+          "name": "handleTestEndpoint"
+        }
+      ]
+    },
+    "src/components/trial/FreeTrialBanner.tsx": {
+      "call_name_candidates": [
+        "UsagePip",
+        "ceil",
+        "clearInterval",
+        "floor",
+        "fmt",
+        "getTime",
+        "max",
+        "min",
+        "now",
+        "padStart",
+        "setInterval",
+        "setRemaining",
+        "tick",
+        "toFixed",
+        "toString",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 5,
+          "specifier": "react"
+        },
+        {
+          "line": 6,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 7,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 136,
+      "mapped_at": "2026-12-16T04:24:06.128597+00:00",
+      "path": "src/components/trial/FreeTrialBanner.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "90aef3f68e2b8f37050166294b8cfb69a7d3a8776594bf5ac929e73324c46f93",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 11,
+          "name": "TrialBannerProps"
+        },
+        {
+          "kind": "function",
+          "line": 17,
+          "name": "fmt"
+        },
+        {
+          "kind": "function",
+          "line": 32,
+          "name": "tick"
+        },
+        {
+          "kind": "function",
+          "line": 109,
+          "name": "UsagePip"
+        }
+      ]
+    },
+    "src/components/trial/FreeTrialModal.tsx": {
+      "call_name_candidates": [
+        "ByokRow",
+        "ChooseState",
+        "DoneState",
+        "HeroCard",
+        "SlimCard",
+        "TierCard",
+        "WipingState",
+        "async",
+        "bezier",
+        "blur",
+        "brightness",
+        "card",
+        "gradient",
+        "onByok",
+        "onStandard",
+        "openUrl",
+        "rgba",
+        "setError",
+        "setHov",
+        "setStep",
+        "skewX",
+        "toFixed",
+        "translateX",
+        "translateY",
+        "url",
+        "useReducedMotion",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 10,
+          "specifier": "react"
+        },
+        {
+          "line": 11,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 12,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 13,
+          "specifier": "../NativelyLogoMark"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 558,
+      "mapped_at": "2026-12-16T04:24:06.134868+00:00",
+      "path": "src/components/trial/FreeTrialModal.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a5de5d0b311930491e8cbecf74c7909731266e0c7239c30cdca6c60c79f82fe1",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 98,
+          "name": "TrialModalProps"
+        },
+        {
+          "kind": "type",
+          "line": 105,
+          "name": "Step"
+        },
+        {
+          "kind": "function",
+          "line": 112,
+          "name": "openUrl"
+        },
+        {
+          "kind": "function",
+          "line": 114,
+          "name": "handleByok"
+        },
+        {
+          "kind": "function",
+          "line": 204,
+          "name": "ChooseState"
+        },
+        {
+          "kind": "function",
+          "line": 266,
+          "name": "HeroCard"
+        },
+        {
+          "kind": "function",
+          "line": 344,
+          "name": "TierCard"
+        },
+        {
+          "kind": "function",
+          "line": 419,
+          "name": "SlimCard"
+        },
+        {
+          "kind": "function",
+          "line": 468,
+          "name": "ByokRow"
+        },
+        {
+          "kind": "function",
+          "line": 516,
+          "name": "WipingState"
+        },
+        {
+          "kind": "function",
+          "line": 530,
+          "name": "DoneState"
+        }
+      ]
+    },
+    "src/components/trial/TrialPromoToaster.tsx": {
+      "call_name_candidates": [
+        "async",
+        "blur",
+        "brightness",
+        "clearTimeout",
+        "getItem",
+        "gradient",
+        "handleDismiss",
+        "launch",
+        "map",
+        "now",
+        "onDismiss",
+        "onManualSetup",
+        "onStartTrial",
+        "parseInt",
+        "rgba",
+        "setError",
+        "setHovered",
+        "setItem",
+        "setStarting",
+        "setTimeout",
+        "setVisible",
+        "skewX",
+        "translateX",
+        "url",
+        "useEffect",
+        "useReducedMotion",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 10,
+          "specifier": "react"
+        },
+        {
+          "line": 11,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 12,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 334,
+      "mapped_at": "2026-12-16T04:24:06.138901+00:00",
+      "path": "src/components/trial/TrialPromoToaster.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "64dafb616e57502f35a3a04caa7442170c85e41a7d8051acebd87eb01c934d31",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 48,
+          "name": "Props"
+        },
+        {
+          "kind": "function",
+          "line": 83,
+          "name": "handleDismiss"
+        },
+        {
+          "kind": "function",
+          "line": 89,
+          "name": "handleStartTrial"
+        },
+        {
+          "kind": "function",
+          "line": 102,
+          "name": "handleManual"
+        }
+      ]
+    },
+    "src/components/ui/ChannelCard.tsx": {
+      "call_name_candidates": [
+        "handleCopy",
+        "info",
+        "name",
+        "providerLabel",
+        "replace",
+        "setCopied",
+        "setTimeout",
+        "stopPropagation",
+        "toLowerCase",
+        "useState",
+        "writeText"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "../../lib/sttErrorMapper"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 151,
+      "mapped_at": "2026-12-16T04:24:06.140864+00:00",
+      "path": "src/components/ui/ChannelCard.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "88967be9fffc209c61db80e7bc9c09300f3fb0183c1b2308ccedb1c02f7d4578",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "ChannelCardProps"
+        },
+        {
+          "kind": "function",
+          "line": 46,
+          "name": "handleCopy"
+        }
+      ]
+    },
+    "src/components/ui/ConnectCalendarButton.tsx": {
+      "call_name_candidates": [
+        "Border",
+        "Highlight",
+        "Texture",
+        "async",
+        "blur",
+        "calendarConnect",
+        "error",
+        "getCalendarStatus",
+        "gradient",
+        "onClick",
+        "rgba",
+        "setConnected",
+        "setLoading",
+        "then",
+        "trackCalendarConnected",
+        "url",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "framer-motion"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 212,
+      "mapped_at": "2026-12-16T04:24:06.143566+00:00",
+      "path": "src/components/ui/ConnectCalendarButton.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "79e7f584c04d0b74db72b4c723fe7cd41909cd2e689d44a93b4fca71b29457cc",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 5,
+          "name": "ConnectCalendarButtonProps"
+        },
+        {
+          "kind": "function",
+          "line": 25,
+          "name": "handleClick"
+        }
+      ]
+    },
+    "src/components/ui/GlassEffectLayer.tsx": {
+      "call_name_candidates": [
+        "abs",
+        "addEventListener",
+        "cancelAnimationFrame",
+        "component",
+        "getBoundingClientRect",
+        "gradient",
+        "max",
+        "min",
+        "offset",
+        "removeEventListener",
+        "requestAnimationFrame",
+        "rgba",
+        "setMouseOffset",
+        "toFixed",
+        "useEffect",
+        "useRef",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 19,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 127,
+      "mapped_at": "2026-12-16T04:24:06.145460+00:00",
+      "path": "src/components/ui/GlassEffectLayer.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "electron"
+      ],
+      "sha256": "ee7a60f19908686610223b2667e97d6e1df61ffc06ca82c03d1e3c36b8253cc6",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 21,
+          "name": "GlassEffectLayerProps"
+        },
+        {
+          "kind": "function",
+          "line": 41,
+          "name": "update"
+        },
+        {
+          "kind": "function",
+          "line": 52,
+          "name": "onMove"
+        }
+      ]
+    },
+    "src/components/ui/KeyBadge.tsx": {
+      "call_name_candidates": [
+        "Set",
+        "has",
+        "isModifier",
+        "map"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "../../utils/platformUtils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 51,
+      "mapped_at": "2026-12-16T04:24:06.146113+00:00",
+      "path": "src/components/ui/KeyBadge.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ececb7e7999b24a7f46f740be39c98594e02e08eec6e3eeb652cef25152479d7",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "KeyBadgeProps"
+        },
+        {
+          "kind": "function",
+          "line": 13,
+          "name": "isModifier"
+        }
+      ]
+    },
+    "src/components/ui/KeyRecorder.tsx": {
+      "call_name_candidates": [
+        "focus",
+        "join",
+        "map",
+        "onSave",
+        "preventDefault",
+        "push",
+        "setIsRecording",
+        "setRecordedKeys",
+        "startsWith",
+        "stopPropagation",
+        "toUpperCase",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 95,
+      "mapped_at": "2026-12-16T04:24:06.147293+00:00",
+      "path": "src/components/ui/KeyRecorder.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "6f67b8cd52d1286f61ba2c556f621178699aaae45ff6cdcdedcc741fe1a37167",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "KeyRecorderProps"
+        },
+        {
+          "kind": "function",
+          "line": 21,
+          "name": "handleKeyDown"
+        }
+      ]
+    },
+    "src/components/ui/ModelSelector.tsx": {
+      "call_name_candidates": [
+        "Models",
+        "addEventListener",
+        "async",
+        "charAt",
+        "contains",
+        "entries",
+        "error",
+        "find",
+        "forEach",
+        "getAvailableOllamaModels",
+        "getCodexCliModelDisplayName",
+        "getCustomProviders",
+        "getModelDisplayName",
+        "handleSelect",
+        "hasKeyCheck",
+        "includes",
+        "loadData",
+        "logic",
+        "map",
+        "onSelectModel",
+        "prettifyModelId",
+        "push",
+        "removeEventListener",
+        "replace",
+        "setActiveTab",
+        "setCloudModels",
+        "setCustomProviders",
+        "setIsOpen",
+        "setOllamaModels",
+        "slice",
+        "startsWith",
+        "toUpperCase",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../../utils/modelUtils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 253,
+      "mapped_at": "2026-12-16T04:24:06.150807+00:00",
+      "path": "src/components/ui/ModelSelector.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ed1df58e427d1367c7d5ed494378bd6a3bf21a8d4445e9bb84c3ad08f3e131ae",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 5,
+          "name": "ModelSelectorProps"
+        },
+        {
+          "kind": "interface",
+          "line": 10,
+          "name": "CustomProvider"
+        },
+        {
+          "kind": "function",
+          "line": 26,
+          "name": "handleClickOutside"
+        },
+        {
+          "kind": "function",
+          "line": 39,
+          "name": "loadData"
+        },
+        {
+          "kind": "function",
+          "line": 73,
+          "name": "handleSelect"
+        },
+        {
+          "kind": "function",
+          "line": 85,
+          "name": "getModelDisplayName"
+        },
+        {
+          "kind": "interface",
+          "line": 228,
+          "name": "ModelOptionProps"
+        }
+      ]
+    },
+    "src/components/ui/RollingTranscript.tsx": {
+      "call_name_candidates": [
+        "audio",
+        "categorizeSttError",
+        "diagnostics",
+        "gradient",
+        "onCopyDiagnostics",
+        "preventDefault",
+        "rgba",
+        "setCopied",
+        "setExpanded",
+        "setTimeout",
+        "stopPropagation",
+        "useEffect",
+        "useState",
+        "var"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 3,
+          "specifier": "../../lib/sttErrorMapper"
+        },
+        {
+          "line": 5,
+          "specifier": "./ChannelCard"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 319,
+      "mapped_at": "2026-12-16T04:24:06.155637+00:00",
+      "path": "src/components/ui/RollingTranscript.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "2ce0260f3b0d62486d04303742b33a62de1b5a73a437aa45cb6468ee776ccc01",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 7,
+          "name": "ChannelStatus"
+        },
+        {
+          "kind": "interface",
+          "line": 13,
+          "name": "RollingTranscriptProps"
+        },
+        {
+          "kind": "function",
+          "line": 63,
+          "name": "handleCopy"
+        }
+      ]
+    },
+    "src/components/ui/TopPill.tsx": {
+      "call_name_candidates": [
+        "TopPill"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 2,
+          "specifier": "../NativelyLogoMark"
+        },
+        {
+          "line": 3,
+          "specifier": "../../lib/overlayAppearance"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 98,
+      "mapped_at": "2026-12-16T04:24:06.157808+00:00",
+      "path": "src/components/ui/TopPill.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "aba3efbe5a6d85f762b6e781dd99bbe5f64918387cf923b4c7ab49ad32a99ea5",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 5,
+          "name": "TopPillProps"
+        },
+        {
+          "kind": "function",
+          "line": 13,
+          "name": "TopPill"
+        }
+      ]
+    },
+    "src/components/ui/card.tsx": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 0,
+      "mapped_at": "2026-12-16T04:24:06.138995+00:00",
+      "path": "src/components/ui/card.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/components/ui/dialog.tsx": {
+      "call_name_candidates": [
+        "cn"
+      ],
+      "imports": [
+        {
+          "line": 3,
+          "specifier": "react"
+        },
+        {
+          "line": 4,
+          "specifier": "@radix-ui/react-dialog"
+        },
+        {
+          "line": 5,
+          "specifier": "../../lib/utils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 46,
+      "mapped_at": "2026-12-16T04:24:06.144036+00:00",
+      "path": "src/components/ui/dialog.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d3eaab2195ff501e65ee35e5e61f1589a4d799faa499efcc359118d8aa046dbe",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/components/ui/toast.tsx": {
+      "call_name_candidates": [
+        "cn"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "@radix-ui/react-toast"
+        },
+        {
+          "line": 3,
+          "specifier": "../../lib/utils"
+        },
+        {
+          "line": 4,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 120,
+      "mapped_at": "2026-12-16T04:24:06.156733+00:00",
+      "path": "src/components/ui/toast.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "28c956ee85cc78dccd07f47634d3c0e406fc7aa451ddffb4dd521da126729329",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 8,
+          "name": "ToastMessage"
+        },
+        {
+          "kind": "type",
+          "line": 29,
+          "name": "ToastVariant"
+        },
+        {
+          "kind": "interface",
+          "line": 31,
+          "name": "ToastProps"
+        }
+      ]
+    },
+    "src/config/languages.ts": {
+      "call_name_candidates": [
+        "English"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 34,
+      "mapped_at": "2026-12-16T04:24:06.166031+00:00",
+      "path": "src/config/languages.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "97b0fd104477e2485e01233c0da02cd875618f84cf2bad4a2782388db9fc874d",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 2,
+          "name": "EnglishVariant"
+        }
+      ]
+    },
+    "src/config/stt.constants.ts": {
+      "call_name_candidates": [
+        "Cloud",
+        "Pro",
+        "Turbo",
+        "V3",
+        "Whisper",
+        "btoa",
+        "provider",
+        "providers",
+        "values"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 142,
+      "mapped_at": "2026-12-16T04:24:06.167416+00:00",
+      "path": "src/config/stt.constants.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "57860533a8e9bf55533c2460952296b61b4c1b6247547c8748f82a300a6820d5",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 6,
+          "name": "SttProviderId"
+        },
+        {
+          "kind": "interface",
+          "line": 8,
+          "name": "SttProviderConfig"
+        }
+      ]
+    },
+    "src/config/urls.ts": {
+      "call_name_candidates": [
+        "Pro"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 19,
+      "mapped_at": "2026-12-16T04:24:06.167687+00:00",
+      "path": "src/config/urls.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d90a97846f9486d97b5e1bbf5e562f1486ecc8628a8528629263e11ef0cc3d2f",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/font/Inter-4.1/LICENSE.txt": {
+      "call_name_candidates": [
+        "Author",
+        "Authors",
+        "Copyright",
+        "Holder",
+        "License",
+        "Name",
+        "contribution",
+        "name",
+        "statement"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 92,
+      "mapped_at": "2026-12-16T04:24:06.170019+00:00",
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/font/Inter-4.1/help.txt": {
+      "call_name_candidates": [
+        "License",
+        "directory",
+        "files",
+        "formats",
+        "supports"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 165,
+      "mapped_at": "2026-12-16T04:24:06.169104+00:00",
+      "path": "src/font/Inter-4.1/help.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/font/Inter-4.1/web/inter.css": {
+      "call_name_candidates": [
+        "Disambiguation",
+        "format",
+        "supports",
+        "url"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 148,
+      "mapped_at": "2026-12-16T04:24:06.171929+00:00",
+      "path": "src/font/Inter-4.1/web/inter.css",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "868d674eb57814ea39415af15132b4077ccdc081b1c8e15cf31e652e12bf3cc9",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/hooks/useLazyLoad.ts": {
+      "call_name_candidates": [
+        "IntersectionObserver",
+        "disconnect",
+        "observe",
+        "setIsVisible",
+        "unobserve",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 39,
+      "mapped_at": "2026-12-16T04:24:06.172325+00:00",
+      "path": "src/hooks/useLazyLoad.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "204694b0d59b68f6466e7abcc94a18084aadd8ff1f1716fe57da2cbaf93933e1",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 3,
+          "name": "UseLazyLoadOptions"
+        },
+        {
+          "kind": "function",
+          "line": 9,
+          "name": "useLazyLoad"
+        }
+      ]
+    },
+    "src/hooks/useResolvedTheme.ts": {
+      "call_name_candidates": [
+        "MutationObserver",
+        "disconnect",
+        "getAttribute",
+        "getResolvedTheme",
+        "observe",
+        "setResolvedTheme",
+        "useEffect"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 34,
+      "mapped_at": "2026-12-16T04:24:06.172727+00:00",
+      "path": "src/hooks/useResolvedTheme.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "1b62779cde9374b00903459f17438bf06c6dfd24bc118e2a7b4d7578d38ba95b",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 3,
+          "name": "ResolvedTheme"
+        }
+      ]
+    },
+    "src/hooks/useShortcuts.ts": {
+      "call_name_candidates": [
+        "acceleratorToKeys",
+        "async",
+        "buildDefaultShortcuts",
+        "error",
+        "fetchKeybinds",
+        "find",
+        "forEach",
+        "getKeybinds",
+        "includes",
+        "isArray",
+        "keybinds",
+        "keysToAccelerator",
+        "mapBackendToFrontend",
+        "onKeybindsUpdate",
+        "resetKeybinds",
+        "setKeybind",
+        "setShortcuts",
+        "some",
+        "state",
+        "toLowerCase",
+        "unsubscribe",
+        "useCallback",
+        "useEffect"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "../utils/keyboardUtils"
+        },
+        {
+          "line": 3,
+          "specifier": "../utils/platformUtils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 318,
+      "mapped_at": "2026-12-16T04:24:06.176247+00:00",
+      "path": "src/hooks/useShortcuts.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "701dbc869671ee2519540d6b37e269865872eaeb7ceaa45e184a712cf7302dcf",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 6,
+          "name": "ShortcutConfig"
+        },
+        {
+          "kind": "function",
+          "line": 37,
+          "name": "buildDefaultShortcuts"
+        },
+        {
+          "kind": "function",
+          "line": 99,
+          "name": "useShortcuts"
+        },
+        {
+          "kind": "function",
+          "line": 161,
+          "name": "fetchKeybinds"
+        },
+        {
+          "kind": "function",
+          "line": 265,
+          "name": "isCommandOrControl"
+        },
+        {
+          "kind": "function",
+          "line": 267,
+          "name": "isCtrl"
+        }
+      ]
+    },
+    "src/hooks/useStreamBuffer.ts": {
+      "call_name_candidates": [
+        "appendToken",
+        "buffer",
+        "cancelAnimationFrame",
+        "content",
+        "frame",
+        "map",
+        "onFlush",
+        "requestAnimationFrame",
+        "setMessages",
+        "token",
+        "useCallback",
+        "useStreamBuffer"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 59,
+      "mapped_at": "2026-12-16T04:24:06.176888+00:00",
+      "path": "src/hooks/useStreamBuffer.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "46f22d4db83077d6996fc9d46f89eddd3b9ab998d46796b7f64fdd6849889a78",
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 21,
+          "name": "useStreamBuffer"
         }
       ]
     }

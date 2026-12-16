@@ -1,14 +1,14 @@
 # Natively architecture evidence map
 
 - Source commit: 5db0175283281d6f196f5149042f0950a310e2e1
-- Eligible text files: 733
-- Mapped files: 733
+- Eligible text files: 771
+- Mapped files: 771
 - Pending files: 0
 - Processed but unresolved files: 0
 - Stage complete: True
-- Local import edges: 455
-- Unresolved relative imports: 211
-- Candidate cross-file call edges: 2197
+- Local import edges: 487
+- Unresolved relative imports: 223
+- Candidate cross-file call edges: 2286
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 
