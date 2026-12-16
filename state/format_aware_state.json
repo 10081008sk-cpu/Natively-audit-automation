@@ -1,10 +1,10 @@
 {
-  "complete": false,
-  "inspected_count": 1055,
-  "last_batch_end": 1055,
-  "last_batch_start": 955,
-  "last_run_at": "2026-12-16T04:31:46.219113+00:00",
-  "next_index": 1055,
+  "complete": true,
+  "inspected_count": 1115,
+  "last_batch_end": 1115,
+  "last_batch_start": 1055,
+  "last_run_at": "2026-12-16T04:34:14.640307+00:00",
+  "next_index": 1115,
   "records": {
     "assets/dashboard-preview.png": {
       "current_bytes": 1080054,
@@ -13518,6 +13518,36 @@
       "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
       "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
     },
+    "src/UI_comp/calender.png": {
+      "current_bytes": 1025844,
+      "current_sha256": "030b7c4263d1e6f3d477c727668c047d8f2bc4795f2cd46a4bfa8334b51ca81d",
+      "expected_bytes": 1025844,
+      "expected_sha256": "030b7c4263d1e6f3d477c727668c047d8f2bc4795f2cd46a4bfa8334b51ca81d",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.637538+00:00",
+      "notes": [
+        "dimensions=1500x1200"
+      ],
+      "path": "src/UI_comp/calender.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/UI_comp/mainui.png": {
+      "current_bytes": 1350900,
+      "current_sha256": "565d79d5415d6d83e5d29a698a1de69bb51757d12477370bf46c7d6a29d09a8b",
+      "expected_bytes": 1350900,
+      "expected_sha256": "565d79d5415d6d83e5d29a698a1de69bb51757d12477370bf46c7d6a29d09a8b",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.638613+00:00",
+      "notes": [
+        "dimensions=1536x1024"
+      ],
+      "path": "src/UI_comp/mainui.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
     "src/assets/dashboard-preview.png": {
       "current_bytes": 1080054,
       "current_sha256": "fcf8875f6c44a7ce8c1304eefc8949a533adceacfcf6876532f9a590d37663de",
@@ -15155,6 +15185,802 @@
       "inspected_at": "2026-12-16T04:31:46.218868+00:00",
       "notes": [],
       "path": "src/font/Inter-4.1/web/Inter-BoldItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-ExtraBold.woff2": {
+      "current_bytes": 114856,
+      "current_sha256": "6f75025856f8db1b2186e9cb89be9de9894932c8b7b20f4df5e65916ff714e34",
+      "expected_bytes": 114856,
+      "expected_sha256": "6f75025856f8db1b2186e9cb89be9de9894932c8b7b20f4df5e65916ff714e34",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.625631+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-ExtraBold.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-ExtraBoldItalic.woff2": {
+      "current_bytes": 121516,
+      "current_sha256": "53bb20ba292e2ac28a0777bf0f56f31b98be432a3cc04359e2eb608c758349c7",
+      "expected_bytes": 121516,
+      "expected_sha256": "53bb20ba292e2ac28a0777bf0f56f31b98be432a3cc04359e2eb608c758349c7",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.626007+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-ExtraBoldItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-ExtraLight.woff2": {
+      "current_bytes": 112728,
+      "current_sha256": "ba4fc81dbb25871f1bcabc664b1e37703fca0a05f7248a923e7db497c6d211cc",
+      "expected_bytes": 112728,
+      "expected_sha256": "ba4fc81dbb25871f1bcabc664b1e37703fca0a05f7248a923e7db497c6d211cc",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.626216+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-ExtraLight.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-ExtraLightItalic.woff2": {
+      "current_bytes": 119320,
+      "current_sha256": "38bad3a6a9ad1a7fcd8082e6423ba5e0baea16598f2cf304e527844f697e32b2",
+      "expected_bytes": 119320,
+      "expected_sha256": "38bad3a6a9ad1a7fcd8082e6423ba5e0baea16598f2cf304e527844f697e32b2",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.626391+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-ExtraLightItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-Italic.woff2": {
+      "current_bytes": 117700,
+      "current_sha256": "2d078cb3bc8f934740d53b39dd23b0678f2f97477e49ec785dd9d8acd8b96bfc",
+      "expected_bytes": 117700,
+      "expected_sha256": "2d078cb3bc8f934740d53b39dd23b0678f2f97477e49ec785dd9d8acd8b96bfc",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.626584+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-Italic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-Light.woff2": {
+      "current_bytes": 112592,
+      "current_sha256": "e111a1e2ad914ccda9179b95e83fb10234dd52a1932e0b93c480476227983fd9",
+      "expected_bytes": 112592,
+      "expected_sha256": "e111a1e2ad914ccda9179b95e83fb10234dd52a1932e0b93c480476227983fd9",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.626746+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-Light.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-LightItalic.woff2": {
+      "current_bytes": 119608,
+      "current_sha256": "050265b27d11860a26c66c054210852661abb5d229c4e0bb3525757a830f3790",
+      "expected_bytes": 119608,
+      "expected_sha256": "050265b27d11860a26c66c054210852661abb5d229c4e0bb3525757a830f3790",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.626901+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-LightItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-Medium.woff2": {
+      "current_bytes": 114348,
+      "current_sha256": "0ff3e94614e1493eb556314fd247ae6c4a85a7783b4cc86be539940cf83f2a48",
+      "expected_bytes": 114348,
+      "expected_sha256": "0ff3e94614e1493eb556314fd247ae6c4a85a7783b4cc86be539940cf83f2a48",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.627067+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-Medium.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-MediumItalic.woff2": {
+      "current_bytes": 120784,
+      "current_sha256": "1b0df503de488a92082a8c5d72ddc4c0229183ceb645ae1c25c2d0d63778517c",
+      "expected_bytes": 120784,
+      "expected_sha256": "1b0df503de488a92082a8c5d72ddc4c0229183ceb645ae1c25c2d0d63778517c",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.627221+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-MediumItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-Regular.woff2": {
+      "current_bytes": 111268,
+      "current_sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+      "expected_bytes": 111268,
+      "expected_sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.627376+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-Regular.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-SemiBold.woff2": {
+      "current_bytes": 114812,
+      "current_sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301",
+      "expected_bytes": 114812,
+      "expected_sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.627548+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-SemiBold.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-SemiBoldItalic.woff2": {
+      "current_bytes": 121416,
+      "current_sha256": "5e2a2bc3b5b9af0644f005693b10499dab18065d6aedbf46c8b74ccede27daeb",
+      "expected_bytes": 121416,
+      "expected_sha256": "5e2a2bc3b5b9af0644f005693b10499dab18065d6aedbf46c8b74ccede27daeb",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.627702+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-SemiBoldItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-Thin.woff2": {
+      "current_bytes": 109548,
+      "current_sha256": "70ca998635d9fc627dede8108f04d0989e6e03346183f0ad0917723e790f6973",
+      "expected_bytes": 109548,
+      "expected_sha256": "70ca998635d9fc627dede8108f04d0989e6e03346183f0ad0917723e790f6973",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.627861+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-Thin.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/Inter-ThinItalic.woff2": {
+      "current_bytes": 116880,
+      "current_sha256": "930d666b74e0dc0c26c2821f5643b701f8a41beaf3bb95ce146298104f29169c",
+      "expected_bytes": 116880,
+      "expected_sha256": "930d666b74e0dc0c26c2821f5643b701f8a41beaf3bb95ce146298104f29169c",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.628011+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/Inter-ThinItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Black.woff2": {
+      "current_bytes": 110308,
+      "current_sha256": "05650cb83c70fda2a465eade0c0a1a6c25d37ec49df3cd74b7e564683f9729f1",
+      "expected_bytes": 110308,
+      "expected_sha256": "05650cb83c70fda2a465eade0c0a1a6c25d37ec49df3cd74b7e564683f9729f1",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.628166+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-Black.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-BlackItalic.woff2": {
+      "current_bytes": 116820,
+      "current_sha256": "9746bf2bd43fe158144b83ede747088e80396daad55b9e6ea7232e0e22ee6fce",
+      "expected_bytes": 116820,
+      "expected_sha256": "9746bf2bd43fe158144b83ede747088e80396daad55b9e6ea7232e0e22ee6fce",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.628314+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-BlackItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Bold.woff2": {
+      "current_bytes": 113556,
+      "current_sha256": "23bc37619593377e128f24660fedb2869d18277b4026cb46e5637be7643faf91",
+      "expected_bytes": 113556,
+      "expected_sha256": "23bc37619593377e128f24660fedb2869d18277b4026cb46e5637be7643faf91",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.628468+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-Bold.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-BoldItalic.woff2": {
+      "current_bytes": 120432,
+      "current_sha256": "5a0fe1f01b8777fab4a5f73c757743fa52579c7723b0291777625cb53c0a792a",
+      "expected_bytes": 120432,
+      "expected_sha256": "5a0fe1f01b8777fab4a5f73c757743fa52579c7723b0291777625cb53c0a792a",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.628644+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-BoldItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ExtraBold.woff2": {
+      "current_bytes": 113636,
+      "current_sha256": "97eeee5a6f4f22fef1f607cf8836104d65968f03e59bc068a7586bf18364a8a7",
+      "expected_bytes": 113636,
+      "expected_sha256": "97eeee5a6f4f22fef1f607cf8836104d65968f03e59bc068a7586bf18364a8a7",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.628801+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-ExtraBold.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ExtraBoldItalic.woff2": {
+      "current_bytes": 120712,
+      "current_sha256": "159b72ba47887032915420aa1445ae6768197e7ea732230182998f14d1cdb932",
+      "expected_bytes": 120712,
+      "expected_sha256": "159b72ba47887032915420aa1445ae6768197e7ea732230182998f14d1cdb932",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.628951+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-ExtraBoldItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ExtraLight.woff2": {
+      "current_bytes": 113108,
+      "current_sha256": "9031b6d2a1a559753d50b311ecb463ddf7acaaae1d992a7e9b009620d8ce6def",
+      "expected_bytes": 113108,
+      "expected_sha256": "9031b6d2a1a559753d50b311ecb463ddf7acaaae1d992a7e9b009620d8ce6def",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.629106+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-ExtraLight.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ExtraLightItalic.woff2": {
+      "current_bytes": 120124,
+      "current_sha256": "e8d7078160ef92b82c2123857c1b3aefaa4a795a44b56df5fe3edade60d81576",
+      "expected_bytes": 120124,
+      "expected_sha256": "e8d7078160ef92b82c2123857c1b3aefaa4a795a44b56df5fe3edade60d81576",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.629252+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-ExtraLightItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Italic.woff2": {
+      "current_bytes": 116988,
+      "current_sha256": "dfd398d7372b61278e1505bfbdfc5ab0f6511ef887a47a2c90c13475eae585da",
+      "expected_bytes": 116988,
+      "expected_sha256": "dfd398d7372b61278e1505bfbdfc5ab0f6511ef887a47a2c90c13475eae585da",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.629405+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-Italic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Light.woff2": {
+      "current_bytes": 112976,
+      "current_sha256": "01dd2d491ed863177e61f6e9458813baa85453ad97b32c5c1216927d4eebfe65",
+      "expected_bytes": 112976,
+      "expected_sha256": "01dd2d491ed863177e61f6e9458813baa85453ad97b32c5c1216927d4eebfe65",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.629577+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-Light.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-LightItalic.woff2": {
+      "current_bytes": 119692,
+      "current_sha256": "59b5be56306fd353d067aa6995c2c92bc3feb3ace73684d94e3c6e73fe2beaac",
+      "expected_bytes": 119692,
+      "expected_sha256": "59b5be56306fd353d067aa6995c2c92bc3feb3ace73684d94e3c6e73fe2beaac",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.629727+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-LightItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Medium.woff2": {
+      "current_bytes": 113476,
+      "current_sha256": "f1227907684853882ad00d7f97ce9f64bc17b89a2a291a7d4ec84fccfa442934",
+      "expected_bytes": 113476,
+      "expected_sha256": "f1227907684853882ad00d7f97ce9f64bc17b89a2a291a7d4ec84fccfa442934",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.629878+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-Medium.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-MediumItalic.woff2": {
+      "current_bytes": 120560,
+      "current_sha256": "6bf254c1a65c806c019f52818add66747da83595a314112917911bcf5fa2f5c5",
+      "expected_bytes": 120560,
+      "expected_sha256": "6bf254c1a65c806c019f52818add66747da83595a314112917911bcf5fa2f5c5",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.630025+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-MediumItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Regular.woff2": {
+      "current_bytes": 108948,
+      "current_sha256": "3a9463a58c3e7ba1e3cd65b5dbff91a35c508ff78a104cd1121feff83efeb787",
+      "expected_bytes": 108948,
+      "expected_sha256": "3a9463a58c3e7ba1e3cd65b5dbff91a35c508ff78a104cd1121feff83efeb787",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.630176+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-Regular.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-SemiBold.woff2": {
+      "current_bytes": 113772,
+      "current_sha256": "d9f63a82b826fb0117c92715c3a52a2d2247bc321bc39341420bf52d91e8277a",
+      "expected_bytes": 113772,
+      "expected_sha256": "d9f63a82b826fb0117c92715c3a52a2d2247bc321bc39341420bf52d91e8277a",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.630320+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-SemiBold.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-SemiBoldItalic.woff2": {
+      "current_bytes": 120468,
+      "current_sha256": "dd9d78314bdd5062302a73c7e2954008bab8158304fa7ac4f0ea8977b841dccb",
+      "expected_bytes": 120468,
+      "expected_sha256": "dd9d78314bdd5062302a73c7e2954008bab8158304fa7ac4f0ea8977b841dccb",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.630466+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-SemiBoldItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-Thin.woff2": {
+      "current_bytes": 108820,
+      "current_sha256": "21cfe42e7f1031b410e247ed199f43fc362415af81b3a8e442a97f63b4dbe327",
+      "expected_bytes": 108820,
+      "expected_sha256": "21cfe42e7f1031b410e247ed199f43fc362415af81b3a8e442a97f63b4dbe327",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.630656+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-Thin.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterDisplay-ThinItalic.woff2": {
+      "current_bytes": 116040,
+      "current_sha256": "eff21589eacf1f6a596191038d7b47b4dd2455a096b175bb3572ecb6d026a611",
+      "expected_bytes": 116040,
+      "expected_sha256": "eff21589eacf1f6a596191038d7b47b4dd2455a096b175bb3572ecb6d026a611",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.630806+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterDisplay-ThinItalic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterVariable-Italic.woff2": {
+      "current_bytes": 387976,
+      "current_sha256": "e564f652916db6c139570fefb9524a77c4d48f30c92928de9db19b6b5c7a262a",
+      "expected_bytes": 387976,
+      "expected_sha256": "e564f652916db6c139570fefb9524a77c4d48f30c92928de9db19b6b5c7a262a",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.630958+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterVariable-Italic.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Inter-4.1/web/InterVariable.woff2": {
+      "current_bytes": 352240,
+      "current_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+      "expected_bytes": 352240,
+      "expected_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+      "format": "WOFF2 font",
+      "inspected_at": "2026-12-16T04:34:14.631355+00:00",
+      "notes": [],
+      "path": "src/font/Inter-4.1/web/InterVariable.woff2",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Masterfont - Celeb MF Light.otf": {
+      "current_bytes": 45552,
+      "current_sha256": "f24c02dd53891a755bfaac287bfccdb782f97cf18e086adb2db985243b9308c3",
+      "expected_bytes": 45552,
+      "expected_sha256": "f24c02dd53891a755bfaac287bfccdb782f97cf18e086adb2db985243b9308c3",
+      "format": "OpenType font",
+      "inspected_at": "2026-12-16T04:34:14.631683+00:00",
+      "notes": [],
+      "path": "src/font/Masterfont - Celeb MF Light.otf",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/font/Masterfont - Celeb MF Medium.otf": {
+      "current_bytes": 45024,
+      "current_sha256": "93e28fd1f599281cff108fc4afe06d575249b54860706f162781b1947206936b",
+      "expected_bytes": 45024,
+      "expected_sha256": "93e28fd1f599281cff108fc4afe06d575249b54860706f162781b1947206936b",
+      "format": "OpenType font",
+      "inspected_at": "2026-12-16T04:34:14.631785+00:00",
+      "notes": [],
+      "path": "src/font/Masterfont - Celeb MF Medium.otf",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/AppIcon.icns": {
+      "current_bytes": 1702000,
+      "current_sha256": "798d5a398c516cbf0fa82311de20d35530e50cfbcd766fb711ee9dd8809358f4",
+      "expected_bytes": 1702000,
+      "expected_sha256": "798d5a398c516cbf0fa82311de20d35530e50cfbcd766fb711ee9dd8809358f4",
+      "format": "Apple ICNS image",
+      "inspected_at": "2026-12-16T04:34:14.631891+00:00",
+      "notes": [],
+      "path": "src/icons/AppIcon.icns",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/icon_1024x1024.png": {
+      "current_bytes": 1014402,
+      "current_sha256": "f0a26a8b13b38511b4eacd27e0eaf42f91f75581a058abea0ed039df71b59107",
+      "expected_bytes": 1014402,
+      "expected_sha256": "f0a26a8b13b38511b4eacd27e0eaf42f91f75581a058abea0ed039df71b59107",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.633540+00:00",
+      "notes": [
+        "dimensions=1024x1024"
+      ],
+      "path": "src/icons/icon_1024x1024.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/icon_128x128.png": {
+      "current_bytes": 20405,
+      "current_sha256": "e8628758dfe0cc0e44f048c13ca6f088653d507568fde694d2f981681cc72a30",
+      "expected_bytes": 20405,
+      "expected_sha256": "e8628758dfe0cc0e44f048c13ca6f088653d507568fde694d2f981681cc72a30",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.634605+00:00",
+      "notes": [
+        "dimensions=128x128"
+      ],
+      "path": "src/icons/icon_128x128.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/icon_16x16.png": {
+      "current_bytes": 933,
+      "current_sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "expected_bytes": 933,
+      "expected_sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.634715+00:00",
+      "notes": [
+        "dimensions=16x16"
+      ],
+      "path": "src/icons/icon_16x16.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/icon_256x256.png": {
+      "current_bytes": 68722,
+      "current_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "expected_bytes": 68722,
+      "expected_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.634786+00:00",
+      "notes": [
+        "dimensions=256x256"
+      ],
+      "path": "src/icons/icon_256x256.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/icon_32x32.png": {
+      "current_bytes": 2573,
+      "current_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "expected_bytes": 2573,
+      "expected_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.634902+00:00",
+      "notes": [
+        "dimensions=32x32"
+      ],
+      "path": "src/icons/icon_32x32.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/icon_512x512.png": {
+      "current_bytes": 274607,
+      "current_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "expected_bytes": 274607,
+      "expected_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.634974+00:00",
+      "notes": [
+        "dimensions=512x512"
+      ],
+      "path": "src/icons/icon_512x512.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/icon_64x64.png": {
+      "current_bytes": 7102,
+      "current_sha256": "7ce68b76fe64153476bc31d8bee626893c28d1ce52b09efd3dba063fc4a5a8e2",
+      "expected_bytes": 7102,
+      "expected_sha256": "7ce68b76fe64153476bc31d8bee626893c28d1ce52b09efd3dba063fc4a5a8e2",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.635245+00:00",
+      "notes": [
+        "dimensions=64x64"
+      ],
+      "path": "src/icons/icon_64x64.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_128x128.png": {
+      "current_bytes": 20405,
+      "current_sha256": "e8628758dfe0cc0e44f048c13ca6f088653d507568fde694d2f981681cc72a30",
+      "expected_bytes": 20405,
+      "expected_sha256": "e8628758dfe0cc0e44f048c13ca6f088653d507568fde694d2f981681cc72a30",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.635325+00:00",
+      "notes": [
+        "dimensions=128x128"
+      ],
+      "path": "src/icons/natively.iconset/icon_128x128.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_128x128@2x.png": {
+      "current_bytes": 68722,
+      "current_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "expected_bytes": 68722,
+      "expected_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.635412+00:00",
+      "notes": [
+        "dimensions=256x256"
+      ],
+      "path": "src/icons/natively.iconset/icon_128x128@2x.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_16x16.png": {
+      "current_bytes": 933,
+      "current_sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "expected_bytes": 933,
+      "expected_sha256": "3af05225bd95c73bce6ed944b478c03896708f40bdeb91a49487b71ca5ccf05e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.635558+00:00",
+      "notes": [
+        "dimensions=16x16"
+      ],
+      "path": "src/icons/natively.iconset/icon_16x16.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_16x16@2x.png": {
+      "current_bytes": 2573,
+      "current_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "expected_bytes": 2573,
+      "expected_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.635635+00:00",
+      "notes": [
+        "dimensions=32x32"
+      ],
+      "path": "src/icons/natively.iconset/icon_16x16@2x.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_256x256.png": {
+      "current_bytes": 68722,
+      "current_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "expected_bytes": 68722,
+      "expected_sha256": "c40e3bd65147c5403c6a46823a9a07ca17f98d802af21b6e87fa444e867d4947",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.635712+00:00",
+      "notes": [
+        "dimensions=256x256"
+      ],
+      "path": "src/icons/natively.iconset/icon_256x256.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_256x256@2x.png": {
+      "current_bytes": 274607,
+      "current_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "expected_bytes": 274607,
+      "expected_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.635831+00:00",
+      "notes": [
+        "dimensions=512x512"
+      ],
+      "path": "src/icons/natively.iconset/icon_256x256@2x.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_32x32.png": {
+      "current_bytes": 2573,
+      "current_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "expected_bytes": 2573,
+      "expected_sha256": "f144dad3a6f2a1f4cf9779e7f19bb8b99921f902fdd90e17b47f0e2ef266ca6e",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.636104+00:00",
+      "notes": [
+        "dimensions=32x32"
+      ],
+      "path": "src/icons/natively.iconset/icon_32x32.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_32x32@2x.png": {
+      "current_bytes": 7102,
+      "current_sha256": "7ce68b76fe64153476bc31d8bee626893c28d1ce52b09efd3dba063fc4a5a8e2",
+      "expected_bytes": 7102,
+      "expected_sha256": "7ce68b76fe64153476bc31d8bee626893c28d1ce52b09efd3dba063fc4a5a8e2",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.636179+00:00",
+      "notes": [
+        "dimensions=64x64"
+      ],
+      "path": "src/icons/natively.iconset/icon_32x32@2x.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_512x512.png": {
+      "current_bytes": 274607,
+      "current_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "expected_bytes": 274607,
+      "expected_sha256": "168b58290e79dd866392c639ca69ab83afa645c0ccdab921775615eba4992a68",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.636257+00:00",
+      "notes": [
+        "dimensions=512x512"
+      ],
+      "path": "src/icons/natively.iconset/icon_512x512.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "src/icons/natively.iconset/icon_512x512@2x.png": {
+      "current_bytes": 1014402,
+      "current_sha256": "f0a26a8b13b38511b4eacd27e0eaf42f91f75581a058abea0ed039df71b59107",
+      "expected_bytes": 1014402,
+      "expected_sha256": "f0a26a8b13b38511b4eacd27e0eaf42f91f75581a058abea0ed039df71b59107",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.636531+00:00",
+      "notes": [
+        "dimensions=1024x1024"
+      ],
+      "path": "src/icons/natively.iconset/icon_512x512@2x.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "tests/fixtures/screen/ocr_code_problem.png": {
+      "current_bytes": 28320,
+      "current_sha256": "c7bcf33e0ac716c4f59f852e20860cef03a5e0d1096ed4b586a43a9d7ef8e61c",
+      "expected_bytes": 28320,
+      "expected_sha256": "c7bcf33e0ac716c4f59f852e20860cef03a5e0d1096ed4b586a43a9d7ef8e61c",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.639962+00:00",
+      "notes": [
+        "dimensions=1100x480"
+      ],
+      "path": "tests/fixtures/screen/ocr_code_problem.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "tests/fixtures/screen/ocr_error_log.png": {
+      "current_bytes": 22940,
+      "current_sha256": "ecbb0db6d2c6cd82e5e7dadd499dc9cbc894c3afb16bf0e2a5f6b42b46136d1b",
+      "expected_bytes": 22940,
+      "expected_sha256": "ecbb0db6d2c6cd82e5e7dadd499dc9cbc894c3afb16bf0e2a5f6b42b46136d1b",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.640079+00:00",
+      "notes": [
+        "dimensions=1100x320"
+      ],
+      "path": "tests/fixtures/screen/ocr_error_log.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "tests/fixtures/screen/ocr_simple_text.png": {
+      "current_bytes": 14384,
+      "current_sha256": "cb9bb22e276ec7b406ce3b13fc70f38dabb9e8e37c2e1071309f7244296481bc",
+      "expected_bytes": 14384,
+      "expected_sha256": "cb9bb22e276ec7b406ce3b13fc70f38dabb9e8e37c2e1071309f7244296481bc",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.640175+00:00",
+      "notes": [
+        "dimensions=900x240"
+      ],
+      "path": "tests/fixtures/screen/ocr_simple_text.png",
+      "scanner_version": 1,
+      "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
+      "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
+    },
+    "tests/fixtures/screen/ocr_table.png": {
+      "current_bytes": 13517,
+      "current_sha256": "1a8252cee460fa78412e70a4726dbaa29aacdde424f4cdbdb3b8f2bfc41c56b9",
+      "expected_bytes": 13517,
+      "expected_sha256": "1a8252cee460fa78412e70a4726dbaa29aacdde424f4cdbdb3b8f2bfc41c56b9",
+      "format": "PNG image",
+      "inspected_at": "2026-12-16T04:34:14.640259+00:00",
+      "notes": [
+        "dimensions=900x320"
+      ],
+      "path": "tests/fixtures/screen/ocr_table.png",
       "scanner_version": 1,
       "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
       "status": "FORMAT_IDENTIFIED_METADATA_ONLY"
