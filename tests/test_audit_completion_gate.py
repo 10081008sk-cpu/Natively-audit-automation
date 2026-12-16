@@ -49,7 +49,7 @@ class CompletionGateTests(unittest.TestCase):
         # commit, path, SHA-256, and complete-review status.
         report = self.source / "review.md"
         report.write_text(
-            f"Source commit: abc123\\nPath: a.txt\\nSHA-256: {self.digest}\\nStatus: COMPLETE\\n",
+            f"Source commit: abc123\nPath: a.txt\nSHA-256: {self.digest}\nStatus: COMPLETE\n",
             encoding="utf-8",
         )
         row = dict(
