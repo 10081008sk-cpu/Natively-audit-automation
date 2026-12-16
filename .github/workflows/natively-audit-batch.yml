@@ -18,7 +18,7 @@ on:
   workflow_dispatch:
     inputs:
       batch_size:
-        description: "Legacy input retained for Apps Script compatibility; each run now processes exactly 400 files."
+        description: "Legacy input retained for Apps Script compatibility; each run processes 400 inventory files and up to 8 Gemini semantic-review files."
         required: false
         default: "400"
   schedule:
@@ -175,10 +175,10 @@ jobs:
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
-          SEMANTIC_BATCH_SIZE: "5"
-          SEMANTIC_WORKERS: "5"
+          SEMANTIC_BATCH_SIZE: "8"
+          SEMANTIC_WORKERS: "8"
           SEMANTIC_MAX_RETRIES: "4"
-          SEMANTIC_RETRY_BASE_SECONDS: "300"
+          SEMANTIC_RETRY_BASE_SECONDS: "180"
         run: python scripts/ai_semantic_review.py
 
       - name: Evaluate evidence-based final completion gate

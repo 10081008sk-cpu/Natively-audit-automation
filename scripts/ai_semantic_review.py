@@ -10,8 +10,8 @@ SOURCE=Path(os.environ.get("SOURCE_DIR","source/natively-source/Natively Source 
 COMMIT=os.environ.get("SOURCE_COMMIT","")
 KEY=os.environ.get("GEMINI_API_KEY","")
 MODEL=os.environ.get("GEMINI_MODEL","gemini-3.5-flash-lite")
-BATCH=max(1,min(int(os.environ.get("SEMANTIC_BATCH_SIZE","5")),8))
-WORKERS=max(1,min(int(os.environ.get("SEMANTIC_WORKERS","5")),8))
+BATCH=max(1,min(int(os.environ.get("SEMANTIC_BATCH_SIZE","8")),8))
+WORKERS=max(1,min(int(os.environ.get("SEMANTIC_WORKERS","8")),8))
 MAX_RETRIES=max(1,min(int(os.environ.get("SEMANTIC_MAX_RETRIES","4")),6))
 RETRY_BASE=max(30,int(os.environ.get("SEMANTIC_RETRY_BASE_SECONDS","300")))
 MANIFEST=ROOT/"AUDIT/FILE_AUDIT_MANIFEST.csv"
@@ -66,9 +66,9 @@ def imports(rel,src):
                 out.append(p.as_posix()); break
     return out[:4]
 
-def gemini_api(prompt):
+def gemini_api(prompt, system=SYSTEM):
     url=f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-    body={"systemInstruction":{"parts":[{"text":SYSTEM}]},"contents":[{"role":"user","parts":[{"text":prompt}]}],
+    body={"systemInstruction":{"parts":[{"text":system}]},"contents":[{"role":"user","parts":[{"text":prompt}]}],
           "generationConfig":{"responseMimeType":"application/json","temperature":0.1,"maxOutputTokens":8192}}
     req=urllib.request.Request(url,data=json.dumps(body).encode(),headers={"x-goog-api-key":KEY,"Content-Type":"application/json"})
     for attempt in range(MAX_RETRIES):
@@ -121,6 +121,29 @@ def read_context(rel, src):
             pass
     return files,edges
 
+def split_review_chunks(src, max_chars=60000):
+    """Split large UTF-8 text into complete-line chunks with stable 1-based line ranges."""
+    chunks=[]
+    current=[]
+    current_chars=0
+    start_line=1
+    line_no=0
+    for line in src.splitlines(keepends=True):
+        line_no += 1
+        if len(line) > max_chars:
+            raise ValueError(f"single source line {line_no} exceeds chunk limit; format-aware review required")
+        if current and current_chars + len(line) > max_chars:
+            chunks.append((start_line, line_no - 1, "".join(current)))
+            current=[]
+            current_chars=0
+            start_line=line_no
+        current.append(line)
+        current_chars += len(line)
+    if current:
+        chunks.append((start_line, line_no, "".join(current)))
+    return chunks or [(1, 1, src)]
+
+
 def review(row):
     rel=row["path"]
     p=(SOURCE/rel).resolve()
@@ -129,7 +152,7 @@ def review(row):
     if digest(raw)!=row.get("sha256") or row.get("source_commit")!=COMMIT: raise ValueError("pinned commit/hash mismatch")
     if b"\0" in raw: raise ValueError("binary file: format-specific review required")
     src=raw.decode("utf-8")
-    if len(src)>90000: raise ValueError("file exceeds 90k characters; chunked review required")
+    chunks=split_review_chunks(src) if len(src)>90000 else [(1, max(1,len(src.splitlines())), src)]
     contexts,edges=read_context(rel,src)
     scan_inputs=[(rel,raw)]+[(name,content.encode("utf-8")) for name,content in contexts]
     findings=[]
@@ -140,14 +163,38 @@ def review(row):
         return {"path":rel,"status":"FAILED_PERMANENT","reason":"SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini","secret_hits":findings}
     context=[{"path":name,"sha256":digest(content.encode("utf-8")),"content":content[:14000]} for name,content in contexts]
     callers=[x for x in context if x["path"] not in imports(rel,src)]
-    prompt=(f"Approved source commit: {COMMIT}\nTarget path: {rel}\nTarget SHA-256: {digest(raw)}"
-      f"\nComplete target file:\n{src}\nDirect dependency context (may be truncated):\n{json.dumps(context,ensure_ascii=False)}"
-      f"\nPotential caller/callee source context from heuristic architecture edges (verify each edge):\n{json.dumps(callers,ensure_ascii=False)}"
-      f"\nHeuristic architecture edge candidates (verify against source):\n{json.dumps(edges,ensure_ascii=False)}")
-    result,usage=gemini_api(prompt)
-    status=result.get("review_status")
-    if status not in ("COMPLETE","NEEDS_CONTEXT"): raise ValueError("invalid model review_status")
-    if status=="COMPLETE" and (not result.get("summary") or not result.get("reviewed_line_ranges")): raise ValueError("review lacks completeness evidence")
+    chunk_results=[]
+    for index,(first_line,last_line,chunk_text) in enumerate(chunks,1):
+        chunk_system=SYSTEM
+        if len(chunks)>1:
+            chunk_system += "\nThis is one segment of a larger file. Review ONLY the supplied segment and context. Return COMPLETE only if this segment was fully examined; do not claim whole-file or runtime validation."
+        prompt=(f"Approved source commit: {COMMIT}\nTarget path: {rel}\nTarget SHA-256: {digest(raw)}"
+          f"\nSegment {index}/{len(chunks)}; original file lines {first_line}-{last_line}."
+          f"\nTarget source segment:\n{chunk_text}\nDirect dependency context (may be truncated):\n{json.dumps(context,ensure_ascii=False)}"
+          f"\nPotential caller/callee source context from heuristic architecture edges (verify each edge):\n{json.dumps(callers,ensure_ascii=False)}"
+          f"\nHeuristic architecture edge candidates (verify against source):\n{json.dumps(edges,ensure_ascii=False)}")
+        part,usage=gemini_api(prompt,system=chunk_system)
+        status=part.get("review_status")
+        if status not in ("COMPLETE","NEEDS_CONTEXT"): raise ValueError("invalid model review_status")
+        if status!="COMPLETE": raise ValueError(f"segment {index}/{len(chunks)} needs additional context; file not marked audited")
+        if not part.get("summary") or not part.get("reviewed_line_ranges"): raise ValueError(f"segment {index}/{len(chunks)} lacks completeness evidence")
+        chunk_results.append((part,usage,first_line,last_line))
+    result={
+      "review_status":"COMPLETE",
+      "summary":"\n".join(f"Segment {i}: {part.get('summary','')}" for i,(part,_,_,_) in enumerate(chunk_results,1)),
+      "responsibilities":[x for part,_,_,_ in chunk_results for x in part.get("responsibilities",[])],
+      "execution_flows":[x for part,_,_,_ in chunk_results for x in part.get("execution_flows",[])],
+      "dependencies_and_callers":[x for part,_,_,_ in chunk_results for x in part.get("dependencies_and_callers",[])],
+      "findings":[x for part,_,_,_ in chunk_results for x in part.get("findings",[])],
+      "positive_controls":[x for part,_,_,_ in chunk_results for x in part.get("positive_controls",[])],
+      "unresolved_questions":[x for part,_,_,_ in chunk_results for x in part.get("unresolved_questions",[])],
+      "validation_not_run":[x for part,_,_,_ in chunk_results for x in part.get("validation_not_run",[])],
+      "reviewed_line_ranges":[{"chunk":i,"source_lines":f"{first}-{last}","model_ranges":part.get("reviewed_line_ranges",[])} for i,(part,_,first,last) in enumerate(chunk_results,1)],
+      "limitations":[x for part,_,_,_ in chunk_results for x in part.get("limitations",[])]
+    }
+    if len(chunks)>1:
+        result["limitations"].append(f"Large file reviewed in {len(chunks)} sequential chunks; each chunk completed. Runtime and human validation remain separate.")
+    usage=[u for _,u,_,_ in chunk_results]
     safe=re.sub(r"[^A-Za-z0-9_.-]+","_",rel.replace("/","__"))
     path=REPORTS/(safe+".md")
     lines=["# AI semantic review: "+rel,"",f"- Status: {status}",f"- Model: Gemini {MODEL} (automated; not human sign-off)",f"- UTC: {stamp()}",f"- Source commit: {COMMIT}",f"- SHA-256: {digest(raw)}",f"- Bytes: {len(raw)}",f"- Lines: {len(src.splitlines())}","","## Structured review","",json.dumps(result,indent=2,ensure_ascii=False)]
