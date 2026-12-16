@@ -24,7 +24,12 @@
     "electron/audio/nativeModuleLoader.ts",
     "electron/audio/noiseSuppressor.ts",
     "electron/audio/whisper/audioResampler.ts",
-    "electron/audio/whisper/confidence_filter.py"
+    "electron/audio/whisper/confidence_filter.py",
+    "electron/audio/whisper/faster_transcriber.py",
+    "electron/audio/whisper/hallucinationFilter.ts",
+    "electron/audio/whisper/hallucination_filter.py",
+    "electron/audio/whisper/hardwareDetect.ts",
+    "electron/audio/whisper/inferenceConfig.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -212,6 +217,46 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
       "completed_at": "2026-12-16T18:13:09.470938+00:00"
+    },
+    "electron/audio/whisper/faster_transcriber.py": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:14:59.208928+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__faster_transcriber.py.md",
+      "completed_at": "2026-12-16T18:14:28.832067+00:00"
+    },
+    "electron/audio/whisper/hallucinationFilter.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:14:59.208984+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucinationFilter.ts.md",
+      "completed_at": "2026-12-16T18:14:30.699295+00:00"
+    },
+    "electron/audio/whisper/hardwareDetect.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:14:59.208996+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hardwareDetect.ts.md",
+      "completed_at": "2026-12-16T18:14:32.621302+00:00"
+    },
+    "electron/audio/whisper/inferenceConfig.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:14:59.209003+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__inferenceConfig.ts.md",
+      "completed_at": "2026-12-16T18:14:57.945923+00:00"
+    },
+    "electron/audio/whisper/hallucination_filter.py": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:14:59.209009+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucination_filter.py.md",
+      "completed_at": "2026-12-16T18:14:59.208393+00:00"
     }
   },
   "success_timestamps": [
@@ -237,24 +282,29 @@
     "2026-12-16T18:11:35.251478+00:00",
     "2026-12-16T18:11:35.587167+00:00",
     "2026-12-16T18:13:02.223275+00:00",
-    "2026-12-16T18:13:09.470938+00:00"
+    "2026-12-16T18:13:09.470938+00:00",
+    "2026-12-16T18:14:28.832067+00:00",
+    "2026-12-16T18:14:30.699295+00:00",
+    "2026-12-16T18:14:32.621302+00:00",
+    "2026-12-16T18:14:57.945923+00:00",
+    "2026-12-16T18:14:59.208393+00:00"
   ],
-  "last_run_at": "2026-12-16T18:13:09.497498+00:00",
+  "last_run_at": "2026-12-16T18:14:59.244196+00:00",
   "last_batch": [
     {
-      "path": "electron/audio/whisper/confidence_filter.py",
+      "path": "electron/audio/whisper/faster_transcriber.py",
       "status": "COMPLETE",
-      "sha256": "6374b3d0f3fdd16e5be8c9cb6c1fdde849febe478cfb9fde67b5fc2f40528c28",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__confidence_filter.py.md",
-      "reviewed_at": "2026-12-16T18:11:33.377315+00:00",
+      "sha256": "544d3462da8f825bf29a39dbe6eab1537e57416368c8c94eace0508362590964",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__faster_transcriber.py.md",
+      "reviewed_at": "2026-12-16T18:14:28.832067+00:00",
       "usage": {
-        "promptTokenCount": 4236,
-        "candidatesTokenCount": 507,
-        "totalTokenCount": 4743,
+        "promptTokenCount": 14315,
+        "candidatesTokenCount": 1103,
+        "totalTokenCount": 15418,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 4236
+            "tokenCount": 14315
           }
         ],
         "serviceTier": "standard"
@@ -262,19 +312,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/SystemAudioCapture.ts",
+      "path": "electron/audio/whisper/hallucinationFilter.ts",
       "status": "COMPLETE",
-      "sha256": "46d1adc5678e2ed313e25abcd4e4d1ff290e6dce424b51da30949f34dc80874c",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.md",
-      "reviewed_at": "2026-12-16T18:11:35.251478+00:00",
+      "sha256": "08cf597e5f12380ae1dae87746d16b734d82054f95fc8ef77c353aee1f6cb8e0",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucinationFilter.ts.md",
+      "reviewed_at": "2026-12-16T18:14:30.699295+00:00",
       "usage": {
-        "promptTokenCount": 38681,
-        "candidatesTokenCount": 985,
-        "totalTokenCount": 39666,
+        "promptTokenCount": 25968,
+        "candidatesTokenCount": 673,
+        "totalTokenCount": 26641,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 38681
+            "tokenCount": 25968
           }
         ],
         "serviceTier": "standard"
@@ -282,19 +332,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/SonioxStreamingSTT.ts",
+      "path": "electron/audio/whisper/hardwareDetect.ts",
       "status": "COMPLETE",
-      "sha256": "a5b1f3292e5da16c9eee6fc93ef038a5742419cf2b40c5e21dcfa20ad10f5207",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SonioxStreamingSTT.ts.md",
-      "reviewed_at": "2026-12-16T18:11:35.587167+00:00",
+      "sha256": "a3a07dcad2b2fd08e845a0256b677f45ac2e004fe86db8a96ff3349dbc7c703a",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hardwareDetect.ts.md",
+      "reviewed_at": "2026-12-16T18:14:32.621302+00:00",
       "usage": {
-        "promptTokenCount": 41121,
-        "candidatesTokenCount": 1304,
-        "totalTokenCount": 42425,
+        "promptTokenCount": 6572,
+        "candidatesTokenCount": 463,
+        "totalTokenCount": 7035,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 41121
+            "tokenCount": 6572
           }
         ],
         "serviceTier": "standard"
@@ -302,26 +352,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/whisper/audioResampler.ts",
+      "path": "electron/audio/whisper/inferenceConfig.ts",
       "status": "COMPLETE",
-      "sha256": "7084a529c5bd0ea67070fb53be66c551c9f21d72ec5409ad8df45b7d75b022fe",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.md",
-      "reviewed_at": "2026-12-16T18:13:02.223275+00:00",
+      "sha256": "ca66d75fa096840f64190e849205d6d203f77901a1696632925b35e38c7d0865",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__inferenceConfig.ts.md",
+      "reviewed_at": "2026-12-16T18:14:57.945923+00:00",
       "usage": {
-        "promptTokenCount": 24839,
-        "candidatesTokenCount": 823,
-        "totalTokenCount": 25662,
-        "cachedContentTokenCount": 22434,
+        "promptTokenCount": 25328,
+        "candidatesTokenCount": 1007,
+        "totalTokenCount": 26335,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 24839
-          }
-        ],
-        "cacheTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 22434
+            "tokenCount": 25328
           }
         ],
         "serviceTier": "standard"
@@ -329,19 +372,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/WebSpeechSTT.ts",
+      "path": "electron/audio/whisper/hallucination_filter.py",
       "status": "COMPLETE",
-      "sha256": "56366ddc7058500189df9d3c53676bef2116ce2caf53348201782c6341777f6e",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
-      "reviewed_at": "2026-12-16T18:13:09.470938+00:00",
+      "sha256": "d67ccb63e24609ee477c48291e292e5563750657136e993992ee322fde0a4534",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucination_filter.py.md",
+      "reviewed_at": "2026-12-16T18:14:59.208393+00:00",
       "usage": {
-        "promptTokenCount": 28493,
-        "candidatesTokenCount": 892,
-        "totalTokenCount": 29385,
+        "promptTokenCount": 6460,
+        "candidatesTokenCount": 537,
+        "totalTokenCount": 6997,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 28493
+            "tokenCount": 6460
           }
         ],
         "serviceTier": "standard"
