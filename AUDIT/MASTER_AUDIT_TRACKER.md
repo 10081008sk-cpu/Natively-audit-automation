@@ -16,8 +16,8 @@
 - Last run (UTC): 2026-12-16T13:24:15.077742+00:00
 - Current inventory pass complete: False
 - Heuristic indicators: 0
-- Evidence-backed file dispositions: 1
-- AI-reviewed files: 1
+- Evidence-backed file dispositions: 2
+- AI-reviewed files: 2
 - Human-reviewed files: 0
 - Format-reviewed files: 0
 
@@ -50,6 +50,16 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 600
 - FORMAT_IDENTIFIED_METADATA_ONLY: 210
 - FORMAT_UNRESOLVED: 305
+
+
+## Semantic review checkpoint — electron/preload.ts — 2026-12-16
+
+- `electron/preload.ts` has been fully read (1,538 lines) and bound to SHA-256 `e77b2422daa87ece21c825ba5f98d7fe0e7f2f88988e9076900fb14d20fd7d3a` at approved commit `e28476ffbeb21698f44a8eaa726e90ba803cc84d`.
+- Evidence report: `AUDIT/FILE_REVIEWS/electron_preload_ts.md`; manifest disposition: `AI_REVIEWED`.
+- Semantic file reviews now: 2 (`electron/main.ts`, `electron/preload.ts`). This is distinct from 1,807 static-pattern-reviewed paths and 17 hash-matched historical report references.
+- Added evidence ledger entries: PRELOAD-001 (stale credential response type), PRELOAD-002 (dormant SafeIPC protocol mismatch), CODE-001 (conditional CodeExecutor shell execution risk).
+- Open follow-ups: unresolved preload channels; per-window capability scope; premium KnowledgeOrchestrator submodule unavailable; active IPC sender/frame authorization remains MAIN-001.
+- No Natively source files changed.
 
 ## Incremental rule-based review
 
