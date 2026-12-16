@@ -110,12 +110,12 @@ def inspect_one(rel: str, expected_sha: str, expected_bytes: int) -> dict:
         file_text = file_info.get("output", "").lower()
         suffix = path.suffix.lower()
 
-        if head.startswith(b"\\x7fELF") or "elf" in file_text:
+        if head.startswith(b"\x7fELF") or "elf" in file_text:
             result["tools"]["readelf_header"] = run_tool("readelf", ["-h"], path)
             result["tools"]["readelf_dynamic"] = run_tool("readelf", ["-d"], path)
         elif head.startswith(b"MZ") or "pe32" in file_text or "pe32+" in file_text:
             result["tools"]["objdump_pe_headers"] = run_tool("objdump", ["-p"], path)
-        elif head.startswith(b"!<arch>\\n") or suffix in {".rlib", ".a", ".lib"}:
+        elif head.startswith(b"!<arch>\n") or suffix in {".rlib", ".a", ".lib"}:
             result["tools"]["archive_members"] = run_tool("ar", ["t"], path)
         elif suffix in {".onnx", ".rmeta", ".pdb", ".node", ".dll", ".so", ".dylib", ".exe"}:
             result["notes"].append("Opaque model/compiler/native artifact; metadata only, no execution or loading.")
@@ -189,7 +189,7 @@ def main() -> None:
     STATE.parent.mkdir(parents=True, exist_ok=True)
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     CSV_REPORT.parent.mkdir(parents=True, exist_ok=True)
-    STATE.write_text(json.dumps(state, indent=2, sort_keys=True) + "\\n", encoding="utf-8")
+    STATE.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     REPORT.write_text(json.dumps({
         "source_commit": SOURCE_COMMIT,
         "generated_at_utc": now(),
@@ -205,7 +205,7 @@ def main() -> None:
             "No source files are modified.",
         ],
         "files": saved,
-    }, indent=2, sort_keys=True) + "\\n", encoding="utf-8")
+    }, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     fields = ["path", "source_commit", "expected_sha256", "current_sha256", "expected_bytes", "current_bytes", "status", "sample_entropy_bits_per_byte", "header_hex", "inspected_at", "notes"]
     with CSV_REPORT.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=fields)
@@ -213,7 +213,7 @@ def main() -> None:
         for rel, item in sorted(saved.items()):
             writer.writerow({**item, "notes": "; ".join(item.get("notes", []))})
     if TRACKER.exists():
-        base = TRACKER.read_text(encoding="utf-8").split("\\n## Deep format inspection\\n", 1)[0]
+        base = TRACKER.read_text(encoding="utf-8").split("\n## Deep format inspection\n", 1)[0]
         section = [
             "", "## Deep format inspection", "",
             f"- Eligible binary/oversized/unresolved files: {len(eligible)}",
@@ -223,7 +223,7 @@ def main() -> None:
             f"- Status counts: {dict(counts)}",
             "- Static metadata only; no file is marked AUDITED or declared safe.", "",
         ]
-        TRACKER.write_text(base + "\\n".join(section) + "\\n", encoding="utf-8")
+        TRACKER.write_text(base + "\n".join(section) + "\n", encoding="utf-8")
     print(f"deep_format_processed={len(batch)} range={start}:{next_index} total={len(eligible)} complete={complete} statuses={dict(counts)}")
 
 
