@@ -6,6 +6,9 @@
     "electron/audio/AudioDevices.ts",
     "electron/audio/DeepgramStreamingSTT.ts",
     "electron/audio/ElevenLabsStreamingSTT.ts",
+    "electron/audio/GoogleSTT.ts",
+    "electron/audio/LocalWhisperSTT - Backup.ts",
+    "electron/audio/MicrophoneCapture -Backup.ts",
     "electron/audio/dnsHelpers.ts"
   ],
   "files": {
@@ -48,6 +51,44 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__audio__ElevenLabsStreamingSTT.ts.md",
       "completed_at": "2026-12-16T17:44:23.659666+00:00"
+    },
+    "electron/audio/LocalWhisperSTT - Backup.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:56:33.946064+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.md",
+      "completed_at": "2026-12-16T17:53:18.454743+00:00"
+    },
+    "electron/audio/MicrophoneCapture -Backup.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:56:33.946096+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture_-Backup.ts.md",
+      "completed_at": "2026-12-16T17:53:47.269027+00:00"
+    },
+    "electron/audio/GoogleSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:56:33.946104+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__GoogleSTT.ts.md",
+      "completed_at": "2026-12-16T17:55:24.647004+00:00"
+    },
+    "electron/audio/LocalWhisperSTT - backup2.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:56:33.946109+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-16T18:01:33.946115+00:00"
+    },
+    "electron/audio/LocalWhisperSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:56:33.946123+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-16T18:01:33.946126+00:00"
     }
   },
   "success_timestamps": [
@@ -55,24 +96,27 @@
     "2026-12-16T17:43:48.213278+00:00",
     "2026-12-16T17:44:15.876095+00:00",
     "2026-12-16T17:44:22.527786+00:00",
-    "2026-12-16T17:44:23.659666+00:00"
+    "2026-12-16T17:44:23.659666+00:00",
+    "2026-12-16T17:53:18.454743+00:00",
+    "2026-12-16T17:53:47.269027+00:00",
+    "2026-12-16T17:55:24.647004+00:00"
   ],
-  "last_run_at": "2026-12-16T17:44:23.696174+00:00",
+  "last_run_at": "2026-12-16T17:56:33.970326+00:00",
   "last_batch": [
     {
-      "path": "electron/ai-engine.ts",
+      "path": "electron/audio/LocalWhisperSTT - Backup.ts",
       "status": "COMPLETE",
-      "sha256": "a09fa3a9a9f879c3b0a3d08daf71789a3c5766259137c1226e2115597422ba58",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__ai-engine.ts.md",
-      "reviewed_at": "2026-12-16T17:43:47.928182+00:00",
+      "sha256": "7b94c5ad4aa8c25835c1d944798a196f95721dd13b03377f91bef6cb1a909a8c",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.md",
+      "reviewed_at": "2026-12-16T17:53:18.454743+00:00",
       "usage": {
-        "promptTokenCount": 8858,
-        "candidatesTokenCount": 786,
-        "totalTokenCount": 9644,
+        "promptTokenCount": 27960,
+        "candidatesTokenCount": 975,
+        "totalTokenCount": 28935,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 8858
+            "tokenCount": 27960
           }
         ],
         "serviceTier": "standard"
@@ -80,19 +124,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/dnsHelpers.ts",
+      "path": "electron/audio/MicrophoneCapture -Backup.ts",
       "status": "COMPLETE",
-      "sha256": "caba58f29f9116a3a820031c37fdadc22f4dc6c22750923bc16d25df911d61de",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__dnsHelpers.ts.md",
-      "reviewed_at": "2026-12-16T17:43:48.213278+00:00",
+      "sha256": "5034e88bc5ec0b518516f779e79d6a0c05458787227625c35de3416dc9a1b198",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture_-Backup.ts.md",
+      "reviewed_at": "2026-12-16T17:53:47.269027+00:00",
       "usage": {
-        "promptTokenCount": 30979,
-        "candidatesTokenCount": 609,
-        "totalTokenCount": 31588,
+        "promptTokenCount": 35304,
+        "candidatesTokenCount": 836,
+        "totalTokenCount": 36140,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 30979
+            "tokenCount": 35304
           }
         ],
         "serviceTier": "standard"
@@ -100,26 +144,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/AudioDevices.ts",
+      "path": "electron/audio/GoogleSTT.ts",
       "status": "COMPLETE",
-      "sha256": "8ea06e3c4ca3eb906fde9c3be3a48b97b13972788178f3915825954718176d27",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__AudioDevices.ts.md",
-      "reviewed_at": "2026-12-16T17:44:15.876095+00:00",
+      "sha256": "a9349e2e66d62dd4dbcd4acda56ca442a86fec17bbc6f5ca93f3904224c7a856",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__GoogleSTT.ts.md",
+      "reviewed_at": "2026-12-16T17:55:24.647004+00:00",
       "usage": {
-        "promptTokenCount": 7013,
-        "candidatesTokenCount": 676,
-        "totalTokenCount": 7689,
-        "cachedContentTokenCount": 4036,
+        "promptTokenCount": 36781,
+        "candidatesTokenCount": 970,
+        "totalTokenCount": 37751,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 7013
-          }
-        ],
-        "cacheTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 4036
+            "tokenCount": 36781
           }
         ],
         "serviceTier": "standard"
@@ -127,44 +164,14 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/DeepgramStreamingSTT.ts",
-      "status": "COMPLETE",
-      "sha256": "c88c95ec48597c9b185bd31c8b0348d141779b4877bf353ca2eec45b916a657e",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.md",
-      "reviewed_at": "2026-12-16T17:44:22.527786+00:00",
-      "usage": {
-        "promptTokenCount": 39154,
-        "candidatesTokenCount": 968,
-        "totalTokenCount": 40122,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 39154
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
+      "path": "electron/audio/LocalWhisperSTT - backup2.ts",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     {
-      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
-      "status": "COMPLETE",
-      "sha256": "689c9127e936f842ee50f7d5a7ef30cd769bc5458b5b6fe5fe510ec46ffd046a",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__ElevenLabsStreamingSTT.ts.md",
-      "reviewed_at": "2026-12-16T17:44:23.659666+00:00",
-      "usage": {
-        "promptTokenCount": 41483,
-        "candidatesTokenCount": 1147,
-        "totalTokenCount": 42630,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 41483
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
+      "path": "electron/audio/LocalWhisperSTT.ts",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     }
   ]
 }
