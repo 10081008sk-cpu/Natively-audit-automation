@@ -303,7 +303,7 @@ def main():
     SUMMARY.write_text(
         "# Latest automated batch\n\n"
         f"- Source commit: {commit}\n- Files in source root: {len(files)}\n"
-        f"- Hash-verified inventory coverage: {static_count + blocked_total}/{len(files)}\n"
+        f"- Hash-verified inventory coverage: {state['static_reviewed_count'] + state['blocked_count']}/{len(files)}\n"
         f"- Last full inventory pass completed (UTC): {state.get('last_full_inventory_completed_at', 'not yet')}\n"
         f"- Current inventory pass: {state.get('inventory_pass_type', 'INITIAL')} {next_index}/{len(files)} ({(100 * next_index / len(files)) if files else 100:.1f}%)\n"
         f"- Current pass complete: {complete}\n"
