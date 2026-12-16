@@ -1,8 +1,8 @@
 # Natively architecture evidence map
 
 - Source commit: 5db0175283281d6f196f5149042f0950a310e2e1
-- Eligible text files: 533
-- Mapped files: 533
+- Eligible text files: 585
+- Mapped files: 585
 - Pending files: 0
 - Processed but unresolved files: 0
 - Stage complete: True
