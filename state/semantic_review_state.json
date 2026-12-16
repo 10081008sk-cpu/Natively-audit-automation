@@ -94,7 +94,11 @@
     "electron/llm/postProcessor.ts",
     "electron/llm/tinyPrompts.ts",
     "electron/llm/transcriptCleaner.ts",
-    "electron/llm/types.ts"
+    "electron/llm/types.ts",
+    "electron/logger.ts",
+    "electron/main/AnalyticsService.ts",
+    "electron/main/GlobalErrorHandler.ts",
+    "electron/main/SafeIPC.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -865,6 +869,45 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__llm__WhatToAnswerLLM.ts.md",
       "completed_at": "2026-12-16T19:41:37.654101+00:00"
+    },
+    "electron/LLMHelper.ts.orig": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:44:31.216111+00:00",
+      "status": "FAILED_PERMANENT",
+      "reason": "file exceeds 90k characters; chunked review required",
+      "retry_at": null
+    },
+    "electron/logger.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:44:31.216151+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__logger.ts.md",
+      "completed_at": "2026-12-16T19:44:24.055451+00:00"
+    },
+    "electron/main/SafeIPC.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:44:31.216173+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__SafeIPC.ts.md",
+      "completed_at": "2026-12-16T19:44:24.070440+00:00"
+    },
+    "electron/main/AnalyticsService.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:44:31.216186+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__AnalyticsService.ts.md",
+      "completed_at": "2026-12-16T19:44:25.401639+00:00"
+    },
+    "electron/main/GlobalErrorHandler.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:44:31.216196+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__GlobalErrorHandler.ts.md",
+      "completed_at": "2026-12-16T19:44:31.215650+00:00"
     }
   },
   "success_timestamps": [
@@ -960,29 +1003,33 @@
     "2026-12-16T19:41:34.138290+00:00",
     "2026-12-16T19:41:34.956113+00:00",
     "2026-12-16T19:41:36.130985+00:00",
-    "2026-12-16T19:41:37.654101+00:00"
+    "2026-12-16T19:41:37.654101+00:00",
+    "2026-12-16T19:44:24.055451+00:00",
+    "2026-12-16T19:44:24.070440+00:00",
+    "2026-12-16T19:44:25.401639+00:00",
+    "2026-12-16T19:44:31.215650+00:00"
   ],
-  "last_run_at": "2026-12-16T19:41:37.804356+00:00",
+  "last_run_at": "2026-12-16T19:44:31.240650+00:00",
   "last_batch": [
     {
-      "path": "electron/LLMHelper.ts",
+      "path": "electron/LLMHelper.ts.orig",
       "status": "FAILED_PERMANENT",
       "reason": "file exceeds 90k characters; chunked review required"
     },
     {
-      "path": "electron/llm/types.ts",
+      "path": "electron/logger.ts",
       "status": "COMPLETE",
-      "sha256": "f813194f5daad1e8cf250e854311c1df78ad3441cf4dc16b23c03cf958d38829",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__types.ts.md",
-      "reviewed_at": "2026-12-16T19:41:34.138290+00:00",
+      "sha256": "88e20bfefb961b9044031c36f8272694f125b8f4bf1e84d4646d8cc9b21bfd53",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__logger.ts.md",
+      "reviewed_at": "2026-12-16T19:44:24.055451+00:00",
       "usage": {
-        "promptTokenCount": 707,
-        "candidatesTokenCount": 423,
-        "totalTokenCount": 1130,
+        "promptTokenCount": 16264,
+        "candidatesTokenCount": 821,
+        "totalTokenCount": 17085,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 707
+            "tokenCount": 16264
           }
         ],
         "serviceTier": "standard"
@@ -990,19 +1037,19 @@
       "reason": ""
     },
     {
-      "path": "electron/llm/transcriptCleaner.ts",
+      "path": "electron/main/SafeIPC.ts",
       "status": "COMPLETE",
-      "sha256": "a28230f25ec8a034db3a6e27b87ab0b7666e27ff357a2210d5dbf8908a01fae1",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__transcriptCleaner.ts.md",
-      "reviewed_at": "2026-12-16T19:41:34.956113+00:00",
+      "sha256": "a782cb57ec861c8814ab5e9d19e3a8c959188554f302cde5a71b437b717d71c5",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__SafeIPC.ts.md",
+      "reviewed_at": "2026-12-16T19:44:24.070440+00:00",
       "usage": {
-        "promptTokenCount": 20771,
-        "candidatesTokenCount": 525,
-        "totalTokenCount": 21296,
+        "promptTokenCount": 32961,
+        "candidatesTokenCount": 768,
+        "totalTokenCount": 33729,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 20771
+            "tokenCount": 32961
           }
         ],
         "serviceTier": "standard"
@@ -1010,19 +1057,19 @@
       "reason": ""
     },
     {
-      "path": "electron/llm/VisionPipeline.ts",
+      "path": "electron/main/AnalyticsService.ts",
       "status": "COMPLETE",
-      "sha256": "8cf8c7289b535f23b659a3a284b8393524a6eb6d59801fe43450b3da530e2204",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__VisionPipeline.ts.md",
-      "reviewed_at": "2026-12-16T19:41:36.130985+00:00",
+      "sha256": "a4ca3f0226694f07a901536efa9ebe5e8d15788eec865d45ab18cb92b2ff137d",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__AnalyticsService.ts.md",
+      "reviewed_at": "2026-12-16T19:44:25.401639+00:00",
       "usage": {
-        "promptTokenCount": 25772,
-        "candidatesTokenCount": 967,
-        "totalTokenCount": 26739,
+        "promptTokenCount": 27405,
+        "candidatesTokenCount": 1473,
+        "totalTokenCount": 28878,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 25772
+            "tokenCount": 27405
           }
         ],
         "serviceTier": "standard"
@@ -1030,19 +1077,19 @@
       "reason": ""
     },
     {
-      "path": "electron/llm/WhatToAnswerLLM.ts",
+      "path": "electron/main/GlobalErrorHandler.ts",
       "status": "COMPLETE",
-      "sha256": "e7f49d7036397c4e8ff75002db5c543e6e7600264678a21fbf7aecd6be80d99b",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__WhatToAnswerLLM.ts.md",
-      "reviewed_at": "2026-12-16T19:41:37.654101+00:00",
+      "sha256": "69fdf381292068c756452977e5c78e315570230a165d0052dd17324d62ca0416",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__GlobalErrorHandler.ts.md",
+      "reviewed_at": "2026-12-16T19:44:31.215650+00:00",
       "usage": {
-        "promptTokenCount": 45209,
-        "candidatesTokenCount": 1319,
-        "totalTokenCount": 46528,
+        "promptTokenCount": 29740,
+        "candidatesTokenCount": 1153,
+        "totalTokenCount": 30893,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 45209
+            "tokenCount": 29740
           }
         ],
         "serviceTier": "standard"
