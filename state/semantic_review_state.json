@@ -137,7 +137,14 @@
     "electron/services/__tests__/ImagePathValidation.test.mjs",
     "electron/services/__tests__/IntelligenceEngineCodeHint.test.mjs",
     "electron/services/__tests__/IntelligenceEngineDynamicActions.test.mjs",
-    "electron/services/__tests__/IntelligenceEnginePlanner.test.mjs"
+    "electron/services/__tests__/IntelligenceEnginePlanner.test.mjs",
+    "electron/services/__tests__/IntelligenceEngineScreenContext.test.mjs",
+    "electron/services/__tests__/IntelligenceEngineSentinel.test.mjs",
+    "electron/services/__tests__/LiveInterview.test.mjs",
+    "electron/services/__tests__/LocalWhisperStopFlush.test.mjs",
+    "electron/services/__tests__/MainTeardown.test.mjs",
+    "electron/services/__tests__/MeetingPersistenceRace.test.mjs",
+    "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -1262,6 +1269,69 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____DynamicActionPromptInstructionWiring.test.mjs.md",
       "completed_at": "2026-12-16T20:44:57.180208+00:00"
+    },
+    "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:03:24.742337+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeAdaptiveThreshold.test.mjs.md",
+      "completed_at": "2026-12-16T20:59:49.830020+00:00"
+    },
+    "electron/services/__tests__/LocalWhisperStopFlush.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:03:24.742389+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____LocalWhisperStopFlush.test.mjs.md",
+      "completed_at": "2026-12-16T20:59:49.851635+00:00"
+    },
+    "electron/services/__tests__/MeetingPersistenceRace.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:03:24.742402+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____MeetingPersistenceRace.test.mjs.md",
+      "completed_at": "2026-12-16T20:59:49.901372+00:00"
+    },
+    "electron/services/__tests__/IntelligenceEngineSentinel.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:03:24.742413+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____IntelligenceEngineSentinel.test.mjs.md",
+      "completed_at": "2026-12-16T20:59:52.711775+00:00"
+    },
+    "electron/services/__tests__/MainTeardown.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:03:24.742423+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____MainTeardown.test.mjs.md",
+      "completed_at": "2026-12-16T20:59:54.448732+00:00"
+    },
+    "electron/services/__tests__/IntelligenceEngineScreenContext.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:03:24.742432+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____IntelligenceEngineScreenContext.test.mjs.md",
+      "completed_at": "2026-12-16T20:59:58.041429+00:00"
+    },
+    "electron/services/__tests__/LiveInterview.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:03:24.742441+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____LiveInterview.test.mjs.md",
+      "completed_at": "2026-12-16T21:00:27.281174+00:00"
+    },
+    "electron/services/__tests__/KnowledgeOrchestratorIngest.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:03:24.742450+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-16T21:06:24.742456+00:00"
     }
   },
   "success_timestamps": [
@@ -1400,25 +1470,32 @@
     "2026-12-16T20:44:24.791976+00:00",
     "2026-12-16T20:44:28.686410+00:00",
     "2026-12-16T20:44:28.905115+00:00",
-    "2026-12-16T20:44:57.180208+00:00"
+    "2026-12-16T20:44:57.180208+00:00",
+    "2026-12-16T20:59:49.830020+00:00",
+    "2026-12-16T20:59:49.851635+00:00",
+    "2026-12-16T20:59:49.901372+00:00",
+    "2026-12-16T20:59:52.711775+00:00",
+    "2026-12-16T20:59:54.448732+00:00",
+    "2026-12-16T20:59:58.041429+00:00",
+    "2026-12-16T21:00:27.281174+00:00"
   ],
-  "last_run_at": "2026-12-16T20:44:57.218056+00:00",
+  "last_run_at": "2026-12-16T21:03:24.789460+00:00",
   "last_batch": [
     {
-      "path": "electron/services/__tests__/E2EParityEvidence.test.mjs",
+      "path": "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs",
       "status": "COMPLETE",
-      "sha256": "017dfb5108459a8e9881874b664a777c9a452a74124ebc4d77da5c1244b84cdb",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____E2EParityEvidence.test.mjs.md",
-      "reviewed_at": "2026-12-16T20:44:19.248722+00:00",
+      "sha256": "877cc9e2eec12d3101df22b5ae28523530106fee770c0e5a15d48abdf73c2d76",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeAdaptiveThreshold.test.mjs.md",
+      "reviewed_at": "2026-12-16T20:59:49.830020+00:00",
       "usage": [
         {
-          "promptTokenCount": 17284,
-          "candidatesTokenCount": 695,
-          "totalTokenCount": 17979,
+          "promptTokenCount": 17590,
+          "candidatesTokenCount": 533,
+          "totalTokenCount": 18123,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 17284
+              "tokenCount": 17590
             }
           ],
           "serviceTier": "standard"
@@ -1427,27 +1504,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/IntelligenceEngineDynamicActions.test.mjs",
+      "path": "electron/services/__tests__/LocalWhisperStopFlush.test.mjs",
       "status": "COMPLETE",
-      "sha256": "9ee242b694472b5bca794cc10232d69d4f3b50dfadf4850db420a94648a2e9f9",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____IntelligenceEngineDynamicActions.test.mjs.md",
-      "reviewed_at": "2026-12-16T20:44:22.001604+00:00",
+      "sha256": "28335e11907ab42d96b813a2d52f00da6d0d0cb702d041946e184f9f3f7a9e93",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____LocalWhisperStopFlush.test.mjs.md",
+      "reviewed_at": "2026-12-16T20:59:49.851635+00:00",
       "usage": [
         {
-          "promptTokenCount": 23020,
-          "candidatesTokenCount": 784,
-          "totalTokenCount": 23804,
-          "cachedContentTokenCount": 20387,
+          "promptTokenCount": 27874,
+          "candidatesTokenCount": 518,
+          "totalTokenCount": 28392,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 23020
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 20387
+              "tokenCount": 27874
             }
           ],
           "serviceTier": "standard"
@@ -1456,20 +1526,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ImageOptimizer.test.mjs",
+      "path": "electron/services/__tests__/MeetingPersistenceRace.test.mjs",
       "status": "COMPLETE",
-      "sha256": "39eb73e896a01c8bd7733b76af087ef46e69c2726aebc6218c213f942080520e",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ImageOptimizer.test.mjs.md",
-      "reviewed_at": "2026-12-16T20:44:23.066932+00:00",
+      "sha256": "9a1c357696fe23a7ac7f30d659c1c0ff6f9af4c25c284530f45fe8de206eb764",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____MeetingPersistenceRace.test.mjs.md",
+      "reviewed_at": "2026-12-16T20:59:49.901372+00:00",
       "usage": [
         {
-          "promptTokenCount": 26270,
-          "candidatesTokenCount": 760,
-          "totalTokenCount": 27030,
+          "promptTokenCount": 22810,
+          "candidatesTokenCount": 506,
+          "totalTokenCount": 23316,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 26270
+              "tokenCount": 22810
             }
           ],
           "serviceTier": "standard"
@@ -1478,20 +1548,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ImagePathValidation.test.mjs",
+      "path": "electron/services/__tests__/IntelligenceEngineSentinel.test.mjs",
       "status": "COMPLETE",
-      "sha256": "464efb9d16eec710e004fe3af62a311c16666ac1a71e89d866b5dd209c656b0e",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ImagePathValidation.test.mjs.md",
-      "reviewed_at": "2026-12-16T20:44:23.128868+00:00",
+      "sha256": "63a0d427757392f8696d0067975b2cdcfe2390b6d5cd9d4d22c87d5985e00ce5",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____IntelligenceEngineSentinel.test.mjs.md",
+      "reviewed_at": "2026-12-16T20:59:52.711775+00:00",
       "usage": [
         {
-          "promptTokenCount": 18776,
-          "candidatesTokenCount": 806,
-          "totalTokenCount": 19582,
+          "promptTokenCount": 22304,
+          "candidatesTokenCount": 484,
+          "totalTokenCount": 22788,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 18776
+              "tokenCount": 22304
             }
           ],
           "serviceTier": "standard"
@@ -1500,20 +1570,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/IntelligenceEnginePlanner.test.mjs",
+      "path": "electron/services/__tests__/MainTeardown.test.mjs",
       "status": "COMPLETE",
-      "sha256": "61e33767a89f2d7217d5e605e7c6b266a7fda3045b6c78aeda6fe15ed1410015",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____IntelligenceEnginePlanner.test.mjs.md",
-      "reviewed_at": "2026-12-16T20:44:24.791976+00:00",
+      "sha256": "ec545006b5fc8a2eb16548800886b78a48171e30f4ceaa4f2ac9f5242bbe169e",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____MainTeardown.test.mjs.md",
+      "reviewed_at": "2026-12-16T20:59:54.448732+00:00",
       "usage": [
         {
-          "promptTokenCount": 24325,
-          "candidatesTokenCount": 943,
-          "totalTokenCount": 25268,
+          "promptTokenCount": 22849,
+          "candidatesTokenCount": 661,
+          "totalTokenCount": 23510,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 24325
+              "tokenCount": 22849
             }
           ],
           "serviceTier": "standard"
@@ -1522,20 +1592,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
+      "path": "electron/services/__tests__/IntelligenceEngineScreenContext.test.mjs",
       "status": "COMPLETE",
-      "sha256": "bf107dfb04a0d01f9b65229d4bbcc6feebd43c9db247561b6a90eaf5b80a9c70",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.md",
-      "reviewed_at": "2026-12-16T20:44:28.686410+00:00",
+      "sha256": "364ab3e51ea4294b00dd3d8b5e31e1df639caada651c81200ab9cd210829a70e",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____IntelligenceEngineScreenContext.test.mjs.md",
+      "reviewed_at": "2026-12-16T20:59:58.041429+00:00",
       "usage": [
         {
-          "promptTokenCount": 17172,
-          "candidatesTokenCount": 604,
-          "totalTokenCount": 17776,
+          "promptTokenCount": 20048,
+          "candidatesTokenCount": 989,
+          "totalTokenCount": 21037,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 17172
+              "tokenCount": 20048
             }
           ],
           "serviceTier": "standard"
@@ -1544,20 +1614,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/IntelligenceEngineCodeHint.test.mjs",
+      "path": "electron/services/__tests__/LiveInterview.test.mjs",
       "status": "COMPLETE",
-      "sha256": "e8100a0e3c5ec6006019d04bfacfadb9c47353f2684773bca3a7f02770d6b565",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____IntelligenceEngineCodeHint.test.mjs.md",
-      "reviewed_at": "2026-12-16T20:44:28.905115+00:00",
+      "sha256": "c5cabb979912f9ee205ee59be2b3fcc0708eafa4ca05e629331dcd362f50f439",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____LiveInterview.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:00:27.281174+00:00",
       "usage": [
         {
-          "promptTokenCount": 25325,
-          "candidatesTokenCount": 675,
-          "totalTokenCount": 26000,
+          "promptTokenCount": 24397,
+          "candidatesTokenCount": 1451,
+          "totalTokenCount": 25848,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 25325
+              "tokenCount": 24397
             }
           ],
           "serviceTier": "standard"
@@ -1566,26 +1636,9 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "bb9e716123cbe6eb385b86d5e4386ae8191437770cfaf051b30bb45aa4635826",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____DynamicActionPromptInstructionWiring.test.mjs.md",
-      "reviewed_at": "2026-12-16T20:44:57.180208+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 17246,
-          "candidatesTokenCount": 725,
-          "totalTokenCount": 17971,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 17246
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "electron/services/__tests__/KnowledgeOrchestratorIngest.test.mjs",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     }
   ]
 }
