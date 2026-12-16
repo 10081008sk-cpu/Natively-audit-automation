@@ -1,5 +1,5 @@
 {
-  "baseline_status": "CANDIDATE_REQUIRES_REVIEW_APPROVAL",
+  "baseline_status": "APPROVED",
   "entries": {
     ".env.example": {
       "bytes": 754,
@@ -11692,5 +11692,15 @@
   },
   "inventory_count": 2922,
   "schema_version": 1,
-  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
+  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+  "approval": {
+    "approved_by": "repository owner via ChatGPT conversation",
+    "approved_at_utc": "2026-12-16",
+    "approval_scope": "Immutable read-only audit baseline for natively-source/Natively Source Code subtree",
+    "source_repository": "10081008sk-cpu/Natively-source-code-",
+    "source_branch_at_approval": "source-audit-NativelyTrial-1",
+    "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+    "inventory_count": 2922,
+    "note": "The later branch head 5db0175283281d6f196f5149042f0950a310e2e1 differs from this commit only in five root-level AUDIT documents; no application source files changed in the compared commits. The audit checkout is pinned to this approved commit."
+  }
 }
