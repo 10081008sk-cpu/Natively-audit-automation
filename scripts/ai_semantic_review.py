@@ -167,12 +167,12 @@ def review(row):
     for index,(first_line,last_line,chunk_text) in enumerate(chunks,1):
         chunk_system=SYSTEM
         if len(chunks)>1:
-            chunk_system += "\\nThis is one segment of a larger file. Review ONLY the supplied segment and context. Return COMPLETE only if this segment was fully examined; do not claim whole-file or runtime validation."
-        prompt=(f"Approved source commit: {COMMIT}\\nTarget path: {rel}\\nTarget SHA-256: {digest(raw)}"
-          f"\\nSegment {index}/{len(chunks)}; original file lines {first_line}-{last_line}."
-          f"\\nTarget source segment:\\n{chunk_text}\\nDirect dependency context (may be truncated):\\n{json.dumps(context,ensure_ascii=False)}"
-          f"\\nPotential caller/callee source context from heuristic architecture edges (verify each edge):\\n{json.dumps(callers,ensure_ascii=False)}"
-          f"\\nHeuristic architecture edge candidates (verify against source):\\n{json.dumps(edges,ensure_ascii=False)}")
+            chunk_system += "\nThis is one segment of a larger file. Review ONLY the supplied segment and context. Return COMPLETE only if this segment was fully examined; do not claim whole-file or runtime validation."
+        prompt=(f"Approved source commit: {COMMIT}\nTarget path: {rel}\nTarget SHA-256: {digest(raw)}"
+          f"\nSegment {index}/{len(chunks)}; original file lines {first_line}-{last_line}."
+          f"\nTarget source segment:\n{chunk_text}\nDirect dependency context (may be truncated):\n{json.dumps(context,ensure_ascii=False)}"
+          f"\nPotential caller/callee source context from heuristic architecture edges (verify each edge):\n{json.dumps(callers,ensure_ascii=False)}"
+          f"\nHeuristic architecture edge candidates (verify against source):\n{json.dumps(edges,ensure_ascii=False)}")
         part,usage=gemini_api(prompt,system=chunk_system)
         status=part.get("review_status")
         if status not in ("COMPLETE","NEEDS_CONTEXT"): raise ValueError("invalid model review_status")
@@ -181,7 +181,7 @@ def review(row):
         chunk_results.append((part,usage,first_line,last_line))
     result={
       "review_status":"COMPLETE",
-      "summary":"\\n".join(f"Segment {i}: {part.get('summary','')}" for i,(part,_,_,_) in enumerate(chunk_results,1)),
+      "summary":"\n".join(f"Segment {i}: {part.get('summary','')}" for i,(part,_,_,_) in enumerate(chunk_results,1)),
       "responsibilities":[x for part,_,_,_ in chunk_results for x in part.get("responsibilities",[])],
       "execution_flows":[x for part,_,_,_ in chunk_results for x in part.get("execution_flows",[])],
       "dependencies_and_callers":[x for part,_,_,_ in chunk_results for x in part.get("dependencies_and_callers",[])],
