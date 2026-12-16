@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 165,
-  "evidence_backed_file_reviews": 165,
-  "gemini_semantic_reviews": 163,
-  "generated_at_utc": "2026-12-16T21:20:45.018095+00:00",
+  "ai_file_reviews": 174,
+  "evidence_backed_file_reviews": 174,
+  "gemini_semantic_reviews": 172,
+  "generated_at_utc": "2026-12-16T21:26:13.126488+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -997,9 +997,63 @@
       "path": "electron/services/__tests__/NativelyApiE2E.test.mjs",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/PostCallSummarySafety.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/PostCallWorkflow.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/PromptAssembler.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ProviderRouting.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/RetentionAndHybridRag.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ScreenContextService.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 163,
+  "semantic_state_completed": 172,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

@@ -7,17 +7,17 @@
 - Hash-verified inventory coverage: 2922 / 2922
 - Last full inventory pass completed (UTC): 2026-12-16T20:59:46.704764+00:00
 - Current inventory pass type: REVALIDATION
-- Current pass cursor: 1600 / 2922 (54.8%)
+- Current pass cursor: 2000 / 2922 (68.4%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 1200–1600
-- Last run (UTC): 2026-12-16T21:16:17.428239+00:00
+- Last batch: 1600–2000
+- Last run (UTC): 2026-12-16T21:22:26.027462+00:00
 - Current inventory pass complete: False
 - Heuristic indicators: 0
-- Evidence-backed file dispositions: 165
-- AI-reviewed files: 165
+- Evidence-backed file dispositions: 174
+- AI-reviewed files: 174
 - Human-reviewed files: 0
 - Format-reviewed files: 0
 
@@ -54,10 +54,10 @@ A completed inventory cycle does not mean the full source-code audit is complete
 ## Deep format inspection
 
 - Eligible binary/oversized/unresolved files: 905
-- Inspected: 100 / 905
-- Pending: 805
+- Inspected: 200 / 905
+- Pending: 705
 - Inspection complete: False
-- Status counts: {'DEEP_STATIC_METADATA_CAPTURED': 100}
+- Status counts: {'DEEP_STATIC_METADATA_CAPTURED': 200}
 - Static metadata only; no file is marked AUDITED or declared safe.
 
 
@@ -68,7 +68,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T21:16:18.456207+00:00
+- Last run (UTC): 2026-12-16T21:22:30.244987+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -82,38 +82,39 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T21:16:18.590247+00:00
+- Last run (UTC): 2026-12-16T21:22:30.412359+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
 
 
 ## AST architecture evidence
 
 - Eligible JS/TS files: 376
-- Parsed files: 200
-- Processed: 200
+- Parsed files: 376
+- Processed: 376
 - Blocked for follow-up: 0
-- Pending: 176
-- Stage complete: false
-- Import edges: 319
-- Candidate call edges: 3276
-- IPC channels: 387
+- Pending: 0
+- Stage complete: true
+- Import edges: 475
+- Candidate call edges: 6565
+- IPC channels: 388
 - Possible duplicate IPC handler channels: 36
 - AST structural evidence only; not semantic review or final sign-off.
 
 ## Reconciled file-review counts
 
-- Evidence-backed file reviews: 165
-- AI-reviewed files with valid evidence: 165
-- Gemini semantic reviews: 163
+- Evidence-backed file reviews: 174
+- AI-reviewed files with valid evidence: 174
+- Gemini semantic reviews: 172
 - Preserved historical non-Gemini AI reviews: 2
 - Invalid evidence records: 0
-- Semantic checkpoint completed count: 163
+- Semantic checkpoint completed count: 172
 - Gemini review completion is not human sign-off, runtime validation, or full audit-area certification.
-- Reconciliation timestamp (UTC): 2026-12-16T21:20:45.018095+00:00
+- Reconciliation timestamp (UTC): 2026-12-16T21:26:13.126488+00:00
 
 ## Review-area evidence coverage
 
 - Areas with complete candidate-file evidence: 0/12
+- Areas with complete AI assessments: 0/12
 - Areas signed off: 0/12
 - Detailed matrix: AUDIT/REVIEW_AREA_COVERAGE.md
 - Candidate membership is heuristic; this does not create sign-offs.
