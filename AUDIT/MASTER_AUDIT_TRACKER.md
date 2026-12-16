@@ -6,16 +6,16 @@
 - Total inventory paths: 2922
 - Hash-verified inventory coverage: 2922 / 2922
 - Last full inventory pass completed (UTC): 2026-12-16T13:34:26.180850+00:00
-- Current inventory pass type: COMPLETE
-- Current pass cursor: 2922 / 2922 (100.0%)
+- Current inventory pass type: REVALIDATION
+- Current pass cursor: 400 / 2922 (13.7%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 2800–2922
-- Last run (UTC): 2026-12-16T13:34:26.180850+00:00
-- Current inventory pass complete: True
-- Heuristic indicators (unverified, cumulative): 4,491
+- Last batch: 0–400
+- Last run (UTC): 2026-12-16T13:40:00.670564+00:00
+- Current inventory pass complete: False
+- Heuristic indicators: 0
 - Evidence-backed file dispositions: 2
 - AI-reviewed files: 2
 - Human-reviewed files: 0
@@ -58,7 +58,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T13:34:26.798706+00:00
+- Last run (UTC): 2026-12-16T13:40:01.067837+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -72,16 +72,5 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T13:34:26.940871+00:00
+- Last run (UTC): 2026-12-16T13:40:01.230963+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
-
-## P0/P1 call-path review checkpoint — 2026-12-16
-
-- `AUDIT/IPC_CHANNEL_MAP.md` maps 269 unique `safeHandle` registrations, 250 unique preload invoke channels, 35 handler-only channels, and 5 unresolved preload-only channels. This is lexical mapping, not semantic sign-off.
-- `electron/ipcHandlers.ts` (4,702 lines) is `REVIEW_IN_PROGRESS`; selected high-risk ranges have been traced. Its manifest row remains `STATIC_REVIEWED` until the entire file and all callers/callees are reviewed.
-- Partial evidence: `AUDIT/FILE_REVIEWS/electron_ipcHandlers_ts.partial.md`.
-- Custom-provider network call path: `AUDIT/FILE_REVIEWS/LLMHelper_custom_provider_path.md`.
-- New findings added to the evidence ledger: NET-004 (P1 active custom-provider SSRF gap), NET-005 (P2 conditional Curl-provider SSRF bypass), FS-001 (P1 Local Whisper model-delete path traversal), FS-002 (P1 screenshot deletion is not restricted to screenshot-owned paths), and STT-010 (P2 unvalidated remote Local Whisper model ID).
-- Existing findings retained: MAIN-001, MAIN-002, MAIN-007, SEC-002, OBS-001, INT-001, and CODE-001. No source repair was performed.
-- Current priority: finish `ipcHandlers.ts` end-to-end, then continue Electron filesystem/process/network handlers, credentials, audio/STT, and provider call paths.
-
