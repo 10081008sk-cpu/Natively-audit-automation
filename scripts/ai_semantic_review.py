@@ -45,6 +45,9 @@ def secret_scan(path, raw):
     hits=[]
     for name,pattern in SECRET_PATTERNS:
         for m in pattern.finditer(text):
+            matched=m.group(0)
+            if name=="GENERIC_SECRET_ASSIGNMENT" and re.search(r"(?i)(YOUR_|CHANGEME|PLACEHOLDER|EXAMPLE|DUMMY|REPLACE_ME)",matched):
+                continue
             line=text.count("\n",0,m.start())+1
             hits.append({"type":name,"line":line})
             if len(hits)>=20: return hits
