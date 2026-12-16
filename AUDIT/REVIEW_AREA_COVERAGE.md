@@ -14,7 +14,7 @@
 | authentication_licensing_entitlements | 9 | 2 | 2 | 7 | WAITING | NOT SIGNED |
 | audio_stt_models_native_binaries | 80 | 42 | 42 | 38 | WAITING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 0 | 21 | WAITING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 206 | 206 | 192 | WAITING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 208 | 208 | 190 | WAITING | NOT SIGNED |
 | build_test_packaging_release | 111 | 0 | 0 | 111 | WAITING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 8 | 9 | WAITING | NOT SIGNED |
 | regression_validation | 166 | 61 | 61 | 105 | WAITING | NOT SIGNED |

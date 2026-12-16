@@ -1862,8 +1862,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 206,
-      "ai_pending_file_count": 192,
+      "ai_evidence_backed_file_count": 208,
+      "ai_pending_file_count": 190,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -3802,21 +3802,21 @@
           "sha256": "77294b87cd7d646136e92550f0c2ab1c4e89444c9dc4980cd450cd3be9523036"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__ScreenUnderstandingService.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/screen/ScreenUnderstandingService.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "3be0bf5a2ad4e8e8716060c620206aa4f451ef9ca8f63debce97fb464199e1ca"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__visionPrompts.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/screen/visionPrompts.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "3f276ea824f51d4bde3f6c3f6b4218ef45f3bc7535d319919ac0b87fe01f1da1"
         },
         {
@@ -5449,14 +5449,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 51.76,
+      "coverage_percent": 52.26,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 206,
-        "PENDING": 192
+        "AI_REVIEWED": 208,
+        "PENDING": 190
       },
-      "evidence_backed_file_count": 206,
-      "pending_file_count": 192,
+      "evidence_backed_file_count": 208,
+      "pending_file_count": 190,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10556,7 +10556,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 0,
-  "generated_at_utc": "2026-12-16T22:25:17.462061+00:00",
+  "generated_at_utc": "2026-12-16T22:38:52.825585+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",

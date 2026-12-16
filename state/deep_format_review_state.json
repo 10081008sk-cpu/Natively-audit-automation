@@ -1,10 +1,10 @@
 {
   "complete": false,
-  "inspected_count": 700,
-  "last_batch_end": 700,
-  "last_batch_start": 600,
-  "last_run_at": "2026-12-16T22:21:36.290949+00:00",
-  "next_index": 700,
+  "inspected_count": 800,
+  "last_batch_end": 800,
+  "last_batch_start": 700,
+  "last_run_at": "2026-12-16T22:31:47.503480+00:00",
+  "next_index": 800,
   "records": {
     "assets/model.onnx": {
       "current_bytes": 90387606,
@@ -24166,11 +24166,3661 @@
           "truncated": false
         }
       }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librealfft-07aec456a4a67d71.rlib": {
+      "current_bytes": 140860,
+      "current_sha256": "e9529e40022b44a1bb51ee153228b876c5ecb78aaff5afca71838245ee984f7d",
+      "expected_bytes": 140860,
+      "expected_sha256": "e9529e40022b44a1bb51ee153228b876c5ecb78aaff5afca71838245ee984f7d",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:44.170301+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librealfft-07aec456a4a67d71.rlib",
+      "sample_entropy_bits_per_byte": 5.603,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 382,
+        "raw_strings_saved": false,
+        "sampled_bytes": 140860
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nrealfft-07aec456a4a67d71.realfft.8e36d589fcdd0865-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librealfft-07aec456a4a67d71.rmeta": {
+      "current_bytes": 134482,
+      "current_sha256": "2dc8db56c8b4daa47a8ddd5a8994a28e9e523b84f4f45cc310559cfd8ad43da6",
+      "expected_bytes": 134482,
+      "expected_sha256": "2dc8db56c8b4daa47a8ddd5a8994a28e9e523b84f4f45cc310559cfd8ad43da6",
+      "header_hex": "727573740000000a7e0b02000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:44.342124+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librealfft-07aec456a4a67d71.rmeta",
+      "sample_entropy_bits_per_byte": 5.592,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 332,
+        "raw_strings_saved": false,
+        "sampled_bytes": 134482
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libreqwest-902c5fb54f17831b.rlib": {
+      "current_bytes": 7023544,
+      "current_sha256": "98ebe9453ee762280b40f840340c6dbf47de342632789db4528ef1ebe41ccbc7",
+      "expected_bytes": 7023544,
+      "expected_sha256": "98ebe9453ee762280b40f840340c6dbf47de342632789db4528ef1ebe41ccbc7",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:44.359375+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libreqwest-902c5fb54f17831b.rlib",
+      "sample_entropy_bits_per_byte": 6.179,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 1,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 6838,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.00.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.01.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.02.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.03.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.04.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.05.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.06.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.07.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.08.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.09.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.10.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.11.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.12.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.13.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.14.rcgu.o\nreqwest-902c5fb54f17831b.reqwest.24931df4d3620872-cgu.15.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libreqwest-902c5fb54f17831b.rmeta": {
+      "current_bytes": 1256174,
+      "current_sha256": "d7e3ca77de83e480ce5d084c4c2f78149aad33a85ef5ed394b0f45843da3ff8b",
+      "expected_bytes": 1256174,
+      "expected_sha256": "d7e3ca77de83e480ce5d084c4c2f78149aad33a85ef5ed394b0f45843da3ff8b",
+      "header_hex": "727573740000000ae12813000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:44.439439+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libreqwest-902c5fb54f17831b.rmeta",
+      "sample_entropy_bits_per_byte": 4.94,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 3,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1922,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libreqwest-eaed205e339351a2.rlib": {
+      "current_bytes": 7222234,
+      "current_sha256": "4b08b4a6f466ca6bab1e6713809202b97777c5cb095d31e3ccc53a95b06480c2",
+      "expected_bytes": 7222234,
+      "expected_sha256": "4b08b4a6f466ca6bab1e6713809202b97777c5cb095d31e3ccc53a95b06480c2",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:44.494509+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libreqwest-eaed205e339351a2.rlib",
+      "sample_entropy_bits_per_byte": 6.17,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 1,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 6925,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.00.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.01.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.02.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.03.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.04.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.05.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.06.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.07.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.08.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.09.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.10.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.11.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.12.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.13.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.14.rcgu.o\nreqwest-eaed205e339351a2.reqwest.cfff1f0624237558-cgu.15.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libreqwest-eaed205e339351a2.rmeta": {
+      "current_bytes": 1292064,
+      "current_sha256": "e7acd13baf45efd10b2eea30b507a513c2ab78c95489f16d99d0fad47ac10f36",
+      "expected_bytes": 1292064,
+      "expected_sha256": "e7acd13baf45efd10b2eea30b507a513c2ab78c95489f16d99d0fad47ac10f36",
+      "header_hex": "727573740000000a13b513000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:44.566223+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libreqwest-eaed205e339351a2.rmeta",
+      "sample_entropy_bits_per_byte": 5.072,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 3,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1951,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libringbuf-d3588107fcc24556.rlib": {
+      "current_bytes": 460954,
+      "current_sha256": "a229c3f98addf04bf2d4c5e925e6b0f6a147fd8c64b4c93d0719caa88ce3b4c2",
+      "expected_bytes": 460954,
+      "expected_sha256": "a229c3f98addf04bf2d4c5e925e6b0f6a147fd8c64b4c93d0719caa88ce3b4c2",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:44.621428+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libringbuf-d3588107fcc24556.rlib",
+      "sample_entropy_bits_per_byte": 4.927,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 658,
+        "raw_strings_saved": false,
+        "sampled_bytes": 460954
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nringbuf-d3588107fcc24556.ringbuf.6d71b18c5590c494-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libringbuf-d3588107fcc24556.rmeta": {
+      "current_bytes": 460155,
+      "current_sha256": "383599200dcdbbc7b180a1361895cd2ba641e67f08df195c96f22f7308819301",
+      "expected_bytes": 460155,
+      "expected_sha256": "383599200dcdbbc7b180a1361895cd2ba641e67f08df195c96f22f7308819301",
+      "header_hex": "727573740000000a820307000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:44.647607+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libringbuf-d3588107fcc24556.rmeta",
+      "sample_entropy_bits_per_byte": 4.926,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 650,
+        "raw_strings_saved": false,
+        "sampled_bytes": 460155
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librubato-d6cdc3fcce97626a.rlib": {
+      "current_bytes": 804840,
+      "current_sha256": "8a720030821a28f3fcc90fc3f64d9951d3c6bbf04ca5d7a06a9f12d153708a36",
+      "expected_bytes": 804840,
+      "expected_sha256": "8a720030821a28f3fcc90fc3f64d9951d3c6bbf04ca5d7a06a9f12d153708a36",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:44.673165+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librubato-d6cdc3fcce97626a.rlib",
+      "sample_entropy_bits_per_byte": 5.539,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1380,
+        "raw_strings_saved": false,
+        "sampled_bytes": 804840
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nrubato-d6cdc3fcce97626a.rubato.63426c3a4247869f-cgu.0.rcgu.o\nrubato-d6cdc3fcce97626a.rubato.63426c3a4247869f-cgu.1.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librubato-d6cdc3fcce97626a.rmeta": {
+      "current_bytes": 758708,
+      "current_sha256": "3e843978dd56b16de08d0d047a025bc3223564db8284185951367d19e4e6a5b5",
+      "expected_bytes": 758708,
+      "expected_sha256": "3e843978dd56b16de08d0d047a025bc3223564db8284185951367d19e4e6a5b5",
+      "header_hex": "727573740000000ab7910b000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:44.722796+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librubato-d6cdc3fcce97626a.rmeta",
+      "sample_entropy_bits_per_byte": 5.475,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1018,
+        "raw_strings_saved": false,
+        "sampled_bytes": 758708
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librustc_hash-e42bf2c38c4c05b7.rlib": {
+      "current_bytes": 37060,
+      "current_sha256": "27376bae5629ab830058b32a2a6bf77c218d4704ad0f0baa0fdacad90f716d22",
+      "expected_bytes": 37060,
+      "expected_sha256": "27376bae5629ab830058b32a2a6bf77c218d4704ad0f0baa0fdacad90f716d22",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:44.762473+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librustc_hash-e42bf2c38c4c05b7.rlib",
+      "sample_entropy_bits_per_byte": 5.515,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 111,
+        "raw_strings_saved": false,
+        "sampled_bytes": 37060
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nrustc_hash-e42bf2c38c4c05b7.rustc_hash.949e8f1c1968b95-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librustc_hash-e42bf2c38c4c05b7.rmeta": {
+      "current_bytes": 36258,
+      "current_sha256": "d49d2dc7549907129bda48b49503cd1f278eb890b01b710148436820c15cbe86",
+      "expected_bytes": 36258,
+      "expected_sha256": "d49d2dc7549907129bda48b49503cd1f278eb890b01b710148436820c15cbe86",
+      "header_hex": "727573740000000af88b00000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:44.767597+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librustc_hash-e42bf2c38c4c05b7.rmeta",
+      "sample_entropy_bits_per_byte": 5.519,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 103,
+        "raw_strings_saved": false,
+        "sampled_bytes": 36258
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librustfft-65e920823346503f.rlib": {
+      "current_bytes": 9368516,
+      "current_sha256": "cc914cdfacda58f72dcd8ba47561d74b37b64c26f91ebc3fc4fd44c666a75630",
+      "expected_bytes": 9368516,
+      "expected_sha256": "cc914cdfacda58f72dcd8ba47561d74b37b64c26f91ebc3fc4fd44c666a75630",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:44.772192+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librustfft-65e920823346503f.rlib",
+      "sample_entropy_bits_per_byte": 5.888,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1540,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nrustfft-65e920823346503f.rustfft.83c48aacb157b826-cgu.0.rcgu.o\nrustfft-65e920823346503f.rustfft.83c48aacb157b826-cgu.1.rcgu.o\nrustfft-65e920823346503f.rustfft.83c48aacb157b826-cgu.2.rcgu.o\nrustfft-65e920823346503f.rustfft.83c48aacb157b826-cgu.3.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librustfft-65e920823346503f.rmeta": {
+      "current_bytes": 9218804,
+      "current_sha256": "d8c268147592ed1e6bc395b4ebd4929f2e222fab676b8921085c322090c6536d",
+      "expected_bytes": 9218804,
+      "expected_sha256": "d8c268147592ed1e6bc395b4ebd4929f2e222fab676b8921085c322090c6536d",
+      "header_hex": "727573740000000ac2a88c000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:44.837402+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librustfft-65e920823346503f.rmeta",
+      "sample_entropy_bits_per_byte": 5.794,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 853,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librustls_pki_types-334a7fb004480451.rlib": {
+      "current_bytes": 557308,
+      "current_sha256": "68e973eabd4d28ce197410749345e8b85ae2325160deab79fe209042c2145b1e",
+      "expected_bytes": 557308,
+      "expected_sha256": "68e973eabd4d28ce197410749345e8b85ae2325160deab79fe209042c2145b1e",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:44.900444+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librustls_pki_types-334a7fb004480451.rlib",
+      "sample_entropy_bits_per_byte": 5.21,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 26,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1507,
+        "raw_strings_saved": false,
+        "sampled_bytes": 557308
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nrustls_pki_types-334a7fb004480451.rustls_pki_types.d5f01c502fb0aaeb-cgu.0.rcgu.o\nrustls_pki_types-334a7fb004480451.rustls_pki_types.d5f01c502fb0aaeb-cgu.1.rcgu.o\nrustls_pki_types-334a7fb004480451.rustls_pki_types.d5f01c502fb0aaeb-cgu.2.rcgu.o\nrustls_pki_types-334a7fb004480451.rustls_pki_types.d5f01c502fb0aaeb-cgu.3.rcgu.o\nrustls_pki_types-334a7fb004480451.rustls_pki_types.d5f01c502fb0aaeb-cgu.4.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librustls_pki_types-334a7fb004480451.rmeta": {
+      "current_bytes": 456522,
+      "current_sha256": "0d99945c8bdfa3ee95afa4aceeea2fe77732dd8b4d17a7baa4c0084941481e2b",
+      "expected_bytes": 456522,
+      "expected_sha256": "0d99945c8bdfa3ee95afa4aceeea2fe77732dd8b4d17a7baa4c0084941481e2b",
+      "header_hex": "727573740000000a42f506000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:44.931999+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librustls_pki_types-334a7fb004480451.rmeta",
+      "sample_entropy_bits_per_byte": 4.998,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 25,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 761,
+        "raw_strings_saved": false,
+        "sampled_bytes": 456522
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librustls_pki_types-fe723d9ba3bc4d4c.rlib": {
+      "current_bytes": 558420,
+      "current_sha256": "3f90dfd4061ab03a40516851bdff65a91065c51666758901afa65ced8e097f5e",
+      "expected_bytes": 558420,
+      "expected_sha256": "3f90dfd4061ab03a40516851bdff65a91065c51666758901afa65ced8e097f5e",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:44.957132+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librustls_pki_types-fe723d9ba3bc4d4c.rlib",
+      "sample_entropy_bits_per_byte": 5.208,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 26,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1519,
+        "raw_strings_saved": false,
+        "sampled_bytes": 558420
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nrustls_pki_types-fe723d9ba3bc4d4c.rustls_pki_types.f4ebd3b9ed7a3f19-cgu.0.rcgu.o\nrustls_pki_types-fe723d9ba3bc4d4c.rustls_pki_types.f4ebd3b9ed7a3f19-cgu.1.rcgu.o\nrustls_pki_types-fe723d9ba3bc4d4c.rustls_pki_types.f4ebd3b9ed7a3f19-cgu.2.rcgu.o\nrustls_pki_types-fe723d9ba3bc4d4c.rustls_pki_types.f4ebd3b9ed7a3f19-cgu.3.rcgu.o\nrustls_pki_types-fe723d9ba3bc4d4c.rustls_pki_types.f4ebd3b9ed7a3f19-cgu.4.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/librustls_pki_types-fe723d9ba3bc4d4c.rmeta": {
+      "current_bytes": 457354,
+      "current_sha256": "17dc63faabc8c5b5137448ca9718c5d1d230df7ad42b4b87f7bfb85363f25d32",
+      "expected_bytes": 457354,
+      "expected_sha256": "17dc63faabc8c5b5137448ca9718c5d1d230df7ad42b4b87f7bfb85363f25d32",
+      "header_hex": "727573740000000a82f806000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:44.989670+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/librustls_pki_types-fe723d9ba3bc4d4c.rmeta",
+      "sample_entropy_bits_per_byte": 4.999,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 25,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 772,
+        "raw_strings_saved": false,
+        "sampled_bytes": 457354
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libryu-153cd763d60e3ff8.rlib": {
+      "current_bytes": 77874,
+      "current_sha256": "e13ed8ff3b12d1db6615813a18fd33929fd3c8d5c59d5453c1b4de83e8c98475",
+      "expected_bytes": 77874,
+      "expected_sha256": "e13ed8ff3b12d1db6615813a18fd33929fd3c8d5c59d5453c1b4de83e8c98475",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.014841+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libryu-153cd763d60e3ff8.rlib",
+      "sample_entropy_bits_per_byte": 6.554,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 316,
+        "raw_strings_saved": false,
+        "sampled_bytes": 77874
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nryu-153cd763d60e3ff8.ryu.c6879eb634fde368-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libryu-153cd763d60e3ff8.rmeta": {
+      "current_bytes": 58166,
+      "current_sha256": "1e28424194ccd6f384bbee51da63d6175f099d23f6d315deb93c77bcd36b4606",
+      "expected_bytes": 58166,
+      "expected_sha256": "1e28424194ccd6f384bbee51da63d6175f099d23f6d315deb93c77bcd36b4606",
+      "header_hex": "727573740000000a73e100000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.022152+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libryu-153cd763d60e3ff8.rmeta",
+      "sample_entropy_bits_per_byte": 6.167,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 277,
+        "raw_strings_saved": false,
+        "sampled_bytes": 58166
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libschannel-ad3dba0a1e548c57.rlib": {
+      "current_bytes": 560408,
+      "current_sha256": "39a90707b14ad70572f992a187811b0a726331462f347297867901b21683089a",
+      "expected_bytes": 560408,
+      "expected_sha256": "39a90707b14ad70572f992a187811b0a726331462f347297867901b21683089a",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.027711+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libschannel-ad3dba0a1e548c57.rlib",
+      "sample_entropy_bits_per_byte": 5.316,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 32,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1776,
+        "raw_strings_saved": false,
+        "sampled_bytes": 560408
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nschannel-ad3dba0a1e548c57.schannel.52c5a4e3e86bf0fb-cgu.0.rcgu.o\nschannel-ad3dba0a1e548c57.schannel.52c5a4e3e86bf0fb-cgu.1.rcgu.o\nschannel-ad3dba0a1e548c57.schannel.52c5a4e3e86bf0fb-cgu.2.rcgu.o\nschannel-ad3dba0a1e548c57.schannel.52c5a4e3e86bf0fb-cgu.3.rcgu.o\nschannel-ad3dba0a1e548c57.schannel.52c5a4e3e86bf0fb-cgu.4.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libschannel-ad3dba0a1e548c57.rmeta": {
+      "current_bytes": 434111,
+      "current_sha256": "12524175225959c84bb7b77b19e5ee987738f72801c593ebe519e08f6b09a588",
+      "expected_bytes": 434111,
+      "expected_sha256": "12524175225959c84bb7b77b19e5ee987738f72801c593ebe519e08f6b09a588",
+      "header_hex": "727573740000000ac79d06000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.059732+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libschannel-ad3dba0a1e548c57.rmeta",
+      "sample_entropy_bits_per_byte": 5.068,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 27,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 825,
+        "raw_strings_saved": false,
+        "sampled_bytes": 434111
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libschannel-cb88a990d5b22d59.rlib": {
+      "current_bytes": 561432,
+      "current_sha256": "47b956ddfb837ae0bfa41841e1dee4ac21a995e52f180e345d1ae6e9120a4be3",
+      "expected_bytes": 561432,
+      "expected_sha256": "47b956ddfb837ae0bfa41841e1dee4ac21a995e52f180e345d1ae6e9120a4be3",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.084367+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libschannel-cb88a990d5b22d59.rlib",
+      "sample_entropy_bits_per_byte": 5.316,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 32,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1785,
+        "raw_strings_saved": false,
+        "sampled_bytes": 561432
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nschannel-cb88a990d5b22d59.schannel.1bc1e4993c910ce8-cgu.0.rcgu.o\nschannel-cb88a990d5b22d59.schannel.1bc1e4993c910ce8-cgu.1.rcgu.o\nschannel-cb88a990d5b22d59.schannel.1bc1e4993c910ce8-cgu.2.rcgu.o\nschannel-cb88a990d5b22d59.schannel.1bc1e4993c910ce8-cgu.3.rcgu.o\nschannel-cb88a990d5b22d59.schannel.1bc1e4993c910ce8-cgu.4.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libschannel-cb88a990d5b22d59.rmeta": {
+      "current_bytes": 435136,
+      "current_sha256": "c1275c5e4e71bdd81bbecc4f38a91cd943ba35c815f446520584ad8882f6ae84",
+      "expected_bytes": 435136,
+      "expected_sha256": "c1275c5e4e71bdd81bbecc4f38a91cd943ba35c815f446520584ad8882f6ae84",
+      "header_hex": "727573740000000ac8a106000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.116850+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libschannel-cb88a990d5b22d59.rmeta",
+      "sample_entropy_bits_per_byte": 5.066,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 27,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 833,
+        "raw_strings_saved": false,
+        "sampled_bytes": 435136
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde-1a3aa531eb3ff712.rlib": {
+      "current_bytes": 981394,
+      "current_sha256": "5e0274fa46e3813d936c37f9c9b8ade361b31a39e7cf4a2145f785f530b24b11",
+      "expected_bytes": 981394,
+      "expected_sha256": "5e0274fa46e3813d936c37f9c9b8ade361b31a39e7cf4a2145f785f530b24b11",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.140883+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde-1a3aa531eb3ff712.rlib",
+      "sample_entropy_bits_per_byte": 5.219,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 756,
+        "raw_strings_saved": false,
+        "sampled_bytes": 981394
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nserde-1a3aa531eb3ff712.serde.a5072b78596f2204-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde-1a3aa531eb3ff712.rmeta": {
+      "current_bytes": 955423,
+      "current_sha256": "27521cdc7eabd4adb7f127c09a1e20f643c03d079a6b613ad1fb784e012140ec",
+      "expected_bytes": 955423,
+      "expected_sha256": "27521cdc7eabd4adb7f127c09a1e20f643c03d079a6b613ad1fb784e012140ec",
+      "header_hex": "727573740000000a2b920e000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.190496+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde-1a3aa531eb3ff712.rmeta",
+      "sample_entropy_bits_per_byte": 5.18,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 592,
+        "raw_strings_saved": false,
+        "sampled_bytes": 955423
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde-ffe8b830ef6357c2.rlib": {
+      "current_bytes": 982142,
+      "current_sha256": "64509d8f2d6b7007cf838b5a0e400be764e7e1a5fb71b8ac8414f8d137dc5f9e",
+      "expected_bytes": 982142,
+      "expected_sha256": "64509d8f2d6b7007cf838b5a0e400be764e7e1a5fb71b8ac8414f8d137dc5f9e",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.238564+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde-ffe8b830ef6357c2.rlib",
+      "sample_entropy_bits_per_byte": 5.207,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 761,
+        "raw_strings_saved": false,
+        "sampled_bytes": 982142
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nserde-ffe8b830ef6357c2.serde.799b23a105e464f9-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde-ffe8b830ef6357c2.rmeta": {
+      "current_bytes": 956171,
+      "current_sha256": "dcbf41ddc3701ac59e6bcba6167ee215646cd8535be818e8665187f512daf161",
+      "expected_bytes": 956171,
+      "expected_sha256": "dcbf41ddc3701ac59e6bcba6167ee215646cd8535be818e8665187f512daf161",
+      "header_hex": "727573740000000a17950e000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.288182+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde-ffe8b830ef6357c2.rmeta",
+      "sample_entropy_bits_per_byte": 5.167,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 597,
+        "raw_strings_saved": false,
+        "sampled_bytes": 956171
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_core-de6a92c612b5040a.rlib": {
+      "current_bytes": 5403118,
+      "current_sha256": "ffd1b4889f60741ad054eb0a3ffcbaceaea2678307b037935f184eee19521c43",
+      "expected_bytes": 5403118,
+      "expected_sha256": "ffd1b4889f60741ad054eb0a3ffcbaceaea2678307b037935f184eee19521c43",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.337156+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_core-de6a92c612b5040a.rlib",
+      "sample_entropy_bits_per_byte": 5.53,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 596,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nserde_core-de6a92c612b5040a.serde_core.52528f74456e6590-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_core-de6a92c612b5040a.rmeta": {
+      "current_bytes": 5308101,
+      "current_sha256": "54c9561719c24094e4657bc982bcad2efce9ce301a17d127e212173c598ec1d9",
+      "expected_bytes": 5308101,
+      "expected_sha256": "54c9561719c24094e4657bc982bcad2efce9ce301a17d127e212173c598ec1d9",
+      "header_hex": "727573740000000a8ffc50000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.397067+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_core-de6a92c612b5040a.rmeta",
+      "sample_entropy_bits_per_byte": 5.388,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 377,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_json-5349bc5a0b8b431a.rlib": {
+      "current_bytes": 2064722,
+      "current_sha256": "79abd92f41cbc9780e71cd9affad17a6303332e00cd3395bf71e98f987710daa",
+      "expected_bytes": 2064722,
+      "expected_sha256": "79abd92f41cbc9780e71cd9affad17a6303332e00cd3395bf71e98f987710daa",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.455710+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_json-5349bc5a0b8b431a.rlib",
+      "sample_entropy_bits_per_byte": 5.738,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2228,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nserde_json-5349bc5a0b8b431a.serde_json.7e1d09ff51d3b2f9-cgu.0.rcgu.o\nserde_json-5349bc5a0b8b431a.serde_json.7e1d09ff51d3b2f9-cgu.1.rcgu.o\nserde_json-5349bc5a0b8b431a.serde_json.7e1d09ff51d3b2f9-cgu.2.rcgu.o\nserde_json-5349bc5a0b8b431a.serde_json.7e1d09ff51d3b2f9-cgu.3.rcgu.o\nserde_json-5349bc5a0b8b431a.serde_json.7e1d09ff51d3b2f9-cgu.4.rcgu.o\nserde_json-5349bc5a0b8b431a.serde_json.7e1d09ff51d3b2f9-cgu.5.rcgu.o\nserde_json-5349bc5a0b8b431a.serde_json.7e1d09ff51d3b2f9-cgu.6.rcgu.o\nserde_json-5349bc5a0b8b431a.serde_json.7e1d09ff51d3b2f9-cgu.7.rcgu.o\nserde_json-5349bc5a0b8b431a.serde_json.7e1d09ff51d3b2f9-cgu.8.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_json-5349bc5a0b8b431a.rmeta": {
+      "current_bytes": 1695554,
+      "current_sha256": "9e52e336703fe8b3ef86d1f72bda32567141a79f2dfc2c726af96e6be8d46800",
+      "expected_bytes": 1695554,
+      "expected_sha256": "9e52e336703fe8b3ef86d1f72bda32567141a79f2dfc2c726af96e6be8d46800",
+      "header_hex": "727573740000000a44dd19000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.513717+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_json-5349bc5a0b8b431a.rmeta",
+      "sample_entropy_bits_per_byte": 5.556,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1669,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_json-bb56ca77b2468d71.rlib": {
+      "current_bytes": 2070084,
+      "current_sha256": "cb4cbe8b0e7157a19e18e73ed32bf5c093d3c6f3c053b6774f5b7278408efe5e",
+      "expected_bytes": 2070084,
+      "expected_sha256": "cb4cbe8b0e7157a19e18e73ed32bf5c093d3c6f3c053b6774f5b7278408efe5e",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.568862+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_json-bb56ca77b2468d71.rlib",
+      "sample_entropy_bits_per_byte": 5.744,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2243,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nserde_json-bb56ca77b2468d71.serde_json.510f8a7c1ecc3c4a-cgu.0.rcgu.o\nserde_json-bb56ca77b2468d71.serde_json.510f8a7c1ecc3c4a-cgu.1.rcgu.o\nserde_json-bb56ca77b2468d71.serde_json.510f8a7c1ecc3c4a-cgu.2.rcgu.o\nserde_json-bb56ca77b2468d71.serde_json.510f8a7c1ecc3c4a-cgu.3.rcgu.o\nserde_json-bb56ca77b2468d71.serde_json.510f8a7c1ecc3c4a-cgu.4.rcgu.o\nserde_json-bb56ca77b2468d71.serde_json.510f8a7c1ecc3c4a-cgu.5.rcgu.o\nserde_json-bb56ca77b2468d71.serde_json.510f8a7c1ecc3c4a-cgu.6.rcgu.o\nserde_json-bb56ca77b2468d71.serde_json.510f8a7c1ecc3c4a-cgu.7.rcgu.o\nserde_json-bb56ca77b2468d71.serde_json.510f8a7c1ecc3c4a-cgu.8.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_json-bb56ca77b2468d71.rmeta": {
+      "current_bytes": 1697998,
+      "current_sha256": "82f4f6eee5f40928744f93ab3cdefc1c66a94705ba30e6c97b8d4db82a8abb0b",
+      "expected_bytes": 1697998,
+      "expected_sha256": "82f4f6eee5f40928744f93ab3cdefc1c66a94705ba30e6c97b8d4db82a8abb0b",
+      "header_hex": "727573740000000ad0e619000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.626389+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_json-bb56ca77b2468d71.rmeta",
+      "sample_entropy_bits_per_byte": 5.558,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1669,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_urlencoded-06f23de2c4079e42.rlib": {
+      "current_bytes": 274194,
+      "current_sha256": "29d23317693cc76225da7eb85d20a637179c3a7a1af207f850072b90aa81578f",
+      "expected_bytes": 274194,
+      "expected_sha256": "29d23317693cc76225da7eb85d20a637179c3a7a1af207f850072b90aa81578f",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.680396+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_urlencoded-06f23de2c4079e42.rlib",
+      "sample_entropy_bits_per_byte": 4.953,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 338,
+        "raw_strings_saved": false,
+        "sampled_bytes": 274194
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nserde_urlencoded-06f23de2c4079e42.serde_urlencoded.7b7ad5a55cdaf617-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_urlencoded-06f23de2c4079e42.rmeta": {
+      "current_bytes": 269813,
+      "current_sha256": "05ed8090b08966018b6ec8d46b9077831e8f95304070828a5cec7a62be0c7bc8",
+      "expected_bytes": 269813,
+      "expected_sha256": "05ed8090b08966018b6ec8d46b9077831e8f95304070828a5cec7a62be0c7bc8",
+      "header_hex": "727573740000000a011c04000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.696911+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_urlencoded-06f23de2c4079e42.rmeta",
+      "sample_entropy_bits_per_byte": 4.926,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 303,
+        "raw_strings_saved": false,
+        "sampled_bytes": 269813
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_urlencoded-9143af82f9913405.rlib": {
+      "current_bytes": 274384,
+      "current_sha256": "a069d625ca5eaaab3524c9f3482da9c2cfe9ae520314adf6ae60bf3e1a95d57a",
+      "expected_bytes": 274384,
+      "expected_sha256": "a069d625ca5eaaab3524c9f3482da9c2cfe9ae520314adf6ae60bf3e1a95d57a",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.713231+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_urlencoded-9143af82f9913405.rlib",
+      "sample_entropy_bits_per_byte": 4.954,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 336,
+        "raw_strings_saved": false,
+        "sampled_bytes": 274384
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nserde_urlencoded-9143af82f9913405.serde_urlencoded.2ecf26ec977db50f-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_urlencoded-9143af82f9913405.rmeta": {
+      "current_bytes": 270003,
+      "current_sha256": "a697ba7b04491fde6364b3dfad6df7932b385a32d8036908cf8ee12f12b8e414",
+      "expected_bytes": 270003,
+      "expected_sha256": "a697ba7b04491fde6364b3dfad6df7932b385a32d8036908cf8ee12f12b8e414",
+      "header_hex": "727573740000000abf1c04000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.730239+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libserde_urlencoded-9143af82f9913405.rmeta",
+      "sample_entropy_bits_per_byte": 4.927,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 301,
+        "raw_strings_saved": false,
+        "sampled_bytes": 270003
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsha2-27a835fd0ca43af3.rlib": {
+      "current_bytes": 713914,
+      "current_sha256": "8869e02ef4673a957c004883351cadb7c5ba1bcdca5bf8f8cacc585349dc12f2",
+      "expected_bytes": 713914,
+      "expected_sha256": "8869e02ef4673a957c004883351cadb7c5ba1bcdca5bf8f8cacc585349dc12f2",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.745666+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsha2-27a835fd0ca43af3.rlib",
+      "sample_entropy_bits_per_byte": 5.777,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 7156,
+        "raw_strings_saved": false,
+        "sampled_bytes": 713914
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nsha2-27a835fd0ca43af3.sha2.6a4dafbbe050af4-cgu.0.rcgu.o\nsha2-27a835fd0ca43af3.sha2.6a4dafbbe050af4-cgu.1.rcgu.o\nsha2-27a835fd0ca43af3.sha2.6a4dafbbe050af4-cgu.2.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsha2-27a835fd0ca43af3.rmeta": {
+      "current_bytes": 660301,
+      "current_sha256": "bd5682725c42b28c66ba8b4eb5f34dddfc6eb88c40983cea00ee07505bab964e",
+      "expected_bytes": 660301,
+      "expected_sha256": "bd5682725c42b28c66ba8b4eb5f34dddfc6eb88c40983cea00ee07505bab964e",
+      "header_hex": "727573740000000a66110a000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.791134+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsha2-27a835fd0ca43af3.rmeta",
+      "sample_entropy_bits_per_byte": 5.634,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 6905,
+        "raw_strings_saved": false,
+        "sampled_bytes": 660301
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsha2-c28669bd32c69dbc.rlib": {
+      "current_bytes": 713936,
+      "current_sha256": "7b54727655995fb91462df829d7c262ce92e46b2b698ae5e9d6cb38624787ee5",
+      "expected_bytes": 713936,
+      "expected_sha256": "7b54727655995fb91462df829d7c262ce92e46b2b698ae5e9d6cb38624787ee5",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.833064+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsha2-c28669bd32c69dbc.rlib",
+      "sample_entropy_bits_per_byte": 5.777,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 7154,
+        "raw_strings_saved": false,
+        "sampled_bytes": 713936
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nsha2-c28669bd32c69dbc.sha2.60a1ac248548e45a-cgu.0.rcgu.o\nsha2-c28669bd32c69dbc.sha2.60a1ac248548e45a-cgu.1.rcgu.o\nsha2-c28669bd32c69dbc.sha2.60a1ac248548e45a-cgu.2.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsha2-c28669bd32c69dbc.rmeta": {
+      "current_bytes": 660301,
+      "current_sha256": "a5d50ceda52bee0149168a4e8c092e7a4a99ddf47f23715945a3fd83bf053839",
+      "expected_bytes": 660301,
+      "expected_sha256": "a5d50ceda52bee0149168a4e8c092e7a4a99ddf47f23715945a3fd83bf053839",
+      "header_hex": "727573740000000a66110a000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.878524+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsha2-c28669bd32c69dbc.rmeta",
+      "sample_entropy_bits_per_byte": 5.635,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 6903,
+        "raw_strings_saved": false,
+        "sampled_bytes": 660301
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libslab-2980d21430a31745.rlib": {
+      "current_bytes": 181256,
+      "current_sha256": "e170c8cfdd1551206416f2be12f4945ef65e5e848959b5f78f263cc7116a38d8",
+      "expected_bytes": 181256,
+      "expected_sha256": "e170c8cfdd1551206416f2be12f4945ef65e5e848959b5f78f263cc7116a38d8",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.921012+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libslab-2980d21430a31745.rlib",
+      "sample_entropy_bits_per_byte": 5.455,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 482,
+        "raw_strings_saved": false,
+        "sampled_bytes": 181256
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nslab-2980d21430a31745.slab.7019934fdccce779-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libslab-2980d21430a31745.rmeta": {
+      "current_bytes": 179089,
+      "current_sha256": "02437bc14e003687145cf1b35caf6c1aacaf2554488f355d2be8df1979974283",
+      "expected_bytes": 179089,
+      "expected_sha256": "02437bc14e003687145cf1b35caf6c1aacaf2554488f355d2be8df1979974283",
+      "header_hex": "727573740000000abcb902000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.933584+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libslab-2980d21430a31745.rmeta",
+      "sample_entropy_bits_per_byte": 5.452,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 463,
+        "raw_strings_saved": false,
+        "sampled_bytes": 179089
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libslab-2aba48c06866f279.rlib": {
+      "current_bytes": 181896,
+      "current_sha256": "f166a76d324d283b3ce3f601bcd18b8b61030f3e2d6a38d8b9ad83bf99b8fca4",
+      "expected_bytes": 181896,
+      "expected_sha256": "f166a76d324d283b3ce3f601bcd18b8b61030f3e2d6a38d8b9ad83bf99b8fca4",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.945017+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libslab-2aba48c06866f279.rlib",
+      "sample_entropy_bits_per_byte": 5.463,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 486,
+        "raw_strings_saved": false,
+        "sampled_bytes": 181896
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nslab-2aba48c06866f279.slab.3785fc87fef3484b-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libslab-2aba48c06866f279.rmeta": {
+      "current_bytes": 179730,
+      "current_sha256": "2121ea4dd52c74e930e998e6cebdb212fa52adaa27e7c4db8a8e730fdc714357",
+      "expected_bytes": 179730,
+      "expected_sha256": "2121ea4dd52c74e930e998e6cebdb212fa52adaa27e7c4db8a8e730fdc714357",
+      "header_hex": "727573740000000a3dbc02000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.957483+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libslab-2aba48c06866f279.rmeta",
+      "sample_entropy_bits_per_byte": 5.46,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 467,
+        "raw_strings_saved": false,
+        "sampled_bytes": 179730
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsmallvec-320c2af0219f2021.rlib": {
+      "current_bytes": 274044,
+      "current_sha256": "57718aee2b646f90340e7e0128ea308d7cb9ca1770c13cbbb7ea40deeda82533",
+      "expected_bytes": 274044,
+      "expected_sha256": "57718aee2b646f90340e7e0128ea308d7cb9ca1770c13cbbb7ea40deeda82533",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:45.968981+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsmallvec-320c2af0219f2021.rlib",
+      "sample_entropy_bits_per_byte": 5.279,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 563,
+        "raw_strings_saved": false,
+        "sampled_bytes": 274044
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nsmallvec-320c2af0219f2021.smallvec.1ec086a92cb4d680-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsmallvec-320c2af0219f2021.rmeta": {
+      "current_bytes": 268886,
+      "current_sha256": "2721e0d9ae06244e0219cf4f6f9d87c55eda150125abebb5d44a120ff59083c9",
+      "expected_bytes": 268886,
+      "expected_sha256": "2721e0d9ae06244e0219cf4f6f9d87c55eda150125abebb5d44a120ff59083c9",
+      "header_hex": "727573740000000a741804000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:45.986085+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsmallvec-320c2af0219f2021.rmeta",
+      "sample_entropy_bits_per_byte": 5.272,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 518,
+        "raw_strings_saved": false,
+        "sampled_bytes": 268886
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsocket2-c7e528788d0e6305.rlib": {
+      "current_bytes": 489280,
+      "current_sha256": "221f2034c93bd235dc2c7c7fd554b0df782d528c09d2fe09c8f51b5e88991368",
+      "expected_bytes": 489280,
+      "expected_sha256": "221f2034c93bd235dc2c7c7fd554b0df782d528c09d2fe09c8f51b5e88991368",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.002121+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsocket2-c7e528788d0e6305.rlib",
+      "sample_entropy_bits_per_byte": 5.329,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2623,
+        "raw_strings_saved": false,
+        "sampled_bytes": 489280
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nsocket2-c7e528788d0e6305.socket2.437d1cceba45f319-cgu.0.rcgu.o\nsocket2-c7e528788d0e6305.socket2.437d1cceba45f319-cgu.1.rcgu.o\nsocket2-c7e528788d0e6305.socket2.437d1cceba45f319-cgu.2.rcgu.o\nsocket2-c7e528788d0e6305.socket2.437d1cceba45f319-cgu.3.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsocket2-c7e528788d0e6305.rmeta": {
+      "current_bytes": 326476,
+      "current_sha256": "355e8ab5b8260021840b87d91543e39befbb91e8961359dfd862cb37cb5dcb85",
+      "expected_bytes": 326476,
+      "expected_sha256": "355e8ab5b8260021840b87d91543e39befbb91e8961359dfd862cb37cb5dcb85",
+      "header_hex": "727573740000000a59f904000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.031921+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsocket2-c7e528788d0e6305.rmeta",
+      "sample_entropy_bits_per_byte": 5.174,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1306,
+        "raw_strings_saved": false,
+        "sampled_bytes": 326476
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsocket2-da0d0e3825a188e0.rlib": {
+      "current_bytes": 493960,
+      "current_sha256": "b010d3a9be455ca6fc5ee115879c538762aeb491121c684d44d86a6bd11c360e",
+      "expected_bytes": 493960,
+      "expected_sha256": "b010d3a9be455ca6fc5ee115879c538762aeb491121c684d44d86a6bd11c360e",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.051950+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsocket2-da0d0e3825a188e0.rlib",
+      "sample_entropy_bits_per_byte": 5.334,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2643,
+        "raw_strings_saved": false,
+        "sampled_bytes": 493960
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nsocket2-da0d0e3825a188e0.socket2.7e30736287ed4224-cgu.0.rcgu.o\nsocket2-da0d0e3825a188e0.socket2.7e30736287ed4224-cgu.1.rcgu.o\nsocket2-da0d0e3825a188e0.socket2.7e30736287ed4224-cgu.2.rcgu.o\nsocket2-da0d0e3825a188e0.socket2.7e30736287ed4224-cgu.3.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsocket2-da0d0e3825a188e0.rmeta": {
+      "current_bytes": 329884,
+      "current_sha256": "7ecf46ce3591f225fa50f85ac748506cb593e0af5ac0e10609efd435981b12ee",
+      "expected_bytes": 329884,
+      "expected_sha256": "7ecf46ce3591f225fa50f85ac748506cb593e0af5ac0e10609efd435981b12ee",
+      "header_hex": "727573740000000aa90605000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.082222+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsocket2-da0d0e3825a188e0.rmeta",
+      "sample_entropy_bits_per_byte": 5.182,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1315,
+        "raw_strings_saved": false,
+        "sampled_bytes": 329884
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libstable_deref_trait-ed87b72428c15c15.rlib": {
+      "current_bytes": 11134,
+      "current_sha256": "d0c575b4fe79417b0079f7dd6ad549a204e2b2f45cb6788669088d703a8c87e3",
+      "expected_bytes": 11134,
+      "expected_sha256": "d0c575b4fe79417b0079f7dd6ad549a204e2b2f45cb6788669088d703a8c87e3",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.102268+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libstable_deref_trait-ed87b72428c15c15.rlib",
+      "sample_entropy_bits_per_byte": 5.638,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 82,
+        "raw_strings_saved": false,
+        "sampled_bytes": 11134
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nstable_deref_trait-ed87b72428c15c15.stable_deref_trait.2df12b0c6b1106f6-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libstable_deref_trait-ed87b72428c15c15.rmeta": {
+      "current_bytes": 10295,
+      "current_sha256": "27f46e6c6e1bbeb91835034376537be89ef2f54e1d172f9d9754ffedefce6641",
+      "expected_bytes": 10295,
+      "expected_sha256": "27f46e6c6e1bbeb91835034376537be89ef2f54e1d172f9d9754ffedefce6641",
+      "header_hex": "727573740000000a9f2600000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.107197+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libstable_deref_trait-ed87b72428c15c15.rmeta",
+      "sample_entropy_bits_per_byte": 5.738,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 74,
+        "raw_strings_saved": false,
+        "sampled_bytes": 10295
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libstrength_reduce-5850f4cf8325bdf2.rlib": {
+      "current_bytes": 92930,
+      "current_sha256": "0a8bad61b47e597384b30968ae2329e41f46e10a71749e7abfc706f31a0f0f3b",
+      "expected_bytes": 92930,
+      "expected_sha256": "0a8bad61b47e597384b30968ae2329e41f46e10a71749e7abfc706f31a0f0f3b",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.109759+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libstrength_reduce-5850f4cf8325bdf2.rlib",
+      "sample_entropy_bits_per_byte": 5.695,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 192,
+        "raw_strings_saved": false,
+        "sampled_bytes": 92930
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nstrength_reduce-5850f4cf8325bdf2.strength_reduce.be9d4c3f4bb071d8-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libstrength_reduce-5850f4cf8325bdf2.rmeta": {
+      "current_bytes": 83423,
+      "current_sha256": "cf1c0bda6fc08bbd25c075b6f3e105124909847ac4393e8180a0a121582c86d1",
+      "expected_bytes": 83423,
+      "expected_sha256": "cf1c0bda6fc08bbd25c075b6f3e105124909847ac4393e8180a0a121582c86d1",
+      "header_hex": "727573740000000a064401000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.117191+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libstrength_reduce-5850f4cf8325bdf2.rmeta",
+      "sample_entropy_bits_per_byte": 5.625,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 128,
+        "raw_strings_saved": false,
+        "sampled_bytes": 83423
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsync_wrapper-dbc1eabb5438a496.rlib": {
+      "current_bytes": 24556,
+      "current_sha256": "49b6f21961a12be9929130bb214401208d5cab90f4d0916dcfd1249dae2fe190",
+      "expected_bytes": 24556,
+      "expected_sha256": "49b6f21961a12be9929130bb214401208d5cab90f4d0916dcfd1249dae2fe190",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.123490+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsync_wrapper-dbc1eabb5438a496.rlib",
+      "sample_entropy_bits_per_byte": 5.536,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 136,
+        "raw_strings_saved": false,
+        "sampled_bytes": 24556
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\nsync_wrapper-dbc1eabb5438a496.sync_wrapper.8d684682a792b65a-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libsync_wrapper-dbc1eabb5438a496.rmeta": {
+      "current_bytes": 23747,
+      "current_sha256": "d0b3d01dba1c0d1449ae37d6d380d4be31893a20b8f7fdd80547b16fc0e945e6",
+      "expected_bytes": 23747,
+      "expected_sha256": "d0b3d01dba1c0d1449ae37d6d380d4be31893a20b8f7fdd80547b16fc0e945e6",
+      "header_hex": "727573740000000a1f5b00000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.127658+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libsync_wrapper-dbc1eabb5438a496.rmeta",
+      "sample_entropy_bits_per_byte": 5.562,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 128,
+        "raw_strings_saved": false,
+        "sampled_bytes": 23747
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtinystr-9b5c5aa32eedb4c1.rlib": {
+      "current_bytes": 347138,
+      "current_sha256": "562550c9557e6c30db57f84401b8093f4cea1770cc8ed7903eafef2e1be8bd27",
+      "expected_bytes": 347138,
+      "expected_sha256": "562550c9557e6c30db57f84401b8093f4cea1770cc8ed7903eafef2e1be8bd27",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.130879+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtinystr-9b5c5aa32eedb4c1.rlib",
+      "sample_entropy_bits_per_byte": 4.956,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 418,
+        "raw_strings_saved": false,
+        "sampled_bytes": 347138
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntinystr-9b5c5aa32eedb4c1.tinystr.d3babb80987a2575-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtinystr-9b5c5aa32eedb4c1.rmeta": {
+      "current_bytes": 344551,
+      "current_sha256": "48ea05fdde208c71954be462d9989e969684806b229b0e6738074801a64e2df4",
+      "expected_bytes": 344551,
+      "expected_sha256": "48ea05fdde208c71954be462d9989e969684806b229b0e6738074801a64e2df4",
+      "header_hex": "727573740000000aff3f05000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.150998+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtinystr-9b5c5aa32eedb4c1.rmeta",
+      "sample_entropy_bits_per_byte": 4.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 396,
+        "raw_strings_saved": false,
+        "sampled_bytes": 344551
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtinystr-d77e8c8c7f04ab0a.rlib": {
+      "current_bytes": 349492,
+      "current_sha256": "11159acb63b8d4a7736e83ad2be7a191c712b3796a1714d65fd5843a1be90fd8",
+      "expected_bytes": 349492,
+      "expected_sha256": "11159acb63b8d4a7736e83ad2be7a191c712b3796a1714d65fd5843a1be90fd8",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.170203+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtinystr-d77e8c8c7f04ab0a.rlib",
+      "sample_entropy_bits_per_byte": 4.976,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 418,
+        "raw_strings_saved": false,
+        "sampled_bytes": 349492
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntinystr-d77e8c8c7f04ab0a.tinystr.7377a6d88d2fe59e-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtinystr-d77e8c8c7f04ab0a.rmeta": {
+      "current_bytes": 346906,
+      "current_sha256": "d17223cece2bb662adfb57409a5069d8eee499331c20bb64c6a25b590f280536",
+      "expected_bytes": 346906,
+      "expected_sha256": "d17223cece2bb662adfb57409a5069d8eee499331c20bb64c6a25b590f280536",
+      "header_hex": "727573740000000a324905000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.190567+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtinystr-d77e8c8c7f04ab0a.rmeta",
+      "sample_entropy_bits_per_byte": 4.967,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 396,
+        "raw_strings_saved": false,
+        "sampled_bytes": 346906
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio-0194637d615fbee7.rlib": {
+      "current_bytes": 10257920,
+      "current_sha256": "06ec2d32e696159a80568e553a0473c267a664463413e2f069fcb17b6d7b2df1",
+      "expected_bytes": 10257920,
+      "expected_sha256": "06ec2d32e696159a80568e553a0473c267a664463413e2f069fcb17b6d7b2df1",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.210092+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio-0194637d615fbee7.rlib",
+      "sample_entropy_bits_per_byte": 6.265,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 5410,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.00.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.01.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.02.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.03.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.04.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.05.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.06.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.07.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.08.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.09.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.10.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.11.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.12.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.13.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.14.rcgu.o\ntokio-0194637d615fbee7.tokio.da405936e69cfb7-cgu.15.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio-0194637d615fbee7.rmeta": {
+      "current_bytes": 8400179,
+      "current_sha256": "8819360e4f18649f664ca295e649ece5e97c3299a8262a43abd612e191daceb3",
+      "expected_bytes": 8400179,
+      "expected_sha256": "8819360e4f18649f664ca295e649ece5e97c3299a8262a43abd612e191daceb3",
+      "header_hex": "727573740000000ae22a80000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.281448+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio-0194637d615fbee7.rmeta",
+      "sample_entropy_bits_per_byte": 5.651,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1774,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio-1dbad3c8e6502858.rlib": {
+      "current_bytes": 9507718,
+      "current_sha256": "263d20b5cb2a14abd2aa656e455a5b16641cab456819365417bfc0dde028cd37",
+      "expected_bytes": 9507718,
+      "expected_sha256": "263d20b5cb2a14abd2aa656e455a5b16641cab456819365417bfc0dde028cd37",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.345441+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio-1dbad3c8e6502858.rlib",
+      "sample_entropy_bits_per_byte": 6.21,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 4638,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.00.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.01.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.02.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.03.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.04.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.05.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.06.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.07.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.08.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.09.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.10.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.11.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.12.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.13.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.14.rcgu.o\ntokio-1dbad3c8e6502858.tokio.9de445d89bfe8319-cgu.15.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio-1dbad3c8e6502858.rmeta": {
+      "current_bytes": 8062831,
+      "current_sha256": "1e8d4ada459e7254228a9662c00c2d0df2c1d0906e8d0957bc6b42c43c99eddd",
+      "expected_bytes": 8062831,
+      "expected_sha256": "1e8d4ada459e7254228a9662c00c2d0df2c1d0906e8d0957bc6b42c43c99eddd",
+      "header_hex": "727573740000000a1e057b000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.414508+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio-1dbad3c8e6502858.rmeta",
+      "sample_entropy_bits_per_byte": 5.634,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1657,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_native_tls-c20c5839ce1bc678.rlib": {
+      "current_bytes": 78682,
+      "current_sha256": "10538ae6fcc747ea6400967018bc3f0ee3dbbd4d146f304e4ffcf404033b6eeb",
+      "expected_bytes": 78682,
+      "expected_sha256": "10538ae6fcc747ea6400967018bc3f0ee3dbbd4d146f304e4ffcf404033b6eeb",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.478137+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_native_tls-c20c5839ce1bc678.rlib",
+      "sample_entropy_bits_per_byte": 5.349,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 217,
+        "raw_strings_saved": false,
+        "sampled_bytes": 78682
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntokio_native_tls-c20c5839ce1bc678.tokio_native_tls.3858abaad270c001-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_native_tls-c20c5839ce1bc678.rmeta": {
+      "current_bytes": 76050,
+      "current_sha256": "e3a070ce297a90c982d4a7d4e1e6a805c115ce81b4c6b44ed3b1c085f5f76cff",
+      "expected_bytes": 76050,
+      "expected_sha256": "e3a070ce297a90c982d4a7d4e1e6a805c115ce81b4c6b44ed3b1c085f5f76cff",
+      "header_hex": "727573740000000a2e2701000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.485482+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_native_tls-c20c5839ce1bc678.rmeta",
+      "sample_entropy_bits_per_byte": 5.33,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 194,
+        "raw_strings_saved": false,
+        "sampled_bytes": 76050
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_native_tls-c935276a00e0ac52.rlib": {
+      "current_bytes": 78740,
+      "current_sha256": "9dec61502f9bb39e4eb0e5f47f3ec05348307863c95c9719d0828c1b0ffc45e6",
+      "expected_bytes": 78740,
+      "expected_sha256": "9dec61502f9bb39e4eb0e5f47f3ec05348307863c95c9719d0828c1b0ffc45e6",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.491685+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_native_tls-c935276a00e0ac52.rlib",
+      "sample_entropy_bits_per_byte": 5.352,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 216,
+        "raw_strings_saved": false,
+        "sampled_bytes": 78740
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntokio_native_tls-c935276a00e0ac52.tokio_native_tls.2b780b681941e562-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_native_tls-c935276a00e0ac52.rmeta": {
+      "current_bytes": 76107,
+      "current_sha256": "9d6f3643fe74b082383f9dff1a02d6bc2050d13e248787b0b0b8caee0e61dafc",
+      "expected_bytes": 76107,
+      "expected_sha256": "9d6f3643fe74b082383f9dff1a02d6bc2050d13e248787b0b0b8caee0e61dafc",
+      "header_hex": "727573740000000a672701000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.498750+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_native_tls-c935276a00e0ac52.rmeta",
+      "sample_entropy_bits_per_byte": 5.333,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 193,
+        "raw_strings_saved": false,
+        "sampled_bytes": 76107
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_util-759107b26a674f7b.rlib": {
+      "current_bytes": 1144102,
+      "current_sha256": "608798b4976f0f699e187f3c32e65df600ded113de3deb60f3615a65c9437948",
+      "expected_bytes": 1144102,
+      "expected_sha256": "608798b4976f0f699e187f3c32e65df600ded113de3deb60f3615a65c9437948",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.504939+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_util-759107b26a674f7b.rlib",
+      "sample_entropy_bits_per_byte": 5.125,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2676,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntokio_util-759107b26a674f7b.tokio_util.2fa09f24ece7966f-cgu.0.rcgu.o\ntokio_util-759107b26a674f7b.tokio_util.2fa09f24ece7966f-cgu.1.rcgu.o\ntokio_util-759107b26a674f7b.tokio_util.2fa09f24ece7966f-cgu.2.rcgu.o\ntokio_util-759107b26a674f7b.tokio_util.2fa09f24ece7966f-cgu.3.rcgu.o\ntokio_util-759107b26a674f7b.tokio_util.2fa09f24ece7966f-cgu.4.rcgu.o\ntokio_util-759107b26a674f7b.tokio_util.2fa09f24ece7966f-cgu.5.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_util-759107b26a674f7b.rmeta": {
+      "current_bytes": 949573,
+      "current_sha256": "7deda425f5db8254db8294d917c14391ed8fc451102b859f9af943ccf5d9cd46",
+      "expected_bytes": 949573,
+      "expected_sha256": "7deda425f5db8254db8294d917c14391ed8fc451102b859f9af943ccf5d9cd46",
+      "header_hex": "727573740000000a327b0e000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.560865+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_util-759107b26a674f7b.rmeta",
+      "sample_entropy_bits_per_byte": 4.98,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2021,
+        "raw_strings_saved": false,
+        "sampled_bytes": 949573
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_util-f382c6e6cdb9e96d.rlib": {
+      "current_bytes": 1144086,
+      "current_sha256": "39f74df9a89e51aaca8fc0113fba3ca96825885dc785726cc16e37726a975b5a",
+      "expected_bytes": 1144086,
+      "expected_sha256": "39f74df9a89e51aaca8fc0113fba3ca96825885dc785726cc16e37726a975b5a",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.610188+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_util-f382c6e6cdb9e96d.rlib",
+      "sample_entropy_bits_per_byte": 5.126,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2673,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntokio_util-f382c6e6cdb9e96d.tokio_util.e1f3554028e24f0d-cgu.0.rcgu.o\ntokio_util-f382c6e6cdb9e96d.tokio_util.e1f3554028e24f0d-cgu.1.rcgu.o\ntokio_util-f382c6e6cdb9e96d.tokio_util.e1f3554028e24f0d-cgu.2.rcgu.o\ntokio_util-f382c6e6cdb9e96d.tokio_util.e1f3554028e24f0d-cgu.3.rcgu.o\ntokio_util-f382c6e6cdb9e96d.tokio_util.e1f3554028e24f0d-cgu.4.rcgu.o\ntokio_util-f382c6e6cdb9e96d.tokio_util.e1f3554028e24f0d-cgu.5.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_util-f382c6e6cdb9e96d.rmeta": {
+      "current_bytes": 949663,
+      "current_sha256": "2cb6f419708f6a44619f33cbfb9e41715d2e29d7917538377fb9f69ff96c070e",
+      "expected_bytes": 949663,
+      "expected_sha256": "2cb6f419708f6a44619f33cbfb9e41715d2e29d7917538377fb9f69ff96c070e",
+      "header_hex": "727573740000000a8c7b0e000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.667074+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtokio_util-f382c6e6cdb9e96d.rmeta",
+      "sample_entropy_bits_per_byte": 4.981,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2018,
+        "raw_strings_saved": false,
+        "sampled_bytes": 949663
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower-aeb8e4ed98b8e5eb.rlib": {
+      "current_bytes": 980410,
+      "current_sha256": "c16420ff20a4ab528d46bbf80ca499bee0397fd4e24bc0d91e4760ce17908388",
+      "expected_bytes": 980410,
+      "expected_sha256": "c16420ff20a4ab528d46bbf80ca499bee0397fd4e24bc0d91e4760ce17908388",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.717432+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower-aeb8e4ed98b8e5eb.rlib",
+      "sample_entropy_bits_per_byte": 4.891,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1999,
+        "raw_strings_saved": false,
+        "sampled_bytes": 980410
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntower-aeb8e4ed98b8e5eb.tower.61e675bc596554af-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower-aeb8e4ed98b8e5eb.rmeta": {
+      "current_bytes": 955739,
+      "current_sha256": "473cc296df75a9cd44273a4bd4c14ed925ae87a614e4adb6462aef5879c51f02",
+      "expected_bytes": 955739,
+      "expected_sha256": "473cc296df75a9cd44273a4bd4c14ed925ae87a614e4adb6462aef5879c51f02",
+      "header_hex": "727573740000000a64930e000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.770770+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower-aeb8e4ed98b8e5eb.rmeta",
+      "sample_entropy_bits_per_byte": 4.86,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1798,
+        "raw_strings_saved": false,
+        "sampled_bytes": 955739
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower-d5b02f1f3f967e39.rlib": {
+      "current_bytes": 980166,
+      "current_sha256": "3a58da4348ce51ebbb77ee056f8678d31a8ca1bf0aa8d03ed9685eb91b09fbda",
+      "expected_bytes": 980166,
+      "expected_sha256": "3a58da4348ce51ebbb77ee056f8678d31a8ca1bf0aa8d03ed9685eb91b09fbda",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.821372+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower-d5b02f1f3f967e39.rlib",
+      "sample_entropy_bits_per_byte": 4.892,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1994,
+        "raw_strings_saved": false,
+        "sampled_bytes": 980166
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntower-d5b02f1f3f967e39.tower.c76fe683e8fc35be-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower-d5b02f1f3f967e39.rmeta": {
+      "current_bytes": 955495,
+      "current_sha256": "1dcb3a5b033241ab03f5370d730afafe0f0e8d590cc5eb20cf6b6d46d1369fa8",
+      "expected_bytes": 955495,
+      "expected_sha256": "1dcb3a5b033241ab03f5370d730afafe0f0e8d590cc5eb20cf6b6d46d1369fa8",
+      "header_hex": "727573740000000a70920e000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.873927+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower-d5b02f1f3f967e39.rmeta",
+      "sample_entropy_bits_per_byte": 4.862,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1793,
+        "raw_strings_saved": false,
+        "sampled_bytes": 955495
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_http-9631bb9e166d768d.rlib": {
+      "current_bytes": 558672,
+      "current_sha256": "d4ec1878c0fad382085c78fc92d13b2904deda0c5e72e364cedfeb4c7cca8ad4",
+      "expected_bytes": 558672,
+      "expected_sha256": "d4ec1878c0fad382085c78fc92d13b2904deda0c5e72e364cedfeb4c7cca8ad4",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.925250+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_http-9631bb9e166d768d.rlib",
+      "sample_entropy_bits_per_byte": 5.188,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1748,
+        "raw_strings_saved": false,
+        "sampled_bytes": 558672
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntower_http-9631bb9e166d768d.tower_http.9a387b156cdb5b3f-cgu.0.rcgu.o\ntower_http-9631bb9e166d768d.tower_http.9a387b156cdb5b3f-cgu.1.rcgu.o\ntower_http-9631bb9e166d768d.tower_http.9a387b156cdb5b3f-cgu.2.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_http-9631bb9e166d768d.rmeta": {
+      "current_bytes": 475293,
+      "current_sha256": "a8ef39a9b58b4861552ea9f5dbfa4c6d03d5ed676e43f109c66c45765d796491",
+      "expected_bytes": 475293,
+      "expected_sha256": "a8ef39a9b58b4861552ea9f5dbfa4c6d03d5ed676e43f109c66c45765d796491",
+      "header_hex": "727573740000000a9b3e07000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:46.957636+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_http-9631bb9e166d768d.rmeta",
+      "sample_entropy_bits_per_byte": 5.006,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1091,
+        "raw_strings_saved": false,
+        "sampled_bytes": 475293
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_http-984129a62d4f5e74.rlib": {
+      "current_bytes": 591302,
+      "current_sha256": "c5aba69e320a601a9044f2cfac614277d643d07a87255a87e81a198c74bae7c8",
+      "expected_bytes": 591302,
+      "expected_sha256": "c5aba69e320a601a9044f2cfac614277d643d07a87255a87e81a198c74bae7c8",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:46.984828+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_http-984129a62d4f5e74.rlib",
+      "sample_entropy_bits_per_byte": 5.235,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 1,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1974,
+        "raw_strings_saved": false,
+        "sampled_bytes": 591302
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntower_http-984129a62d4f5e74.tower_http.96d0bb13a524b729-cgu.0.rcgu.o\ntower_http-984129a62d4f5e74.tower_http.96d0bb13a524b729-cgu.1.rcgu.o\ntower_http-984129a62d4f5e74.tower_http.96d0bb13a524b729-cgu.2.rcgu.o\ntower_http-984129a62d4f5e74.tower_http.96d0bb13a524b729-cgu.3.rcgu.o\ntower_http-984129a62d4f5e74.tower_http.96d0bb13a524b729-cgu.4.rcgu.o\ntower_http-984129a62d4f5e74.tower_http.96d0bb13a524b729-cgu.5.rcgu.o\ntower_http-984129a62d4f5e74.tower_http.96d0bb13a524b729-cgu.6.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_http-984129a62d4f5e74.rmeta": {
+      "current_bytes": 469396,
+      "current_sha256": "0b1f5d91fe3fe5116136c02345f20a9415ba7cf8870de9af33480d11b20e1d0a",
+      "expected_bytes": 469396,
+      "expected_sha256": "0b1f5d91fe3fe5116136c02345f20a9415ba7cf8870de9af33480d11b20e1d0a",
+      "header_hex": "727573740000000a922707000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.018283+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_http-984129a62d4f5e74.rmeta",
+      "sample_entropy_bits_per_byte": 4.995,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 1,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1050,
+        "raw_strings_saved": false,
+        "sampled_bytes": 469396
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_layer-ee13848e01ef02ad.rlib": {
+      "current_bytes": 86208,
+      "current_sha256": "2417a84935b0cb31a7fb57d3b7456563f9b6fdb2ce4cccd9693cd376492e9504",
+      "expected_bytes": 86208,
+      "expected_sha256": "2417a84935b0cb31a7fb57d3b7456563f9b6fdb2ce4cccd9693cd376492e9504",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:47.044368+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_layer-ee13848e01ef02ad.rlib",
+      "sample_entropy_bits_per_byte": 5.139,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 165,
+        "raw_strings_saved": false,
+        "sampled_bytes": 86208
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntower_layer-ee13848e01ef02ad.tower_layer.42413f945d995345-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_layer-ee13848e01ef02ad.rmeta": {
+      "current_bytes": 84417,
+      "current_sha256": "ec1ce07f8d8702e147f388905a6943c3e1272deebaec1a39495821676615906d",
+      "expected_bytes": 84417,
+      "expected_sha256": "ec1ce07f8d8702e147f388905a6943c3e1272deebaec1a39495821676615906d",
+      "header_hex": "727573740000000adf4701000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.051430+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_layer-ee13848e01ef02ad.rmeta",
+      "sample_entropy_bits_per_byte": 5.125,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 148,
+        "raw_strings_saved": false,
+        "sampled_bytes": 84417
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_service-ea7715ca0b0944a7.rlib": {
+      "current_bytes": 23790,
+      "current_sha256": "a1f538c05791ecc60270bbbfa1d85e708e6723afaf8c3517357a64cf075ee32b",
+      "expected_bytes": 23790,
+      "expected_sha256": "a1f538c05791ecc60270bbbfa1d85e708e6723afaf8c3517357a64cf075ee32b",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:47.057577+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_service-ea7715ca0b0944a7.rlib",
+      "sample_entropy_bits_per_byte": 5.738,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 249,
+        "raw_strings_saved": false,
+        "sampled_bytes": 23790
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntower_service-ea7715ca0b0944a7.tower_service.d7bf10ff0ba5496-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_service-ea7715ca0b0944a7.rmeta": {
+      "current_bytes": 22982,
+      "current_sha256": "34d5793f2f7894b0f2a3ffd649ae3c728af3815b422f12f698a62bd5536d3569",
+      "expected_bytes": 22982,
+      "expected_sha256": "34d5793f2f7894b0f2a3ffd649ae3c728af3815b422f12f698a62bd5536d3569",
+      "header_hex": "727573740000000a335800000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.061861+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtower_service-ea7715ca0b0944a7.rmeta",
+      "sample_entropy_bits_per_byte": 5.785,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 241,
+        "raw_strings_saved": false,
+        "sampled_bytes": 22982
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing-64c1969f2517cdec.rlib": {
+      "current_bytes": 633800,
+      "current_sha256": "4af8ab355600582e662d29ed3883a970afa6af7df653acc23d9bf4006dd473fa",
+      "expected_bytes": 633800,
+      "expected_sha256": "4af8ab355600582e662d29ed3883a970afa6af7df653acc23d9bf4006dd473fa",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:47.065133+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing-64c1969f2517cdec.rlib",
+      "sample_entropy_bits_per_byte": 5.685,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2445,
+        "raw_strings_saved": false,
+        "sampled_bytes": 633800
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntracing-64c1969f2517cdec.tracing.bf05a8b3a5c467a1-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing-64c1969f2517cdec.rmeta": {
+      "current_bytes": 600492,
+      "current_sha256": "900677ea200375d521b0d0510d95eac77af10da657b58814274a80ee86ab57d7",
+      "expected_bytes": 600492,
+      "expected_sha256": "900677ea200375d521b0d0510d95eac77af10da657b58814274a80ee86ab57d7",
+      "header_hex": "727573740000000aaf2709000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.101283+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing-64c1969f2517cdec.rmeta",
+      "sample_entropy_bits_per_byte": 5.67,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2204,
+        "raw_strings_saved": false,
+        "sampled_bytes": 600492
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing-f1d49ddc10eba24d.rlib": {
+      "current_bytes": 633802,
+      "current_sha256": "9cea7fb1a6cfeac2bc10f90120ac51f8ddfc3c60a4fd29f731811dc80bc35ef4",
+      "expected_bytes": 633802,
+      "expected_sha256": "9cea7fb1a6cfeac2bc10f90120ac51f8ddfc3c60a4fd29f731811dc80bc35ef4",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:47.134658+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing-f1d49ddc10eba24d.rlib",
+      "sample_entropy_bits_per_byte": 5.686,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2444,
+        "raw_strings_saved": false,
+        "sampled_bytes": 633802
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntracing-f1d49ddc10eba24d.tracing.3a4033a2cb9c313a-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing-f1d49ddc10eba24d.rmeta": {
+      "current_bytes": 600494,
+      "current_sha256": "c54411beb5bbebe85fe596e4d0479466f51ab4b31d21524ba4e2d11f1dfa67d5",
+      "expected_bytes": 600494,
+      "expected_sha256": "c54411beb5bbebe85fe596e4d0479466f51ab4b31d21524ba4e2d11f1dfa67d5",
+      "header_hex": "727573740000000ab12709000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.171240+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing-f1d49ddc10eba24d.rmeta",
+      "sample_entropy_bits_per_byte": 5.67,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2203,
+        "raw_strings_saved": false,
+        "sampled_bytes": 600494
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing_core-3bdf143049b9c3c8.rlib": {
+      "current_bytes": 828986,
+      "current_sha256": "ec3f222cc57cecc524c9259d9e183dd41f9bd7b62ad1cc436df85e996ce3d478",
+      "expected_bytes": 828986,
+      "expected_sha256": "ec3f222cc57cecc524c9259d9e183dd41f9bd7b62ad1cc436df85e996ce3d478",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:47.204712+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing_core-3bdf143049b9c3c8.rlib",
+      "sample_entropy_bits_per_byte": 5.271,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 3509,
+        "raw_strings_saved": false,
+        "sampled_bytes": 828986
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntracing_core-3bdf143049b9c3c8.tracing_core.528a36439d4fc371-cgu.0.rcgu.o\ntracing_core-3bdf143049b9c3c8.tracing_core.528a36439d4fc371-cgu.1.rcgu.o\ntracing_core-3bdf143049b9c3c8.tracing_core.528a36439d4fc371-cgu.2.rcgu.o\ntracing_core-3bdf143049b9c3c8.tracing_core.528a36439d4fc371-cgu.3.rcgu.o\ntracing_core-3bdf143049b9c3c8.tracing_core.528a36439d4fc371-cgu.4.rcgu.o\ntracing_core-3bdf143049b9c3c8.tracing_core.528a36439d4fc371-cgu.5.rcgu.o\ntracing_core-3bdf143049b9c3c8.tracing_core.528a36439d4fc371-cgu.6.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing_core-3bdf143049b9c3c8.rmeta": {
+      "current_bytes": 619679,
+      "current_sha256": "06b1abd7226cdc62067e2d9445e07b3a39b8189a96da339b7fe610623899e2f7",
+      "expected_bytes": 619679,
+      "expected_sha256": "06b1abd7226cdc62067e2d9445e07b3a39b8189a96da339b7fe610623899e2f7",
+      "header_hex": "727573740000000aa07209000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.252685+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing_core-3bdf143049b9c3c8.rmeta",
+      "sample_entropy_bits_per_byte": 5.052,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1906,
+        "raw_strings_saved": false,
+        "sampled_bytes": 619679
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing_core-88d0a7d6298531ef.rlib": {
+      "current_bytes": 829052,
+      "current_sha256": "06385764ba4c4d81a73595f6484a9f3bd167896e8de9f2172be00231536ac693",
+      "expected_bytes": 829052,
+      "expected_sha256": "06385764ba4c4d81a73595f6484a9f3bd167896e8de9f2172be00231536ac693",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:47.286471+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing_core-88d0a7d6298531ef.rlib",
+      "sample_entropy_bits_per_byte": 5.272,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 3505,
+        "raw_strings_saved": false,
+        "sampled_bytes": 829052
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntracing_core-88d0a7d6298531ef.tracing_core.80e9f87a7ba04052-cgu.0.rcgu.o\ntracing_core-88d0a7d6298531ef.tracing_core.80e9f87a7ba04052-cgu.1.rcgu.o\ntracing_core-88d0a7d6298531ef.tracing_core.80e9f87a7ba04052-cgu.2.rcgu.o\ntracing_core-88d0a7d6298531ef.tracing_core.80e9f87a7ba04052-cgu.3.rcgu.o\ntracing_core-88d0a7d6298531ef.tracing_core.80e9f87a7ba04052-cgu.4.rcgu.o\ntracing_core-88d0a7d6298531ef.tracing_core.80e9f87a7ba04052-cgu.5.rcgu.o\ntracing_core-88d0a7d6298531ef.tracing_core.80e9f87a7ba04052-cgu.6.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing_core-88d0a7d6298531ef.rmeta": {
+      "current_bytes": 619679,
+      "current_sha256": "d51d07ee0c5ee2a9c39a59d5d8caa6c12398c02b55d7480c1eb780eed095f930",
+      "expected_bytes": 619679,
+      "expected_sha256": "d51d07ee0c5ee2a9c39a59d5d8caa6c12398c02b55d7480c1eb780eed095f930",
+      "header_hex": "727573740000000aa07209000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.333533+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtracing_core-88d0a7d6298531ef.rmeta",
+      "sample_entropy_bits_per_byte": 5.051,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1902,
+        "raw_strings_saved": false,
+        "sampled_bytes": 619679
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtranspose-9a0266cd845e3ccc.rlib": {
+      "current_bytes": 57656,
+      "current_sha256": "f5a93478024517c24f69f69d7c476c7ae1ad612ad8a99e005e2b1b1f29ed81c8",
+      "expected_bytes": 57656,
+      "expected_sha256": "f5a93478024517c24f69f69d7c476c7ae1ad612ad8a99e005e2b1b1f29ed81c8",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:47.368115+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtranspose-9a0266cd845e3ccc.rlib",
+      "sample_entropy_bits_per_byte": 5.793,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 151,
+        "raw_strings_saved": false,
+        "sampled_bytes": 57656
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntranspose-9a0266cd845e3ccc.transpose.f4d5482862863d83-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtranspose-9a0266cd845e3ccc.rmeta": {
+      "current_bytes": 56854,
+      "current_sha256": "667492f2818a170f22e21dbbf5513f8ce1f2ef694bd688efc8225d4259ddd0d6",
+      "expected_bytes": 56854,
+      "expected_sha256": "667492f2818a170f22e21dbbf5513f8ce1f2ef694bd688efc8225d4259ddd0d6",
+      "header_hex": "727573740000000a8edc00000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.374317+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtranspose-9a0266cd845e3ccc.rmeta",
+      "sample_entropy_bits_per_byte": 5.798,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 143,
+        "raw_strings_saved": false,
+        "sampled_bytes": 56854
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtry_lock-e83684ba9b43c0d9.rlib": {
+      "current_bytes": 27008,
+      "current_sha256": "3c754aa51f7495bd64a66320e5ac856ce212e528b94ada3e9874e119ba3d16f8",
+      "expected_bytes": 27008,
+      "expected_sha256": "3c754aa51f7495bd64a66320e5ac856ce212e528b94ada3e9874e119ba3d16f8",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:47.379517+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtry_lock-e83684ba9b43c0d9.rlib",
+      "sample_entropy_bits_per_byte": 5.489,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 107,
+        "raw_strings_saved": false,
+        "sampled_bytes": 27008
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntry_lock-e83684ba9b43c0d9.try_lock.31d58b4a5bf6816c-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtry_lock-e83684ba9b43c0d9.rmeta": {
+      "current_bytes": 25385,
+      "current_sha256": "ca1d0458383a72dc8e3b81e4beac57be1da77089a64c98138b3967a67d62e438",
+      "expected_bytes": 25385,
+      "expected_sha256": "ca1d0458383a72dc8e3b81e4beac57be1da77089a64c98138b3967a67d62e438",
+      "header_hex": "727573740000000a986100000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.383797+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtry_lock-e83684ba9b43c0d9.rmeta",
+      "sample_entropy_bits_per_byte": 5.468,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 92,
+        "raw_strings_saved": false,
+        "sampled_bytes": 25385
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtypenum-d0643bb17ac16c0d.rlib": {
+      "current_bytes": 2800058,
+      "current_sha256": "4c8caf592f96c7eb935eef8301efe1abdb301a377ac3d7780526d6a54f50e78f",
+      "expected_bytes": 2800058,
+      "expected_sha256": "4c8caf592f96c7eb935eef8301efe1abdb301a377ac3d7780526d6a54f50e78f",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020203020202020202020",
+      "inspected_at": "2026-12-16T22:31:47.387142+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtypenum-d0643bb17ac16c0d.rlib",
+      "sample_entropy_bits_per_byte": 5.577,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1073,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "lib.rmeta\ntypenum-d0643bb17ac16c0d.typenum.4a407c63bf0be3c9-cgu.0.rcgu.o\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/libtypenum-d0643bb17ac16c0d.rmeta": {
+      "current_bytes": 2797341,
+      "current_sha256": "a65cc6cde4a8c1abe118ada67e9fa68b8fe13d6e984dff902fe3d251bb563a2c",
+      "expected_bytes": 2797341,
+      "expected_sha256": "a65cc6cde4a8c1abe118ada67e9fa68b8fe13d6e984dff902fe3d251bb563a2c",
+      "header_hex": "727573740000000af3ac2a000000000023727573746320312e39352e30202835",
+      "inspected_at": "2026-12-16T22:31:47.445341+00:00",
+      "notes": [
+        "Opaque compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/libtypenum-d0643bb17ac16c0d.rmeta",
+      "sample_entropy_bits_per_byte": 5.573,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 1060,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
     }
   },
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
   "status_counts": {
-    "DEEP_STATIC_METADATA_CAPTURED": 700
+    "DEEP_STATIC_METADATA_CAPTURED": 800
   },
   "total_eligible": 905
 }
