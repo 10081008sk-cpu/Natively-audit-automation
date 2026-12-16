@@ -97,7 +97,8 @@ def main() -> None:
     # Carry attempt outcomes forward only when the immutable source hash is unchanged.
     for item in queue:
         old = previous.get(item["path"], {})
-        if (item["priority"] != "DONE" and old.get("sha256") == item["sha256"]
+        if (item["static_status"] == "STATIC_REVIEWED" and item["priority"] != "DONE"
+                and old.get("sha256") == item["sha256"]
                 and old.get("review_status") in {"FAILED_RETRYABLE", "FAILED_PERMANENT"}):
             item["review_status"] = old["review_status"]
             item["review_reason"] = old.get("review_reason", "Prior semantic attempt failed; see semantic_review_state.json")
