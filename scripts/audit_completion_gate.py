@@ -218,6 +218,7 @@ def main() -> None:
     area_items = area_coverage.get("areas", {})
     result["review_area_file_coverage"] = {
         "areas_with_complete_candidate_file_evidence": area_coverage.get("areas_with_complete_file_evidence", 0),
+        "areas_with_ai_assessments": area_coverage.get("areas_with_ai_assessments", 0),
         "areas_signed_off": area_coverage.get("areas_signed_off", 0),
         "per_area": {
             name: {
@@ -226,6 +227,9 @@ def main() -> None:
                 "pending_file_count": item.get("pending_file_count", 0),
                 "coverage_percent": item.get("coverage_percent", 0),
                 "ready_for_area_assessment": item.get("ready_for_area_assessment", False),
+                "ai_area_assessment_complete": item.get("ai_area_assessment_complete", False),
+                "ai_evidence_backed_file_count": item.get("ai_evidence_backed_file_count", 0),
+                "ai_pending_file_count": item.get("ai_pending_file_count", 0),
                 "signed_off": item.get("signed_off", False),
             }
             for name, item in area_items.items()
