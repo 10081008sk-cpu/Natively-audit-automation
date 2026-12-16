@@ -14,6 +14,7 @@ on:
       - "scripts/build_review_queue.py"
       - "tests/test_review_queue.py"
       - "scripts/architecture_evidence.py"
+      - "scripts/ai_semantic_review.py"
   workflow_dispatch:
     inputs:
       batch_size:
@@ -135,7 +136,7 @@ jobs:
 
       - name: Validate audit scripts compile and queue tests
         run: |
-          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py tests/test_review_queue.py
+          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py tests/test_review_queue.py
           python -m unittest discover -s tests -p "test_review_queue.py"
 
       - name: Run bounded inventory and legacy static scan
@@ -167,6 +168,16 @@ jobs:
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
           ARCHITECTURE_BATCH_SIZE: "150"
         run: python scripts/architecture_evidence.py
+
+      - name: Run hash-bound AI semantic review batch
+        env:
+          SOURCE_DIR: source/natively-source/Natively Source Code
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: gpt-4.1-mini
+          SEMANTIC_BATCH_SIZE: "5"
+          SEMANTIC_WORKERS: "5"
+        run: python scripts/ai_semantic_review.py
 
       - name: Evaluate evidence-based final completion gate
         env:
