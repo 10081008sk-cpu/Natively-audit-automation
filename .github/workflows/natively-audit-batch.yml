@@ -80,13 +80,12 @@ jobs:
               Number(run.id) !== Number(context.runId) &&
               (run.status === "queued" || run.status === "in_progress")
             );
-            core.info(`Preflight inspected ${data.workflow_runs.length} recent runs for workflow 450202028.`);
-            core.info(`Previous success: ${previousSuccess ? previousSuccess.id + " at " + previousSuccessAt : "none"}; active run: ${activeRun ? activeRun.id + " (" + activeRun.status + ")" : "none"}.`);
-
             const previousSuccessAt = previousSuccess && (previousSuccess.completed_at || previousSuccess.updated_at);
             const ageMs = previousSuccessAt
               ? Date.now() - Date.parse(previousSuccessAt)
               : Number.POSITIVE_INFINITY;
+            core.info(`Preflight inspected ${data.workflow_runs.length} recent runs for workflow 450202028.`);
+            core.info(`Previous success: ${previousSuccess ? previousSuccess.id + " at " + previousSuccessAt : "none"}; active run: ${activeRun ? activeRun.id + " (" + activeRun.status + ")" : "none"}.`);
             core.info(`Age since previous successful batch: ${Number.isFinite(ageMs) ? Math.round(ageMs / 1000) + "s" : "unknown"}; throttle threshold: 240s.`);
             const thresholdMs = 4 * 60 * 1000;
             const shouldRun = !activeRun && ageMs >= thresholdMs;
@@ -95,9 +94,9 @@ jobs:
             if (activeRun) {
               core.notice(`Backup dispatch skipped: workflow run ${activeRun.id} is already queued or running.`);
             } else if (shouldRun) {
-              core.notice("Backup dispatch accepted: no successful batch in the last 9 minutes.");
+              core.notice("Backup dispatch accepted: no successful batch in the last 4 minutes.");
             } else {
-              core.notice("Backup dispatch skipped: a successful batch completed less than 9 minutes ago.");
+              core.notice("Backup dispatch skipped: a successful batch completed less than 4 minutes ago.");
             }
 
   audit-batch:
