@@ -38,15 +38,16 @@ jobs:
             const runs = data.workflow_runs.filter(run => Number(run.id) !== Number(context.runId));
             const active = runs.find(run => run.status === "queued" || run.status === "in_progress");
             const latestSuccess = runs
-              .filter(run => run.status === "completed" && run.conclusion === "success" && run.completed_at)
-              .sort((a, b) => Date.parse(b.completed_at) - Date.parse(a.completed_at))[0];
+              .filter(run => run.status === "completed" && run.conclusion === "success" && (run.completed_at || run.updated_at))
+              .sort((a, b) => Date.parse(b.completed_at || b.updated_at) - Date.parse(a.completed_at || a.updated_at))[0];
 
-            const ageMs = latestSuccess
-              ? Date.now() - Date.parse(latestSuccess.completed_at)
+            const latestSuccessAt = latestSuccess && (latestSuccess.completed_at || latestSuccess.updated_at);
+            const ageMs = latestSuccessAt
+              ? Date.now() - Date.parse(latestSuccessAt)
               : Number.POSITIVE_INFINITY;
             const staleAfterMs = 7 * 60 * 1000;
 
-            core.info(`Latest successful audit: ${latestSuccess ? latestSuccess.id + " at " + latestSuccess.completed_at : "none"}.`);
+            core.info(`Latest successful audit: ${latestSuccess ? latestSuccess.id + " at " + latestSuccessAt : "none"}.`);
             core.info(`Age since success: ${Number.isFinite(ageMs) ? Math.round(ageMs / 1000) + "s" : "unknown"}; recovery threshold: 420s.`);
             core.info(`Active audit run: ${active ? active.id + " (" + active.status + ")" : "none"}.`);
 
