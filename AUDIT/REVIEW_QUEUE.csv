@@ -67,18 +67,11 @@ DONE,electron/llm/__tests__/modePrompts.test.mjs,e28476ffbeb21698f44a8eaa726e90b
 DONE,electron/main.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,c3464d94f08ddb733a19d178ba47cb91600896055c94e00ade1c28dc28d99de8,206279,4789,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron_main_ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/preload.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,e77b2422daa87ece21c825ba5f98d7fe0e7f2f88988e9076900fb14d20fd7d3a,87372,1538,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron_preload_ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 P0,electron/ipcHandlers.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,260cb234a9747d2f53d09827c11c87b67fb0f60df0b1fbb9042e64f478cdec17,190563,4702,STATIC_REVIEWED,,,FAILED_PERMANENT,file exceeds 90k characters; chunked review required
-P0,electron/llm/__tests__/ConversationSummarizer.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,cdb554702610d95b1b116b18841065a6ba6d9ee19b5370dc0e0a09c93c944679,1478,36,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 503: {
-  ""error"": {
-    ""code"": 503,
-    ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",
-    ""status"": ""UNAVAILABLE""
-  }
-}
-; retry_after=2026-12-16T19:10:50.340102+00:00"
-P0,electron/llm/__tests__/PlannerDecision.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,94c5e6ab83a945433d94f4caecf7b643c409f95dce28b1057eec2d640822931c,3781,98,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/llm/__tests__/ProviderRouter.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f69a142a2d34f540ef8eaab025c91fb41282ad3dd2b155a72df4cde556114ffc,5679,177,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/llm/__tests__/suggestionPromptAssembly.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,03325569169c75ecd71d74d311437f0ef23e962052b8b336f2f7d46af94f4285,12895,301,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/llm/AnswerLLM.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,51dc82a36145a5c2969461753069e84a30e9e872244613e65b336f8c40f53ac7,1086,33,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
+P0,electron/llm/__tests__/ConversationSummarizer.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,cdb554702610d95b1b116b18841065a6ba6d9ee19b5370dc0e0a09c93c944679,1478,36,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__llm____tests____ConversationSummarizer.test.mjs.md; retry_after=2026-12-16T19:10:50.340102+00:00
+P0,electron/llm/__tests__/PlannerDecision.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,94c5e6ab83a945433d94f4caecf7b643c409f95dce28b1057eec2d640822931c,3781,98,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__llm____tests____PlannerDecision.test.mjs.md
+P0,electron/llm/__tests__/ProviderRouter.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f69a142a2d34f540ef8eaab025c91fb41282ad3dd2b155a72df4cde556114ffc,5679,177,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__llm____tests____ProviderRouter.test.mjs.md
+P0,electron/llm/__tests__/suggestionPromptAssembly.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,03325569169c75ecd71d74d311437f0ef23e962052b8b336f2f7d46af94f4285,12895,301,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__llm____tests____suggestionPromptAssembly.test.mjs.md
+P0,electron/llm/AnswerLLM.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,51dc82a36145a5c2969461753069e84a30e9e872244613e65b336f8c40f53ac7,1086,33,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__llm__AnswerLLM.ts.md
 P0,electron/llm/AssistLLM.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,b40020f66023a458a93af04d001508a5030052bc285efb866897a1fbce00dd1b,1662,48,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
 P0,electron/llm/BrainstormLLM.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ebde1c41ed5bc6d69547b819690a1c5e74e2469f068cf463e942994415a1aba5,1185,28,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
 P0,electron/llm/ClarifyLLM.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,62836f710a64396f48a231697a6fd701f7b1fbe2a05f8bf23d090003e262f9b9,1665,44,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary

@@ -64,9 +64,14 @@
     "electron/live-interview/capture.py",
     "electron/live-interview/captureWorker.ts",
     "electron/live-interview/index.ts",
+    "electron/llm/AnswerLLM.ts",
     "electron/llm/__tests__/CodeSanityCheck.test.mjs",
+    "electron/llm/__tests__/ConversationSummarizer.test.mjs",
     "electron/llm/__tests__/IdentityGuard.test.mjs",
-    "electron/llm/__tests__/modePrompts.test.mjs"
+    "electron/llm/__tests__/PlannerDecision.test.mjs",
+    "electron/llm/__tests__/ProviderRouter.test.mjs",
+    "electron/llm/__tests__/modePrompts.test.mjs",
+    "electron/llm/__tests__/suggestionPromptAssembly.test.mjs"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -600,11 +605,45 @@
       "completed_at": "2026-12-16T19:05:49.509045+00:00"
     },
     "electron/llm/__tests__/ConversationSummarizer.test.mjs": {
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T19:12:10.260212+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T19:10:50.340102+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____ConversationSummarizer.test.mjs.md",
+      "completed_at": "2026-12-16T19:11:31.945096+00:00"
+    },
+    "electron/llm/__tests__/ProviderRouter.test.mjs": {
       "attempts": 1,
-      "last_attempt_at": "2026-12-16T19:05:50.340095+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-16T19:10:50.340102+00:00"
+      "last_attempt_at": "2026-12-16T19:12:10.260240+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____ProviderRouter.test.mjs.md",
+      "completed_at": "2026-12-16T19:12:02.680033+00:00"
+    },
+    "electron/llm/__tests__/suggestionPromptAssembly.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:12:10.260250+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____suggestionPromptAssembly.test.mjs.md",
+      "completed_at": "2026-12-16T19:12:06.399675+00:00"
+    },
+    "electron/llm/__tests__/PlannerDecision.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:12:10.260256+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____PlannerDecision.test.mjs.md",
+      "completed_at": "2026-12-16T19:12:07.647882+00:00"
+    },
+    "electron/llm/AnswerLLM.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:12:10.260262+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__AnswerLLM.ts.md",
+      "completed_at": "2026-12-16T19:12:10.259576+00:00"
     }
   },
   "success_timestamps": [
@@ -672,94 +711,121 @@
     "2026-12-16T19:02:10.193133+00:00",
     "2026-12-16T19:02:49.912603+00:00",
     "2026-12-16T19:05:48.166467+00:00",
-    "2026-12-16T19:05:49.509045+00:00"
+    "2026-12-16T19:05:49.509045+00:00",
+    "2026-12-16T19:11:31.945096+00:00",
+    "2026-12-16T19:12:02.680033+00:00",
+    "2026-12-16T19:12:06.399675+00:00",
+    "2026-12-16T19:12:07.647882+00:00",
+    "2026-12-16T19:12:10.259576+00:00"
   ],
-  "last_run_at": "2026-12-16T19:05:50.377124+00:00",
+  "last_run_at": "2026-12-16T19:12:10.281431+00:00",
   "last_batch": [
     {
-      "path": "electron/live-interview/ResourceMonitor.ts",
-      "status": "COMPLETE",
-      "sha256": "c2e0955e1544c37903c7b60a2319790560d1dc3e791d8ee3a1867fb3df523fe1",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__ResourceMonitor.ts.md",
-      "reviewed_at": "2026-12-16T19:02:10.193133+00:00",
-      "usage": {
-        "promptTokenCount": 29291,
-        "candidatesTokenCount": 463,
-        "totalTokenCount": 29754,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 29291
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
-      "path": "electron/llm/__tests__/modePrompts.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "3fb759f61c282db4467b60165ed3a49dfe7a694a16a3232ca451659fc47aa018",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____modePrompts.test.mjs.md",
-      "reviewed_at": "2026-12-16T19:02:49.912603+00:00",
-      "usage": {
-        "promptTokenCount": 24757,
-        "candidatesTokenCount": 1101,
-        "totalTokenCount": 25858,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 24757
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
-      "path": "electron/llm/__tests__/IdentityGuard.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "a648704be3dac9c1551e18acd783c9c14624a171336337bf643db13d0f92ca80",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____IdentityGuard.test.mjs.md",
-      "reviewed_at": "2026-12-16T19:05:48.166467+00:00",
-      "usage": {
-        "promptTokenCount": 23561,
-        "candidatesTokenCount": 714,
-        "totalTokenCount": 24275,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 23561
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
-      "path": "electron/llm/__tests__/CodeSanityCheck.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "6703984fb52dd3ec863555331ad7d70f7b4ffb1cb6d46c25692c5cbde53e665f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____CodeSanityCheck.test.mjs.md",
-      "reviewed_at": "2026-12-16T19:05:49.509045+00:00",
-      "usage": {
-        "promptTokenCount": 21537,
-        "candidatesTokenCount": 610,
-        "totalTokenCount": 22147,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 21537
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
       "path": "electron/llm/__tests__/ConversationSummarizer.test.mjs",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "status": "COMPLETE",
+      "sha256": "cdb554702610d95b1b116b18841065a6ba6d9ee19b5370dc0e0a09c93c944679",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____ConversationSummarizer.test.mjs.md",
+      "reviewed_at": "2026-12-16T19:11:31.945096+00:00",
+      "usage": {
+        "promptTokenCount": 21744,
+        "candidatesTokenCount": 744,
+        "totalTokenCount": 22488,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 21744
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/llm/__tests__/ProviderRouter.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "f69a142a2d34f540ef8eaab025c91fb41282ad3dd2b155a72df4cde556114ffc",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____ProviderRouter.test.mjs.md",
+      "reviewed_at": "2026-12-16T19:12:02.680033+00:00",
+      "usage": {
+        "promptTokenCount": 27504,
+        "candidatesTokenCount": 721,
+        "totalTokenCount": 28225,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 27504
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/llm/__tests__/suggestionPromptAssembly.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "03325569169c75ecd71d74d311437f0ef23e962052b8b336f2f7d46af94f4285",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____suggestionPromptAssembly.test.mjs.md",
+      "reviewed_at": "2026-12-16T19:12:06.399675+00:00",
+      "usage": {
+        "promptTokenCount": 26950,
+        "candidatesTokenCount": 622,
+        "totalTokenCount": 27572,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 26950
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/llm/__tests__/PlannerDecision.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "94c5e6ab83a945433d94f4caecf7b643c409f95dce28b1057eec2d640822931c",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm____tests____PlannerDecision.test.mjs.md",
+      "reviewed_at": "2026-12-16T19:12:07.647882+00:00",
+      "usage": {
+        "promptTokenCount": 19500,
+        "candidatesTokenCount": 544,
+        "totalTokenCount": 20044,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19500
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/llm/AnswerLLM.ts",
+      "status": "COMPLETE",
+      "sha256": "51dc82a36145a5c2969461753069e84a30e9e872244613e65b336f8c40f53ac7",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__AnswerLLM.ts.md",
+      "reviewed_at": "2026-12-16T19:12:10.259576+00:00",
+      "usage": {
+        "promptTokenCount": 20023,
+        "candidatesTokenCount": 885,
+        "totalTokenCount": 20908,
+        "cachedContentTokenCount": 16299,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 20023
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 16299
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
     }
   ]
 }
