@@ -9,6 +9,7 @@ SOURCE = Path(os.environ.get("SOURCE_DIR", "source/natively-source/Natively Sour
 STATE = Path("state/audit_state.json")
 REPORT = Path("reports/static_findings.json")
 SUMMARY = Path("reports/LATEST_RUN.md")
+INVENTORY_HISTORY = Path("state/inventory_history.json")
 MANIFEST = Path("AUDIT/FILE_AUDIT_MANIFEST.csv")
 TRACKER = Path("AUDIT/MASTER_AUDIT_TRACKER.md")
 BATCH_SIZE = max(1, min(int(os.environ.get("BATCH_SIZE", "400")), 400))
@@ -168,6 +169,10 @@ def main():
     commit = os.environ.get("SOURCE_COMMIT", "unknown")
     state = load_json(STATE, {"schema": 2, "source_commit": commit, "files": {}, "next_index": 0})
     current_commit = state.get("source_commit")
+    inventory_history = load_json(INVENTORY_HISTORY, {})
+    if inventory_history.get("source_commit") == commit:
+        state.setdefault("last_full_inventory_completed_at", inventory_history.get("last_full_inventory_completed_at"))
+        state.setdefault("completed_inventory_cycles", inventory_history.get("completed_inventory_cycles", 0))
     records = dict(state.get("files", {}))
 
     history_dir = Path("state/history")
@@ -207,6 +212,9 @@ def main():
         state["files"] = records
 
     saved_index = int(state.get("next_index", 0))
+    if (state.get("last_full_inventory_completed_at") and not state.get("inventory_complete")
+            and not state.get("inventory_pass_type")):
+        state["inventory_pass_type"] = "REVALIDATION"
     previous_cycle_complete = bool(state.get("inventory_complete")) and saved_index >= len(files)
     if previous_cycle_complete:
         state["last_full_inventory_completed_at"] = (
@@ -299,6 +307,14 @@ def main():
     STATE.parent.mkdir(parents=True, exist_ok=True)
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    if complete:
+        INVENTORY_HISTORY.parent.mkdir(parents=True, exist_ok=True)
+        INVENTORY_HISTORY.write_text(json.dumps({
+            "schema": 1,
+            "source_commit": commit,
+            "last_full_inventory_completed_at": state["last_full_inventory_completed_at"],
+            "completed_inventory_cycles": state["completed_inventory_cycles"]
+        }, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     REPORT.write_text(json.dumps(findings, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     SUMMARY.write_text(
         "# Latest automated batch\n\n"
