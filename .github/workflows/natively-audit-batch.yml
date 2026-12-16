@@ -21,6 +21,7 @@ on:
       - "scripts/ast_architecture.cjs"
       - "scripts/review_area_matrix.py"
       - "scripts/generate_audit_report.py"
+      - "scripts/ai_review_areas.py"
   workflow_dispatch:
     inputs:
       batch_size:
@@ -143,7 +144,7 @@ jobs:
 
       - name: Validate audit scripts compile and queue tests
         run: |
-          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/deep_format_review.py scripts/review_area_matrix.py scripts/generate_audit_report.py tests/test_review_queue.py tests/test_ai_semantic_review.py tests/test_deep_format_review.py
+          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/deep_format_review.py scripts/review_area_matrix.py scripts/generate_audit_report.py scripts/ai_review_areas.py tests/test_review_queue.py tests/test_ai_semantic_review.py tests/test_deep_format_review.py
           node --check scripts/ast_architecture.cjs
           python -m unittest discover -s tests
 
@@ -230,6 +231,16 @@ jobs:
       - name: Reconcile file evidence across all twelve review areas
         run: python scripts/review_area_matrix.py
 
+      - name: Run one evidence-gated Gemini review-area assessment
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          AREA_REVIEW_BATCH_SIZE: "1"
+        run: python scripts/ai_review_areas.py
+
+      - name: Refresh review-area matrix after AI assessment
+        run: python scripts/review_area_matrix.py
+
       - name: Evaluate evidence-based final completion gate
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
@@ -277,6 +288,8 @@ jobs:
               node scripts/ast_architecture.cjs
               python scripts/ai_semantic_review.py
               python scripts/reconcile_review_evidence.py
+              python scripts/review_area_matrix.py
+              python scripts/ai_review_areas.py
               python scripts/review_area_matrix.py
               python scripts/audit_completion_gate.py
               python scripts/generate_audit_report.py
