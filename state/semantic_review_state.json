@@ -5,6 +5,9 @@
     "electron/ConversationStateManager.ts",
     "electron/CropperWindowHelper.ts",
     "electron/DonationManager.ts",
+    "electron/EnterpriseArchitecture.ts",
+    "electron/IntelligenceManager.ts",
+    "electron/IntentClassifier.ts",
     "electron/ai-engine.ts",
     "electron/audio/AudioDevices.ts",
     "electron/audio/DeepgramStreamingSTT.ts",
@@ -437,6 +440,44 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__CropperWindowHelper.ts.md",
       "completed_at": "2026-12-16T18:35:56.173940+00:00"
+    },
+    "electron/ipcHandlers.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:45:11.273055+00:00",
+      "status": "FAILED_PERMANENT",
+      "reason": "file exceeds 90k characters; chunked review required",
+      "retry_at": null
+    },
+    "electron/IntelligenceManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:45:11.273104+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__IntelligenceManager.ts.md",
+      "completed_at": "2026-12-16T18:41:41.216257+00:00"
+    },
+    "electron/IntentClassifier.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:45:11.273120+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__IntentClassifier.ts.md",
+      "completed_at": "2026-12-16T18:42:13.541138+00:00"
+    },
+    "electron/EnterpriseArchitecture.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:45:11.273129+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__EnterpriseArchitecture.ts.md",
+      "completed_at": "2026-12-16T18:42:18.735369+00:00"
+    },
+    "electron/IntelligenceEngine.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:45:11.273135+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-16T18:50:11.273141+00:00"
     }
   },
   "success_timestamps": [
@@ -487,24 +528,32 @@
     "2026-12-16T18:34:21.122304+00:00",
     "2026-12-16T18:34:21.687611+00:00",
     "2026-12-16T18:34:53.250733+00:00",
-    "2026-12-16T18:35:56.173940+00:00"
+    "2026-12-16T18:35:56.173940+00:00",
+    "2026-12-16T18:41:41.216257+00:00",
+    "2026-12-16T18:42:13.541138+00:00",
+    "2026-12-16T18:42:18.735369+00:00"
   ],
-  "last_run_at": "2026-12-16T18:35:56.201995+00:00",
+  "last_run_at": "2026-12-16T18:45:11.308835+00:00",
   "last_batch": [
     {
-      "path": "electron/DonationManager.ts",
+      "path": "electron/ipcHandlers.ts",
+      "status": "FAILED_PERMANENT",
+      "reason": "file exceeds 90k characters; chunked review required"
+    },
+    {
+      "path": "electron/IntelligenceManager.ts",
       "status": "COMPLETE",
-      "sha256": "1f0b9e47eb8ebddbf798f77be452c04c128bc7bb2afd7fed3cc1d927249f9ffa",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__DonationManager.ts.md",
-      "reviewed_at": "2026-12-16T18:34:20.272138+00:00",
+      "sha256": "930a68f05f759d774cca2e080e34c11306a0f3620286a6682d3d83c63813f7dd",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__IntelligenceManager.ts.md",
+      "reviewed_at": "2026-12-16T18:41:41.216257+00:00",
       "usage": {
-        "promptTokenCount": 12007,
-        "candidatesTokenCount": 616,
-        "totalTokenCount": 12623,
+        "promptTokenCount": 38009,
+        "candidatesTokenCount": 850,
+        "totalTokenCount": 38859,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 12007
+            "tokenCount": 38009
           }
         ],
         "serviceTier": "standard"
@@ -512,19 +561,19 @@
       "reason": ""
     },
     {
-      "path": "electron/db/test-db.ts",
+      "path": "electron/IntentClassifier.ts",
       "status": "COMPLETE",
-      "sha256": "c37083752aeb03e3f150e9f8a3982ed42a3e42425ae25f876f79db9730025b67",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__db__test-db.ts.md",
-      "reviewed_at": "2026-12-16T18:34:21.122304+00:00",
+      "sha256": "158c2ce72363f2920f8204db11934fc30bf2a2cfecce7b1503237e9a39986cdd",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__IntentClassifier.ts.md",
+      "reviewed_at": "2026-12-16T18:42:13.541138+00:00",
       "usage": {
-        "promptTokenCount": 3775,
-        "candidatesTokenCount": 599,
-        "totalTokenCount": 4374,
+        "promptTokenCount": 25386,
+        "candidatesTokenCount": 635,
+        "totalTokenCount": 26021,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 3775
+            "tokenCount": 25386
           }
         ],
         "serviceTier": "standard"
@@ -532,19 +581,19 @@
       "reason": ""
     },
     {
-      "path": "electron/db/seedDemo.ts",
+      "path": "electron/EnterpriseArchitecture.ts",
       "status": "COMPLETE",
-      "sha256": "862b78d02e275a127d9634ae7fc04fb963f39c801d33af27633f8dba373a4129",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__db__seedDemo.ts.md",
-      "reviewed_at": "2026-12-16T18:34:21.687611+00:00",
+      "sha256": "7dd3350c178d94dba46a40573dd9b3620996e95ad87ccd461a332931e3dc5bb2",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__EnterpriseArchitecture.ts.md",
+      "reviewed_at": "2026-12-16T18:42:18.735369+00:00",
       "usage": {
-        "promptTokenCount": 3772,
-        "candidatesTokenCount": 569,
-        "totalTokenCount": 4341,
+        "promptTokenCount": 57761,
+        "candidatesTokenCount": 1447,
+        "totalTokenCount": 59208,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 3772
+            "tokenCount": 57761
           }
         ],
         "serviceTier": "standard"
@@ -552,44 +601,9 @@
       "reason": ""
     },
     {
-      "path": "electron/db/DatabaseManager.ts",
-      "status": "COMPLETE",
-      "sha256": "f771070f2ae189cfe59423f1907f457ab982708f5dd563c2fb96ecf82623d40f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__db__DatabaseManager.ts.md",
-      "reviewed_at": "2026-12-16T18:34:53.250733+00:00",
-      "usage": {
-        "promptTokenCount": 40502,
-        "candidatesTokenCount": 947,
-        "totalTokenCount": 41449,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 40502
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
-      "path": "electron/CropperWindowHelper.ts",
-      "status": "COMPLETE",
-      "sha256": "c17016e0afc344e8389ddcce8b31cf126808d7c07a99b476c56a713586217461",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__CropperWindowHelper.ts.md",
-      "reviewed_at": "2026-12-16T18:35:56.173940+00:00",
-      "usage": {
-        "promptTokenCount": 38136,
-        "candidatesTokenCount": 874,
-        "totalTokenCount": 39010,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 38136
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
+      "path": "electron/IntelligenceEngine.ts",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     }
   ]
 }
