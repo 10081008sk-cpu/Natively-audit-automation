@@ -141,7 +141,7 @@ def main() -> None:
             "coverage_percent": round(100 * covered / len(candidates), 2) if candidates else 100.0,
             "disposition_counts": dict(counts),
             "ready_for_area_assessment": bool(candidates) and pending == 0,
-            "ready_for_ai_area_assessment": bool(candidates) and ai_pending == 0,
+            "ready_for_ai_area_assessment": bool(candidates) and pending == 0,
             "ai_evidence_backed_file_count": ai_covered,
             "ai_pending_file_count": ai_pending,
             "ai_area_assessment_complete": ai_assessment_complete,
