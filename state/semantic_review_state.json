@@ -17,9 +17,14 @@
     "electron/audio/OpenAIStreamingSTT.ts",
     "electron/audio/RestSTT.ts",
     "electron/audio/SherpaSTT.ts",
+    "electron/audio/SonioxStreamingSTT.ts",
+    "electron/audio/SystemAudioCapture.ts",
+    "electron/audio/WebSpeechSTT.ts",
     "electron/audio/dnsHelpers.ts",
     "electron/audio/nativeModuleLoader.ts",
-    "electron/audio/noiseSuppressor.ts"
+    "electron/audio/noiseSuppressor.ts",
+    "electron/audio/whisper/audioResampler.ts",
+    "electron/audio/whisper/confidence_filter.py"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -167,6 +172,46 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.md",
       "completed_at": "2026-12-16T18:04:53.009747+00:00"
+    },
+    "electron/audio/whisper/confidence_filter.py": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:13:09.472013+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__confidence_filter.py.md",
+      "completed_at": "2026-12-16T18:11:33.377315+00:00"
+    },
+    "electron/audio/SystemAudioCapture.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:13:09.472054+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.md",
+      "completed_at": "2026-12-16T18:11:35.251478+00:00"
+    },
+    "electron/audio/SonioxStreamingSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:13:09.472063+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SonioxStreamingSTT.ts.md",
+      "completed_at": "2026-12-16T18:11:35.587167+00:00"
+    },
+    "electron/audio/whisper/audioResampler.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:13:09.472072+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.md",
+      "completed_at": "2026-12-16T18:13:02.223275+00:00"
+    },
+    "electron/audio/WebSpeechSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:13:09.472076+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+      "completed_at": "2026-12-16T18:13:09.470938+00:00"
     }
   },
   "success_timestamps": [
@@ -187,24 +232,29 @@
     "2026-12-16T18:04:22.640954+00:00",
     "2026-12-16T18:04:22.966462+00:00",
     "2026-12-16T18:04:25.080277+00:00",
-    "2026-12-16T18:04:53.009747+00:00"
+    "2026-12-16T18:04:53.009747+00:00",
+    "2026-12-16T18:11:33.377315+00:00",
+    "2026-12-16T18:11:35.251478+00:00",
+    "2026-12-16T18:11:35.587167+00:00",
+    "2026-12-16T18:13:02.223275+00:00",
+    "2026-12-16T18:13:09.470938+00:00"
   ],
-  "last_run_at": "2026-12-16T18:04:53.046279+00:00",
+  "last_run_at": "2026-12-16T18:13:09.497498+00:00",
   "last_batch": [
     {
-      "path": "electron/audio/OpenAIStreamingSTT.ts",
+      "path": "electron/audio/whisper/confidence_filter.py",
       "status": "COMPLETE",
-      "sha256": "d023798ffc18bfef088d6247e842bd33767d4a1a6d83ef9a83d6050ece1cf29a",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__OpenAIStreamingSTT.ts.md",
-      "reviewed_at": "2026-12-16T18:04:21.436513+00:00",
+      "sha256": "6374b3d0f3fdd16e5be8c9cb6c1fdde849febe478cfb9fde67b5fc2f40528c28",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__confidence_filter.py.md",
+      "reviewed_at": "2026-12-16T18:11:33.377315+00:00",
       "usage": {
-        "promptTokenCount": 36897,
-        "candidatesTokenCount": 1007,
-        "totalTokenCount": 37904,
+        "promptTokenCount": 4236,
+        "candidatesTokenCount": 507,
+        "totalTokenCount": 4743,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 36897
+            "tokenCount": 4236
           }
         ],
         "serviceTier": "standard"
@@ -212,19 +262,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/RestSTT.ts",
+      "path": "electron/audio/SystemAudioCapture.ts",
       "status": "COMPLETE",
-      "sha256": "f5d584a3c1163c97d17ad9176acffeac26ea941b07b9aee071c04ad3656d486f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__RestSTT.ts.md",
-      "reviewed_at": "2026-12-16T18:04:22.640954+00:00",
+      "sha256": "46d1adc5678e2ed313e25abcd4e4d1ff290e6dce424b51da30949f34dc80874c",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.md",
+      "reviewed_at": "2026-12-16T18:11:35.251478+00:00",
       "usage": {
-        "promptTokenCount": 36833,
-        "candidatesTokenCount": 801,
-        "totalTokenCount": 37634,
+        "promptTokenCount": 38681,
+        "candidatesTokenCount": 985,
+        "totalTokenCount": 39666,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 36833
+            "tokenCount": 38681
           }
         ],
         "serviceTier": "standard"
@@ -232,19 +282,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/SherpaSTT.ts",
+      "path": "electron/audio/SonioxStreamingSTT.ts",
       "status": "COMPLETE",
-      "sha256": "dee032a1fc157ceca45bc945cb9e87b80f459737bbca900e53c726b8c4f635a7",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.md",
-      "reviewed_at": "2026-12-16T18:04:22.966462+00:00",
+      "sha256": "a5b1f3292e5da16c9eee6fc93ef038a5742419cf2b40c5e21dcfa20ad10f5207",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SonioxStreamingSTT.ts.md",
+      "reviewed_at": "2026-12-16T18:11:35.587167+00:00",
       "usage": {
-        "promptTokenCount": 30498,
-        "candidatesTokenCount": 1397,
-        "totalTokenCount": 31895,
+        "promptTokenCount": 41121,
+        "candidatesTokenCount": 1304,
+        "totalTokenCount": 42425,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 30498
+            "tokenCount": 41121
           }
         ],
         "serviceTier": "standard"
@@ -252,19 +302,26 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/NodeWhisperSTT.ts",
+      "path": "electron/audio/whisper/audioResampler.ts",
       "status": "COMPLETE",
-      "sha256": "6a21c13ef298c57eef2b7a202da9594f895d78e938cc560a6576890cdb9a5d31",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.md",
-      "reviewed_at": "2026-12-16T18:04:25.080277+00:00",
+      "sha256": "7084a529c5bd0ea67070fb53be66c551c9f21d72ec5409ad8df45b7d75b022fe",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.md",
+      "reviewed_at": "2026-12-16T18:13:02.223275+00:00",
       "usage": {
-        "promptTokenCount": 7227,
-        "candidatesTokenCount": 371,
-        "totalTokenCount": 7598,
+        "promptTokenCount": 24839,
+        "candidatesTokenCount": 823,
+        "totalTokenCount": 25662,
+        "cachedContentTokenCount": 22434,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 7227
+            "tokenCount": 24839
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 22434
           }
         ],
         "serviceTier": "standard"
@@ -272,19 +329,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/noiseSuppressor.ts",
+      "path": "electron/audio/WebSpeechSTT.ts",
       "status": "COMPLETE",
-      "sha256": "51ca2236f1d1c19528fdd314d697bb99cfb8c6b49451df30b9ae5a468640b430",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.md",
-      "reviewed_at": "2026-12-16T18:04:53.009747+00:00",
+      "sha256": "56366ddc7058500189df9d3c53676bef2116ce2caf53348201782c6341777f6e",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+      "reviewed_at": "2026-12-16T18:13:09.470938+00:00",
       "usage": {
-        "promptTokenCount": 19496,
-        "candidatesTokenCount": 692,
-        "totalTokenCount": 20188,
+        "promptTokenCount": 28493,
+        "candidatesTokenCount": 892,
+        "totalTokenCount": 29385,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 19496
+            "tokenCount": 28493
           }
         ],
         "serviceTier": "standard"
