@@ -47,6 +47,139 @@ def entropy(sample: bytes) -> float:
     return round(-sum((v / n) * math.log2(v / n) for v in counts.values()), 3)
 
 
+def read_varint(data: bytes, pos: int) -> tuple[int, int]:
+    value = 0
+    shift = 0
+    while pos < len(data) and shift < 70:
+        byte = data[pos]
+        pos += 1
+        value |= (byte & 0x7F) << shift
+        if not (byte & 0x80):
+            return value, pos
+        shift += 7
+    raise ValueError("invalid protobuf varint")
+
+
+def protobuf_fields(data: bytes):
+    pos = 0
+    while pos < len(data):
+        tag, pos = read_varint(data, pos)
+        number, wire = tag >> 3, tag & 7
+        if number <= 0:
+            raise ValueError("invalid protobuf field number")
+        if wire == 0:
+            value, pos = read_varint(data, pos)
+        elif wire == 1:
+            value = data[pos:pos + 8]
+            pos += 8
+        elif wire == 2:
+            length, pos = read_varint(data, pos)
+            if length > len(data) - pos:
+                raise ValueError("protobuf field length exceeds remaining bytes")
+            value = data[pos:pos + length]
+            pos += length
+        elif wire == 5:
+            value = data[pos:pos + 4]
+            pos += 4
+        else:
+            raise ValueError("unsupported protobuf wire type")
+        yield number, wire, value
+
+
+def decode_text(value: bytes) -> str:
+    return value.decode("utf-8", errors="replace")[:256]
+
+
+def parse_onnx_value_info(data: bytes) -> dict:
+    result = {"name": ""}
+    for number, wire, value in protobuf_fields(data):
+        if number == 1 and wire == 2:
+            result["name"] = decode_text(value)
+        elif number == 2 and wire == 2:
+            for type_number, type_wire, type_value in protobuf_fields(value):
+                if type_number == 1 and type_wire == 2:
+                    for tensor_number, tensor_wire, tensor_value in protobuf_fields(type_value):
+                        if tensor_number == 1 and tensor_wire == 0:
+                            result["element_type"] = tensor_value
+                        elif tensor_number == 2 and tensor_wire == 2:
+                            dims = []
+                            for dim_number, dim_wire, dim_value in protobuf_fields(tensor_value):
+                                if dim_number == 1 and dim_wire == 2:
+                                    dim = {}
+                                    for dn, dw, dv in protobuf_fields(dim_value):
+                                        if dn == 1 and dw == 0:
+                                            dim["value"] = dv
+                                        elif dn == 2 and dw == 2:
+                                            dim["parameter"] = decode_text(dv)
+                                    dims.append(dim)
+                            result["shape"] = dims
+    return result
+
+
+def inspect_onnx(path: Path) -> dict:
+    """Read ONNX protobuf metadata only; tensor weight payloads are skipped, never executed."""
+    data = path.read_bytes()
+    result = {"file_bytes": len(data), "parser": "bounded ONNX protobuf metadata reader"}
+    graph = None
+    opsets = []
+    for number, wire, value in protobuf_fields(data):
+        if number == 1 and wire == 0:
+            result["ir_version"] = value
+        elif number == 2 and wire == 2:
+            result["producer_name"] = decode_text(value)
+        elif number == 3 and wire == 2:
+            result["producer_version"] = decode_text(value)
+        elif number == 7 and wire == 2:
+            graph = value
+        elif number == 8 and wire == 2:
+            item = {}
+            for on, ow, ov in protobuf_fields(value):
+                if on == 1 and ow == 2:
+                    item["domain"] = decode_text(ov)
+                elif on == 2 and ow == 0:
+                    item["version"] = ov
+            opsets.append(item)
+    if graph is None:
+        raise ValueError("ONNX ModelProto has no graph field")
+    nodes = []
+    inputs = []
+    outputs = []
+    initializers = 0
+    graph_name = ""
+    for number, wire, value in protobuf_fields(graph):
+        if number == 1 and wire == 2:
+            node = {"op_type": "", "domain": "", "name": ""}
+            for nn, nw, nv in protobuf_fields(value):
+                if nn == 3 and nw == 2:
+                    node["name"] = decode_text(nv)
+                elif nn == 4 and nw == 2:
+                    node["op_type"] = decode_text(nv)
+                elif nn == 7 and nw == 2:
+                    node["domain"] = decode_text(nv)
+            nodes.append(node)
+        elif number == 2 and wire == 2:
+            graph_name = decode_text(value)
+        elif number == 5 and wire == 2:
+            initializers += 1
+        elif number == 11 and wire == 2:
+            inputs.append(parse_onnx_value_info(value))
+        elif number == 12 and wire == 2:
+            outputs.append(parse_onnx_value_info(value))
+    ops = Counter(node["op_type"] or "UNKNOWN" for node in nodes)
+    result.update({
+        "graph_name": graph_name,
+        "node_count": len(nodes),
+        "operator_counts": dict(ops.most_common(40)),
+        "custom_operator_domains": sorted({node["domain"] for node in nodes if node["domain"]}),
+        "initializer_count": initializers,
+        "inputs": inputs[:100],
+        "outputs": outputs[:100],
+        "opsets": opsets,
+        "tensor_weights_executed": False,
+    })
+    return result
+
+
 def run_tool(name: str, args: list[str], path: Path) -> dict:
     executable = shutil.which(name)
     if not executable:
@@ -118,8 +251,14 @@ def inspect_one(rel: str, expected_sha: str, expected_bytes: int) -> dict:
             result["tools"]["objdump_pe_headers"] = run_tool("objdump", ["-p"], path)
         elif head.startswith(b"!<arch>\n") or suffix in {".rlib", ".a", ".lib"}:
             result["tools"]["archive_members"] = run_tool("ar", ["t"], path)
-        elif suffix in {".onnx", ".rmeta", ".pdb", ".node", ".dll", ".so", ".dylib", ".exe"}:
-            result["notes"].append("Opaque model/compiler/native artifact; metadata only, no execution or loading.")
+        elif suffix == ".onnx":
+            try:
+                result["onnx_metadata"] = inspect_onnx(path)
+            except Exception as exc:
+                result["onnx_metadata"] = {"parse_error": type(exc).__name__, "tensor_weights_executed": False}
+                result["notes"].append("ONNX protobuf metadata parsing failed; format-specific follow-up required.")
+        elif suffix in {".rmeta", ".pdb", ".node", ".dll", ".so", ".dylib", ".exe"}:
+            result["notes"].append("Opaque compiler/native artifact; metadata only, no execution or loading.")
         elif not file_info.get("available"):
             result["notes"].append("The 'file' utility is unavailable; only hash/header/entropy checks ran.")
 
