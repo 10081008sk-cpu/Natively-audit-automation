@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+  "completed": [],
+  "failed": [
+    {
+      "path": "electron/audio/AudioDevices.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    },
+    {
+      "path": "electron/audio/dnsHelpers.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    },
+    {
+      "path": "electron/ai-engine.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    },
+    {
+      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    },
+    {
+      "path": "electron/audio/DeepgramStreamingSTT.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    }
+  ],
+  "last_run_at": "2026-12-16T17:27:17.034906+00:00",
+  "last_batch": [
+    {
+      "path": "electron/audio/AudioDevices.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    },
+    {
+      "path": "electron/audio/dnsHelpers.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    },
+    {
+      "path": "electron/ai-engine.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    },
+    {
+      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    },
+    {
+      "path": "electron/audio/DeepgramStreamingSTT.ts",
+      "status": "FAILED",
+      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+    }
+  ]
+}
