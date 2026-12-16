@@ -49,7 +49,7 @@ def main() -> None:
     with MANIFEST.open(newline="", encoding="utf-8") as handle:
         reader = csv.DictReader(handle)
         rows = list(reader)
-            state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.is_file() else {}
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.is_file() else {}
     if state.get("source_commit") != COMMIT:
         raise SystemExit("Semantic checkpoint commit mismatch; refusing reconciliation.")
 
