@@ -17,6 +17,7 @@ on:
       - "scripts/ai_semantic_review.py"
       - "scripts/reconcile_review_evidence.py"
       - "scripts/deep_format_review.py"
+      - "scripts/ast_architecture.cjs"
   workflow_dispatch:
     inputs:
       batch_size:
@@ -139,6 +140,7 @@ jobs:
       - name: Validate audit scripts compile and queue tests
         run: |
           python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/deep_format_review.py tests/test_review_queue.py tests/test_ai_semantic_review.py
+          node --check scripts/ast_architecture.cjs
           python -m unittest discover -s tests
 
       - name: Run bounded inventory and legacy static scan
@@ -177,6 +179,32 @@ jobs:
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
           ARCHITECTURE_BATCH_SIZE: "150"
         run: python scripts/architecture_evidence.py
+
+      - name: Set up Node for AST architecture extraction
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Cache pinned TypeScript AST parser
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/natively-audit-tools/node_modules
+          key: natively-ast-typescript-5.9.3-${{ runner.os }}
+
+      - name: Install pinned TypeScript AST parser
+        shell: bash
+        run: |
+          if [ ! -f "$RUNNER_TEMP/natively-audit-tools/node_modules/typescript/lib/typescript.js" ]; then
+            npm install --prefix "$RUNNER_TEMP/natively-audit-tools" --no-save --ignore-scripts --no-audit --no-fund typescript@5.9.3
+          fi
+
+      - name: Build AST-based JavaScript and TypeScript evidence map
+        env:
+          SOURCE_DIR: source/natively-source/Natively Source Code
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
+          AST_BATCH_SIZE: "200"
+          NODE_PATH: ${{ runner.temp }}/natively-audit-tools/node_modules
+        run: node scripts/ast_architecture.cjs
 
       - name: Run hash-bound Gemini semantic review batch (secret-screened)
         env:
