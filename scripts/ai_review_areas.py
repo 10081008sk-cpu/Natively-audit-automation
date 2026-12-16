@@ -167,13 +167,20 @@ def main() -> None:
                 "fingerprint": item.get("_fingerprint"),
             }
             continue
+        if not isinstance(result, dict):
+            result = {"summary": "Gemini did not return a JSON object.", "unresolved_gaps": ["Invalid model response type."]}
         assessment_status = result.get("assessment_status")
         if assessment_status not in {"COMPLETE", "NEEDS_CONTEXT"} or not result.get("summary"):
             assessment_status = "NEEDS_CONTEXT"
             result = {"summary": "Gemini did not return complete structured area evidence.", "unresolved_gaps": ["Invalid or incomplete model response."]}
+        gaps = result.get("unresolved_gaps", [])
+        if not isinstance(gaps, list):
+            gaps = [str(gaps)]
         if result.get("reviewed_file_count") != len(evidence_set) or unresolved_evidence:
             assessment_status = "NEEDS_CONTEXT"
-            result.setdefault("unresolved_gaps", []).append("The model did not verify every candidate file or one or more review evidence documents could not be parsed.")
+            gaps.append("The model did not verify every candidate file or one or more review evidence documents could not be parsed.")
+        result["unresolved_gaps"] = gaps
+        result["assessment_status"] = assessment_status
         report = {
             "schema_version": 1,
             "area": area,
