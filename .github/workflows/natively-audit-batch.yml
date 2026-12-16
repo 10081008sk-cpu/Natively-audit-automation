@@ -169,14 +169,16 @@ jobs:
           ARCHITECTURE_BATCH_SIZE: "150"
         run: python scripts/architecture_evidence.py
 
-      - name: Run hash-bound AI semantic review batch
+      - name: Run hash-bound Gemini semantic review batch (secret-screened)
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: gpt-4.1-mini
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
           SEMANTIC_BATCH_SIZE: "5"
           SEMANTIC_WORKERS: "5"
+          SEMANTIC_MAX_RETRIES: "4"
+          SEMANTIC_RETRY_BASE_SECONDS: "300"
         run: python scripts/ai_semantic_review.py
 
       - name: Evaluate evidence-based final completion gate
