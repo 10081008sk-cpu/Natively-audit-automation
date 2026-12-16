@@ -14,6 +14,7 @@ MANIFEST = ROOT / "AUDIT/FILE_AUDIT_MANIFEST.csv"
 ATTESTATIONS = ROOT / "AUDIT/REVIEW_AREA_ATTESTATIONS.json"
 AST_STATE = ROOT / "state/ast_architecture_state.json"
 FORMAT_STATE = ROOT / "state/deep_format_review_state.json"
+AREA_ASSESSMENTS = ROOT / "AUDIT/REVIEW_AREA_ASSESSMENTS"
 REPORT = ROOT / "AUDIT/REVIEW_AREA_COVERAGE.json"
 MARKDOWN = ROOT / "AUDIT/REVIEW_AREA_COVERAGE.md"
 TRACKER = ROOT / "AUDIT/MASTER_AUDIT_TRACKER.md"
@@ -124,9 +125,14 @@ def main() -> None:
                 })
         counts = Counter(item["disposition"] for item in candidates)
         covered = sum(1 for item in candidates if item["disposition"] in ACCEPTED and item["evidence"])
+        ai_covered = sum(1 for item in candidates if item["disposition"] == "AI_REVIEWED" and item["evidence"])
         pending = len(candidates) - covered
+        ai_pending = len(candidates) - ai_covered
         att = attestations.get(area, {})
         signed = att.get("status") == "VERIFIED" and bool(att.get("reviewer")) and bool(att.get("date")) and bool(att.get("evidence"))
+        assessment_path = AREA_ASSESSMENTS / (area + ".json")
+        assessment = load_json(assessment_path)
+        ai_assessment_complete = assessment.get("source_commit") == (rows[0].get("source_commit", "") if rows else "") and assessment.get("assessment_status") == "COMPLETE"
         results[area] = {
             "description": spec["description"],
             "candidate_file_count": len(candidates),
@@ -135,6 +141,11 @@ def main() -> None:
             "coverage_percent": round(100 * covered / len(candidates), 2) if candidates else 100.0,
             "disposition_counts": dict(counts),
             "ready_for_area_assessment": bool(candidates) and pending == 0,
+            "ready_for_ai_area_assessment": bool(candidates) and ai_pending == 0,
+            "ai_evidence_backed_file_count": ai_covered,
+            "ai_pending_file_count": ai_pending,
+            "ai_area_assessment_complete": ai_assessment_complete,
+            "ai_area_assessment_evidence": "AUDIT/REVIEW_AREA_ASSESSMENTS/" + area + ".json" if ai_assessment_complete else "",
             "signed_off": signed,
             "candidate_files": candidates,
         }
@@ -145,6 +156,7 @@ def main() -> None:
         "required_area_count": len(AREAS),
         "areas_with_complete_file_evidence": sum(1 for item in results.values() if item["ready_for_area_assessment"]),
         "areas_signed_off": sum(1 for item in results.values() if item["signed_off"]),
+        "areas_with_ai_assessments": sum(1 for item in results.values() if item["ai_area_assessment_complete"]),
         "areas": results,
         "limitations": [
             "Area membership is a conservative path/AST-marker heuristic and requires review.",
@@ -161,11 +173,11 @@ def main() -> None:
         "- Areas with complete candidate-file evidence: " + str(report["areas_with_complete_file_evidence"]) + "/" + str(len(AREAS)),
         "- Areas signed off: " + str(report["areas_signed_off"]) + "/" + str(len(AREAS)),
         "",
-        "| Review area | Candidate files | Evidence-backed | Pending | Coverage | Sign-off |",
-        "|---|---:|---:|---:|---:|---|",
+        "| Review area | Candidate files | Evidence-backed | AI reviewed | Pending | AI assessment | Sign-off |",
+        "|---|---:|---:|---:|---:|---|---|",
     ]
     for area, item in results.items():
-        lines.append("| " + area + " | " + str(item["candidate_file_count"]) + " | " + str(item["evidence_backed_file_count"]) + " | " + str(item["pending_file_count"]) + " | " + str(item["coverage_percent"]) + "% | " + ("VERIFIED" if item["signed_off"] else "NOT SIGNED") + " |")
+        lines.append("| " + area + " | " + str(item["candidate_file_count"]) + " | " + str(item["evidence_backed_file_count"]) + " | " + str(item["ai_evidence_backed_file_count"]) + " | " + str(item["pending_file_count"]) + " | " + ("COMPLETE" if item["ai_area_assessment_complete"] else ("READY" if item["ready_for_ai_area_assessment"] else "WAITING")) + " | " + ("VERIFIED" if item["signed_off"] else "NOT SIGNED") + " |")
     lines += ["", "Candidate membership is heuristic. AI file reviews do not constitute human sign-off or runtime validation.", ""]
     MARKDOWN.write_text("\n".join(lines), encoding="utf-8")
     if TRACKER.exists():
@@ -173,6 +185,7 @@ def main() -> None:
         section = [
             "", "## Review-area evidence coverage", "",
             f"- Areas with complete candidate-file evidence: {report['areas_with_complete_file_evidence']}/{len(AREAS)}",
+            f"- Areas with complete AI assessments: {report['areas_with_ai_assessments']}/{len(AREAS)}",
             f"- Areas signed off: {report['areas_signed_off']}/{len(AREAS)}",
             "- Detailed matrix: AUDIT/REVIEW_AREA_COVERAGE.md",
             "- Candidate membership is heuristic; this does not create sign-offs.", "",
