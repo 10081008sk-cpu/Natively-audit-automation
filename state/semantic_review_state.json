@@ -56,8 +56,13 @@
     "electron/db/test-db.ts",
     "electron/live-interview/AudioPipeline.ts",
     "electron/live-interview/CodeExecutor.ts",
+    "electron/live-interview/ComplexityAnalyzer.ts",
+    "electron/live-interview/LanguageRouter.ts",
+    "electron/live-interview/LiveInterviewService.ts",
+    "electron/live-interview/LiveTranscriber.ts",
     "electron/live-interview/capture.py",
-    "electron/live-interview/captureWorker.ts"
+    "electron/live-interview/captureWorker.ts",
+    "electron/live-interview/index.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -517,6 +522,46 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__captureWorker.ts.md",
       "completed_at": "2026-12-16T18:51:40.482275+00:00"
+    },
+    "electron/live-interview/LanguageRouter.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:54:23.215161+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__LanguageRouter.ts.md",
+      "completed_at": "2026-12-16T18:54:16.806003+00:00"
+    },
+    "electron/live-interview/ComplexityAnalyzer.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:54:23.215197+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__ComplexityAnalyzer.ts.md",
+      "completed_at": "2026-12-16T18:54:17.346130+00:00"
+    },
+    "electron/live-interview/index.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:54:23.215213+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__index.ts.md",
+      "completed_at": "2026-12-16T18:54:19.180530+00:00"
+    },
+    "electron/live-interview/LiveTranscriber.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:54:23.215223+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__LiveTranscriber.ts.md",
+      "completed_at": "2026-12-16T18:54:19.728990+00:00"
+    },
+    "electron/live-interview/LiveInterviewService.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:54:23.215232+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__LiveInterviewService.ts.md",
+      "completed_at": "2026-12-16T18:54:23.214750+00:00"
     }
   },
   "success_timestamps": [
@@ -575,24 +620,29 @@
     "2026-12-16T18:51:36.670394+00:00",
     "2026-12-16T18:51:38.060456+00:00",
     "2026-12-16T18:51:39.168366+00:00",
-    "2026-12-16T18:51:40.482275+00:00"
+    "2026-12-16T18:51:40.482275+00:00",
+    "2026-12-16T18:54:16.806003+00:00",
+    "2026-12-16T18:54:17.346130+00:00",
+    "2026-12-16T18:54:19.180530+00:00",
+    "2026-12-16T18:54:19.728990+00:00",
+    "2026-12-16T18:54:23.214750+00:00"
   ],
-  "last_run_at": "2026-12-16T18:51:40.503580+00:00",
+  "last_run_at": "2026-12-16T18:54:23.437436+00:00",
   "last_batch": [
     {
-      "path": "electron/live-interview/CodeExecutor.ts",
+      "path": "electron/live-interview/LanguageRouter.ts",
       "status": "COMPLETE",
-      "sha256": "4148945308373de433c798757ed64a880cd6a2bf81ac2b0a03a539fb79db0a8c",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__CodeExecutor.ts.md",
-      "reviewed_at": "2026-12-16T18:51:33.866620+00:00",
+      "sha256": "12640dfde0ce32ed24b6bd9041b7859d9b912888720d8489d7d6fdf6d70251c2",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__LanguageRouter.ts.md",
+      "reviewed_at": "2026-12-16T18:54:16.806003+00:00",
       "usage": {
-        "promptTokenCount": 18347,
-        "candidatesTokenCount": 1168,
-        "totalTokenCount": 19515,
+        "promptTokenCount": 25965,
+        "candidatesTokenCount": 624,
+        "totalTokenCount": 26589,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 18347
+            "tokenCount": 25965
           }
         ],
         "serviceTier": "standard"
@@ -600,19 +650,19 @@
       "reason": ""
     },
     {
-      "path": "electron/live-interview/capture.py",
+      "path": "electron/live-interview/ComplexityAnalyzer.ts",
       "status": "COMPLETE",
-      "sha256": "6f153ecbb11159219af5d0166eb47b15d36e133cd2ede31c62edc6cb93a5403e",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__capture.py.md",
-      "reviewed_at": "2026-12-16T18:51:36.670394+00:00",
+      "sha256": "a473e5516e00ea4e8f4f656afab04baaa5d0fa3fd706a27301a0f650bcc71ed5",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__ComplexityAnalyzer.ts.md",
+      "reviewed_at": "2026-12-16T18:54:17.346130+00:00",
       "usage": {
-        "promptTokenCount": 33997,
-        "candidatesTokenCount": 733,
-        "totalTokenCount": 34730,
+        "promptTokenCount": 19862,
+        "candidatesTokenCount": 632,
+        "totalTokenCount": 20494,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 33997
+            "tokenCount": 19862
           }
         ],
         "serviceTier": "standard"
@@ -620,19 +670,19 @@
       "reason": ""
     },
     {
-      "path": "electron/IntelligenceEngine.ts",
+      "path": "electron/live-interview/index.ts",
       "status": "COMPLETE",
-      "sha256": "76260ea4d03a34fc7eb87c1d5df2fcc2ef1fea26d7d3ebcc0805f4bb1e94b431",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__IntelligenceEngine.ts.md",
-      "reviewed_at": "2026-12-16T18:51:38.060456+00:00",
+      "sha256": "e5e375674608b57f9cbc0fee2208019a6e9e2e9f87cf8b6fe5782e3972de3fe8",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__index.ts.md",
+      "reviewed_at": "2026-12-16T18:54:19.180530+00:00",
       "usage": {
-        "promptTokenCount": 33513,
-        "candidatesTokenCount": 956,
-        "totalTokenCount": 34469,
+        "promptTokenCount": 7279,
+        "candidatesTokenCount": 959,
+        "totalTokenCount": 8238,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 33513
+            "tokenCount": 7279
           }
         ],
         "serviceTier": "standard"
@@ -640,26 +690,19 @@
       "reason": ""
     },
     {
-      "path": "electron/live-interview/AudioPipeline.ts",
+      "path": "electron/live-interview/LiveTranscriber.ts",
       "status": "COMPLETE",
-      "sha256": "cf84849f21a094f76d8a8e52c7cab040fe9100a4c790407f90d270f2a8b8c78c",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__AudioPipeline.ts.md",
-      "reviewed_at": "2026-12-16T18:51:39.168366+00:00",
+      "sha256": "344fe713d259a52824ba972fd3809817f5b7ee18d0b87d10a1480bb5618aa370",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__LiveTranscriber.ts.md",
+      "reviewed_at": "2026-12-16T18:54:19.728990+00:00",
       "usage": {
-        "promptTokenCount": 32089,
-        "candidatesTokenCount": 998,
-        "totalTokenCount": 33087,
-        "cachedContentTokenCount": 28579,
+        "promptTokenCount": 32039,
+        "candidatesTokenCount": 586,
+        "totalTokenCount": 32625,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 32089
-          }
-        ],
-        "cacheTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 28579
+            "tokenCount": 32039
           }
         ],
         "serviceTier": "standard"
@@ -667,19 +710,19 @@
       "reason": ""
     },
     {
-      "path": "electron/live-interview/captureWorker.ts",
+      "path": "electron/live-interview/LiveInterviewService.ts",
       "status": "COMPLETE",
-      "sha256": "ca03fc18b3e8aecc6f7030d41a02e3f76c180515cc268692760578affe094e03",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__captureWorker.ts.md",
-      "reviewed_at": "2026-12-16T18:51:40.482275+00:00",
+      "sha256": "735c5402f7bd23d84c6a1f8f11ff65ebdb33b4e00859972878e683ffe4662be1",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__LiveInterviewService.ts.md",
+      "reviewed_at": "2026-12-16T18:54:23.214750+00:00",
       "usage": {
-        "promptTokenCount": 13549,
-        "candidatesTokenCount": 1125,
-        "totalTokenCount": 14674,
+        "promptTokenCount": 14289,
+        "candidatesTokenCount": 1175,
+        "totalTokenCount": 15464,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 13549
+            "tokenCount": 14289
           }
         ],
         "serviceTier": "standard"
