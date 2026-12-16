@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 200,
-  "evidence_backed_file_reviews": 200,
-  "gemini_semantic_reviews": 198,
-  "generated_at_utc": "2026-12-16T22:09:14.377195+00:00",
+  "ai_file_reviews": 207,
+  "evidence_backed_file_reviews": 207,
+  "gemini_semantic_reviews": 205,
+  "generated_at_utc": "2026-12-16T22:25:16.900807+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1198,6 +1198,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/services/ModelVersionManager.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/services/modes/ModeHybridRetriever.ts",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -1207,9 +1213,45 @@
       "path": "electron/services/ModesManager.ts",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/OllamaManager.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/RateLimiter.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/screen/ImageOptimizer.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/screen/OcrProvider.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/screen/OcrProviderManager.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/screen/ScreenContextService.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 198,
+  "semantic_state_completed": 205,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

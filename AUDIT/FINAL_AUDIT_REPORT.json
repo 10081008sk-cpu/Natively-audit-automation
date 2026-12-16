@@ -1,10 +1,10 @@
 {
-  "ai_reported_finding_count": 107,
+  "ai_reported_finding_count": 112,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 2,
     "INFO": 2,
-    "LOW": 84,
+    "LOW": 89,
     "MEDIUM": 18
   },
   "ai_reported_findings": [
@@ -1282,6 +1282,18 @@
     },
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/services/ModelVersionManager.ts:873",
+      "id": "MVM-01",
+      "impact": "If JSON.parse throws due to malformed corruption or disk errors, it falls back gracefully via catch block, but unexpected behavior can occur if partial file writes happen without atomic checks (though .tmp rename is used).",
+      "path": "electron/services/ModelVersionManager.ts",
+      "recommendation": "Ensure robust backup recovery if the state file is partially truncated.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__ModelVersionManager.ts.md",
+      "severity": "LOW",
+      "title": "Uncaught Exception Handling in JSON Parsing / File Operations"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
       "confidence": "HIGH",
       "evidence": "electron/services/modes/ModeHybridRetriever.ts:133",
       "id": "FINDING-MODE-01",
@@ -1291,6 +1303,54 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__modes__ModeHybridRetriever.ts.md",
       "severity": "LOW",
       "title": "Use of `any` type assertions in database row processing"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/screen/ImageOptimizer.ts:110",
+      "id": "IO-01",
+      "impact": "If a large number of unique cache keys (combining hash, profile, provider, dimensions, format, and quality) are generated over a long session without calling cleanupAll(), the in-memory cache Map and ownedFiles Map will grow unbounded, potentially leading to increased memory consumption.",
+      "path": "electron/services/screen/ImageOptimizer.ts",
+      "recommendation": "Implement a Least-Recently-Used (LRU) eviction policy or a maximum entry limit on the cache Map.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__ImageOptimizer.ts.md",
+      "severity": "LOW",
+      "title": "Unbounded In-Memory Cache Growth"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/services/screen/ImageOptimizer.ts:133",
+      "id": "IO-02",
+      "impact": "Using `as any` when passing `{ failOnError: false }` to the sharp constructor bypasses TypeScript type checking, which could mask type mismatches if future versions of sharp alter constructor options.",
+      "path": "electron/services/screen/ImageOptimizer.ts",
+      "recommendation": "Use proper TypeScript definitions for sharp constructor options if available instead of `as any`.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__ImageOptimizer.ts.md",
+      "severity": "LOW",
+      "title": "Type Assertion Used on Sharp Constructor Options"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/screen/OcrProvider.ts:139",
+      "id": "OCR-01",
+      "impact": "Reduces strict TypeScript type safety when handling runtime logging messages and line mapping from Tesseract results.",
+      "path": "electron/services/screen/OcrProvider.ts",
+      "recommendation": "Define explicit interfaces or types for Tesseract worker progress logs and line structure instead of falling back to 'any'.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__OcrProvider.ts.md",
+      "severity": "LOW",
+      "title": "Use of explicit 'any' types in Tesseract logger and data parsing callbacks"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/services/screen/OcrProvider.ts:109",
+      "id": "OCR-02",
+      "impact": "If temporary file deletion fails during cleanup, unlinked temp files may accumulate in os.tmpdir over time under heavy usage.",
+      "path": "electron/services/screen/OcrProvider.ts",
+      "recommendation": "Ensure robust error handling or periodic garbage collection for temp files if this module is re-enabled in a runtime capacity.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__OcrProvider.ts.md",
+      "severity": "LOW",
+      "title": "Temporary file cleanup relies on best-effort catch blocks"
     }
   ],
   "architecture_evidence": {
@@ -1304,19 +1364,19 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 200,
-    "PENDING": 2722
+    "AI_REVIEWED": 207,
+    "PENDING": 2715
   },
-  "blocker_count": 5456,
+  "blocker_count": 5442,
   "deep_format_inspection": {
     "eligible": 905,
-    "inspected": 600,
-    "pending": 305,
+    "inspected": 700,
+    "pending": 205,
     "status_counts": {
-      "DEEP_STATIC_METADATA_CAPTURED": 600
+      "DEEP_STATIC_METADATA_CAPTURED": 700
     }
   },
-  "evidence_backed_ai_file_reviews": 200,
+  "evidence_backed_ai_file_reviews": 207,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1327,8 +1387,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 198,
-  "generated_at_utc": "2026-12-16T22:09:16.663263+00:00",
+  "gemini_successful_reviews": 205,
+  "generated_at_utc": "2026-12-16T22:25:19.179677+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1352,7 +1412,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 198,
+  "parsed_ai_review_documents": 205,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1393,12 +1453,12 @@
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 199,
-        "ai_pending_file_count": 199,
+        "ai_evidence_backed_file_count": 206,
+        "ai_pending_file_count": 192,
         "candidate_files": 398,
-        "coverage_percent": 50.0,
-        "evidence_backed_files": 199,
-        "pending_files": 199,
+        "coverage_percent": 51.76,
+        "evidence_backed_files": 206,
+        "pending_files": 192,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1426,12 +1486,12 @@
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 86,
-        "ai_pending_file_count": 73,
+        "ai_evidence_backed_file_count": 90,
+        "ai_pending_file_count": 69,
         "candidate_files": 159,
-        "coverage_percent": 54.09,
-        "evidence_backed_files": 86,
-        "pending_files": 73,
+        "coverage_percent": 56.6,
+        "evidence_backed_files": 90,
+        "pending_files": 69,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1448,12 +1508,12 @@
       },
       "network_provider_ssrf_tls_secrets": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 61,
-        "ai_pending_file_count": 33,
+        "ai_evidence_backed_file_count": 63,
+        "ai_pending_file_count": 31,
         "candidate_files": 94,
-        "coverage_percent": 64.89,
-        "evidence_backed_files": 61,
-        "pending_files": 33,
+        "coverage_percent": 67.02,
+        "evidence_backed_files": 63,
+        "pending_files": 31,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1470,12 +1530,12 @@
       },
       "process_execution_command_injection": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 15,
-        "ai_pending_file_count": 18,
+        "ai_evidence_backed_file_count": 16,
+        "ai_pending_file_count": 17,
         "candidate_files": 33,
-        "coverage_percent": 45.45,
-        "evidence_backed_files": 15,
-        "pending_files": 18,
+        "coverage_percent": 48.48,
+        "evidence_backed_files": 16,
+        "pending_files": 17,
         "ready_for_area_assessment": false,
         "signed_off": false
       },

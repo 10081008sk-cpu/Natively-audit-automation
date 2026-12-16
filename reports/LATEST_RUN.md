@@ -4,9 +4,9 @@
 - Files in source root: 2922
 - Hash-verified inventory coverage: 2922/2922
 - Last full inventory pass completed (UTC): 2026-12-16T21:51:22.527137+00:00
-- Current inventory pass: REVALIDATION 400/2922 (13.7%)
+- Current inventory pass: REVALIDATION 800/2922 (27.4%)
 - Current pass complete: False
-- Batch processed: 400 (indices 0–400)
+- Batch processed: 400 (indices 400–800)
 - Hash revalidated and carried forward: 400
 - Files rescanned: 0
 - Static-reviewed and verified: 1807
