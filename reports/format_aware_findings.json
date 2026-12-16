@@ -1,41 +1,8 @@
 {
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-  "batch_start": 928,
-  "batch_end": 1028,
+  "batch_start": 1028,
+  "batch_end": 1115,
   "total_blocked": 1115,
-  "complete": false,
-  "findings": [
-    {
-      "path": "resources/models/Xenova/whisper-base/onnx/encoder_model_quantized.onnx",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "3e345e977b55620a37c0c2b2af0644e019afdfad562dcf71eb929bb7274285f9",
-      "expected_bytes": 23200850,
-      "inspected_at": "2026-12-16T12:19:15.090264+00:00",
-      "scanner_version": 1,
-      "current_sha256": "3e345e977b55620a37c0c2b2af0644e019afdfad562dcf71eb929bb7274285f9",
-      "current_bytes": 23200850,
-      "format": "ONNX model (extension identified; graph not parsed)",
-      "notes": [
-        "Requires ONNX protobuf/graph inspection; weights not executed.",
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
-    },
-    {
-      "path": "resources/models/Xenova/whisper-base/tokenizer.json",
-      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "expected_sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
-      "expected_bytes": 2480466,
-      "inspected_at": "2026-12-16T12:19:15.111166+00:00",
-      "scanner_version": 1,
-      "current_sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
-      "current_bytes": 2480466,
-      "format": "Unrecognized binary or data (extension=.json)",
-      "notes": [
-        "Manual format identification required.",
-        "oversized_for_original_text_scanner"
-      ],
-      "status": "FORMAT_UNRESOLVED"
-    }
-  ]
+  "complete": true,
+  "findings": []
 }

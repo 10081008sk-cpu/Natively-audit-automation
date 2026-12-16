@@ -2,8 +2,8 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Files in source root: 2922
-- Current inventory-cycle progress: 800/2922 (27.4%)
-- Batch processed: 400 (indices 400–800)
+- Current inventory-cycle progress: 1200/2922 (41.1%)
+- Batch processed: 400 (indices 800–1200)
 - Hash revalidated and carried forward: 400
 - Files rescanned: 0
 - Static-reviewed and verified: 1807
