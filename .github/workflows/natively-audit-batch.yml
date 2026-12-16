@@ -67,10 +67,10 @@ jobs:
                 Number(run.id) !== Number(context.runId) &&
                 run.status === "completed" &&
                 run.conclusion === "success" &&
-                run.completed_at
+                (run.completed_at || run.updated_at)
               )
               .sort((a, b) =>
-                Date.parse(b.completed_at) - Date.parse(a.completed_at)
+                Date.parse(b.completed_at || b.updated_at) - Date.parse(a.completed_at || a.updated_at)
               )[0];
 
             const activeRun = data.workflow_runs.find(run =>
@@ -78,10 +78,11 @@ jobs:
               (run.status === "queued" || run.status === "in_progress")
             );
             core.info(`Preflight inspected ${data.workflow_runs.length} recent runs for workflow 450202028.`);
-            core.info(`Previous success: ${previousSuccess ? previousSuccess.id + " at " + previousSuccess.completed_at : "none"}; active run: ${activeRun ? activeRun.id + " (" + activeRun.status + ")" : "none"}.`);
+            core.info(`Previous success: ${previousSuccess ? previousSuccess.id + " at " + previousSuccessAt : "none"}; active run: ${activeRun ? activeRun.id + " (" + activeRun.status + ")" : "none"}.`);
 
-            const ageMs = previousSuccess
-              ? Date.now() - Date.parse(previousSuccess.completed_at)
+            const previousSuccessAt = previousSuccess && (previousSuccess.completed_at || previousSuccess.updated_at);
+            const ageMs = previousSuccessAt
+              ? Date.now() - Date.parse(previousSuccessAt)
               : Number.POSITIVE_INFINITY;
             core.info(`Age since previous successful batch: ${Number.isFinite(ageMs) ? Math.round(ageMs / 1000) + "s" : "unknown"}; throttle threshold: 240s.`);
             const thresholdMs = 4 * 60 * 1000;
