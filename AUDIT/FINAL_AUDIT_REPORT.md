@@ -2,23 +2,23 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-16T22:38:54.251196+00:00
+- Generated (UTC): 2026-12-16T22:58:52.345044+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5438
+- Remaining gate blockers: 5432
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 207
-- Evidence-backed AI file reviews: 209
+- Gemini successful semantic reviews: 210
+- Evidence-backed AI file reviews: 212
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 207
-- AI-reported findings (unverified): 114
+- Parsed AI review documents: 210
+- AI-reported findings (unverified): 118
 - Static heuristic indicators (unverified): 4491
 
 ### Manifest inventory status
@@ -29,14 +29,14 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 209
-- PENDING: 2713
+- AI_REVIEWED: 212
+- PENDING: 2710
 
 ## Binary and oversized-file inspection
 
 - Format-aware inspected: 1115/1115
-- Deep-format inspected: 800/905
-- Deep-format pending: 105
+- Deep-format inspected: 900/905
+- Deep-format pending: 5
 
 ## Architecture evidence
 
@@ -59,12 +59,12 @@
 | audio_stt_models_native_binaries | 80 | 42 | 38 | 52.5% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
 | build_test_packaging_release | 111 | 0 | 111 | 0.0% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 208 | 190 | 52.26% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 211 | 187 | 53.02% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
 | electron_main_preload_browserwindow | 38 | 23 | 15 | 60.53% | PENDING | NOT SIGNED |
-| filesystem_path_symlink_deletion | 159 | 90 | 69 | 56.6% | PENDING | NOT SIGNED |
+| filesystem_path_symlink_deletion | 159 | 92 | 67 | 57.86% | PENDING | NOT SIGNED |
 | ipc_authorization_validation | 20 | 18 | 2 | 90.0% | PENDING | NOT SIGNED |
-| network_provider_ssrf_tls_secrets | 94 | 63 | 31 | 67.02% | PENDING | NOT SIGNED |
+| network_provider_ssrf_tls_secrets | 94 | 65 | 29 | 69.15% | PENDING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 9 | 47.06% | PENDING | NOT SIGNED |
 | process_execution_command_injection | 33 | 16 | 17 | 48.48% | PENDING | NOT SIGNED |
 | regression_validation | 166 | 61 | 105 | 36.75% | PENDING | NOT SIGNED |
@@ -165,12 +165,12 @@
 - **LOW** electron/services/CredentialsManager.ts — Silent Fallback on Decryption Failure / Corrupted Store (electron/services/CredentialsManager.ts:553).
 - **LOW** electron/services/CredentialsManager.ts — Use of Atomic Replacement via .tmp File Leaves Unencrypted Temp Files on Interrupted Writes (electron/services/CredentialsManager.ts:529).
 - **LOW** electron/services/ModelVersionManager.ts — Uncaught Exception Handling in JSON Parsing / File Operations (electron/services/ModelVersionManager.ts:873).
+- **LOW** electron/services/SettingsManager.ts — Insecure File Permissions on Settings Storage (electron/services/SettingsManager.ts:180).
+- **LOW** electron/services/SettingsManager.ts — Broad Type Assignment on JSON Parse (electron/services/SettingsManager.ts:133).
 - **LOW** electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs — Source-Grep Test Masking Functional Behavior (electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs:1-39).
 - **LOW** electron/services/__tests__/E2EParityEvidence.test.mjs — Source-Grep Test Class Limitations (electron/services/__tests__/E2EParityEvidence.test.mjs:10).
 - **LOW** electron/services/__tests__/ImagePathValidation.test.mjs — Tests are static source-grep checks rather than behavioural runtime executions (electron/services/__tests__/ImagePathValidation.test.mjs:29).
 - **LOW** electron/services/__tests__/LiveInterview.test.mjs — Use of Synchronous File System Operations in Source-Level Tests (electron/services/__tests__/LiveInterview.test.mjs:424).
-- **LOW** electron/services/__tests__/RetentionAndHybridRag.test.mjs — Static Source-Grep Test Limitations (electron/services/__tests__/RetentionAndHybridRag.test.mjs:14).
-- **LOW** electron/services/__tests__/RetentionUiReachability.test.mjs — Static source-grep tests do not validate runtime behavior (electron/services/__tests__/RetentionUiReachability.test.mjs:12).
 
 ## Final-gate blockers
 
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5388 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5382 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

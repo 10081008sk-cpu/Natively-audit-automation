@@ -1,10 +1,10 @@
 {
-  "ai_reported_finding_count": 114,
+  "ai_reported_finding_count": 118,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 2,
     "INFO": 2,
-    "LOW": 91,
+    "LOW": 95,
     "MEDIUM": 18
   },
   "ai_reported_findings": [
@@ -1375,6 +1375,54 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__ScreenUnderstandingService.ts.md",
       "severity": "LOW",
       "title": "Broad Exception Catch Blocks Swallow Potential Context"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/screen/VisionProviderRegistry.ts:153",
+      "id": "VPR-01",
+      "impact": "Using type assertions ((active as any)?.multimodal) bypasses TypeScript type safety, which could lead to runtime errors if shape assumptions change.",
+      "path": "electron/services/screen/VisionProviderRegistry.ts",
+      "recommendation": "Define a proper TypeScript interface for custom providers instead of relying on `any` casts.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__VisionProviderRegistry.ts.md",
+      "severity": "LOW",
+      "title": "Type Assertion and Any Cast Usage in Custom Provider Parsing"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/services/screen/VisionProviderRegistry.ts:203",
+      "id": "VPR-02",
+      "impact": "If curlCommand contains unexpected formatting or quotes around the URL, regex matching might fail or throw, though caught by try/catch returning false.",
+      "path": "electron/services/screen/VisionProviderRegistry.ts",
+      "recommendation": "Ensure robust parsing or structured storage for custom provider endpoints rather than regexing raw curl commands.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__VisionProviderRegistry.ts.md",
+      "severity": "LOW",
+      "title": "Regex URL Parsing in curlCommand Can Fail on Malformed Inputs"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/services/SettingsManager.ts:180",
+      "id": "SET-01",
+      "impact": "Settings files containing API keys, tokens, or custom endpoint configurations (such as executionEngines auth tokens) may be world-readable on multi-user systems if Electron's default directory permissions do not restrict access.",
+      "path": "electron/services/SettingsManager.ts",
+      "recommendation": "Explicitly restrict file permissions (e.g., mode 0600) when writing settings via fs.writeFileSync if sensitive fields like authToken can be persisted.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__SettingsManager.ts.md",
+      "severity": "LOW",
+      "title": "Insecure File Permissions on Settings Storage"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/services/SettingsManager.ts:133",
+      "id": "SET-02",
+      "impact": "Unchecked JSON.parse objects are assigned directly to this.settings without property validation, which could lead to prototype pollution or corrupted state if settings.json is externally manipulated.",
+      "path": "electron/services/SettingsManager.ts",
+      "recommendation": "Implement a schema validation check or sanitize keys before assigning parsed JSON content to this.settings.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__SettingsManager.ts.md",
+      "severity": "LOW",
+      "title": "Broad Type Assignment on JSON Parse"
     }
   ],
   "architecture_evidence": {
@@ -1388,19 +1436,19 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 209,
-    "PENDING": 2713
+    "AI_REVIEWED": 212,
+    "PENDING": 2710
   },
-  "blocker_count": 5438,
+  "blocker_count": 5432,
   "deep_format_inspection": {
     "eligible": 905,
-    "inspected": 800,
-    "pending": 105,
+    "inspected": 900,
+    "pending": 5,
     "status_counts": {
-      "DEEP_STATIC_METADATA_CAPTURED": 800
+      "DEEP_STATIC_METADATA_CAPTURED": 900
     }
   },
-  "evidence_backed_ai_file_reviews": 209,
+  "evidence_backed_ai_file_reviews": 212,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1411,8 +1459,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 207,
-  "generated_at_utc": "2026-12-16T22:38:54.251196+00:00",
+  "gemini_successful_reviews": 210,
+  "generated_at_utc": "2026-12-16T22:58:52.345044+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1436,7 +1484,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 207,
+  "parsed_ai_review_documents": 210,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1477,12 +1525,12 @@
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 208,
-        "ai_pending_file_count": 190,
+        "ai_evidence_backed_file_count": 211,
+        "ai_pending_file_count": 187,
         "candidate_files": 398,
-        "coverage_percent": 52.26,
-        "evidence_backed_files": 208,
-        "pending_files": 190,
+        "coverage_percent": 53.02,
+        "evidence_backed_files": 211,
+        "pending_files": 187,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1510,12 +1558,12 @@
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 90,
-        "ai_pending_file_count": 69,
+        "ai_evidence_backed_file_count": 92,
+        "ai_pending_file_count": 67,
         "candidate_files": 159,
-        "coverage_percent": 56.6,
-        "evidence_backed_files": 90,
-        "pending_files": 69,
+        "coverage_percent": 57.86,
+        "evidence_backed_files": 92,
+        "pending_files": 67,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1532,12 +1580,12 @@
       },
       "network_provider_ssrf_tls_secrets": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 63,
-        "ai_pending_file_count": 31,
+        "ai_evidence_backed_file_count": 65,
+        "ai_pending_file_count": 29,
         "candidate_files": 94,
-        "coverage_percent": 67.02,
-        "evidence_backed_files": 63,
-        "pending_files": 31,
+        "coverage_percent": 69.15,
+        "evidence_backed_files": 65,
+        "pending_files": 29,
         "ready_for_area_assessment": false,
         "signed_off": false
       },

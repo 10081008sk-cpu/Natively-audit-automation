@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 209,
-  "evidence_backed_file_reviews": 209,
-  "gemini_semantic_reviews": 207,
-  "generated_at_utc": "2026-12-16T22:38:52.384123+00:00",
+  "ai_file_reviews": 212,
+  "evidence_backed_file_reviews": 212,
+  "gemini_semantic_reviews": 210,
+  "generated_at_utc": "2026-12-16T22:58:50.620253+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1222,6 +1222,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/services/phoneMirrorClient.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/services/RateLimiter.ts",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -1261,9 +1267,21 @@
       "path": "electron/services/screen/visionPrompts.ts",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/screen/VisionProviderRegistry.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/SettingsManager.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 207,
+  "semantic_state_completed": 210,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }
