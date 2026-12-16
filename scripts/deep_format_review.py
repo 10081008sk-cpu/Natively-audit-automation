@@ -1,0 +1,231 @@
+#!/usr/bin/env python3
+"""Bounded, non-executing metadata inspection for binary, oversized, and unresolved files."""
+from __future__ import annotations
+
+import csv
+import hashlib
+import json
+import math
+import os
+import shutil
+import struct
+import subprocess
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+
+SOURCE = Path(os.environ.get("SOURCE_DIR", "source/natively-source/Natively Source Code")).resolve()
+FORMAT_STATE = Path("state/format_aware_state.json")
+STATE = Path("state/deep_format_review_state.json")
+REPORT = Path("reports/deep_format_review.json")
+CSV_REPORT = Path("AUDIT/DEEP_FORMAT_REVIEW.csv")
+TRACKER = Path("AUDIT/MASTER_AUDIT_TRACKER.md")
+SOURCE_COMMIT = os.environ.get("SOURCE_COMMIT", "unknown")
+BATCH = max(1, min(int(os.environ.get("DEEP_FORMAT_BATCH_SIZE", "100")), 150))
+TOOL_TIMEOUT = 12
+MAX_CAPTURE = 12000
+
+
+def now() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def entropy(sample: bytes) -> float:
+    if not sample:
+        return 0.0
+    counts = Counter(sample)
+    n = len(sample)
+    return round(-sum((v / n) * math.log2(v / n) for v in counts.values()), 3)
+
+
+def run_tool(name: str, args: list[str], path: Path) -> dict:
+    executable = shutil.which(name)
+    if not executable:
+        return {"tool": name, "available": False}
+    try:
+        result = subprocess.run(
+            [executable, *args, str(path)],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            text=True,
+            errors="replace",
+            timeout=TOOL_TIMEOUT,
+            check=False,
+        )
+        output = result.stdout[:MAX_CAPTURE]
+        return {
+            "tool": name,
+            "available": True,
+            "exit_code": result.returncode,
+            "timed_out": False,
+            "output": output,
+            "truncated": len(result.stdout) > MAX_CAPTURE,
+        }
+    except subprocess.TimeoutExpired:
+        return {"tool": name, "available": True, "timed_out": True, "output": ""}
+    except Exception as exc:
+        return {"tool": name, "available": True, "error": type(exc).__name__}
+
+
+def inspect_one(rel: str, expected_sha: str, expected_bytes: int) -> dict:
+    raw_path = SOURCE / rel
+    result = {
+        "path": rel,
+        "source_commit": SOURCE_COMMIT,
+        "expected_sha256": expected_sha,
+        "expected_bytes": expected_bytes,
+        "inspected_at": now(),
+        "status": "PENDING",
+        "tools": {},
+        "notes": [],
+    }
+    try:
+        if raw_path.is_symlink():
+            result.update(status="PATH_REVIEW_REQUIRED", notes=["Symbolic link not followed."])
+            return result
+        path = raw_path.resolve()
+        if not path.is_relative_to(SOURCE) or not path.is_file():
+            result.update(status="PATH_REVIEW_REQUIRED", notes=["Missing, non-regular, or escaping path."])
+            return result
+        size = path.stat().st_size
+        digest = sha256_file(path)
+        result.update(current_sha256=digest, current_bytes=size)
+        if digest != expected_sha:
+            result.update(status="HASH_MISMATCH_REQUIRES_REINVENTORY")
+            return result
+        with path.open("rb") as handle:
+            head = handle.read(1024 * 1024)
+        result["sample_entropy_bits_per_byte"] = entropy(head)
+        result["header_hex"] = head[:32].hex()
+        file_info = run_tool("file", ["-b", "--"], path)
+        result["tools"]["file"] = file_info
+        file_text = file_info.get("output", "").lower()
+        suffix = path.suffix.lower()
+
+        if head.startswith(b"\\x7fELF") or "elf" in file_text:
+            result["tools"]["readelf_header"] = run_tool("readelf", ["-h"], path)
+            result["tools"]["readelf_dynamic"] = run_tool("readelf", ["-d"], path)
+        elif head.startswith(b"MZ") or "pe32" in file_text or "pe32+" in file_text:
+            result["tools"]["objdump_pe_headers"] = run_tool("objdump", ["-p"], path)
+        elif head.startswith(b"!<arch>\\n") or suffix in {".rlib", ".a", ".lib"}:
+            result["tools"]["archive_members"] = run_tool("ar", ["t"], path)
+        elif suffix in {".onnx", ".rmeta", ".pdb", ".node", ".dll", ".so", ".dylib", ".exe"}:
+            result["notes"].append("Opaque model/compiler/native artifact; metadata only, no execution or loading.")
+        elif not file_info.get("available"):
+            result["notes"].append("The 'file' utility is unavailable; only hash/header/entropy checks ran.")
+
+        # Never persist extracted strings: they may contain credentials or personal data.
+        strings = run_tool("strings", ["-a", "-n", "8"], path)
+        if strings.get("available") and not strings.get("timed_out"):
+            text = strings.pop("output", "")
+            result["strings_scan"] = {
+                "tool_available": True,
+                "visible_string_count": len(text.splitlines()),
+                "credential_keyword_indicators": sum(
+                    1 for line in text.lower().splitlines()
+                    if any(word in line for word in ("api_key", "access_token", "client_secret", "password", "private key"))
+                ),
+                "raw_strings_saved": False,
+                "truncated": strings.get("truncated", False),
+            }
+        else:
+            result["strings_scan"] = {"tool_available": strings.get("available", False), "timed_out": strings.get("timed_out", False), "raw_strings_saved": False}
+
+        tool_names = [v for v in result["tools"].values() if isinstance(v, dict)]
+        if file_info.get("available") and file_info.get("exit_code") == 0:
+            result["status"] = "DEEP_STATIC_METADATA_CAPTURED"
+        else:
+            result["status"] = "DEEP_INSPECTION_LIMITED"
+        if any(t.get("timed_out") for t in tool_names):
+            result["notes"].append("One or more metadata tools timed out; follow-up required.")
+        result["notes"].append("Static metadata only. No binary was executed, loaded, extracted, or declared safe.")
+    except Exception as exc:
+        result.update(status="INSPECTION_ERROR", error_type=type(exc).__name__)
+    return result
+
+
+def main() -> None:
+    if not SOURCE.is_dir() or not FORMAT_STATE.is_file():
+        raise SystemExit("Source directory or format-aware checkpoint is missing.")
+    format_state = json.loads(FORMAT_STATE.read_text(encoding="utf-8"))
+    if format_state.get("source_commit") != SOURCE_COMMIT:
+        raise SystemExit("Format-aware checkpoint source commit mismatch.")
+    records = format_state.get("records", {})
+    eligible = [
+        (rel, rec) for rel, rec in sorted(records.items())
+        if rec.get("status") != "FORMAT_IDENTIFIED_METADATA_ONLY"
+    ]
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    if state.get("source_commit") != SOURCE_COMMIT:
+        state = {"source_commit": SOURCE_COMMIT, "next_index": 0, "records": {}}
+    saved = dict(state.get("records", {}))
+    start = min(int(state.get("next_index", 0)), len(eligible))
+    batch = eligible[start:start + BATCH]
+    for rel, rec in batch:
+        saved[rel] = inspect_one(rel, rec.get("expected_sha256", ""), int(rec.get("expected_bytes") or 0))
+    next_index = start + len(batch)
+    counts = Counter(item.get("status", "UNKNOWN") for item in saved.values())
+    complete = next_index >= len(eligible)
+    state.update({
+        "source_commit": SOURCE_COMMIT,
+        "total_eligible": len(eligible),
+        "next_index": next_index,
+        "inspected_count": len(saved),
+        "last_batch_start": start,
+        "last_batch_end": next_index,
+        "last_run_at": now(),
+        "complete": complete,
+        "status_counts": dict(counts),
+        "records": saved,
+    })
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
+    CSV_REPORT.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(state, indent=2, sort_keys=True) + "\\n", encoding="utf-8")
+    REPORT.write_text(json.dumps({
+        "source_commit": SOURCE_COMMIT,
+        "generated_at_utc": now(),
+        "total_eligible": len(eligible),
+        "inspected_count": len(saved),
+        "pending_count": len(eligible) - len(saved),
+        "complete": complete,
+        "status_counts": dict(counts),
+        "limitations": [
+            "This is non-executing static metadata inspection, not a security verdict.",
+            "Opaque model/native/compiler artifacts may require format-specific parsers and expert review.",
+            "Extracted strings are never written to reports to avoid leaking possible secrets.",
+            "No source files are modified.",
+        ],
+        "files": saved,
+    }, indent=2, sort_keys=True) + "\\n", encoding="utf-8")
+    fields = ["path", "source_commit", "expected_sha256", "current_sha256", "expected_bytes", "current_bytes", "status", "sample_entropy_bits_per_byte", "header_hex", "inspected_at", "notes"]
+    with CSV_REPORT.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer.writeheader()
+        for rel, item in sorted(saved.items()):
+            writer.writerow({**item, "notes": "; ".join(item.get("notes", []))})
+    if TRACKER.exists():
+        base = TRACKER.read_text(encoding="utf-8").split("\\n## Deep format inspection\\n", 1)[0]
+        section = [
+            "", "## Deep format inspection", "",
+            f"- Eligible binary/oversized/unresolved files: {len(eligible)}",
+            f"- Inspected: {len(saved)} / {len(eligible)}",
+            f"- Pending: {len(eligible) - len(saved)}",
+            f"- Inspection complete: {complete}",
+            f"- Status counts: {dict(counts)}",
+            "- Static metadata only; no file is marked AUDITED or declared safe.", "",
+        ]
+        TRACKER.write_text(base + "\\n".join(section) + "\\n", encoding="utf-8")
+    print(f"deep_format_processed={len(batch)} range={start}:{next_index} total={len(eligible)} complete={complete} statuses={dict(counts)}")
+
+
+if __name__ == "__main__":
+    main()
