@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: read
+  security-events: read
 
 concurrency:
   group: natively-source-validation
@@ -71,6 +72,7 @@ jobs:
           exit 0
 
       - name: Run renderer and Electron TypeScript checks
+        continue-on-error: true
         working-directory: ${{ env.SOURCE_DIR }}
         shell: bash
         run: |
@@ -103,6 +105,8 @@ jobs:
           if [ "$rc" -ne 0 ]; then exit 1; fi
 
       - name: Run existing Node test suite
+        id: tests
+        continue-on-error: true
         working-directory: ${{ env.SOURCE_DIR }}
         shell: bash
         run: |
@@ -121,6 +125,27 @@ jobs:
           path: reports/
           if-no-files-found: warn
           retention-days: 30
+
+      - name: Enforce recorded Node validation outcomes
+        if: always()
+        shell: bash
+        run: |
+          fail=0
+          for f in npm-audit-status.txt typescript-status.txt eslint-status.txt npm-test-status.txt; do
+            if [ ! -f "$REPORT_DIR/$f" ]; then
+              echo "Missing validation result: $f" >> "$GITHUB_STEP_SUMMARY"
+              fail=1
+            fi
+          done
+          if grep -Eq 'npm_audit_exit_code=[1-9]' "$REPORT_DIR/npm-audit-status.txt" 2>/dev/null; then fail=1; fi
+          if grep -Eq '(renderer|electron)_tsc_exit_code=[1-9]' "$REPORT_DIR/typescript-status.txt" 2>/dev/null; then fail=1; fi
+          if grep -Eq 'eslint_exit_code=[1-9]' "$REPORT_DIR/eslint-status.txt" 2>/dev/null; then fail=1; fi
+          if grep -Eq 'npm_test_exit_code=[1-9]' "$REPORT_DIR/npm-test-status.txt" 2>/dev/null; then fail=1; fi
+          if [ "$fail" -ne 0 ]; then
+            echo "One or more Node validation checks failed. See the uploaded reports." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "All recorded Node validation checks passed." >> "$GITHUB_STEP_SUMMARY"
 
   rust-dependency-audit:
     name: Rust dependency vulnerability audit
@@ -161,6 +186,15 @@ jobs:
           path: ${{ runner.temp }}/natively-rust-audit/
           if-no-files-found: warn
           retention-days: 30
+
+      - name: Enforce Cargo audit outcome
+        if: always()
+        shell: bash
+        run: |
+          if grep -Eq 'cargo_audit_exit_code=[1-9]' "$RUNNER_TEMP/natively-rust-audit/status.txt" 2>/dev/null; then
+            echo "Cargo audit reported advisories or an audit error. See the uploaded JSON report." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
 
   codeql:
     name: CodeQL JavaScript and TypeScript analysis
