@@ -1,8 +1,236 @@
 {
-  "source_commit": "5db0175283281d6f196f5149042f0950a310e2e1",
-  "batch_start": 1115,
-  "batch_end": 1115,
-  "total_blocked": 1115,
+  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+  "batch_start": 0,
+  "batch_end": 37,
+  "total_blocked": 37,
   "complete": true,
-  "findings": []
+  "findings": [
+    {
+      "path": "assets/model.onnx",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "expected_bytes": 90387606,
+      "inspected_at": "2026-12-16T11:36:52.811303+00:00",
+      "scanner_version": 1,
+      "current_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "current_bytes": 90387606,
+      "format": "ONNX model (extension identified; graph not parsed)",
+      "notes": [
+        "Requires ONNX protobuf/graph inspection; weights not executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/index.win32-x64-msvc.node",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "expected_bytes": 3508736,
+      "inspected_at": "2026-12-16T11:36:52.912613+00:00",
+      "scanner_version": 1,
+      "current_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "current_bytes": 3508736,
+      "format": "Windows PE executable or DLL",
+      "notes": [
+        "Requires import-table/signature inspection; never executed.",
+        "oversized_for_original_text_scanner"
+      ],
+      "status": "FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/dep-lib-aho_corasick",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.915617+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/anyhow-3a80d43dc8ce952d/dep-build-script-build-script-build",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.915777+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/anyhow-5b7a4509f276f7c3/dep-build-script-build-script-build",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.915914+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/autocfg-dffea52b2fef0de4/dep-lib-autocfg",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.916081+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/autocfg-e2156f23888faec0/dep-lib-autocfg",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.916219+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/cc-3b8c5cb93588bef4/dep-lib-cc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.916351+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/cc-8f52af495608e1a0/dep-lib-cc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.916480+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/cfg-if-b7ab4ef2a53904cf/dep-lib-cfg_if",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.916607+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/convert_case-1f8c2fba17613c17/dep-lib-convert_case",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.916735+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/convert_case-7876955aa6200663/dep-lib-convert_case",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.916862+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/cpal-4788783ac64471d1/dep-build-script-build-script-build",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.917014+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/crossbeam-utils-08c5b14fe94a685d/dep-build-script-build-script-build",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.917151+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    },
+    {
+      "path": "native-module/target/release/.fingerprint/ctor-b155e639d99efde1/dep-lib-ctor",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "inspected_at": "2026-12-16T11:36:52.917279+00:00",
+      "scanner_version": 1,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "current_bytes": 14,
+      "format": "Unrecognized binary or data (extension=none)",
+      "notes": [
+        "Manual format identification required."
+      ],
+      "status": "FORMAT_UNRESOLVED"
+    }
+  ]
 }
