@@ -134,7 +134,7 @@ def main() -> None:
             "pending_file_count": pending,
             "coverage_percent": round(100 * covered / len(candidates), 2) if candidates else 100.0,
             "disposition_counts": dict(counts),
-            "ready_for_area_assessment": pending == 0,
+            "ready_for_area_assessment": bool(candidates) and pending == 0,
             "signed_off": signed,
             "candidate_files": candidates,
         }
