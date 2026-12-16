@@ -7,7 +7,6 @@ import json
 import re
 import subprocess
 import sys
-from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -50,8 +49,7 @@ def main() -> None:
     with MANIFEST.open(newline="", encoding="utf-8") as handle:
         reader = csv.DictReader(handle)
         rows = list(reader)
-        fields = reader.fieldnames or []
-    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.is_file() else {}
+            state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.is_file() else {}
     if state.get("source_commit") != COMMIT:
         raise SystemExit("Semantic checkpoint commit mismatch; refusing reconciliation.")
 
@@ -69,7 +67,7 @@ def main() -> None:
     for item in valid_ai:
         row = next(r for r in rows if r.get("path") == item["path"])
         content = (ROOT / row["audit_evidence"]).read_text(encoding="utf-8", errors="replace")
-        if re.search(r"Model: Gemini\\b", content):
+        if re.search(r"Model: Gemini\b", content):
             gemini_paths.add(item["path"])
         else:
             legacy_ai_paths.add(item["path"])
