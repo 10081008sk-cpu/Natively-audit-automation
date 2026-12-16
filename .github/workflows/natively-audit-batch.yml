@@ -80,8 +80,8 @@ jobs:
             const ageMs = previousSuccess
               ? Date.now() - Date.parse(previousSuccess.completed_at)
               : Number.POSITIVE_INFINITY;
-            core.info(`Age since previous successful batch: ${Number.isFinite(ageMs) ? Math.round(ageMs / 1000) + "s" : "unknown"}; throttle threshold: 540s.`);
-            const thresholdMs = 9 * 60 * 1000;
+            core.info(`Age since previous successful batch: ${Number.isFinite(ageMs) ? Math.round(ageMs / 1000) + "s" : "unknown"}; throttle threshold: 240s.`);
+            const thresholdMs = 4 * 60 * 1000;
             const shouldRun = !activeRun && ageMs >= thresholdMs;
 
             core.setOutput("run_batch", String(shouldRun));
