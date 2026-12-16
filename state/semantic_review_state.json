@@ -112,8 +112,16 @@
     "electron/rag/EmbeddingProviderResolver.ts",
     "electron/rag/LiveRAGIndexer.ts",
     "electron/rag/OllamaBootstrap.ts",
+    "electron/rag/RAGManager.ts",
+    "electron/rag/RAGRetriever.ts",
+    "electron/rag/SemanticChunker.ts",
     "electron/rag/index.ts",
-    "electron/rag/prompts.ts"
+    "electron/rag/prompts.ts",
+    "electron/rag/providers/GeminiEmbeddingProvider.ts",
+    "electron/rag/providers/IEmbeddingProvider.ts",
+    "electron/rag/providers/LocalEmbeddingProvider.ts",
+    "electron/rag/providers/OllamaEmbeddingProvider.ts",
+    "electron/rag/providers/OpenAIEmbeddingProvider.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -1046,6 +1054,70 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__rag__EmbeddingPipeline.ts.md",
       "completed_at": "2026-12-16T20:24:32.095619+00:00"
+    },
+    "electron/rag/providers/OpenAIEmbeddingProvider.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:33:32.560770+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__OpenAIEmbeddingProvider.ts.md",
+      "completed_at": "2026-12-16T20:31:52.029587+00:00"
+    },
+    "electron/rag/providers/LocalEmbeddingProvider.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:33:32.560811+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__LocalEmbeddingProvider.ts.md",
+      "completed_at": "2026-12-16T20:31:52.271193+00:00"
+    },
+    "electron/rag/RAGRetriever.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:33:32.560823+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__RAGRetriever.ts.md",
+      "completed_at": "2026-12-16T20:31:52.721998+00:00"
+    },
+    "electron/rag/SemanticChunker.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:33:32.560832+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__SemanticChunker.ts.md",
+      "completed_at": "2026-12-16T20:31:54.221345+00:00"
+    },
+    "electron/rag/RAGManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:33:32.560841+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__RAGManager.ts.md",
+      "completed_at": "2026-12-16T20:31:57.621735+00:00"
+    },
+    "electron/rag/providers/OllamaEmbeddingProvider.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:33:32.560849+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__OllamaEmbeddingProvider.ts.md",
+      "completed_at": "2026-12-16T20:32:26.632775+00:00"
+    },
+    "electron/rag/providers/IEmbeddingProvider.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:33:32.560857+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__IEmbeddingProvider.ts.md",
+      "completed_at": "2026-12-16T20:33:31.883356+00:00"
+    },
+    "electron/rag/providers/GeminiEmbeddingProvider.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:33:32.560864+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__GeminiEmbeddingProvider.ts.md",
+      "completed_at": "2026-12-16T20:33:32.560084+00:00"
     }
   },
   "success_timestamps": [
@@ -1160,25 +1232,33 @@
     "2026-12-16T20:24:27.957185+00:00",
     "2026-12-16T20:24:30.295532+00:00",
     "2026-12-16T20:24:32.095619+00:00",
-    "2026-12-16T20:24:58.239757+00:00"
+    "2026-12-16T20:24:58.239757+00:00",
+    "2026-12-16T20:31:52.029587+00:00",
+    "2026-12-16T20:31:52.271193+00:00",
+    "2026-12-16T20:31:52.721998+00:00",
+    "2026-12-16T20:31:54.221345+00:00",
+    "2026-12-16T20:31:57.621735+00:00",
+    "2026-12-16T20:32:26.632775+00:00",
+    "2026-12-16T20:33:31.883356+00:00",
+    "2026-12-16T20:33:32.560084+00:00"
   ],
-  "last_run_at": "2026-12-16T20:24:58.268296+00:00",
+  "last_run_at": "2026-12-16T20:33:32.588731+00:00",
   "last_batch": [
     {
-      "path": "electron/rag/EmbeddingProviderResolver.ts",
+      "path": "electron/rag/providers/OpenAIEmbeddingProvider.ts",
       "status": "COMPLETE",
-      "sha256": "4ee1a3bd156fae96fa72232d6f8b004eb06000450ffb6ba9db1c87c64916ef42",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__EmbeddingProviderResolver.ts.md",
-      "reviewed_at": "2026-12-16T20:24:26.292423+00:00",
+      "sha256": "3ae011e5d8b97517a96e14da8a2dfdf3dcad25a6b750e7b26a06d715e2207e1b",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__OpenAIEmbeddingProvider.ts.md",
+      "reviewed_at": "2026-12-16T20:31:52.029587+00:00",
       "usage": [
         {
-          "promptTokenCount": 6953,
-          "candidatesTokenCount": 553,
-          "totalTokenCount": 7506,
+          "promptTokenCount": 2443,
+          "candidatesTokenCount": 705,
+          "totalTokenCount": 3148,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 6953
+              "tokenCount": 2443
             }
           ],
           "serviceTier": "standard"
@@ -1187,27 +1267,20 @@
       "reason": ""
     },
     {
-      "path": "electron/rag/index.ts",
+      "path": "electron/rag/providers/LocalEmbeddingProvider.ts",
       "status": "COMPLETE",
-      "sha256": "c3b503ccd15aedd0733f6f5e8556ad4829e6394bffe714c297f634584f18afa0",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__index.ts.md",
-      "reviewed_at": "2026-12-16T20:24:26.670949+00:00",
+      "sha256": "08b871b91edff376af36229791a345c010bdeb6960d90ffa1ef5c6eb3f606def",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__LocalEmbeddingProvider.ts.md",
+      "reviewed_at": "2026-12-16T20:31:52.271193+00:00",
       "usage": [
         {
-          "promptTokenCount": 11082,
-          "candidatesTokenCount": 586,
-          "totalTokenCount": 11668,
-          "cachedContentTokenCount": 8115,
+          "promptTokenCount": 24928,
+          "candidatesTokenCount": 632,
+          "totalTokenCount": 25560,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 11082
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 8115
+              "tokenCount": 24928
             }
           ],
           "serviceTier": "standard"
@@ -1216,27 +1289,20 @@
       "reason": ""
     },
     {
-      "path": "electron/rag/LiveRAGIndexer.ts",
+      "path": "electron/rag/RAGRetriever.ts",
       "status": "COMPLETE",
-      "sha256": "e221fc00a8f0e8c5d66db0cd148a5c65773fb1db63f0bfb696e1a8d13ddeba5c",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__LiveRAGIndexer.ts.md",
-      "reviewed_at": "2026-12-16T20:24:27.367636+00:00",
+      "sha256": "c4f081e4a4728a32259496748754b6e47f10b74d73590a13336364cf94d9587f",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__RAGRetriever.ts.md",
+      "reviewed_at": "2026-12-16T20:31:52.721998+00:00",
       "usage": [
         {
-          "promptTokenCount": 32196,
-          "candidatesTokenCount": 860,
-          "totalTokenCount": 33056,
-          "cachedContentTokenCount": 28579,
+          "promptTokenCount": 32251,
+          "candidatesTokenCount": 782,
+          "totalTokenCount": 33033,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 32196
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 28579
+              "tokenCount": 32251
             }
           ],
           "serviceTier": "standard"
@@ -1245,27 +1311,20 @@
       "reason": ""
     },
     {
-      "path": "electron/preload/index.ts",
+      "path": "electron/rag/SemanticChunker.ts",
       "status": "COMPLETE",
-      "sha256": "afc7588adfd1551501bab45ffb0adca4bc52c357eba35b2b77829661d78ba5e1",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__preload__index.ts.md",
-      "reviewed_at": "2026-12-16T20:24:27.931438+00:00",
+      "sha256": "b3962f2787e356b015edfc56aac1085bae17b205c5568dd60acdb7cb9cd38368",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__SemanticChunker.ts.md",
+      "reviewed_at": "2026-12-16T20:31:54.221345+00:00",
       "usage": [
         {
-          "promptTokenCount": 34300,
-          "candidatesTokenCount": 1180,
-          "totalTokenCount": 35480,
-          "cachedContentTokenCount": 30627,
+          "promptTokenCount": 30460,
+          "candidatesTokenCount": 693,
+          "totalTokenCount": 31153,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 34300
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 30627
+              "tokenCount": 30460
             }
           ],
           "serviceTier": "standard"
@@ -1274,27 +1333,20 @@
       "reason": ""
     },
     {
-      "path": "electron/rag/OllamaBootstrap.ts",
+      "path": "electron/rag/RAGManager.ts",
       "status": "COMPLETE",
-      "sha256": "6ca777fa9050d9872430d9d57ad8d10f5fe82596b8be9dfaa7fa5228c8769112",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__OllamaBootstrap.ts.md",
-      "reviewed_at": "2026-12-16T20:24:27.957185+00:00",
+      "sha256": "5c4f929ed974623f6f4d2b83cd2f3c205f0a7ae116447574226edc47365f4191",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__RAGManager.ts.md",
+      "reviewed_at": "2026-12-16T20:31:57.621735+00:00",
       "usage": [
         {
-          "promptTokenCount": 30582,
-          "candidatesTokenCount": 1128,
-          "totalTokenCount": 31710,
-          "cachedContentTokenCount": 26533,
+          "promptTokenCount": 39875,
+          "candidatesTokenCount": 1139,
+          "totalTokenCount": 41014,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 30582
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 26533
+              "tokenCount": 39875
             }
           ],
           "serviceTier": "standard"
@@ -1303,27 +1355,20 @@
       "reason": ""
     },
     {
-      "path": "electron/rag/prompts.ts",
+      "path": "electron/rag/providers/OllamaEmbeddingProvider.ts",
       "status": "COMPLETE",
-      "sha256": "a9fa3a49ec422022ea32653e469570ca7b11ca4386c87d8cc90c4b614bc16cff",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__prompts.ts.md",
-      "reviewed_at": "2026-12-16T20:24:30.295532+00:00",
+      "sha256": "783de26d1894d0b6f7f785b5ff22f1e31f75ed374ff04477c2826eb1729f9fa1",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__OllamaEmbeddingProvider.ts.md",
+      "reviewed_at": "2026-12-16T20:32:26.632775+00:00",
       "usage": [
         {
-          "promptTokenCount": 12026,
-          "candidatesTokenCount": 627,
-          "totalTokenCount": 12653,
-          "cachedContentTokenCount": 8121,
+          "promptTokenCount": 2516,
+          "candidatesTokenCount": 636,
+          "totalTokenCount": 3152,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 12026
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 8121
+              "tokenCount": 2516
             }
           ],
           "serviceTier": "standard"
@@ -1332,27 +1377,20 @@
       "reason": ""
     },
     {
-      "path": "electron/rag/EmbeddingPipeline.ts",
+      "path": "electron/rag/providers/IEmbeddingProvider.ts",
       "status": "COMPLETE",
-      "sha256": "6a9af179b97c40887cce02d898676654d337f474900d0439e458da95fc57bade",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__EmbeddingPipeline.ts.md",
-      "reviewed_at": "2026-12-16T20:24:32.095619+00:00",
+      "sha256": "0baf736a65545b2f196c119a3b8218379ac4be3162de1fedfbe48b137d9c6484",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__IEmbeddingProvider.ts.md",
+      "reviewed_at": "2026-12-16T20:33:31.883356+00:00",
       "usage": [
         {
-          "promptTokenCount": 27420,
-          "candidatesTokenCount": 1071,
-          "totalTokenCount": 28491,
-          "cachedContentTokenCount": 24483,
+          "promptTokenCount": 7357,
+          "candidatesTokenCount": 444,
+          "totalTokenCount": 7801,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 27420
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 24483
+              "tokenCount": 7357
             }
           ],
           "serviceTier": "standard"
@@ -1361,20 +1399,20 @@
       "reason": ""
     },
     {
-      "path": "electron/premium/featureGate.ts",
+      "path": "electron/rag/providers/GeminiEmbeddingProvider.ts",
       "status": "COMPLETE",
-      "sha256": "574ed29243ff4511889ee4c000d0106b2eccde69110e90030ced849eb1163245",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__premium__featureGate.ts.md",
-      "reviewed_at": "2026-12-16T20:24:58.239757+00:00",
+      "sha256": "fc6f9d0d711a049b241e23f8714b27f5fe6b9399859779e6f436417eecc9c8bd",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__providers__GeminiEmbeddingProvider.ts.md",
+      "reviewed_at": "2026-12-16T20:33:32.560084+00:00",
       "usage": [
         {
-          "promptTokenCount": 574,
-          "candidatesTokenCount": 573,
-          "totalTokenCount": 1147,
+          "promptTokenCount": 2354,
+          "candidatesTokenCount": 594,
+          "totalTokenCount": 2948,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 574
+              "tokenCount": 2354
             }
           ],
           "serviceTier": "standard"
