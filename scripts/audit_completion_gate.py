@@ -17,6 +17,7 @@ BASELINE = ROOT / "state/audit_baseline.json"
 ATTESTATIONS = ROOT / "AUDIT/REVIEW_AREA_ATTESTATIONS.json"
 REPORT = ROOT / "AUDIT/FINAL_AUDIT_GATE.json"
 ARCHITECTURE_REPORT = ROOT / "reports/architecture_evidence.json"
+AREA_COVERAGE_REPORT = ROOT / "AUDIT/REVIEW_AREA_COVERAGE.json"
 ALLOWED_DISPOSITIONS = {"AI_REVIEWED", "HUMAN_REVIEWED", "FORMAT_REVIEWED", "EXCLUDED_WITH_REASON"}
 REQUIRED_AREAS = {
     "electron_main_preload_browserwindow", "ipc_authorization_validation",
@@ -213,6 +214,23 @@ def main() -> None:
         print("Created baseline candidate. It is NOT approved; explicit review is required.")
     attestations = load_json(ATTESTATIONS)
     result = evaluate(rows, baseline, attestations, SOURCE, source_commit, load_json(ARCHITECTURE_REPORT))
+    area_coverage = load_json(AREA_COVERAGE_REPORT)
+    area_items = area_coverage.get("areas", {})
+    result["review_area_file_coverage"] = {
+        "areas_with_complete_candidate_file_evidence": area_coverage.get("areas_with_complete_file_evidence", 0),
+        "areas_signed_off": area_coverage.get("areas_signed_off", 0),
+        "per_area": {
+            name: {
+                "candidate_file_count": item.get("candidate_file_count", 0),
+                "evidence_backed_file_count": item.get("evidence_backed_file_count", 0),
+                "pending_file_count": item.get("pending_file_count", 0),
+                "coverage_percent": item.get("coverage_percent", 0),
+                "ready_for_area_assessment": item.get("ready_for_area_assessment", False),
+                "signed_off": item.get("signed_off", False),
+            }
+            for name, item in area_items.items()
+        },
+    }
     result["generated_at_utc"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
