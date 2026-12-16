@@ -54,14 +54,14 @@ jobs:
             const { data } = await github.rest.actions.listWorkflowRuns({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              workflow_id: "natively-audit-batch.yml",
+              workflow_id: 450202028,
               branch: "main",
               per_page: 30
             });
 
             const previousSuccess = data.workflow_runs
               .filter(run =>
-                run.id !== context.runId &&
+                Number(run.id) !== Number(context.runId) &&
                 run.status === "completed" &&
                 run.conclusion === "success" &&
                 run.completed_at
@@ -71,12 +71,16 @@ jobs:
               )[0];
 
             const activeRun = data.workflow_runs.find(run =>
-              run.id !== context.runId &&
+              Number(run.id) !== Number(context.runId) &&
               (run.status === "queued" || run.status === "in_progress")
             );
+            core.info(`Preflight inspected ${data.workflow_runs.length} recent runs for workflow 450202028.`);
+            core.info(`Previous success: ${previousSuccess ? previousSuccess.id + " at " + previousSuccess.completed_at : "none"}; active run: ${activeRun ? activeRun.id + " (" + activeRun.status + ")" : "none"}.`);
+
             const ageMs = previousSuccess
               ? Date.now() - Date.parse(previousSuccess.completed_at)
               : Number.POSITIVE_INFINITY;
+            core.info(`Age since previous successful batch: ${Number.isFinite(ageMs) ? Math.round(ageMs / 1000) + "s" : "unknown"}; throttle threshold: 540s.`);
             const thresholdMs = 9 * 60 * 1000;
             const shouldRun = !activeRun && ageMs >= thresholdMs;
 
