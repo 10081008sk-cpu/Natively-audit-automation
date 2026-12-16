@@ -47,6 +47,7 @@ Positive controls observed: primary launcher/overlay BrowserWindows set `nodeInt
 **Evidence**
 - `WindowHelper.ts:215-220` and `366-373`: launcher and overlay attach the preload script and enable context isolation / disable Node integration.
 - `WindowHelper.ts:290-320` and `410-422`: the inspected webContents listeners handle load failures, renderer crashes and console messages; no `will-navigate`, `will-redirect`, or `setWindowOpenHandler` restriction is registered in this helper.
+- `main.ts:20`: Windows appends `use-fake-ui-for-media-stream`, which bypasses the normal renderer media-permission prompt; this makes strict origin/navigation control especially important.
 - `preload.ts:431-457` and `588-590`: a broad `electronAPI` bridge is exposed, including screenshot deletion, arbitrary image preview and file-analysis calls.
 - `ipcHandlers.ts:33-37`: the shared `safeHandle` helper only removes/re-registers a handler; it does not validate sender identity, main-frame status, or URL origin. Individual handlers sometimes add checks, but this is not a central boundary.
 
@@ -152,7 +153,7 @@ Send the sanitized representation to both sinks, or suppress output when sanitiz
 
 **Evidence**
 - `main.ts:676` calls `bootstrapOllamaEmbeddings()` from AppState construction; `main.ts:751-780` runs `OllamaBootstrap.bootstrap('nomic-embed-text')`.
-- `OllamaBootstrap.ts:20-53` can start `ollama serve` as a detached, unreferenced process and automatically pull the model.
+- `OllamaBootstrap.ts:28-50` can start `ollama serve` as a detached, unreferenced process; `OllamaBootstrap.ts:134-162` performs the bootstrap check and pulls the model when absent.
 - `main.ts:4495` independently calls `OllamaManager.init()`; `OllamaManager.ts:25-45` checks the same endpoint and `OllamaManager.ts:67-90` can spawn another `ollama serve`.
 - `OllamaManager.ts:141-158` only terminates the process it owns.
 
@@ -165,7 +166,7 @@ Use one singleton lifecycle owner and one shared startup promise/lock. Do not sp
 ### MAIN-010 — P2 (conditional): Phone Mirror LAN mode sends authenticated traffic over plaintext HTTP/WebSocket
 
 **Evidence**
-- `main.ts:4540-4545` restores Phone Mirror at startup when its persisted enabled setting is true.
+- `main.ts:4575-4583` restores Phone Mirror at startup when its persisted enabled setting is true.
 - `PhoneMirrorService.ts:220-247` binds to `0.0.0.0` when LAN exposure is enabled.
 - `PhoneMirrorService.ts:271-350` authenticates HTTP and WebSocket requests using a random token passed in the URL query string, but the server is created with `http.createServer` and a plain WebSocketServer.
 
