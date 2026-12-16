@@ -242,6 +242,15 @@ jobs:
           FORMAT_BATCH_SIZE: "100"
           DEEP_BATCH_SIZE: "200"
           ARCHITECTURE_BATCH_SIZE: "150"
+          DEEP_FORMAT_BATCH_SIZE: "100"
+          AST_BATCH_SIZE: "200"
+          NODE_PATH: ${{ runner.temp }}/natively-audit-tools/node_modules
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          SEMANTIC_BATCH_SIZE: "12"
+          SEMANTIC_WORKERS: "8"
+          SEMANTIC_MAX_RETRIES: "4"
+          SEMANTIC_RETRY_BASE_SECONDS: "180"
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -256,9 +265,13 @@ jobs:
               python scripts/audit_batch.py
               python scripts/build_review_queue.py
               python scripts/format_aware_inventory.py
+              python scripts/deep_format_review.py
               python scripts/deep_static_review.py
               python scripts/architecture_evidence.py
+              node scripts/ast_architecture.cjs
+              python scripts/ai_semantic_review.py
               python scripts/reconcile_review_evidence.py
+              python scripts/review_area_matrix.py
               python scripts/audit_completion_gate.py
             fi
 
