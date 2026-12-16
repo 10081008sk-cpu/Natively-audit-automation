@@ -1,0 +1,73 @@
+name: Natively Audit Scheduler Watchdog
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: natively-audit-scheduler-watchdog
+  cancel-in-progress: false
+
+jobs:
+  recover-stalled-scheduler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check latest audit batch and recover if stale
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const workflowId = 450202028;
+            const { data } = await github.rest.actions.listWorkflowRuns({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: workflowId,
+              branch: "main",
+              per_page: 30
+            });
+
+            const runs = data.workflow_runs.filter(run => Number(run.id) !== Number(context.runId));
+            const active = runs.find(run => run.status === "queued" || run.status === "in_progress");
+            const latestSuccess = runs
+              .filter(run => run.status === "completed" && run.conclusion === "success" && run.completed_at)
+              .sort((a, b) => Date.parse(b.completed_at) - Date.parse(a.completed_at))[0];
+
+            const ageMs = latestSuccess
+              ? Date.now() - Date.parse(latestSuccess.completed_at)
+              : Number.POSITIVE_INFINITY;
+            const staleAfterMs = 7 * 60 * 1000;
+
+            core.info(`Latest successful audit: ${latestSuccess ? latestSuccess.id + " at " + latestSuccess.completed_at : "none"}.`);
+            core.info(`Age since success: ${Number.isFinite(ageMs) ? Math.round(ageMs / 1000) + "s" : "unknown"}; recovery threshold: 420s.`);
+            core.info(`Active audit run: ${active ? active.id + " (" + active.status + ")" : "none"}.`);
+
+            if (active) {
+              core.notice(`No recovery needed: audit run ${active.id} is already queued or running.`);
+              return;
+            }
+            if (ageMs < staleAfterMs) {
+              core.notice("No recovery needed: a successful audit batch completed within the last 7 minutes.");
+              return;
+            }
+
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: workflowId,
+              ref: "main",
+              inputs: { batch_size: "400" }
+            });
+            core.notice("Scheduler recovery dispatched a new bounded audit batch.");
+            await core.summary
+              .addHeading("Natively audit scheduler watchdog")
+              .addList([
+                "No active batch was found.",
+                "The last successful batch was older than 7 minutes.",
+                "A new workflow_dispatch was requested for the approved audit workflow."
+              ])
+              .write();
