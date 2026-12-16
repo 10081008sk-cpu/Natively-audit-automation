@@ -9,7 +9,10 @@ from datetime import timedelta
 from datetime import datetime, timezone
 from pathlib import Path
 
-from ai_semantic_review import gemini_api
+try:
+    from ai_semantic_review import gemini_api
+except ModuleNotFoundError:
+    from scripts.ai_semantic_review import gemini_api
 
 ROOT = Path(__file__).resolve().parents[1]
 COVERAGE = ROOT / "AUDIT/REVIEW_AREA_COVERAGE.json"
