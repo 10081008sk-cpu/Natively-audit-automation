@@ -7,13 +7,13 @@
 - Hash-verified inventory coverage: 2922 / 2922
 - Last full inventory pass completed (UTC): 2026-12-16T20:13:28.227717+00:00
 - Current inventory pass type: REVALIDATION
-- Current pass cursor: 1200 / 2922 (41.1%)
+- Current pass cursor: 1600 / 2922 (54.8%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 800–1200
-- Last run (UTC): 2026-12-16T20:22:32.301589+00:00
+- Last batch: 1200–1600
+- Last run (UTC): 2026-12-16T20:24:23.360509+00:00
 - Current inventory pass complete: False
 - Heuristic indicators: 0
 - Evidence-backed file dispositions: 106
@@ -58,7 +58,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T20:22:32.613867+00:00
+- Last run (UTC): 2026-12-16T20:24:23.772664+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -72,5 +72,5 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T20:22:32.737774+00:00
+- Last run (UTC): 2026-12-16T20:24:23.935657+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.

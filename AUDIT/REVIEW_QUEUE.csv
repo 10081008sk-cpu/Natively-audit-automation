@@ -109,28 +109,14 @@ P0,electron/ipcHandlers.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,260cb234a974
 P0,electron/llm/prompts.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f00ef6e85ce05d712fc712048f354e469a37a42703e9a7fa9179d4f6b73ad6f6,126954,2324,STATIC_REVIEWED,,,FAILED_PERMANENT,file exceeds 90k characters; chunked review required
 P0,electron/LLMHelper.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,51779dcbdeb1e84a650c0732a2a2d923b0bd2d4b0055169d2e72735e91b8e6b0,194318,4588,STATIC_REVIEWED,,,FAILED_PERMANENT,file exceeds 90k characters; chunked review required
 P0,electron/LLMHelper.ts.orig,e28476ffbeb21698f44a8eaa726e90ba803cc84d,6a34dc0c64f4f1ef50c40c699d54142691ed2bf569d4753a2b6701087213804b,130984,3311,STATIC_REVIEWED,,,FAILED_PERMANENT,file exceeds 90k characters; chunked review required
-P0,electron/preload/index.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,afc7588adfd1551501bab45ffb0adca4bc52c357eba35b2b77829661d78ba5e1,12443,367,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 503: {
-  ""error"": {
-    ""code"": 503,
-    ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",
-    ""status"": ""UNAVAILABLE""
-  }
-}
-; retry_after=2026-12-16T20:11:03.224732+00:00"
-P0,electron/premium/featureGate.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,574ed29243ff4511889ee4c000d0106b2eccde69110e90030ced849eb1163245,1128,38,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 503: {
-  ""error"": {
-    ""code"": 503,
-    ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",
-    ""status"": ""UNAVAILABLE""
-  }
-}
-; retry_after=2026-12-16T20:11:03.224719+00:00"
-P0,electron/rag/EmbeddingPipeline.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,6a9af179b97c40887cce02d898676654d337f474900d0439e458da95fc57bade,27730,607,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/rag/EmbeddingProviderResolver.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,4ee1a3bd156fae96fa72232d6f8b004eb06000450ffb6ba9db1c87c64916ef42,2532,58,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/rag/index.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,c3b503ccd15aedd0733f6f5e8556ad4829e6394bffe714c297f634584f18afa0,1003,30,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/rag/LiveRAGIndexer.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,e221fc00a8f0e8c5d66db0cd148a5c65773fb1db63f0bfb696e1a8d13ddeba5c,7411,206,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/rag/OllamaBootstrap.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,6ca777fa9050d9872430d9d57ad8d10f5fe82596b8be9dfaa7fa5228c8769112,5290,173,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/rag/prompts.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,a9fa3a49ec422022ea32653e469570ca7b11ca4386c87d8cc90c4b614bc16cff,3606,97,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
+P0,electron/preload/index.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,afc7588adfd1551501bab45ffb0adca4bc52c357eba35b2b77829661d78ba5e1,12443,367,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__preload__index.ts.md; retry_after=2026-12-16T20:11:03.224732+00:00
+P0,electron/premium/featureGate.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,574ed29243ff4511889ee4c000d0106b2eccde69110e90030ced849eb1163245,1128,38,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__premium__featureGate.ts.md; retry_after=2026-12-16T20:11:03.224719+00:00
+P0,electron/rag/EmbeddingPipeline.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,6a9af179b97c40887cce02d898676654d337f474900d0439e458da95fc57bade,27730,607,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__rag__EmbeddingPipeline.ts.md
+P0,electron/rag/EmbeddingProviderResolver.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,4ee1a3bd156fae96fa72232d6f8b004eb06000450ffb6ba9db1c87c64916ef42,2532,58,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__rag__EmbeddingProviderResolver.ts.md
+P0,electron/rag/index.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,c3b503ccd15aedd0733f6f5e8556ad4829e6394bffe714c297f634584f18afa0,1003,30,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__rag__index.ts.md
+P0,electron/rag/LiveRAGIndexer.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,e221fc00a8f0e8c5d66db0cd148a5c65773fb1db63f0bfb696e1a8d13ddeba5c,7411,206,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__rag__LiveRAGIndexer.ts.md
+P0,electron/rag/OllamaBootstrap.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,6ca777fa9050d9872430d9d57ad8d10f5fe82596b8be9dfaa7fa5228c8769112,5290,173,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__rag__OllamaBootstrap.ts.md
+P0,electron/rag/prompts.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,a9fa3a49ec422022ea32653e469570ca7b11ca4386c87d8cc90c4b614bc16cff,3606,97,STATIC_REVIEWED,,,COMPLETED,Completed with evidence AUDIT/FILE_REVIEWS/electron__rag__prompts.ts.md
 P0,electron/rag/providers/GeminiEmbeddingProvider.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,fc6f9d0d711a049b241e23f8714b27f5fe6b9399859779e6f436417eecc9c8bd,1349,37,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
 P0,electron/rag/providers/IEmbeddingProvider.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,0baf736a65545b2f196c119a3b8218379ac4be3162de1fedfbe48b137d9c6484,396,11,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
 P0,electron/rag/providers/LocalEmbeddingProvider.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,08b871b91edff376af36229791a345c010bdeb6960d90ffa1ef5c6eb3f606def,3384,94,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary

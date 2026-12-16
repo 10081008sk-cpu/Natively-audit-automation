@@ -105,7 +105,15 @@
     "electron/main/STTErrorHandler.ts",
     "electron/main/SafeIPC.ts",
     "electron/main/SidecarManager.ts",
-    "electron/onnx/EmbeddingEngine.ts"
+    "electron/onnx/EmbeddingEngine.ts",
+    "electron/preload/index.ts",
+    "electron/premium/featureGate.ts",
+    "electron/rag/EmbeddingPipeline.ts",
+    "electron/rag/EmbeddingProviderResolver.ts",
+    "electron/rag/LiveRAGIndexer.ts",
+    "electron/rag/OllamaBootstrap.ts",
+    "electron/rag/index.ts",
+    "electron/rag/prompts.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -974,18 +982,70 @@
       "completed_at": "2026-12-16T20:03:59.483427+00:00"
     },
     "electron/premium/featureGate.ts": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-16T20:06:03.224713+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-16T20:11:03.224719+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T20:24:58.240627+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T20:11:03.224719+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__premium__featureGate.ts.md",
+      "completed_at": "2026-12-16T20:24:58.239757+00:00"
     },
     "electron/preload/index.ts": {
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T20:24:58.240574+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T20:11:03.224732+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__preload__index.ts.md",
+      "completed_at": "2026-12-16T20:24:27.931438+00:00"
+    },
+    "electron/rag/EmbeddingProviderResolver.ts": {
       "attempts": 1,
-      "last_attempt_at": "2026-12-16T20:06:03.224729+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-16T20:11:03.224732+00:00"
+      "last_attempt_at": "2026-12-16T20:24:58.240505+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__EmbeddingProviderResolver.ts.md",
+      "completed_at": "2026-12-16T20:24:26.292423+00:00"
+    },
+    "electron/rag/index.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:24:58.240546+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__index.ts.md",
+      "completed_at": "2026-12-16T20:24:26.670949+00:00"
+    },
+    "electron/rag/LiveRAGIndexer.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:24:58.240561+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__LiveRAGIndexer.ts.md",
+      "completed_at": "2026-12-16T20:24:27.367636+00:00"
+    },
+    "electron/rag/OllamaBootstrap.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:24:58.240588+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__OllamaBootstrap.ts.md",
+      "completed_at": "2026-12-16T20:24:27.957185+00:00"
+    },
+    "electron/rag/prompts.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:24:58.240600+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__prompts.ts.md",
+      "completed_at": "2026-12-16T20:24:30.295532+00:00"
+    },
+    "electron/rag/EmbeddingPipeline.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T20:24:58.240611+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__EmbeddingPipeline.ts.md",
+      "completed_at": "2026-12-16T20:24:32.095619+00:00"
     }
   },
   "success_timestamps": [
@@ -1092,79 +1152,235 @@
     "2026-12-16T19:54:19.040591+00:00",
     "2026-12-16T20:02:35.364827+00:00",
     "2026-12-16T20:03:02.434933+00:00",
-    "2026-12-16T20:03:59.483427+00:00"
+    "2026-12-16T20:03:59.483427+00:00",
+    "2026-12-16T20:24:26.292423+00:00",
+    "2026-12-16T20:24:26.670949+00:00",
+    "2026-12-16T20:24:27.367636+00:00",
+    "2026-12-16T20:24:27.931438+00:00",
+    "2026-12-16T20:24:27.957185+00:00",
+    "2026-12-16T20:24:30.295532+00:00",
+    "2026-12-16T20:24:32.095619+00:00",
+    "2026-12-16T20:24:58.239757+00:00"
   ],
-  "last_run_at": "2026-12-16T20:06:03.252746+00:00",
+  "last_run_at": "2026-12-16T20:24:58.268296+00:00",
   "last_batch": [
     {
-      "path": "electron/MeetingPersistence.ts",
+      "path": "electron/rag/EmbeddingProviderResolver.ts",
       "status": "COMPLETE",
-      "sha256": "1b7f861c3518c87bcd979892607c9f8350f7c209f76377d8f59acacbc6acad19",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__MeetingPersistence.ts.md",
-      "reviewed_at": "2026-12-16T20:02:35.364827+00:00",
-      "usage": {
-        "promptTokenCount": 40166,
-        "candidatesTokenCount": 1507,
-        "totalTokenCount": 41673,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 40166
-          }
-        ],
-        "serviceTier": "standard"
-      },
+      "sha256": "4ee1a3bd156fae96fa72232d6f8b004eb06000450ffb6ba9db1c87c64916ef42",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__EmbeddingProviderResolver.ts.md",
+      "reviewed_at": "2026-12-16T20:24:26.292423+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 6953,
+          "candidatesTokenCount": 553,
+          "totalTokenCount": 7506,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6953
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
       "reason": ""
     },
     {
-      "path": "electron/onnx/EmbeddingEngine.ts",
+      "path": "electron/rag/index.ts",
       "status": "COMPLETE",
-      "sha256": "fdeff5258ba913bc77e2e2bb45b7f7cff6829e74e69c1010c302bb23677e40e1",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__onnx__EmbeddingEngine.ts.md",
-      "reviewed_at": "2026-12-16T20:03:02.434933+00:00",
-      "usage": {
-        "promptTokenCount": 26900,
-        "candidatesTokenCount": 1300,
-        "totalTokenCount": 28200,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 26900
-          }
-        ],
-        "serviceTier": "standard"
-      },
+      "sha256": "c3b503ccd15aedd0733f6f5e8556ad4829e6394bffe714c297f634584f18afa0",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__index.ts.md",
+      "reviewed_at": "2026-12-16T20:24:26.670949+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 11082,
+          "candidatesTokenCount": 586,
+          "totalTokenCount": 11668,
+          "cachedContentTokenCount": 8115,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 11082
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8115
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
       "reason": ""
     },
     {
-      "path": "electron/ProcessingHelper.ts",
+      "path": "electron/rag/LiveRAGIndexer.ts",
       "status": "COMPLETE",
-      "sha256": "1fd51be7aa2ec94f2f623c55d033b43fc5ca465be3625984501a2d69d6fe4128",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__ProcessingHelper.ts.md",
-      "reviewed_at": "2026-12-16T20:03:59.483427+00:00",
-      "usage": {
-        "promptTokenCount": 41119,
-        "candidatesTokenCount": 1442,
-        "totalTokenCount": 42561,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 41119
-          }
-        ],
-        "serviceTier": "standard"
-      },
+      "sha256": "e221fc00a8f0e8c5d66db0cd148a5c65773fb1db63f0bfb696e1a8d13ddeba5c",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__LiveRAGIndexer.ts.md",
+      "reviewed_at": "2026-12-16T20:24:27.367636+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 32196,
+          "candidatesTokenCount": 860,
+          "totalTokenCount": 33056,
+          "cachedContentTokenCount": 28579,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 32196
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 28579
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/preload/index.ts",
+      "status": "COMPLETE",
+      "sha256": "afc7588adfd1551501bab45ffb0adca4bc52c357eba35b2b77829661d78ba5e1",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__preload__index.ts.md",
+      "reviewed_at": "2026-12-16T20:24:27.931438+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 34300,
+          "candidatesTokenCount": 1180,
+          "totalTokenCount": 35480,
+          "cachedContentTokenCount": 30627,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 34300
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 30627
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/rag/OllamaBootstrap.ts",
+      "status": "COMPLETE",
+      "sha256": "6ca777fa9050d9872430d9d57ad8d10f5fe82596b8be9dfaa7fa5228c8769112",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__OllamaBootstrap.ts.md",
+      "reviewed_at": "2026-12-16T20:24:27.957185+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 30582,
+          "candidatesTokenCount": 1128,
+          "totalTokenCount": 31710,
+          "cachedContentTokenCount": 26533,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 30582
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 26533
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/rag/prompts.ts",
+      "status": "COMPLETE",
+      "sha256": "a9fa3a49ec422022ea32653e469570ca7b11ca4386c87d8cc90c4b614bc16cff",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__prompts.ts.md",
+      "reviewed_at": "2026-12-16T20:24:30.295532+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 12026,
+          "candidatesTokenCount": 627,
+          "totalTokenCount": 12653,
+          "cachedContentTokenCount": 8121,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 12026
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8121
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/rag/EmbeddingPipeline.ts",
+      "status": "COMPLETE",
+      "sha256": "6a9af179b97c40887cce02d898676654d337f474900d0439e458da95fc57bade",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__EmbeddingPipeline.ts.md",
+      "reviewed_at": "2026-12-16T20:24:32.095619+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 27420,
+          "candidatesTokenCount": 1071,
+          "totalTokenCount": 28491,
+          "cachedContentTokenCount": 24483,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 27420
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 24483
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
       "reason": ""
     },
     {
       "path": "electron/premium/featureGate.ts",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "path": "electron/preload/index.ts",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "status": "COMPLETE",
+      "sha256": "574ed29243ff4511889ee4c000d0106b2eccde69110e90030ced849eb1163245",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__premium__featureGate.ts.md",
+      "reviewed_at": "2026-12-16T20:24:58.239757+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 574,
+          "candidatesTokenCount": 573,
+          "totalTokenCount": 1147,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 574
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
     }
   ]
 }
