@@ -17,7 +17,7 @@ BASELINE = ROOT / "state/audit_baseline.json"
 ATTESTATIONS = ROOT / "AUDIT/REVIEW_AREA_ATTESTATIONS.json"
 REPORT = ROOT / "AUDIT/FINAL_AUDIT_GATE.json"
 ARCHITECTURE_REPORT = ROOT / "reports/architecture_evidence.json"
-ALLOWED_DISPOSITIONS = {"HUMAN_REVIEWED", "FORMAT_REVIEWED", "EXCLUDED_WITH_REASON"}
+ALLOWED_DISPOSITIONS = {"AI_REVIEWED", "HUMAN_REVIEWED", "FORMAT_REVIEWED", "EXCLUDED_WITH_REASON"}
 REQUIRED_AREAS = {
     "electron_main_preload_browserwindow", "ipc_authorization_validation",
     "filesystem_path_symlink_deletion", "process_execution_command_injection",
@@ -110,10 +110,21 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
             checked += 1
         disposition = row.get("audit_disposition", "")
         evidence = row.get("audit_evidence", "").strip()
+        reviewer = row.get("audit_reviewer", "").strip()
+        reviewed_at = row.get("audit_reviewed_at", "").strip()
+        audit_commit = row.get("audit_source_commit", "")
+        audit_sha = row.get("audit_sha256", "")
         if disposition not in ALLOWED_DISPOSITIONS:
             blockers.append(f"Missing acceptable audit disposition: {rel}")
         if not evidence:
             blockers.append(f"Missing review evidence reference: {rel}")
+        if disposition in ALLOWED_DISPOSITIONS:
+            if audit_commit != source_commit:
+                blockers.append(f"Audit evidence source commit is stale or missing: {rel}")
+            if audit_sha != base.get("sha256"):
+                blockers.append(f"Audit evidence file hash is stale or missing: {rel}")
+            if not reviewer or not reviewed_at:
+                blockers.append(f"Audit evidence reviewer/date is missing: {rel}")
         if disposition == "EXCLUDED_WITH_REASON" and not row.get("audit_reason", "").strip():
             blockers.append(f"Excluded path lacks a reason: {rel}")
 
@@ -147,8 +158,17 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
         "live_hashes_verified": checked,
         "file_dispositions_complete": sum(
             1 for row in manifest_rows
-            if row.get("audit_disposition") in ALLOWED_DISPOSITIONS and row.get("audit_evidence", "").strip()
+            if row.get("audit_disposition") in ALLOWED_DISPOSITIONS
+            and row.get("audit_evidence", "").strip()
+            and row.get("audit_source_commit") == source_commit
+            and row.get("audit_sha256") == baseline_entries.get(row.get("path", ""), {}).get("sha256")
+            and row.get("audit_reviewer", "").strip()
+            and row.get("audit_reviewed_at", "").strip()
         ),
+        "ai_reviewed_files": sum(1 for row in manifest_rows if row.get("audit_disposition") == "AI_REVIEWED"),
+        "human_reviewed_files": sum(1 for row in manifest_rows if row.get("audit_disposition") == "HUMAN_REVIEWED"),
+        "format_reviewed_files": sum(1 for row in manifest_rows if row.get("audit_disposition") == "FORMAT_REVIEWED"),
+        "excluded_files": sum(1 for row in manifest_rows if row.get("audit_disposition") == "EXCLUDED_WITH_REASON"),
         "architecture_evidence_complete": architecture_complete,
         "architecture_mapped_files": architecture.get("mapped_files", 0),
         "architecture_pending_files": architecture.get("pending_files", None),
