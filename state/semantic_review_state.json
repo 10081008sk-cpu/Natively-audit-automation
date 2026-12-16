@@ -1,110 +1,170 @@
 {
-  "schema": 1,
+  "schema": 2,
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-  "completed": [],
-  "failed": [
-    {
-      "path": "electron/audio/AudioDevices.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/dnsHelpers.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/ai-engine.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/DeepgramStreamingSTT.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/DeepgramStreamingSTT.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/ai-engine.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/AudioDevices.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/dnsHelpers.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/dnsHelpers.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/DeepgramStreamingSTT.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/ai-engine.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/AudioDevices.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    }
+  "completed": [
+    "electron/ai-engine.ts",
+    "electron/audio/AudioDevices.ts",
+    "electron/audio/DeepgramStreamingSTT.ts",
+    "electron/audio/ElevenLabsStreamingSTT.ts",
+    "electron/audio/dnsHelpers.ts"
   ],
-  "last_run_at": "2026-12-16T17:34:38.532359+00:00",
+  "files": {
+    "electron/ai-engine.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:44:23.660125+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ai-engine.ts.md",
+      "completed_at": "2026-12-16T17:43:47.928182+00:00"
+    },
+    "electron/audio/dnsHelpers.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:44:23.660149+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__dnsHelpers.ts.md",
+      "completed_at": "2026-12-16T17:43:48.213278+00:00"
+    },
+    "electron/audio/AudioDevices.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:44:23.660158+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__AudioDevices.ts.md",
+      "completed_at": "2026-12-16T17:44:15.876095+00:00"
+    },
+    "electron/audio/DeepgramStreamingSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:44:23.660164+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.md",
+      "completed_at": "2026-12-16T17:44:22.527786+00:00"
+    },
+    "electron/audio/ElevenLabsStreamingSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T17:44:23.660169+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__ElevenLabsStreamingSTT.ts.md",
+      "completed_at": "2026-12-16T17:44:23.659666+00:00"
+    }
+  },
+  "success_timestamps": [
+    "2026-12-16T17:43:47.928182+00:00",
+    "2026-12-16T17:43:48.213278+00:00",
+    "2026-12-16T17:44:15.876095+00:00",
+    "2026-12-16T17:44:22.527786+00:00",
+    "2026-12-16T17:44:23.659666+00:00"
+  ],
+  "last_run_at": "2026-12-16T17:44:23.696174+00:00",
   "last_batch": [
     {
-      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+      "path": "electron/ai-engine.ts",
+      "status": "COMPLETE",
+      "sha256": "a09fa3a9a9f879c3b0a3d08daf71789a3c5766259137c1226e2115597422ba58",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ai-engine.ts.md",
+      "reviewed_at": "2026-12-16T17:43:47.928182+00:00",
+      "usage": {
+        "promptTokenCount": 8858,
+        "candidatesTokenCount": 786,
+        "totalTokenCount": 9644,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8858
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
     },
     {
       "path": "electron/audio/dnsHelpers.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/audio/DeepgramStreamingSTT.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
-    },
-    {
-      "path": "electron/ai-engine.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+      "status": "COMPLETE",
+      "sha256": "caba58f29f9116a3a820031c37fdadc22f4dc6c22750923bc16d25df911d61de",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__dnsHelpers.ts.md",
+      "reviewed_at": "2026-12-16T17:43:48.213278+00:00",
+      "usage": {
+        "promptTokenCount": 30979,
+        "candidatesTokenCount": 609,
+        "totalTokenCount": 31588,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 30979
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
     },
     {
       "path": "electron/audio/AudioDevices.ts",
-      "status": "FAILED",
-      "error": "OpenAI HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}"
+      "status": "COMPLETE",
+      "sha256": "8ea06e3c4ca3eb906fde9c3be3a48b97b13972788178f3915825954718176d27",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__AudioDevices.ts.md",
+      "reviewed_at": "2026-12-16T17:44:15.876095+00:00",
+      "usage": {
+        "promptTokenCount": 7013,
+        "candidatesTokenCount": 676,
+        "totalTokenCount": 7689,
+        "cachedContentTokenCount": 4036,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7013
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4036
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/audio/DeepgramStreamingSTT.ts",
+      "status": "COMPLETE",
+      "sha256": "c88c95ec48597c9b185bd31c8b0348d141779b4877bf353ca2eec45b916a657e",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.md",
+      "reviewed_at": "2026-12-16T17:44:22.527786+00:00",
+      "usage": {
+        "promptTokenCount": 39154,
+        "candidatesTokenCount": 968,
+        "totalTokenCount": 40122,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 39154
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
+      "status": "COMPLETE",
+      "sha256": "689c9127e936f842ee50f7d5a7ef30cd769bc5458b5b6fe5fe510ec46ffd046a",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__ElevenLabsStreamingSTT.ts.md",
+      "reviewed_at": "2026-12-16T17:44:23.659666+00:00",
+      "usage": {
+        "promptTokenCount": 41483,
+        "candidatesTokenCount": 1147,
+        "totalTokenCount": 42630,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 41483
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
     }
   ]
 }
