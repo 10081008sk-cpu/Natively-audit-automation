@@ -6,6 +6,7 @@
     "electron/CropperWindowHelper.ts",
     "electron/DonationManager.ts",
     "electron/EnterpriseArchitecture.ts",
+    "electron/IntelligenceEngine.ts",
     "electron/IntelligenceManager.ts",
     "electron/IntentClassifier.ts",
     "electron/ai-engine.ts",
@@ -52,7 +53,11 @@
     "electron/config/languages.ts",
     "electron/db/DatabaseManager.ts",
     "electron/db/seedDemo.ts",
-    "electron/db/test-db.ts"
+    "electron/db/test-db.ts",
+    "electron/live-interview/AudioPipeline.ts",
+    "electron/live-interview/CodeExecutor.ts",
+    "electron/live-interview/capture.py",
+    "electron/live-interview/captureWorker.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -473,11 +478,45 @@
       "completed_at": "2026-12-16T18:42:18.735369+00:00"
     },
     "electron/IntelligenceEngine.ts": {
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T18:51:40.483041+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T18:50:11.273141+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__IntelligenceEngine.ts.md",
+      "completed_at": "2026-12-16T18:51:38.060456+00:00"
+    },
+    "electron/live-interview/CodeExecutor.ts": {
       "attempts": 1,
-      "last_attempt_at": "2026-12-16T18:45:11.273135+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-16T18:50:11.273141+00:00"
+      "last_attempt_at": "2026-12-16T18:51:40.482985+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__CodeExecutor.ts.md",
+      "completed_at": "2026-12-16T18:51:33.866620+00:00"
+    },
+    "electron/live-interview/capture.py": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:51:40.483030+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__capture.py.md",
+      "completed_at": "2026-12-16T18:51:36.670394+00:00"
+    },
+    "electron/live-interview/AudioPipeline.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:51:40.483050+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__AudioPipeline.ts.md",
+      "completed_at": "2026-12-16T18:51:39.168366+00:00"
+    },
+    "electron/live-interview/captureWorker.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:51:40.483057+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__captureWorker.ts.md",
+      "completed_at": "2026-12-16T18:51:40.482275+00:00"
     }
   },
   "success_timestamps": [
@@ -531,29 +570,29 @@
     "2026-12-16T18:35:56.173940+00:00",
     "2026-12-16T18:41:41.216257+00:00",
     "2026-12-16T18:42:13.541138+00:00",
-    "2026-12-16T18:42:18.735369+00:00"
+    "2026-12-16T18:42:18.735369+00:00",
+    "2026-12-16T18:51:33.866620+00:00",
+    "2026-12-16T18:51:36.670394+00:00",
+    "2026-12-16T18:51:38.060456+00:00",
+    "2026-12-16T18:51:39.168366+00:00",
+    "2026-12-16T18:51:40.482275+00:00"
   ],
-  "last_run_at": "2026-12-16T18:45:11.308835+00:00",
+  "last_run_at": "2026-12-16T18:51:40.503580+00:00",
   "last_batch": [
     {
-      "path": "electron/ipcHandlers.ts",
-      "status": "FAILED_PERMANENT",
-      "reason": "file exceeds 90k characters; chunked review required"
-    },
-    {
-      "path": "electron/IntelligenceManager.ts",
+      "path": "electron/live-interview/CodeExecutor.ts",
       "status": "COMPLETE",
-      "sha256": "930a68f05f759d774cca2e080e34c11306a0f3620286a6682d3d83c63813f7dd",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__IntelligenceManager.ts.md",
-      "reviewed_at": "2026-12-16T18:41:41.216257+00:00",
+      "sha256": "4148945308373de433c798757ed64a880cd6a2bf81ac2b0a03a539fb79db0a8c",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__CodeExecutor.ts.md",
+      "reviewed_at": "2026-12-16T18:51:33.866620+00:00",
       "usage": {
-        "promptTokenCount": 38009,
-        "candidatesTokenCount": 850,
-        "totalTokenCount": 38859,
+        "promptTokenCount": 18347,
+        "candidatesTokenCount": 1168,
+        "totalTokenCount": 19515,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 38009
+            "tokenCount": 18347
           }
         ],
         "serviceTier": "standard"
@@ -561,39 +600,19 @@
       "reason": ""
     },
     {
-      "path": "electron/IntentClassifier.ts",
+      "path": "electron/live-interview/capture.py",
       "status": "COMPLETE",
-      "sha256": "158c2ce72363f2920f8204db11934fc30bf2a2cfecce7b1503237e9a39986cdd",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__IntentClassifier.ts.md",
-      "reviewed_at": "2026-12-16T18:42:13.541138+00:00",
+      "sha256": "6f153ecbb11159219af5d0166eb47b15d36e133cd2ede31c62edc6cb93a5403e",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__capture.py.md",
+      "reviewed_at": "2026-12-16T18:51:36.670394+00:00",
       "usage": {
-        "promptTokenCount": 25386,
-        "candidatesTokenCount": 635,
-        "totalTokenCount": 26021,
+        "promptTokenCount": 33997,
+        "candidatesTokenCount": 733,
+        "totalTokenCount": 34730,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 25386
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
-      "path": "electron/EnterpriseArchitecture.ts",
-      "status": "COMPLETE",
-      "sha256": "7dd3350c178d94dba46a40573dd9b3620996e95ad87ccd461a332931e3dc5bb2",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__EnterpriseArchitecture.ts.md",
-      "reviewed_at": "2026-12-16T18:42:18.735369+00:00",
-      "usage": {
-        "promptTokenCount": 57761,
-        "candidatesTokenCount": 1447,
-        "totalTokenCount": 59208,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 57761
+            "tokenCount": 33997
           }
         ],
         "serviceTier": "standard"
@@ -602,8 +621,70 @@
     },
     {
       "path": "electron/IntelligenceEngine.ts",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "status": "COMPLETE",
+      "sha256": "76260ea4d03a34fc7eb87c1d5df2fcc2ef1fea26d7d3ebcc0805f4bb1e94b431",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__IntelligenceEngine.ts.md",
+      "reviewed_at": "2026-12-16T18:51:38.060456+00:00",
+      "usage": {
+        "promptTokenCount": 33513,
+        "candidatesTokenCount": 956,
+        "totalTokenCount": 34469,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 33513
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/live-interview/AudioPipeline.ts",
+      "status": "COMPLETE",
+      "sha256": "cf84849f21a094f76d8a8e52c7cab040fe9100a4c790407f90d270f2a8b8c78c",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__AudioPipeline.ts.md",
+      "reviewed_at": "2026-12-16T18:51:39.168366+00:00",
+      "usage": {
+        "promptTokenCount": 32089,
+        "candidatesTokenCount": 998,
+        "totalTokenCount": 33087,
+        "cachedContentTokenCount": 28579,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 32089
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 28579
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/live-interview/captureWorker.ts",
+      "status": "COMPLETE",
+      "sha256": "ca03fc18b3e8aecc6f7030d41a02e3f76c180515cc268692760578affe094e03",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__live-interview__captureWorker.ts.md",
+      "reviewed_at": "2026-12-16T18:51:40.482275+00:00",
+      "usage": {
+        "promptTokenCount": 13549,
+        "candidatesTokenCount": 1125,
+        "totalTokenCount": 14674,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 13549
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
     }
   ]
 }
