@@ -136,8 +136,8 @@ jobs:
 
       - name: Validate audit scripts compile and queue tests
         run: |
-          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py tests/test_review_queue.py
-          python -m unittest discover -s tests -p "test_review_queue.py"
+          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py tests/test_review_queue.py tests/test_ai_semantic_review.py
+          python -m unittest discover -s tests
 
       - name: Run bounded inventory and legacy static scan
         env:
