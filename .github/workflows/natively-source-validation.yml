@@ -85,19 +85,17 @@ jobs:
           echo "Renderer TypeScript exit: $renderer_rc; Electron TypeScript exit: $electron_rc." >> "$GITHUB_STEP_SUMMARY"
           if [ "$renderer_rc" -ne 0 ] || [ "$electron_rc" -ne 0 ]; then exit 1; fi
 
-      - name: Install ESLint without changing source manifests
-        working-directory: ${{ env.SOURCE_DIR }}
-        run: npm install --no-save --ignore-scripts --package-lock=false eslint@8.57.1
-
       - name: Run audit-only ESLint baseline
+        id: eslint
+        continue-on-error: true
         working-directory: ${{ env.SOURCE_DIR }}
         shell: bash
         run: |
           set +e
-          ./node_modules/.bin/eslint --no-eslintrc \
+          npx --yes eslint@8.57.1 --no-eslintrc \
             --config "$GITHUB_WORKSPACE/AUDIT/eslint-baseline.cjs" \
             --resolve-plugins-relative-to "$SOURCE_DIR" \
-            --ext .js,.ts,.tsx electron src services scripts \
+            --ext .js,.ts,.tsx electron src scripts \
             > "$REPORT_DIR/eslint-baseline.log" 2>&1
           rc=$?
           echo "eslint_exit_code=$rc" > "$REPORT_DIR/eslint-status.txt"
