@@ -2,6 +2,7 @@
   "schema": 2,
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
   "completed": [
+    "electron/ConversationStateManager.ts",
     "electron/ai-engine.ts",
     "electron/audio/AudioDevices.ts",
     "electron/audio/DeepgramStreamingSTT.ts",
@@ -39,7 +40,11 @@
     "electron/audio/whisper/types.ts",
     "electron/audio/whisper/vadProcessor.ts",
     "electron/audio/whisper/whisperWorker -  backup3.ts",
-    "electron/audio/whisper/whisperWorker - Backup.ts"
+    "electron/audio/whisper/whisperWorker - Backup.ts",
+    "electron/audio/whisper/whisperWorker - Backup2.ts",
+    "electron/audio/whisper/whisperWorker.ts",
+    "electron/config/constants.ts",
+    "electron/config/languages.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -347,6 +352,46 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker_-_Backup.ts.md",
       "completed_at": "2026-12-16T18:25:01.399901+00:00"
+    },
+    "electron/config/languages.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:32:03.608290+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__config__languages.ts.md",
+      "completed_at": "2026-12-16T18:31:52.986706+00:00"
+    },
+    "electron/ConversationStateManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:32:03.608317+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ConversationStateManager.ts.md",
+      "completed_at": "2026-12-16T18:31:54.709507+00:00"
+    },
+    "electron/config/constants.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:32:03.608328+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__config__constants.ts.md",
+      "completed_at": "2026-12-16T18:31:58.241490+00:00"
+    },
+    "electron/audio/whisper/whisperWorker.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:32:03.608337+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker.ts.md",
+      "completed_at": "2026-12-16T18:31:58.985789+00:00"
+    },
+    "electron/audio/whisper/whisperWorker - Backup2.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:32:03.608345+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker_-_Backup2.ts.md",
+      "completed_at": "2026-12-16T18:32:03.607582+00:00"
     }
   },
   "success_timestamps": [
@@ -387,24 +432,29 @@
     "2026-12-16T18:24:26.924696+00:00",
     "2026-12-16T18:24:27.526006+00:00",
     "2026-12-16T18:24:28.159000+00:00",
-    "2026-12-16T18:25:01.399901+00:00"
+    "2026-12-16T18:25:01.399901+00:00",
+    "2026-12-16T18:31:52.986706+00:00",
+    "2026-12-16T18:31:54.709507+00:00",
+    "2026-12-16T18:31:58.241490+00:00",
+    "2026-12-16T18:31:58.985789+00:00",
+    "2026-12-16T18:32:03.607582+00:00"
   ],
-  "last_run_at": "2026-12-16T18:25:01.437991+00:00",
+  "last_run_at": "2026-12-16T18:32:03.643647+00:00",
   "last_batch": [
     {
-      "path": "electron/audio/whisper/types.ts",
+      "path": "electron/config/languages.ts",
       "status": "COMPLETE",
-      "sha256": "7558a8f3659992fa5de153aaab3622184e0f2bcdbd42c06f888e724115d62f01",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__types.ts.md",
-      "reviewed_at": "2026-12-16T18:24:20.787481+00:00",
+      "sha256": "97074a58536816bf0784535bea806fb784a51d0dec3dbd5f78092ba7b5119fd3",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__config__languages.ts.md",
+      "reviewed_at": "2026-12-16T18:31:52.986706+00:00",
       "usage": {
-        "promptTokenCount": 1358,
-        "candidatesTokenCount": 291,
-        "totalTokenCount": 1649,
+        "promptTokenCount": 1660,
+        "candidatesTokenCount": 415,
+        "totalTokenCount": 2075,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 1358
+            "tokenCount": 1660
           }
         ],
         "serviceTier": "standard"
@@ -412,19 +462,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/whisper/transcript_stabilizer.py",
+      "path": "electron/ConversationStateManager.ts",
       "status": "COMPLETE",
-      "sha256": "858260370641838a97bb198120da1e04472e685af0af72f647786b7c6eecfc34",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__transcript_stabilizer.py.md",
-      "reviewed_at": "2026-12-16T18:24:26.924696+00:00",
+      "sha256": "cc64ed04578e493c7b47ff6fe3ce01bdd70316cf9d4eedbe745609b7c0ba151e",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ConversationStateManager.ts.md",
+      "reviewed_at": "2026-12-16T18:31:54.709507+00:00",
       "usage": {
-        "promptTokenCount": 29223,
-        "candidatesTokenCount": 690,
-        "totalTokenCount": 29913,
+        "promptTokenCount": 12608,
+        "candidatesTokenCount": 582,
+        "totalTokenCount": 13190,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 29223
+            "tokenCount": 12608
           }
         ],
         "serviceTier": "standard"
@@ -432,19 +482,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/whisper/vadProcessor.ts",
+      "path": "electron/config/constants.ts",
       "status": "COMPLETE",
-      "sha256": "5f13f3f2c089b3292624aabd5a190495b7996ca0c64009ed9feaddf08bb5a845",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__vadProcessor.ts.md",
-      "reviewed_at": "2026-12-16T18:24:27.526006+00:00",
+      "sha256": "99b9df5e91d8230b6f9c3b60d59e3522db7ba60952495a83c7a1f8953523dbd8",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__config__constants.ts.md",
+      "reviewed_at": "2026-12-16T18:31:58.241490+00:00",
       "usage": {
-        "promptTokenCount": 31837,
-        "candidatesTokenCount": 865,
-        "totalTokenCount": 32702,
+        "promptTokenCount": 505,
+        "candidatesTokenCount": 501,
+        "totalTokenCount": 1006,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 31837
+            "tokenCount": 505
           }
         ],
         "serviceTier": "standard"
@@ -452,19 +502,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/whisper/whisperWorker -  backup3.ts",
+      "path": "electron/audio/whisper/whisperWorker.ts",
       "status": "COMPLETE",
-      "sha256": "3567ae4b97933eb246ede47db482b60b24ebb13390d7adc2786c463a8a28ea80",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker_-_backup3.ts.md",
-      "reviewed_at": "2026-12-16T18:24:28.159000+00:00",
+      "sha256": "709cfa8655fa2bc4f4bc2290537279258ef82eab6eae0e000388657b5633d11e",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker.ts.md",
+      "reviewed_at": "2026-12-16T18:31:58.985789+00:00",
       "usage": {
-        "promptTokenCount": 20817,
-        "candidatesTokenCount": 950,
-        "totalTokenCount": 21767,
+        "promptTokenCount": 27186,
+        "candidatesTokenCount": 1064,
+        "totalTokenCount": 28250,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 20817
+            "tokenCount": 27186
           }
         ],
         "serviceTier": "standard"
@@ -472,19 +522,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/whisper/whisperWorker - Backup.ts",
+      "path": "electron/audio/whisper/whisperWorker - Backup2.ts",
       "status": "COMPLETE",
-      "sha256": "06334df7df31c141e56bffa69121b00eebe70a374753e668c649439940a03324",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker_-_Backup.ts.md",
-      "reviewed_at": "2026-12-16T18:25:01.399901+00:00",
+      "sha256": "fbf0440f772ab20c1868daf4a0277a7e95096bb839125eb1d6c7168d51c5e050",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker_-_Backup2.ts.md",
+      "reviewed_at": "2026-12-16T18:32:03.607582+00:00",
       "usage": {
-        "promptTokenCount": 22283,
-        "candidatesTokenCount": 1286,
-        "totalTokenCount": 23569,
+        "promptTokenCount": 23805,
+        "candidatesTokenCount": 1576,
+        "totalTokenCount": 25381,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 22283
+            "tokenCount": 23805
           }
         ],
         "serviceTier": "standard"

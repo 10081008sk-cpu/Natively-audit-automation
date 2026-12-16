@@ -2,12 +2,12 @@
 
 - Source baseline: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Manifest records queued: 2922
-- Evidence-backed completed dispositions: 35
-- Pending semantic/format/human review: 2887
+- Evidence-backed completed dispositions: 40
+- Pending semantic/format/human review: 2882
 
 ## Priority counts
 
-- P0: 381
+- P0: 376
 - P1: 134
 - P2: 29
 - P3: 2343
