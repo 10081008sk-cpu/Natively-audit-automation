@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "AUDIT/FILE_AUDIT_MANIFEST.csv"
 ATTESTATIONS = ROOT / "AUDIT/REVIEW_AREA_ATTESTATIONS.json"
 AST_STATE = ROOT / "state/ast_architecture_state.json"
+ARCH_STATE = ROOT / "state/architecture_evidence_state.json"
 FORMAT_STATE = ROOT / "state/deep_format_review_state.json"
 AREA_ASSESSMENTS = ROOT / "AUDIT/REVIEW_AREA_ASSESSMENTS"
 REPORT = ROOT / "AUDIT/REVIEW_AREA_COVERAGE.json"
@@ -22,62 +23,62 @@ TRACKER = ROOT / "AUDIT/MASTER_AUDIT_TRACKER.md"
 AREAS = {
     "electron_main_preload_browserwindow": {
         "description": "Electron main/preload, BrowserWindow, webContents, navigation and isolation boundaries",
-        "paths": [r"(^|/)(main|preload)(\.|/)", r"browserwindow", r"window", r"launcher", r"overlay"],
-        "markers": ["BrowserWindow", "webContents", "contextIsolation", "nodeIntegration"],
+        "paths": [r"^electron/(?:main|preload)(?:\.|/)", r"^electron/.*(?:window|overlay|launcher|browserwindow|webcontents).*"],
+        "markers": ["electron", "BrowserWindow", "webContents", "contextBridge"],
     },
     "ipc_authorization_validation": {
         "description": "IPC channel registration, sender authorization, payload validation and bridge exposure",
-        "paths": [r"ipc", r"safe.?ipc", r"preload", r"electron/main"],
-        "markers": ["ipcMain", "ipcRenderer"],
+        "paths": [r"^electron/.*(?:ipc|preload|main|safeipc).*", r"(?:^|/)(?:ipc|safeipc|ipchandlers?)(?:\.|/|$)"],
+        "markers": [],
     },
     "filesystem_path_symlink_deletion": {
         "description": "Filesystem boundaries, path traversal, symlinks, deletion, screenshot and archive handling",
-        "paths": [r"file", r"path", r"storage", r"screenshot", r"download", r"curl", r"archive", r"fs"],
+        "paths": [r"(?:^|/)(?:file|filesystem|storage|screenshot|download|archive|path)[^/]*(?:/|$)", r"(?:^|/)(?:fileutils|pathutils|filemanager)[^/]*"],
         "markers": ["filesystem", "path_handling"],
     },
     "process_execution_command_injection": {
         "description": "Child-process execution, shell commands, argument construction and command injection",
-        "paths": [r"process", r"exec", r"spawn", r"shell", r"command", r"curl", r"ffmpeg", r"native"],
+        "paths": [r"(?:^|/)(?:process|child_process|shell|command|execution|curl|ffmpeg|nativemoduleloader)[^/]*(?:/|$)"],
         "markers": ["process_execution"],
     },
     "network_provider_ssrf_tls_secrets": {
         "description": "Provider networking, URL validation, SSRF, TLS, redirects, credentials and secret handling",
-        "paths": [r"provider", r"network", r"http", r"fetch", r"api", r"llm", r"gemini", r"groq", r"openai", r"claude", r"browser"],
+        "paths": [r"(?:^|/)(?:provider|providers|network|http|https|fetch|api|llm|gemini|groq|openai|claude|browser)[^/]*(?:/|$)"],
         "markers": ["network"],
     },
     "authentication_licensing_entitlements": {
         "description": "Authentication, licensing, premium entitlements, subscriptions and authorization bypass",
-        "paths": [r"auth", r"license", r"premium", r"entitlement", r"billing", r"subscription", r"payment"],
+        "paths": [r"(?:^|/)(?:auth|license|licensing|entitlement|premium|billing|subscription|payment|trial)[^/]*(?:/|$)"],
         "markers": [],
     },
     "audio_stt_models_native_binaries": {
         "description": "Audio capture, STT providers, local models, native modules, Rust and binary loading",
-        "paths": [r"audio", r"stt", r"whisper", r"sherpa", r"model", r"native", r"\.rs$", r"\.node$"],
+        "paths": [r"(?:^|/)(?:audio|stt|speech|whisper|sherpa|microphone|transcription|recording|nativemodule)[^/]*(?:/|$)", r"\.rs$", r"\.node$"],
         "markers": [],
     },
     "dependencies_supply_chain": {
         "description": "Dependency manifests/lockfiles, install scripts, native dependencies and supply-chain exposure",
-        "paths": [r"(^|/)(package\.json|package-lock\.json|pnpm-lock|yarn\.lock|cargo\.toml|cargo\.lock)$", r"electron-builder", r"dependency", r"\.github/workflows"],
+        "paths": [r"(^|/)(?:package\.json|package-lock\.json|pnpm-lock\.yaml|yarn\.lock|cargo\.toml|cargo\.lock)$", r"(^|/)\.github/workflows/", r"(?:^|/)(?:scripts|dependencies)(?:/|$)", r"electron-builder"],
         "markers": [],
     },
     "cross_file_architecture_call_graph": {
         "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
-        "paths": [r"\.ts$", r"\.tsx$", r"\.js$", r"\.jsx$", r"\.rs$", r"\.py$"],
+        "paths": [r"\.(?:ts|tsx|js|jsx|mjs|cjs|rs|py)$"],
         "markers": [],
     },
     "build_test_packaging_release": {
         "description": "Build configuration, packaging, signing, release workflows and distributable integrity",
-        "paths": [r"vite", r"electron-builder", r"build", r"packag", r"release", r"\.github/workflows", r"(^|/)scripts/"],
+        "paths": [r"(?:^|/)(?:scripts|\.github/workflows|tests?|build|release|packaging)(?:/|$)", r"(?:vite|electron-builder|webpack|rollup|tsconfig|package\.json)"],
         "markers": [],
     },
     "privacy_data_retention_logging": {
         "description": "Privacy, telemetry, logs, redaction, transcripts, local storage and data retention",
-        "paths": [r"privacy", r"log", r"telemetry", r"analytics", r"retention", r"cache", r"history", r"transcript", r"record"],
+        "paths": [r"(?:^|/)(?:privacy|logging|logger|log|telemetry|analytics|retention|cache|history|transcript|recording|storage)[^/]*(?:/|$)"],
         "markers": [],
     },
     "regression_validation": {
         "description": "Unit/integration/e2e tests, regression fixtures, CI checks and validation evidence",
-        "paths": [r"(^|/)tests?/", r"\.test\.", r"\.spec\.", r"fixture", r"workflow", r"(^|/)scripts/"],
+        "paths": [r"(?:^|/)(?:tests?|fixtures?|e2e|integration|unit|regression|\.github/workflows|scripts)(?:/|$)", r"\.(?:test|spec)\."],
         "markers": [],
     },
 }
@@ -92,8 +93,10 @@ def main() -> None:
     with MANIFEST.open(newline="", encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
     ast = load_json(AST_STATE)
+    arch_state = load_json(ARCH_STATE)
     fmt = load_json(FORMAT_STATE)
     ast_records = ast.get("records", {})
+    arch_records = arch_state.get("records", {})
     format_records = fmt.get("records", {})
     attestations = load_json(ATTESTATIONS).get("attestations", {})
     results = {}
@@ -104,12 +107,18 @@ def main() -> None:
             rel = row.get("path", "")
             path_match = any(p.search(rel) for p in patterns)
             ast_record = ast_records.get(rel, {})
+            arch_record = arch_records.get(rel, {})
+            arch_markers = set(arch_record.get("sensitive_api_markers", []))
+            ast_api_text = " ".join(str(x.get("api", "")) for x in ast_record.get("sensitive_api_references", []))
             marker_match = any(
-                marker.lower() in str(ast_record).lower()
+                marker in arch_markers or marker.lower() in ast_api_text.lower()
                 for marker in spec["markers"]
             ) if spec["markers"] else False
+            ipc_match = bool(ast_record.get("ipc_references"))
             if area == "electron_main_preload_browserwindow":
                 path_match = path_match or rel in {"electron/main.ts", "electron/preload.ts"}
+            if area == "ipc_authorization_validation" and ipc_match:
+                path_match = True
             if path_match or marker_match:
                 disposition = row.get("audit_disposition", "")
                 evidence = row.get("audit_evidence", "")
