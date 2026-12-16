@@ -4,22 +4,22 @@
 - Branch: source-audit-NativelyTrial-1
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Total inventory paths: 2922
-- Current inventory-cycle progress: 2000 / 2922 (68.4%)
-- Static-reviewed and hash-verified (cumulative status): 1445
-- Blocked from text scanning and hash-verified: 555
-- Pending revalidation: 922
+- Current inventory-cycle progress: 2200 / 2922 (75.3%)
+- Static-reviewed and hash-verified (cumulative status): 1447
+- Blocked from text scanning and hash-verified: 753
+- Pending revalidation: 722
 - Not started: 0
-- Last batch: 1600–2000
-- Last run (UTC): 2026-12-16T12:06:00.691818+00:00
+- Last batch: 2000–2200
+- Last run (UTC): 2026-12-16T12:11:20.903896+00:00
 - Inventory cycle complete: False
 - Heuristic indicators: 0
 
 ## Status counts
 
-- BLOCKED_NON_UTF8: 506
-- BLOCKED_OVERSIZE: 49
-- PENDING_REVALIDATION: 922
-- STATIC_REVIEWED: 1445
+- BLOCKED_NON_UTF8: 679
+- BLOCKED_OVERSIZE: 74
+- PENDING_REVALIDATION: 722
+- STATIC_REVIEWED: 1447
 
 ## Audit interpretation
 
@@ -33,15 +33,15 @@ A completed inventory cycle does not mean the full source-code audit is complete
 
 ## Format-aware inspection
 
-- Blocked files in scope: 555
-- Inspected in this cycle: 528 / 555
-- Current batch cursor: 528 / 555
+- Blocked files in scope: 753
+- Inspected in this cycle: 628 / 753
+- Current batch cursor: 628 / 753
 - Inspection complete: False
 - This stage identifies formats and extracts limited metadata; it does not mark files AUDITED.
 
 ### Format inspection statuses
 
-- FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 202
+- FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 302
 - FORMAT_IDENTIFIED_METADATA_ONLY: 22
 - FORMAT_UNRESOLVED: 304
 
@@ -52,7 +52,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 1160
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T12:06:00.969766+00:00
+- Last run (UTC): 2026-12-16T12:11:21.368951+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -65,6 +65,6 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Candidate cross-file call edges: 1893
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
-- Last batch processed: 67
-- Last run (UTC): 2026-12-16T12:06:01.114971+00:00
+- Last batch processed: 0
+- Last run (UTC): 2026-12-16T12:11:21.490589+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
