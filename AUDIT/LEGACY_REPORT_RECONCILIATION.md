@@ -21,10 +21,10 @@ This reconciliation covers the six historical reports in `10081008sk-cpu/nativel
 ## Historical path reconciliation
 
 - **78 distinct historical path references** were captured from the six requested reports.
-- **67** resolve to paths in the current 2,922-path source manifest.
-- **11** are outside the current source manifest: four dependency metadata references, four generated/preload build references, and three backup/glob references. These are retained as `NEEDS_REVALIDATION`, not silently discarded.
+- **69** resolve to paths in the current 2,922-path source manifest.
+- **9** are outside the current source manifest: four dependency metadata references, two generated JavaScript references, two preload build references, and one backup glob reference. These are retained as `NEEDS_REVALIDATION`, not silently discarded. The two concrete backup source files do exist in the current manifest.
 - **17** have a historical SHA-256 that exactly matches the current manifest and are marked `HISTORICAL_REVIEW_VERIFIED`.
-- **61** are marked `NEEDS_REVALIDATION`: 50 current-manifest paths without comparable historical hashes, one current-manifest path with a hash mismatch, and 11 out-of-manifest references.
+- **61** are marked `NEEDS_REVALIDATION`: 52 current-manifest paths (51 without comparable historical hashes and one with a hash mismatch), plus 9 out-of-manifest references.
 - One additional reference, `preload/index.js`, is ambiguous between `native-module/index.js` and `worker-script/node/index.js`; it is recorded separately and excluded from the 78 until its intended target is established.
 - Dependency package paths under `node_modules/` are not application source. They are included as report references for the separate dependency/SBOM review.
 
