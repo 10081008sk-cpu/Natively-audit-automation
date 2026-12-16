@@ -174,7 +174,7 @@ jobs:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
           SEMANTIC_BATCH_SIZE: "5"
           SEMANTIC_WORKERS: "5"
           SEMANTIC_MAX_RETRIES: "4"
