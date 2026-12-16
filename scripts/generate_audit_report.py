@@ -16,6 +16,7 @@ METRICS = ROOT / "reports/semantic_review_metrics.json"
 FORMAT_STATE = ROOT / "state/format_aware_state.json"
 DEEP_FORMAT_STATE = ROOT / "state/deep_format_review_state.json"
 AST_STATE = ROOT / "state/ast_architecture_state.json"
+HISTORICAL = ROOT / "AUDIT/HISTORICAL_REVIEW_RECONCILIATION.json"
 ARCH = ROOT / "reports/architecture_evidence.json"
 DEEP_STATIC = ROOT / "reports/deep_static_findings.json"
 REPORT_JSON = ROOT / "AUDIT/FINAL_AUDIT_REPORT.json"
@@ -87,6 +88,7 @@ def main() -> None:
     format_state = load(FORMAT_STATE)
     deep_format = load(DEEP_FORMAT_STATE)
     ast_state = load(AST_STATE)
+    historical = load(HISTORICAL)
     architecture = load(ARCH)
     deep_static = load(DEEP_STATIC)
     findings, parsed_reviews, skipped_reviews = read_ai_findings(rows)
@@ -139,6 +141,14 @@ def main() -> None:
             "ast_parsed_files": ast_state.get("parsed_files", 0),
             "ast_pending_files": ast_state.get("pending_files", 0),
             "ast_status_counts": dict(ast_status_counts),
+        },
+        "historical_review_reconciliation": {
+            "reports_available": sum(1 for item in historical.get("reports", []) if item.get("status") == "AVAILABLE_HISTORICAL_ONLY"),
+            "reports_expected": len(historical.get("reports", [])),
+            "hash_matches_current_source": historical.get("file_hash_evidence_counts", {}).get("HASH_MATCH_CURRENT_SOURCE", 0),
+            "hash_mismatches_stale": historical.get("file_hash_evidence_counts", {}).get("HASH_MISMATCH_STALE_EVIDENCE", 0),
+            "paths_not_in_current_manifest": historical.get("file_hash_evidence_counts", {}).get("NOT_IN_CURRENT_MANIFEST", 0),
+            "natively_import_report_status": historical.get("natively_import_report_status", "NOT_RECONCILED"),
         },
         "review_area_coverage": {
             "areas_with_complete_candidate_file_evidence": areas.get("areas_with_complete_file_evidence", 0),
@@ -217,6 +227,14 @@ def main() -> None:
         "- Lexically mapped text files: " + str(architecture.get("mapped_files", 0)),
         "- AST-parsed JS/TS files: " + str(ast_state.get("parsed_files", 0)) + "/" + str(ast_state.get("eligible_files", 0)),
         "- AST files pending: " + str(ast_state.get("pending_files", 0)),
+        "",
+        "## Historical module evidence",
+        "",
+        "- Historical module reports available: " + str(report["historical_review_reconciliation"]["reports_available"]) + "/" + str(report["historical_review_reconciliation"]["reports_expected"]),
+        "- Historical per-file hashes matching current source: " + str(report["historical_review_reconciliation"]["hash_matches_current_source"]),
+        "- Historical per-file hashes stale/mismatched: " + str(report["historical_review_reconciliation"]["hash_mismatches_stale"]),
+        "- NATIVELY_IMPORT_REPORT.md: " + report["historical_review_reconciliation"]["natively_import_report_status"],
+        "- Historical matches are not counted as current AI reviews or sign-offs.",
         "",
         "## Twelve security and architecture review areas",
         "",
