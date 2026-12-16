@@ -192,22 +192,87 @@ DONE,electron/services/dynamic-actions/DynamicAction.ts,e28476ffbeb21698f44a8eaa
 DONE,electron/services/dynamic-actions/DynamicActionDetector.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,235927b2be96afefd540a600b71b91d999cb6af765a186b25c59aaa9a9a3446f,15281,352,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionDetector.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/services/dynamic-actions/DynamicActionEngine.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,702e9d30f6105301b2c2099d5e83b938da3252e40428189a26a0b0d4ed7f4b32,3470,104,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionEngine.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/services/dynamic-actions/DynamicActionStore.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,092004f0b6a83467950fc702b38931ed0c949b15f60c74f558af0dd8a3c420ef,2296,72,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionStore.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,electron/services/ImeDetector.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf,3307,81,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__services__ImeDetector.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,electron/services/InstallPingManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489,6516,183,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__services__InstallPingManager.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,electron/services/KeybindManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b,24147,519,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__services__KeybindManager.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,electron/services/ModeContextRetriever.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ffe3e341e2b529e4b90a1e6f03bebdebe2e253c69bc686b196f15cd8caf0a322,10206,252,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__services__ModeContextRetriever.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,electron/services/modes/ModeHybridRetriever.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,3c013bf6389b2972810348cb2051861073d8422dedc8ee42637824245103e3a8,29045,754,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__services__modes__ModeHybridRetriever.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,electron/services/ModesManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,417ec85b25841abc2f83499f6adc10507051e7ea43a79c2aba86e1d6bf41ea32,23740,543,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__services__ModesManager.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 P0,electron/services/__tests__/RedactForLog.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,1cd3632fb3da20b9c1b511f64ec3cf31630fc9933d28e197bfe2afff749ea9f0,4449,107,STATIC_REVIEWED,,,FAILED_PERMANENT,SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini
 P0,electron/services/__tests__/TelemetryService.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f,6278,164,STATIC_REVIEWED,,,FAILED_PERMANENT,SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini
 P0,electron/services/CodexCliService.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949,15572,421,STATIC_REVIEWED,,,FAILED_PERMANENT,'bool' object is not iterable
 P0,electron/services/ErrorNotificationService.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb,9727,341,STATIC_REVIEWED,,,FAILED_PERMANENT,'bool' object is not iterable
-P0,electron/services/ImeDetector.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf,3307,81,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/InstallPingManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489,6516,183,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/KeybindManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b,24147,519,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/KnowledgeBaseService.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc,10815,413,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/LastPromptOutputWriter.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d,5073,139,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/ModeContextRetriever.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ffe3e341e2b529e4b90a1e6f03bebdebe2e253c69bc686b196f15cd8caf0a322,10206,252,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/ModelVersionManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9,46174,1210,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/modes/ModeHybridRetriever.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,3c013bf6389b2972810348cb2051861073d8422dedc8ee42637824245103e3a8,29045,754,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/ModesManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,417ec85b25841abc2f83499f6adc10507051e7ea43a79c2aba86e1d6bf41ea32,23740,543,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/OllamaManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,39eea9449902db839e05e9c1239238871682dd6e9b70b3afb468a762cecd1d4a,6082,163,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/phoneMirrorClient.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,872e261b7cb8fdaea9240754280f757907e49b60a2f3abb4b81e786e9363a994,41252,842,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P0,electron/services/PhoneMirrorService.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,543472852715dbf690577eadeb76e118db853bb1a238c2a9bc2690ec34ab7a09,19396,562,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
+P0,electron/services/KnowledgeBaseService.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc,10815,413,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 503: {
+  ""error"": {
+    ""code"": 503,
+    ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",
+    ""status"": ""UNAVAILABLE""
+  }
+}
+; retry_after=2026-12-16T21:58:07.534740+00:00"
+P0,electron/services/LastPromptOutputWriter.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d,5073,139,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 503: {
+  ""error"": {
+    ""code"": 503,
+    ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",
+    ""status"": ""UNAVAILABLE""
+  }
+}
+; retry_after=2026-12-16T21:58:07.534727+00:00"
+P0,electron/services/ModelVersionManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9,46174,1210,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h5m1.533261603s."",
+    ""status"": ""RESOURCE_EXHAUSTED"",
+    ""details"": [
+      {
+        ""@type"": ""type.googleapis.com/google.rpc.Help"",
+        ""links"": [
+          {
+            ""description"": ""Learn more about Gemini API quotas"",
+            ""url"": ""https://aistudio.google.com/docs/rate-limits""
+          }
+        ]
+      },
+      {
+        ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
+        ""viola; retry_after=2026-12-16T21:58:07.534711+00:00"
+P0,electron/services/OllamaManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,39eea9449902db839e05e9c1239238871682dd6e9b70b3afb468a762cecd1d4a,6082,163,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h4m56.515627782s."",
+    ""status"": ""RESOURCE_EXHAUSTED"",
+    ""details"": [
+      {
+        ""@type"": ""type.googleapis.com/google.rpc.Help"",
+        ""links"": [
+          {
+            ""description"": ""Learn more about Gemini API quotas"",
+            ""url"": ""https://aistudio.google.com/docs/rate-limits""
+          }
+        ]
+      },
+      {
+        ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
+        ""viol; retry_after=2026-12-16T21:58:07.534751+00:00"
+P0,electron/services/phoneMirrorClient.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,872e261b7cb8fdaea9240754280f757907e49b60a2f3abb4b81e786e9363a994,41252,842,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h4m52.472379001s."",
+    ""status"": ""RESOURCE_EXHAUSTED"",
+    ""details"": [
+      {
+        ""@type"": ""type.googleapis.com/google.rpc.Help"",
+        ""links"": [
+          {
+            ""description"": ""Learn more about Gemini API quotas"",
+            ""url"": ""https://aistudio.google.com/docs/rate-limits""
+          }
+        ]
+      },
+      {
+        ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
+        ""viol; retry_after=2026-12-16T21:58:07.534762+00:00"
+P0,electron/services/PhoneMirrorService.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,543472852715dbf690577eadeb76e118db853bb1a238c2a9bc2690ec34ab7a09,19396,562,STATIC_REVIEWED,,,FAILED_PERMANENT,'bool' object is not iterable
 P0,electron/services/post-call/PostCallWorkflow.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,b1df4cb37b150798a1e0ee0c01ee1045659982ed50e203cfd9583b2e9c57795f,8053,208,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
 P0,electron/services/RateLimiter.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,7f4dd142b7ac8c7ec436a3837cc342d52bfab0125fbf198fb026fcfa00578abe,4573,116,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
 P0,electron/services/screen/ImageHashService.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,a4734a7404d6ea6ee1715ba4c07f97a89288271b3e6db95bffebde53d216bf91,2777,72,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary

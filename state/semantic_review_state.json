@@ -132,6 +132,11 @@
     "electron/rag/vectorSearchWorker.ts",
     "electron/services/CalendarManager.ts",
     "electron/services/CredentialsManager.ts",
+    "electron/services/ImeDetector.ts",
+    "electron/services/InstallPingManager.ts",
+    "electron/services/KeybindManager.ts",
+    "electron/services/ModeContextRetriever.ts",
+    "electron/services/ModesManager.ts",
     "electron/services/__tests__/CodexCliService.test.mjs",
     "electron/services/__tests__/CredentialStorage.test.mjs",
     "electron/services/__tests__/CustomModes.test.mjs",
@@ -192,7 +197,8 @@
     "electron/services/dynamic-actions/DynamicAction.ts",
     "electron/services/dynamic-actions/DynamicActionDetector.ts",
     "electron/services/dynamic-actions/DynamicActionEngine.ts",
-    "electron/services/dynamic-actions/DynamicActionStore.ts"
+    "electron/services/dynamic-actions/DynamicActionStore.ts",
+    "electron/services/modes/ModeHybridRetriever.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -1766,6 +1772,96 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionStore.ts.md",
       "completed_at": "2026-12-16T21:45:12.315327+00:00"
+    },
+    "electron/services/ImeDetector.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534575+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__ImeDetector.ts.md",
+      "completed_at": "2026-12-16T21:51:32.300055+00:00"
+    },
+    "electron/services/InstallPingManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534630+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__InstallPingManager.ts.md",
+      "completed_at": "2026-12-16T21:51:33.093254+00:00"
+    },
+    "electron/services/ModeContextRetriever.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534645+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__ModeContextRetriever.ts.md",
+      "completed_at": "2026-12-16T21:51:34.090937+00:00"
+    },
+    "electron/services/modes/ModeHybridRetriever.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534658+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__modes__ModeHybridRetriever.ts.md",
+      "completed_at": "2026-12-16T21:51:34.264637+00:00"
+    },
+    "electron/services/PhoneMirrorService.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534669+00:00",
+      "status": "FAILED_PERMANENT",
+      "reason": "'bool' object is not iterable",
+      "retry_at": null
+    },
+    "electron/services/KeybindManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534678+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__KeybindManager.ts.md",
+      "completed_at": "2026-12-16T21:52:04.451856+00:00"
+    },
+    "electron/services/ModesManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534688+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__ModesManager.ts.md",
+      "completed_at": "2026-12-16T21:52:05.625329+00:00"
+    },
+    "electron/services/ModelVersionManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534706+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h5m1.533261603s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"viola",
+      "retry_at": "2026-12-16T21:58:07.534711+00:00"
+    },
+    "electron/services/LastPromptOutputWriter.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534725+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-16T21:58:07.534727+00:00"
+    },
+    "electron/services/KnowledgeBaseService.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534737+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-16T21:58:07.534740+00:00"
+    },
+    "electron/services/OllamaManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534749+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h4m56.515627782s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"viol",
+      "retry_at": "2026-12-16T21:58:07.534751+00:00"
+    },
+    "electron/services/phoneMirrorClient.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:55:07.534759+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h4m52.472379001s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"viol",
+      "retry_at": "2026-12-16T21:58:07.534762+00:00"
     }
   },
   "success_timestamps": [
@@ -1959,25 +2055,31 @@
     "2026-12-16T21:43:04.958325+00:00",
     "2026-12-16T21:43:06.639029+00:00",
     "2026-12-16T21:43:12.681678+00:00",
-    "2026-12-16T21:45:12.315327+00:00"
+    "2026-12-16T21:45:12.315327+00:00",
+    "2026-12-16T21:51:32.300055+00:00",
+    "2026-12-16T21:51:33.093254+00:00",
+    "2026-12-16T21:51:34.090937+00:00",
+    "2026-12-16T21:51:34.264637+00:00",
+    "2026-12-16T21:52:04.451856+00:00",
+    "2026-12-16T21:52:05.625329+00:00"
   ],
-  "last_run_at": "2026-12-16T21:45:12.354124+00:00",
+  "last_run_at": "2026-12-16T21:55:07.563910+00:00",
   "last_batch": [
     {
-      "path": "electron/services/dynamic-actions/DynamicAction.ts",
+      "path": "electron/services/ImeDetector.ts",
       "status": "COMPLETE",
-      "sha256": "a0c6fd172bf4ba596f2a5bcf54a60e2a64f1f4c2578022d7a10e2707482d88af",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicAction.ts.md",
-      "reviewed_at": "2026-12-16T21:41:33.412080+00:00",
+      "sha256": "08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__ImeDetector.ts.md",
+      "reviewed_at": "2026-12-16T21:51:32.300055+00:00",
       "usage": [
         {
-          "promptTokenCount": 593,
-          "candidatesTokenCount": 348,
-          "totalTokenCount": 941,
+          "promptTokenCount": 24060,
+          "candidatesTokenCount": 538,
+          "totalTokenCount": 24598,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 593
+              "tokenCount": 24060
             }
           ],
           "serviceTier": "standard"
@@ -1986,25 +2088,91 @@
       "reason": ""
     },
     {
-      "path": "electron/services/CodexCliService.ts",
+      "path": "electron/services/InstallPingManager.ts",
+      "status": "COMPLETE",
+      "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__InstallPingManager.ts.md",
+      "reviewed_at": "2026-12-16T21:51:33.093254+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 11907,
+          "candidatesTokenCount": 756,
+          "totalTokenCount": 12663,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 11907
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/ModeContextRetriever.ts",
+      "status": "COMPLETE",
+      "sha256": "ffe3e341e2b529e4b90a1e6f03bebdebe2e253c69bc686b196f15cd8caf0a322",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__ModeContextRetriever.ts.md",
+      "reviewed_at": "2026-12-16T21:51:34.090937+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 47691,
+          "candidatesTokenCount": 1111,
+          "totalTokenCount": 48802,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 47691
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/modes/ModeHybridRetriever.ts",
+      "status": "COMPLETE",
+      "sha256": "3c013bf6389b2972810348cb2051861073d8422dedc8ee42637824245103e3a8",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__modes__ModeHybridRetriever.ts.md",
+      "reviewed_at": "2026-12-16T21:51:34.264637+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 50930,
+          "candidatesTokenCount": 1068,
+          "totalTokenCount": 51998,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 50930
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/PhoneMirrorService.ts",
       "status": "FAILED_PERMANENT",
       "reason": "'bool' object is not iterable"
     },
     {
-      "path": "electron/services/context/ContextPacket.ts",
+      "path": "electron/services/KeybindManager.ts",
       "status": "COMPLETE",
-      "sha256": "d9020e172d6b94ea8a1ff06f9efa5807cd3fc9dbfe8fd71295bb5ec137344b26",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__ContextPacket.ts.md",
-      "reviewed_at": "2026-12-16T21:41:36.500828+00:00",
+      "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__KeybindManager.ts.md",
+      "reviewed_at": "2026-12-16T21:52:04.451856+00:00",
       "usage": [
         {
-          "promptTokenCount": 1372,
-          "candidatesTokenCount": 429,
-          "totalTokenCount": 1801,
+          "promptTokenCount": 37641,
+          "candidatesTokenCount": 930,
+          "totalTokenCount": 38571,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 1372
+              "tokenCount": 37641
             }
           ],
           "serviceTier": "standard"
@@ -2013,20 +2181,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/CredentialsManager.ts",
+      "path": "electron/services/ModesManager.ts",
       "status": "COMPLETE",
-      "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.md",
-      "reviewed_at": "2026-12-16T21:41:38.504881+00:00",
+      "sha256": "417ec85b25841abc2f83499f6adc10507051e7ea43a79c2aba86e1d6bf41ea32",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__ModesManager.ts.md",
+      "reviewed_at": "2026-12-16T21:52:05.625329+00:00",
       "usage": [
         {
-          "promptTokenCount": 36652,
-          "candidatesTokenCount": 944,
-          "totalTokenCount": 37596,
+          "promptTokenCount": 41068,
+          "candidatesTokenCount": 781,
+          "totalTokenCount": 41849,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 36652
+              "tokenCount": 41068
             }
           ],
           "serviceTier": "standard"
@@ -2035,163 +2203,29 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenUnderstandingService.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:41:39.134670+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 34117,
-          "candidatesTokenCount": 480,
-          "totalTokenCount": 34597,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 34117
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "electron/services/ModelVersionManager.ts",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h5m1.533261603s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"viola"
     },
     {
-      "path": "electron/services/dynamic-actions/DynamicActionDetector.ts",
-      "status": "COMPLETE",
-      "sha256": "235927b2be96afefd540a600b71b91d999cb6af765a186b25c59aaa9a9a3446f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionDetector.ts.md",
-      "reviewed_at": "2026-12-16T21:41:41.894749+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 14096,
-          "candidatesTokenCount": 669,
-          "totalTokenCount": 14765,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 14096
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "electron/services/LastPromptOutputWriter.ts",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     {
-      "path": "electron/services/ErrorNotificationService.ts",
-      "status": "FAILED_PERMANENT",
-      "reason": "'bool' object is not iterable"
+      "path": "electron/services/KnowledgeBaseService.ts",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     {
-      "path": "electron/services/dynamic-actions/DynamicActionEngine.ts",
-      "status": "COMPLETE",
-      "sha256": "702e9d30f6105301b2c2099d5e83b938da3252e40428189a26a0b0d4ed7f4b32",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionEngine.ts.md",
-      "reviewed_at": "2026-12-16T21:41:45.206904+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 27066,
-          "candidatesTokenCount": 720,
-          "totalTokenCount": 27786,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 27066
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "electron/services/OllamaManager.ts",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h4m56.515627782s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"viol"
     },
     {
-      "path": "electron/services/__tests__/TestDiscovery.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TestDiscovery.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:43:04.958325+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 22866,
-          "candidatesTokenCount": 643,
-          "totalTokenCount": 23509,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 22866
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/context/PromptAssembler.ts",
-      "status": "COMPLETE",
-      "sha256": "403dc2e7ddc15f4a5f8187f0102ee7400246d9e52f1e5347b95ee0e0aa11c44a",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__PromptAssembler.ts.md",
-      "reviewed_at": "2026-12-16T21:43:06.639029+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 35864,
-          "candidatesTokenCount": 1095,
-          "totalTokenCount": 36959,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 35864
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/context/TrustLevels.ts",
-      "status": "COMPLETE",
-      "sha256": "93e8957907dd33e808dabee6f4bb97bb1b765d304635842ba125ccfa78d3500f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__TrustLevels.ts.md",
-      "reviewed_at": "2026-12-16T21:43:12.681678+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 23178,
-          "candidatesTokenCount": 666,
-          "totalTokenCount": 23844,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 23178
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/dynamic-actions/DynamicActionStore.ts",
-      "status": "COMPLETE",
-      "sha256": "092004f0b6a83467950fc702b38931ed0c949b15f60c74f558af0dd8a3c420ef",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionStore.ts.md",
-      "reviewed_at": "2026-12-16T21:45:12.315327+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 14262,
-          "candidatesTokenCount": 723,
-          "totalTokenCount": 14985,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 14262
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "electron/services/phoneMirrorClient.ts",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h4m52.472379001s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"viol"
     }
   ]
 }

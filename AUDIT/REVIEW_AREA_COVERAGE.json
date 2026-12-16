@@ -1862,8 +1862,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 192,
-      "ai_pending_file_count": 206,
+      "ai_evidence_backed_file_count": 198,
+      "ai_pending_file_count": 200,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -3631,30 +3631,30 @@
           "sha256": "5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__ImeDetector.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/ImeDetector.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__InstallPingManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/InstallPingManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__KeybindManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/KeybindManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b"
         },
         {
@@ -3676,12 +3676,12 @@
           "sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__ModeContextRetriever.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/ModeContextRetriever.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "ffe3e341e2b529e4b90a1e6f03bebdebe2e253c69bc686b196f15cd8caf0a322"
         },
         {
@@ -3694,21 +3694,21 @@
           "sha256": "9f28c9950c77f39b19885a4c9470998255e9c7dff58b94ae7013f179761ae9f9"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__modes__ModeHybridRetriever.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/modes/ModeHybridRetriever.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "3c013bf6389b2972810348cb2051861073d8422dedc8ee42637824245103e3a8"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__ModesManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/ModesManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "417ec85b25841abc2f83499f6adc10507051e7ea43a79c2aba86e1d6bf41ea32"
         },
         {
@@ -5449,14 +5449,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 48.24,
+      "coverage_percent": 49.75,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 192,
-        "PENDING": 206
+        "AI_REVIEWED": 198,
+        "PENDING": 200
       },
-      "evidence_backed_file_count": 192,
-      "pending_file_count": 206,
+      "evidence_backed_file_count": 198,
+      "pending_file_count": 200,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -5672,8 +5672,8 @@
     "electron_main_preload_browserwindow": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 22,
-      "ai_pending_file_count": 16,
+      "ai_evidence_backed_file_count": 23,
+      "ai_pending_file_count": 15,
       "candidate_file_count": 38,
       "candidate_files": [
         {
@@ -5920,12 +5920,12 @@
           "sha256": "5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__KeybindManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/KeybindManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b"
         },
         {
@@ -6019,14 +6019,14 @@
           "sha256": "ee7a60f19908686610223b2667e97d6e1df61ffc06ca82c03d1e3c36b8253cc6"
         }
       ],
-      "coverage_percent": 57.89,
+      "coverage_percent": 60.53,
       "description": "Electron main/preload, BrowserWindow, webContents, navigation and isolation boundaries",
       "disposition_counts": {
-        "AI_REVIEWED": 22,
-        "PENDING": 16
+        "AI_REVIEWED": 23,
+        "PENDING": 15
       },
-      "evidence_backed_file_count": 22,
-      "pending_file_count": 16,
+      "evidence_backed_file_count": 23,
+      "pending_file_count": 15,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -6034,8 +6034,8 @@
     "filesystem_path_symlink_deletion": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 83,
-      "ai_pending_file_count": 76,
+      "ai_evidence_backed_file_count": 85,
+      "ai_pending_file_count": 74,
       "candidate_file_count": 159,
       "candidate_files": [
         {
@@ -6921,21 +6921,21 @@
           "sha256": "5cb3c129a538359d6d06f7ab2585502ba200cb3b5b14ca96ad41ec1aa37ee2fb"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__InstallPingManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/InstallPingManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__KeybindManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/KeybindManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b"
         },
         {
@@ -7470,14 +7470,14 @@
           "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c"
         }
       ],
-      "coverage_percent": 52.2,
+      "coverage_percent": 53.46,
       "description": "Filesystem boundaries, path traversal, symlinks, deletion, screenshot and archive handling",
       "disposition_counts": {
-        "AI_REVIEWED": 83,
-        "PENDING": 76
+        "AI_REVIEWED": 85,
+        "PENDING": 74
       },
-      "evidence_backed_file_count": 83,
-      "pending_file_count": 76,
+      "evidence_backed_file_count": 85,
+      "pending_file_count": 74,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -7485,8 +7485,8 @@
     "ipc_authorization_validation": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 17,
-      "ai_pending_file_count": 3,
+      "ai_evidence_backed_file_count": 18,
+      "ai_pending_file_count": 2,
       "candidate_file_count": 20,
       "candidate_files": [
         {
@@ -7643,12 +7643,12 @@
           "sha256": "59e0078c8bfed77ff2d12aaf86e5419d12785e97fb601e448f9a650ad26e00a8"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__KeybindManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/KeybindManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b"
         },
         {
@@ -7670,14 +7670,14 @@
           "sha256": "36664459c2f310f71db7e8255ea9d1353a5a0333b8c5a2e7e4f33cd852241b93"
         }
       ],
-      "coverage_percent": 85.0,
+      "coverage_percent": 90.0,
       "description": "IPC channel registration, sender authorization, payload validation and bridge exposure",
       "disposition_counts": {
-        "AI_REVIEWED": 17,
-        "PENDING": 3
+        "AI_REVIEWED": 18,
+        "PENDING": 2
       },
-      "evidence_backed_file_count": 17,
-      "pending_file_count": 3,
+      "evidence_backed_file_count": 18,
+      "pending_file_count": 2,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -7685,8 +7685,8 @@
     "network_provider_ssrf_tls_secrets": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 60,
-      "ai_pending_file_count": 34,
+      "ai_evidence_backed_file_count": 61,
+      "ai_pending_file_count": 33,
       "candidate_file_count": 94,
       "candidate_files": [
         {
@@ -8266,12 +8266,12 @@
           "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__InstallPingManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/InstallPingManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "ab86054d1c941a029a06b2803df7a67f3888e88fed93a83a40bc887b67b1e489"
         },
         {
@@ -8536,14 +8536,14 @@
           "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4"
         }
       ],
-      "coverage_percent": 63.83,
+      "coverage_percent": 64.89,
       "description": "Provider networking, URL validation, SSRF, TLS, redirects, credentials and secret handling",
       "disposition_counts": {
-        "AI_REVIEWED": 60,
-        "PENDING": 34
+        "AI_REVIEWED": 61,
+        "PENDING": 33
       },
-      "evidence_backed_file_count": 60,
-      "pending_file_count": 34,
+      "evidence_backed_file_count": 61,
+      "pending_file_count": 33,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -8724,8 +8724,8 @@
     "process_execution_command_injection": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 14,
-      "ai_pending_file_count": 19,
+      "ai_evidence_backed_file_count": 15,
+      "ai_pending_file_count": 18,
       "candidate_file_count": 33,
       "candidate_files": [
         {
@@ -8864,12 +8864,12 @@
           "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__ImeDetector.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/ImeDetector.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "08364de05a9fc39c1045d7bbe6d7cd3474383859360eab01a8332058ecd6cdcf"
         },
         {
@@ -9026,14 +9026,14 @@
           "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854"
         }
       ],
-      "coverage_percent": 42.42,
+      "coverage_percent": 45.45,
       "description": "Child-process execution, shell commands, argument construction and command injection",
       "disposition_counts": {
-        "AI_REVIEWED": 14,
-        "PENDING": 19
+        "AI_REVIEWED": 15,
+        "PENDING": 18
       },
-      "evidence_backed_file_count": 14,
-      "pending_file_count": 19,
+      "evidence_backed_file_count": 15,
+      "pending_file_count": 18,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10556,7 +10556,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 0,
-  "generated_at_utc": "2026-12-16T21:45:12.997439+00:00",
+  "generated_at_utc": "2026-12-16T21:55:08.112222+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",
