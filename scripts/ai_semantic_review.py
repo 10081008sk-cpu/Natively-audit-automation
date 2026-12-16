@@ -1,28 +1,57 @@
 #!/usr/bin/env python3
-"""Hash-bound OpenAI semantic review for the pinned Natively source snapshot."""
+"""Hash-bound Gemini semantic review with fail-closed secret screening and resumable retries."""
 from __future__ import annotations
 import concurrent.futures, csv, hashlib, json, os, re, time, urllib.error, urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=Path(os.environ.get("SOURCE_DIR","source/natively-source/Natively Source Code")).resolve()
 COMMIT=os.environ.get("SOURCE_COMMIT","")
-KEY=os.environ.get("OPENAI_API_KEY","")
-MODEL=os.environ.get("OPENAI_MODEL","gpt-4.1-mini")
+KEY=os.environ.get("GEMINI_API_KEY","")
+MODEL=os.environ.get("GEMINI_MODEL","gemini-3.5-flash-lite")
 BATCH=max(1,min(int(os.environ.get("SEMANTIC_BATCH_SIZE","5")),8))
 WORKERS=max(1,min(int(os.environ.get("SEMANTIC_WORKERS","5")),8))
+MAX_RETRIES=max(1,min(int(os.environ.get("SEMANTIC_MAX_RETRIES","4")),6))
+RETRY_BASE=max(30,int(os.environ.get("SEMANTIC_RETRY_BASE_SECONDS","300")))
 MANIFEST=ROOT/"AUDIT/FILE_AUDIT_MANIFEST.csv"
 QUEUE=ROOT/"AUDIT/REVIEW_QUEUE.csv"
 REPORTS=ROOT/"AUDIT/FILE_REVIEWS"
 STATE=ROOT/"state/semantic_review_state.json"
+METRICS=ROOT/"reports/semantic_review_metrics.json"
 ARCH=ROOT/"reports/architecture_evidence.json"
 IMPORT=re.compile(r"""(?:\bimport\s+(?:[^'"]+?\s+from\s+)?|\bexport\s+[^'"]+?\s+from\s+)['"]([^'"]+)['"]|\brequire\s*\(\s*['"]([^'"]+)['"]\s*\)""")
-SYSTEM="""Act as a senior secure-code reviewer. Review the complete supplied target file and available direct dependency context. Return JSON only with keys review_status (COMPLETE or NEEDS_CONTEXT), summary, responsibilities, execution_flows, dependencies_and_callers, findings, positive_controls, unresolved_questions, validation_not_run, reviewed_line_ranges, limitations. Findings must contain id,severity,title,evidence (exact path:line),impact,recommendation,confidence. Never invent evidence or claim tests ran. Distinguish inferred edges from verified ones. COMPLETE means full target text was examined, not runtime validation or app-wide sign-off."""
+# Conservative, fail-closed detector. Any hit blocks transmission and requires manual review.
+SECRET_PATTERNS=[
+ ("PRIVATE_KEY",re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----")),
+ ("GITHUB_TOKEN",re.compile(r"\bgh[pousr]_[A-Za-z0-9]{20,}\b")),
+ ("AWS_ACCESS_KEY",re.compile(r"\bAKIA[0-9A-Z]{16}\b")),
+ ("GOOGLE_API_KEY",re.compile(r"\bAIza[0-9A-Za-z_-]{30,}\b")),
+ ("OPENAI_KEY",re.compile(r"\bsk-(?:proj-)?[A-Za-z0-9_-]{20,}\b")),
+ ("SLACK_TOKEN",re.compile(r"\bxox[baprs]-[0-9A-Za-z-]{10,}\b")),
+ ("GENERIC_SECRET_ASSIGNMENT",re.compile(r"(?i)\b(?:api[_-]?key|access[_-]?token|client[_-]?secret|password|passwd|secret)\b\s*[:=]\s*['\"][^'\"]{8,}['\"]")),
+]
+SYSTEM="""Act as a senior secure-code reviewer. Review the complete supplied target file and available direct dependency/caller context. Return JSON only with keys review_status (COMPLETE or NEEDS_CONTEXT), summary, responsibilities, execution_flows, dependencies_and_callers, findings, positive_controls, unresolved_questions, validation_not_run, reviewed_line_ranges, limitations. Findings must contain id,severity,title,evidence (exact path:line),impact,recommendation,confidence. Never invent evidence or claim tests ran. Distinguish inferred edges from verified ones. COMPLETE means full target text was examined, not runtime validation or app-wide sign-off."""
 
 def digest(b): return hashlib.sha256(b).hexdigest()
 def stamp(): return datetime.now(timezone.utc).isoformat()
+def now(): return datetime.now(timezone.utc)
 def load(p,d): return json.loads(p.read_text()) if p.exists() else d
+def save(p,obj):
+    p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(obj,indent=2)+"\n",encoding="utf-8")
+
+def secret_scan(path, raw):
+    text=raw.decode("utf-8",errors="replace")
+    hits=[]
+    for name,pattern in SECRET_PATTERNS:
+        for m in pattern.finditer(text):
+            matched=m.group(0)
+            if name=="GENERIC_SECRET_ASSIGNMENT" and re.search(r"(?i)(YOUR_|CHANGEME|PLACEHOLDER|EXAMPLE|DUMMY|REPLACE_ME)",matched):
+                continue
+            line=text.count("\n",0,m.start())+1
+            hits.append({"type":name,"line":line})
+            if len(hits)>=20: return hits
+    return hits
 
 def imports(rel,src):
     out=[]
@@ -37,91 +66,161 @@ def imports(rel,src):
                 out.append(p.as_posix()); break
     return out[:4]
 
-def api(prompt):
-    body={"model":MODEL,"store":False,"input":[{"role":"system","content":[{"type":"input_text","text":SYSTEM}]},{"role":"user","content":[{"type":"input_text","text":prompt}]}],"text":{"format":{"type":"json_object"}}}
-    req=urllib.request.Request("https://api.openai.com/v1/responses",data=json.dumps(body).encode(),headers={"Authorization":"Bearer "+KEY,"Content-Type":"application/json"})
-    for n in range(4):
+def gemini_api(prompt):
+    url=f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+    body={"systemInstruction":{"parts":[{"text":SYSTEM}]},"contents":[{"role":"user","parts":[{"text":prompt}]}],
+          "generationConfig":{"responseMimeType":"application/json","temperature":0.1,"maxOutputTokens":8192}}
+    req=urllib.request.Request(url,data=json.dumps(body).encode(),headers={"x-goog-api-key":KEY,"Content-Type":"application/json"})
+    for attempt in range(MAX_RETRIES):
         try:
-            with urllib.request.urlopen(req,timeout=180) as r: data=json.loads(r.read())
-            out=data.get("output_text")
-            if not out:
-                out=next(c["text"] for item in data.get("output",[]) for c in item.get("content",[]) if c.get("type")=="output_text")
-            return json.loads(out)
+            with urllib.request.urlopen(req,timeout=240) as response: data=json.loads(response.read())
+            candidates=data.get("candidates",[])
+            if not candidates: raise RuntimeError("Gemini returned no candidates (possibly safety-blocked)")
+            parts=candidates[0].get("content",{}).get("parts",[])
+            out="".join(p.get("text","") for p in parts)
+            if not out: raise RuntimeError("Gemini returned empty text")
+            return json.loads(out),data.get("usageMetadata",{})
         except urllib.error.HTTPError as e:
-            msg=e.read().decode(errors="replace")[:1500]
-            if e.code in (429,500,502,503,504) and n<3: time.sleep(2**(n+1)); continue
-            raise RuntimeError(f"OpenAI HTTP {e.code}: {msg}")
-        except (urllib.error.URLError,TimeoutError) as e:
-            if n<3: time.sleep(2**(n+1)); continue
-            raise RuntimeError(str(e))
-    raise RuntimeError("API retries exhausted")
+            msg=e.read().decode(errors="replace")[:1000]
+            temporary=e.code in (408,409,425,429,500,502,503,504)
+            if temporary and attempt<MAX_RETRIES-1:
+                delay=min(120,30*(2**attempt))
+                retry_match=re.search(r"retryDelay[^0-9]*([0-9]+)s",msg)
+                if retry_match: delay=max(delay,int(retry_match.group(1)))
+                time.sleep(delay); continue
+            raise RuntimeError(f"Gemini HTTP {e.code}: {msg}") from e
+        except (urllib.error.URLError,TimeoutError,ConnectionError) as e:
+            if attempt<MAX_RETRIES-1:
+                time.sleep(min(120,30*(2**attempt))); continue
+            raise RuntimeError(f"Gemini transport failure: {e}") from e
+        except json.JSONDecodeError as e:
+            if attempt<MAX_RETRIES-1:
+                time.sleep(min(60,10*(attempt+1))); continue
+            raise RuntimeError(f"Gemini returned invalid JSON: {e}") from e
+    raise RuntimeError("Gemini retry budget exhausted")
+
+def read_context(rel, src):
+    files=[]
+    for dep in imports(rel,src):
+        try:
+            b=(SOURCE/dep).read_bytes()
+            if b"\0" not in b: files.append((dep,b.decode("utf-8")))
+        except Exception:
+            pass
+    arch=load(ARCH,{})
+    edges=[e for e in arch.get("candidate_call_edges",[]) if e.get("from")==rel or e.get("to")==rel][:80]
+    related=[]
+    for edge in edges:
+        other=edge.get("from") if edge.get("to")==rel else edge.get("to")
+        if other and other!=rel and other not in related: related.append(other)
+    for other in related[:4]:
+        try:
+            b=(SOURCE/other).read_bytes()
+            if b"\0" not in b: files.append((other,b.decode("utf-8")))
+        except Exception:
+            pass
+    return files,edges
 
 def review(row):
-    rel=row["path"]; raw=(SOURCE/rel).read_bytes()
+    rel=row["path"]
+    p=(SOURCE/rel).resolve()
+    if SOURCE not in p.parents: raise ValueError("path escapes approved source directory")
+    raw=p.read_bytes()
     if digest(raw)!=row.get("sha256") or row.get("source_commit")!=COMMIT: raise ValueError("pinned commit/hash mismatch")
     if b"\0" in raw: raise ValueError("binary file: format-specific review required")
     src=raw.decode("utf-8")
     if len(src)>90000: raise ValueError("file exceeds 90k characters; chunked review required")
-    context=[]
-    for dep in imports(rel,src):
-        try:
-            b=(SOURCE/dep).read_bytes()
-            if b"\0" not in b: context.append({"path":dep,"sha256":digest(b),"content":b.decode("utf-8")[:14000]})
-        except Exception as e: context.append({"path":dep,"unavailable":str(e)})
-    arch=load(ARCH,{})
-    candidate_edges=[e for e in arch.get("candidate_call_edges",[]) if e.get("from")==rel or e.get("to")==rel][:80]
-    related=[]
-    for edge in candidate_edges:
-        other=edge.get("from") if edge.get("to")==rel else edge.get("to")
-        if other and other!=rel and other not in related: related.append(other)
-    callers=[]
-    for other in related[:4]:
-        try:
-            b=(SOURCE/other).read_bytes()
-            if b"\\0" not in b: callers.append({"path":other,"sha256":digest(b),"content":b.decode("utf-8")[:12000]})
-        except Exception as e: callers.append({"path":other,"unavailable":str(e)})
-    prompt=(f"Approved source commit: {COMMIT}\\nTarget path: {rel}\\nTarget SHA-256: {digest(raw)}"
-      f"\\nComplete target file:\\n{src}\\nDirect relative import context (may be truncated):\\n{json.dumps(context,ensure_ascii=False)}"
-      f"\\nPotential caller/callee source context from heuristic architecture edges (verify each edge):\\n{json.dumps(callers,ensure_ascii=False)}"
-      f"\\nHeuristic architecture edge candidates (verify against source):\\n{json.dumps(candidate_edges,ensure_ascii=False)}")
-    result=api(prompt)
+    contexts,edges=read_context(rel,src)
+    scan_inputs=[(rel,raw)]+[(name,content.encode("utf-8")) for name,content in contexts]
+    findings=[]
+    for name,data in scan_inputs:
+        hits=secret_scan(name,data)
+        if hits: findings.append({"path":name,"matches":hits})
+    if findings:
+        return {"path":rel,"status":"FAILED_PERMANENT","reason":"SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini","secret_hits":findings}
+    context=[{"path":name,"sha256":digest(content.encode("utf-8")),"content":content[:14000]} for name,content in contexts]
+    callers=[x for x in context if x["path"] not in imports(rel,src)]
+    prompt=(f"Approved source commit: {COMMIT}\nTarget path: {rel}\nTarget SHA-256: {digest(raw)}"
+      f"\nComplete target file:\n{src}\nDirect dependency context (may be truncated):\n{json.dumps(context,ensure_ascii=False)}"
+      f"\nPotential caller/callee source context from heuristic architecture edges (verify each edge):\n{json.dumps(callers,ensure_ascii=False)}"
+      f"\nHeuristic architecture edge candidates (verify against source):\n{json.dumps(edges,ensure_ascii=False)}")
+    result,usage=gemini_api(prompt)
     status=result.get("review_status")
     if status not in ("COMPLETE","NEEDS_CONTEXT"): raise ValueError("invalid model review_status")
     if status=="COMPLETE" and (not result.get("summary") or not result.get("reviewed_line_ranges")): raise ValueError("review lacks completeness evidence")
     safe=re.sub(r"[^A-Za-z0-9_.-]+","_",rel.replace("/","__"))
     path=REPORTS/(safe+".md")
-    lines=["# AI semantic review: "+rel,"",f"- Status: {status}",f"- Model: {MODEL} (automated; not human sign-off)",f"- UTC: {stamp()}",f"- Source commit: {COMMIT}",f"- SHA-256: {digest(raw)}",f"- Bytes: {len(raw)}",f"- Lines: {len(src.splitlines())}","","## Structured review","",json.dumps(result,indent=2,ensure_ascii=False)]
+    lines=["# AI semantic review: "+rel,"",f"- Status: {status}",f"- Model: Gemini {MODEL} (automated; not human sign-off)",f"- UTC: {stamp()}",f"- Source commit: {COMMIT}",f"- SHA-256: {digest(raw)}",f"- Bytes: {len(raw)}",f"- Lines: {len(src.splitlines())}","","## Structured review","",json.dumps(result,indent=2,ensure_ascii=False)]
     path.parent.mkdir(parents=True,exist_ok=True); path.write_text("\n".join(lines)+"\n",encoding="utf-8")
-    return {"path":rel,"status":status,"sha256":digest(raw),"evidence":path.relative_to(ROOT).as_posix(),"reviewed_at":stamp(),"error":""}
+    return {"path":rel,"status":status,"sha256":digest(raw),"evidence":path.relative_to(ROOT).as_posix(),"reviewed_at":stamp(),"usage":usage,"reason":""}
 
 def main():
-    if not KEY:
-        print("WARNING: OPENAI_API_KEY secret missing; semantic review skipped. Existing inventory/static stages continue.")
-        return
+    if not KEY: raise SystemExit("GEMINI_API_KEY secret missing; semantic stage fails closed (no file marked audited).")
     if not COMMIT: raise SystemExit("SOURCE_COMMIT missing.")
     with MANIFEST.open(newline="",encoding="utf-8") as f: rows=list(csv.DictReader(f))
     fields=list(rows[0].keys()); by={r["path"]:r for r in rows}
     with QUEUE.open(newline="",encoding="utf-8") as f: q=list(csv.DictReader(f))
-    state=load(STATE,{"schema":1,"source_commit":COMMIT,"completed":[],"failed":[]})
+    qfields=list(q[0].keys()) if q else ["priority","path","source_commit","sha256","bytes","lines","static_status","audit_disposition","audit_evidence","review_status","review_reason"]
+    state=load(STATE,{"schema":2,"source_commit":COMMIT,"files":{},"success_timestamps":[]})
     if state.get("source_commit")!=COMMIT: raise SystemExit("checkpoint commit mismatch; manual reconciliation required")
-    done=set(state.get("completed",[]))
-    batch=[x for x in q if x.get("review_status")=="PENDING" and x.get("path") in by and x["path"] not in done][:BATCH]
+    records=state.setdefault("files",{})
+    completed=set(state.get("completed",[]))
+    now_dt=now()
+    eligible=[]
+    for item in q:
+        path=item.get("path","")
+        if path not in by or item.get("audit_disposition")=="AI_REVIEWED" or path in completed: continue
+        rec=records.get(path,{})
+        status=rec.get("status","PENDING")
+        retry_at=rec.get("retry_at")
+        if status=="FAILED_PERMANENT": continue
+        if status=="FAILED_RETRYABLE" and retry_at and datetime.fromisoformat(retry_at)>now_dt: continue
+        if item.get("review_status")=="PENDING" or status=="FAILED_RETRYABLE": eligible.append(item)
+    batch=eligible[:BATCH]
+    started=time.monotonic()
     results=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
         fs={pool.submit(review,by[x["path"]]):x["path"] for x in batch}
         for f in concurrent.futures.as_completed(fs):
+            path=fs[f]
             try: results.append(f.result())
-            except Exception as e: results.append({"path":fs[f],"status":"FAILED","error":str(e)})
-    for x in results:
-        if x["status"]=="COMPLETE":
-            by[x["path"]].update({"audit_disposition":"AI_REVIEWED","audit_evidence":x["evidence"],"audit_reason":"Complete-file AI semantic review; runtime/human validation remains separate.","audit_reviewer":"OpenAI "+MODEL,"audit_reviewed_at":x["reviewed_at"],"audit_source_commit":COMMIT,"audit_sha256":x["sha256"]})
-            done.add(x["path"])
-        else: state.setdefault("failed",[]).append({"path":x["path"],"status":x["status"],"error":x.get("error","")})
+            except Exception as e:
+                msg=str(e); temporary=any(t in msg.lower() for t in ("http 408","http 409","http 425","http 429","http 500","http 502","http 503","http 504","transport failure","timed out","temporarily unavailable","connection reset","invalid json"))
+                results.append({"path":path,"status":"FAILED_RETRYABLE" if temporary else "FAILED_PERMANENT","reason":msg})
+    success_times=state.setdefault("success_timestamps",[])
+    for result in results:
+        path=result["path"]; status=result["status"]; rec=records.setdefault(path,{"attempts":0})
+        rec["attempts"]=int(rec.get("attempts",0))+1; rec["last_attempt_at"]=stamp(); rec["status"]=status
+        rec["reason"]=result.get("reason","")
+        if status=="COMPLETE":
+            by[path].update({"audit_disposition":"AI_REVIEWED","audit_evidence":result["evidence"],"audit_reason":"Complete-file Gemini semantic review; runtime/human validation remains separate.","audit_reviewer":"Gemini "+MODEL,"audit_reviewed_at":result["reviewed_at"],"audit_source_commit":COMMIT,"audit_sha256":result["sha256"]})
+            rec.update({"status":"COMPLETED","reason":"","evidence":result["evidence"],"completed_at":result["reviewed_at"]})
+            completed.add(path); success_times.append(result["reviewed_at"])
+        elif status=="NEEDS_CONTEXT":
+            rec.update({"status":"FAILED_PERMANENT","reason":"Model returned NEEDS_CONTEXT; additional dependency/caller context required; not marked audited."})
+        elif status=="FAILED_RETRYABLE":
+            delay=min(3600,RETRY_BASE*(2**min(rec["attempts"]-1,4)))
+            rec["retry_at"]=(now()+timedelta(seconds=delay)).isoformat()
+        else:
+            rec["retry_at"]=None
+        for item in q:
+            if item.get("path")==path:
+                item["review_status"]=rec["status"]
+                item["review_reason"]=rec.get("reason","") or ("Completed with evidence "+rec.get("evidence",""))
+                if "retry_at" in rec and rec.get("retry_at"): item["review_reason"]+=f"; retry_after={rec['retry_at']}"
+                break
     with MANIFEST.open("w",newline="",encoding="utf-8") as f:
         w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(rows)
-    state.update({"source_commit":COMMIT,"completed":sorted(done),"last_run_at":stamp(),"last_batch":results})
-    STATE.parent.mkdir(parents=True,exist_ok=True); STATE.write_text(json.dumps(state,indent=2)+"\n")
-    print(f"AI semantic reviews complete={sum(r.get('audit_disposition')=='AI_REVIEWED' for r in rows)} batch={len(results)}")
-    for x in results: print(x["status"],x["path"],x.get("error",""))
+    with QUEUE.open("w",newline="",encoding="utf-8") as f:
+        w=csv.DictWriter(f,fieldnames=qfields); w.writeheader(); w.writerows(q)
+    cutoff=(now()-timedelta(hours=1)).isoformat()
+    recent=[x for x in success_times if x>=cutoff]
+    elapsed=max(1.0,(now()-datetime.fromisoformat(min(success_times))).total_seconds()/3600) if success_times else 0.0
+    metrics={"updated_at":stamp(),"source_commit":COMMIT,"provider":"Gemini","model":MODEL,"successful_reviews_last_60_minutes":len(recent),"successful_reviews_per_hour_rolling_60m":len(recent),"gemini_successful_reviews_total":len(success_times),"all_provider_completed_reviews_preserved":len(completed),"average_gemini_successful_reviews_per_hour_since_first_success":round(len(success_times)/elapsed,2) if elapsed else 0,"attempted_this_run":len(results),"successful_this_run":sum(x["status"]=="COMPLETE" for x in results),"retryable_failures":sum(x["status"]=="FAILED_RETRYABLE" for x in results),"permanent_failures":sum(x["status"] in ("FAILED_PERMANENT","NEEDS_CONTEXT") for x in results),"elapsed_seconds":round(time.monotonic()-started,2)}
+    save(STATE,{"schema":2,"source_commit":COMMIT,"completed":sorted(completed),"files":records,"success_timestamps":success_times,"last_run_at":stamp(),"last_batch":results})
+    save(METRICS,metrics)
+    print("Gemini semantic batch:",json.dumps(metrics,sort_keys=True))
+    for x in results: print(x["status"],x["path"],x.get("reason",""))
+    print("Gemini semantic reviews complete:",len(completed),"rolling successful reviews/hour:",len(recent))
 
 if __name__=="__main__": main()
