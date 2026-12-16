@@ -15,7 +15,7 @@
 - Last batch: 2800–2922
 - Last run (UTC): 2026-12-16T13:34:26.180850+00:00
 - Current inventory pass complete: True
-- Heuristic indicators: 0
+- Heuristic indicators (unverified, cumulative): 4,491
 - Evidence-backed file dispositions: 2
 - AI-reviewed files: 2
 - Human-reviewed files: 0
@@ -74,3 +74,14 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Last batch processed: 0
 - Last run (UTC): 2026-12-16T13:34:26.940871+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
+
+## P0/P1 call-path review checkpoint — 2026-12-16
+
+- `AUDIT/IPC_CHANNEL_MAP.md` maps 269 unique `safeHandle` registrations, 250 unique preload invoke channels, 35 handler-only channels, and 5 unresolved preload-only channels. This is lexical mapping, not semantic sign-off.
+- `electron/ipcHandlers.ts` (4,702 lines) is `REVIEW_IN_PROGRESS`; selected high-risk ranges have been traced. Its manifest row remains `STATIC_REVIEWED` until the entire file and all callers/callees are reviewed.
+- Partial evidence: `AUDIT/FILE_REVIEWS/electron_ipcHandlers_ts.partial.md`.
+- Custom-provider network call path: `AUDIT/FILE_REVIEWS/LLMHelper_custom_provider_path.md`.
+- New findings added to the evidence ledger: NET-004 (P1 active custom-provider SSRF gap), NET-005 (P2 conditional Curl-provider SSRF bypass), FS-001 (P1 Local Whisper model-delete path traversal), FS-002 (P1 screenshot deletion is not restricted to screenshot-owned paths), and STT-010 (P2 unvalidated remote Local Whisper model ID).
+- Existing findings retained: MAIN-001, MAIN-002, MAIN-007, SEC-002, OBS-001, INT-001, and CODE-001. No source repair was performed.
+- Current priority: finish `ipcHandlers.ts` end-to-end, then continue Electron filesystem/process/network handlers, credentials, audio/STT, and provider call paths.
+

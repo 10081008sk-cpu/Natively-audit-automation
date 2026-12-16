@@ -14,8 +14,6 @@ on:
       - "scripts/build_review_queue.py"
       - "tests/test_review_queue.py"
       - "scripts/architecture_evidence.py"
-      - "AUDIT/**"
-      - "state/history/**"
   workflow_dispatch:
     inputs:
       batch_size:

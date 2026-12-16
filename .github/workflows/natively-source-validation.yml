@@ -71,6 +71,16 @@ jobs:
           echo "npm audit exit code: $rc (JSON report retained even when advisories are found)." >> "$GITHUB_STEP_SUMMARY"
           exit 0
 
+      - name: Run production-only npm audit
+        working-directory: ${{ env.SOURCE_DIR }}
+        shell: bash
+        run: |
+          set +e
+          npm audit --omit=dev --json > "$REPORT_DIR/npm-audit-production.json"
+          rc=$?
+          echo "npm_audit_production_exit_code=$rc" > "$REPORT_DIR/npm-audit-production-status.txt"
+          echo "Production-only npm audit exit: $rc (non-zero means advisories or audit error)." >> "$GITHUB_STEP_SUMMARY"
+
       - name: Run renderer and Electron TypeScript checks
         continue-on-error: true
         working-directory: ${{ env.SOURCE_DIR }}
@@ -129,13 +139,14 @@ jobs:
         shell: bash
         run: |
           fail=0
-          for f in npm-audit-status.txt typescript-status.txt eslint-status.txt npm-test-status.txt; do
+          for f in npm-audit-status.txt npm-audit-production-status.txt typescript-status.txt eslint-status.txt npm-test-status.txt; do
             if [ ! -f "$REPORT_DIR/$f" ]; then
               echo "Missing validation result: $f" >> "$GITHUB_STEP_SUMMARY"
               fail=1
             fi
           done
           if grep -Eq 'npm_audit_exit_code=[1-9]' "$REPORT_DIR/npm-audit-status.txt" 2>/dev/null; then fail=1; fi
+          if grep -Eq 'npm_audit_production_exit_code=[1-9]' "$REPORT_DIR/npm-audit-production-status.txt" 2>/dev/null; then fail=1; fi
           if grep -Eq '(renderer|electron)_tsc_exit_code=[1-9]' "$REPORT_DIR/typescript-status.txt" 2>/dev/null; then fail=1; fi
           if grep -Eq 'eslint_exit_code=[1-9]' "$REPORT_DIR/eslint-status.txt" 2>/dev/null; then fail=1; fi
           if grep -Eq 'npm_test_exit_code=[1-9]' "$REPORT_DIR/npm-test-status.txt" 2>/dev/null; then fail=1; fi
