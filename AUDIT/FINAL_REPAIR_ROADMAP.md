@@ -2,7 +2,7 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Current gate: BLOCKED
-- Blockers: 5432
+- Blockers: 5422
 
 ## Priority 0 — security-critical validation
 
@@ -18,13 +18,13 @@
 
 ## Priority 2 — twelve review-area assessments and sign-offs
 
-- [ ] audio_stt_models_native_binaries: 42/80 candidate files evidence-backed; obtain independent sign-off.
+- [ ] audio_stt_models_native_binaries: 43/80 candidate files evidence-backed; obtain independent sign-off.
 - [ ] authentication_licensing_entitlements: 2/9 candidate files evidence-backed; obtain independent sign-off.
 - [ ] build_test_packaging_release: 0/111 candidate files evidence-backed; obtain independent sign-off.
-- [ ] cross_file_architecture_call_graph: 211/398 candidate files evidence-backed; obtain independent sign-off.
+- [ ] cross_file_architecture_call_graph: 216/398 candidate files evidence-backed; obtain independent sign-off.
 - [ ] dependencies_supply_chain: 0/21 candidate files evidence-backed; obtain independent sign-off.
-- [ ] electron_main_preload_browserwindow: 23/38 candidate files evidence-backed; obtain independent sign-off.
-- [ ] filesystem_path_symlink_deletion: 92/159 candidate files evidence-backed; obtain independent sign-off.
+- [ ] electron_main_preload_browserwindow: 25/38 candidate files evidence-backed; obtain independent sign-off.
+- [ ] filesystem_path_symlink_deletion: 93/159 candidate files evidence-backed; obtain independent sign-off.
 - [ ] ipc_authorization_validation: 18/20 candidate files evidence-backed; obtain independent sign-off.
 - [ ] network_provider_ssrf_tls_secrets: 65/94 candidate files evidence-backed; obtain independent sign-off.
 - [ ] privacy_data_retention_logging: 8/17 candidate files evidence-backed; obtain independent sign-off.

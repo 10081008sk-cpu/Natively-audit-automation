@@ -1,5 +1,5 @@
 {
-  "complete": false,
+  "complete": true,
   "files": {
     "assets/model.onnx": {
       "current_bytes": 90387606,
@@ -31814,20 +31814,1741 @@
           "truncated": false
         }
       }
+    },
+    "resources/models/Xenova/whisper-base/onnx/decoder_model_merged_quantized.onnx": {
+      "current_bytes": 53707539,
+      "current_sha256": "a6beb6baabb66f00b6a686d828c95ffca6146d51900cbad0266cad38f64cf861",
+      "expected_bytes": 53707539,
+      "expected_sha256": "a6beb6baabb66f00b6a686d828c95ffca6146d51900cbad0266cad38f64cf861",
+      "header_hex": "0808120d6f6e6e782e7175616e74697a651a05302e312e303ad185ce190ab401",
+      "inspected_at": "2026-12-16T23:11:30.025793+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "onnx_metadata": {
+        "custom_operator_domains": [],
+        "file_bytes": 53707539,
+        "graph_name": "merged",
+        "initializer_count": 270,
+        "inputs": [
+          {
+            "element_type": 7,
+            "name": "input_ids",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "encoder_hidden_states",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "parameter": "encoder_sequence_length / 2"
+              },
+              {
+                "value": 512
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.0.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.0.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.0.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.0.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.1.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.1.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.1.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.1.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.2.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.2.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.2.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.2.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.3.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.3.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.3.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.3.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.4.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.4.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.4.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.4.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.5.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.5.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.5.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "past_key_values.5.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 9,
+            "name": "use_cache_branch",
+            "shape": [
+              {
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "ir_version": 8,
+        "node_count": 2,
+        "operator_counts": {
+          "DynamicQuantizeLinear": 1,
+          "If": 1
+        },
+        "opsets": [
+          {
+            "version": 11
+          }
+        ],
+        "outputs": [
+          {
+            "element_type": 1,
+            "name": "logits",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "value": 51865
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.0.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.0.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.0.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.0.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.1.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.1.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.1.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.1.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.2.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.2.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.2.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.2.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.3.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.3.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.3.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.3.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.4.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.4.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.4.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.4.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.5.decoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.5.decoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.5.encoder.key",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "present.5.encoder.value",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "decoder_attentions.0",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "decoder_attentions.1",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "decoder_attentions.2",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "decoder_attentions.3",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "decoder_attentions.4",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "decoder_attentions.5",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "past_decoder_sequence_length + 1"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "cross_attentions.0",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "cross_attentions.1",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "cross_attentions.2",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "cross_attentions.3",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "cross_attentions.4",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "cross_attentions.5",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "parameter": "decoder_sequence_length"
+              },
+              {
+                "parameter": "encoder_sequence_length_out"
+              }
+            ]
+          }
+        ],
+        "parser": "bounded ONNX protobuf metadata reader",
+        "producer_name": "onnx.quantize",
+        "producer_version": "0.1.0",
+        "tensor_weights_executed": false
+      },
+      "path": "resources/models/Xenova/whisper-base/onnx/decoder_model_merged_quantized.onnx",
+      "sample_entropy_bits_per_byte": 5.638,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 15231,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "resources/models/Xenova/whisper-base/onnx/encoder_model_quantized.onnx": {
+      "current_bytes": 23200850,
+      "current_sha256": "3e345e977b55620a37c0c2b2af0644e019afdfad562dcf71eb929bb7274285f9",
+      "expected_bytes": 23200850,
+      "expected_sha256": "3e345e977b55620a37c0c2b2af0644e019afdfad562dcf71eb929bb7274285f9",
+      "header_hex": "0806120d6f6e6e782e7175616e74697a651a05302e312e303a9088880b0a3f12",
+      "inspected_at": "2026-12-16T23:11:30.459109+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "onnx_metadata": {
+        "custom_operator_domains": [],
+        "file_bytes": 23200850,
+        "graph_name": "torch_jit",
+        "initializer_count": 175,
+        "inputs": [
+          {
+            "element_type": 1,
+            "name": "input_features",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "parameter": "feature_size"
+              },
+              {
+                "parameter": "encoder_sequence_length"
+              }
+            ]
+          }
+        ],
+        "ir_version": 6,
+        "node_count": 889,
+        "operator_counts": {
+          "Add": 79,
+          "Cast": 38,
+          "Concat": 60,
+          "Constant": 188,
+          "ConvInteger": 2,
+          "Div": 21,
+          "DynamicQuantizeLinear": 26,
+          "Erf": 8,
+          "Gather": 18,
+          "MatMul": 12,
+          "MatMulInteger": 36,
+          "Mul": 117,
+          "Pow": 13,
+          "ReduceMean": 26,
+          "Reshape": 62,
+          "Shape": 18,
+          "Softmax": 6,
+          "Sqrt": 13,
+          "Sub": 13,
+          "Transpose": 31,
+          "Unsqueeze": 102
+        },
+        "opsets": [
+          {
+            "version": 11
+          }
+        ],
+        "outputs": [
+          {
+            "element_type": 1,
+            "name": "last_hidden_state",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "parameter": "encoder_sequence_length / 2"
+              },
+              {
+                "value": 512
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "encoder_attentions.0",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "value": 1500
+              },
+              {
+                "value": 1500
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "encoder_attentions.1",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "value": 1500
+              },
+              {
+                "value": 1500
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "encoder_attentions.2",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "value": 1500
+              },
+              {
+                "value": 1500
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "encoder_attentions.3",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "value": 1500
+              },
+              {
+                "value": 1500
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "encoder_attentions.4",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "value": 1500
+              },
+              {
+                "value": 1500
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "encoder_attentions.5",
+            "shape": [
+              {
+                "parameter": "batch_size"
+              },
+              {
+                "value": 8
+              },
+              {
+                "value": 1500
+              },
+              {
+                "value": 1500
+              }
+            ]
+          }
+        ],
+        "parser": "bounded ONNX protobuf metadata reader",
+        "producer_name": "onnx.quantize",
+        "producer_version": "0.1.0",
+        "tensor_weights_executed": false
+      },
+      "path": "resources/models/Xenova/whisper-base/onnx/encoder_model_quantized.onnx",
+      "sample_entropy_bits_per_byte": 5.332,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 3545,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "resources/models/Xenova/whisper-base/tokenizer.json": {
+      "current_bytes": 2480466,
+      "current_sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+      "expected_bytes": 2480466,
+      "expected_sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+      "header_hex": "7b0a20202276657273696f6e223a2022312e30222c0a2020227472756e636174",
+      "inspected_at": "2026-12-16T23:11:30.535702+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "resources/models/Xenova/whisper-base/tokenizer.json",
+      "sample_entropy_bits_per_byte": 4.587,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 1,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 42612,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "JSON text data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "resources/models/sherpa-multilingual-auto/base-encoder.int8.onnx": {
+      "current_bytes": 29120534,
+      "current_sha256": "0b8fb1304b6109976038efff5ace81720e00386f3ff6b54ee8c75291ca0a1e11",
+      "expected_bytes": 29120534,
+      "expected_sha256": "0b8fb1304b6109976038efff5ace81720e00386f3ff6b54ee8c75291ca0a1e11",
+      "header_hex": "0807120d6f6e6e782e7175616e74697a651a05302e312e303aa3a1f10d0a5912",
+      "inspected_at": "2026-12-16T23:11:30.617481+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "onnx_metadata": {
+        "custom_operator_domains": [],
+        "file_bytes": 29120534,
+        "graph_name": "torch_jit",
+        "initializer_count": 211,
+        "inputs": [
+          {
+            "element_type": 1,
+            "name": "mel",
+            "shape": [
+              {
+                "parameter": "n_audio"
+              },
+              {
+                "value": 80
+              },
+              {
+                "parameter": "T"
+              }
+            ]
+          }
+        ],
+        "ir_version": 7,
+        "node_count": 964,
+        "operator_counts": {
+          "Add": 83,
+          "Cast": 105,
+          "Concat": 26,
+          "Constant": 217,
+          "Conv": 2,
+          "Div": 27,
+          "DynamicQuantizeLinear": 25,
+          "Erf": 8,
+          "Gather": 43,
+          "MatMul": 12,
+          "MatMulInteger": 48,
+          "Mul": 137,
+          "Pow": 19,
+          "ReduceMean": 26,
+          "Reshape": 24,
+          "Shape": 49,
+          "Slice": 7,
+          "Softmax": 6,
+          "Sqrt": 13,
+          "Sub": 13,
+          "Transpose": 25,
+          "Unsqueeze": 49
+        },
+        "opsets": [
+          {
+            "version": 13
+          }
+        ],
+        "outputs": [
+          {
+            "element_type": 1,
+            "name": "n_layer_cross_k",
+            "shape": [
+              {
+                "value": 6
+              },
+              {
+                "parameter": "n_audio"
+              },
+              {
+                "parameter": "T"
+              },
+              {
+                "value": 512
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "n_layer_cross_v",
+            "shape": [
+              {
+                "value": 6
+              },
+              {
+                "parameter": "n_audio"
+              },
+              {
+                "parameter": "T"
+              },
+              {
+                "value": 512
+              }
+            ]
+          }
+        ],
+        "parser": "bounded ONNX protobuf metadata reader",
+        "producer_name": "onnx.quantize",
+        "producer_version": "0.1.0",
+        "tensor_weights_executed": false
+      },
+      "path": "resources/models/sherpa-multilingual-auto/base-encoder.int8.onnx",
+      "sample_entropy_bits_per_byte": 5.392,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 3776,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "resources/models/sherpa-multilingual-auto/silero_vad.onnx": {
+      "current_bytes": 643854,
+      "current_sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+      "expected_bytes": 643854,
+      "expected_sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+      "header_hex": "080712077079746f7263681a05322e322e323afaa3270a6912242f6665617475",
+      "inspected_at": "2026-12-16T23:11:30.694809+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "onnx_metadata": {
+        "custom_operator_domains": [],
+        "file_bytes": 643854,
+        "graph_name": "main_graph",
+        "initializer_count": 40,
+        "inputs": [
+          {
+            "element_type": 1,
+            "name": "x",
+            "shape": [
+              {
+                "value": 1
+              },
+              {
+                "value": 512
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "h",
+            "shape": [
+              {
+                "value": 2
+              },
+              {
+                "value": 1
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "c",
+            "shape": [
+              {
+                "value": 2
+              },
+              {
+                "value": 1
+              },
+              {
+                "value": 64
+              }
+            ]
+          }
+        ],
+        "ir_version": 7,
+        "node_count": 125,
+        "operator_counts": {
+          "Add": 6,
+          "Cast": 1,
+          "Concat": 5,
+          "Constant": 49,
+          "ConstantOfShape": 1,
+          "Conv": 18,
+          "LSTM": 2,
+          "Log": 1,
+          "Mul": 3,
+          "Pad": 1,
+          "ReduceMean": 3,
+          "Relu": 13,
+          "Reshape": 2,
+          "Sigmoid": 1,
+          "Slice": 11,
+          "Sqrt": 1,
+          "Squeeze": 2,
+          "Sub": 1,
+          "Transpose": 3,
+          "Unsqueeze": 1
+        },
+        "opsets": [
+          {
+            "version": 13
+          }
+        ],
+        "outputs": [
+          {
+            "element_type": 1,
+            "name": "prob",
+            "shape": [
+              {
+                "parameter": "ReduceMeanprob_dim_0"
+              },
+              {
+                "value": 1
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "new_h",
+            "shape": [
+              {
+                "value": 2
+              },
+              {
+                "parameter": "Concatnew_h_dim_1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          },
+          {
+            "element_type": 1,
+            "name": "new_c",
+            "shape": [
+              {
+                "value": 2
+              },
+              {
+                "parameter": "Concatnew_c_dim_1"
+              },
+              {
+                "value": 64
+              }
+            ]
+          }
+        ],
+        "parser": "bounded ONNX protobuf metadata reader",
+        "producer_name": "pytorch",
+        "producer_version": "2.2.2",
+        "tensor_weights_executed": false
+      },
+      "path": "resources/models/sherpa-multilingual-auto/silero_vad.onnx",
+      "sample_entropy_bits_per_byte": 7.448,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 833,
+        "raw_strings_saved": false,
+        "sampled_bytes": 643854
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
     }
   },
-  "generated_at_utc": "2026-12-16T22:51:43.113960+00:00",
-  "inspected_count": 900,
+  "generated_at_utc": "2026-12-16T23:11:30.750335+00:00",
+  "inspected_count": 905,
   "limitations": [
     "This is non-executing static metadata inspection, not a security verdict.",
     "Opaque model/native/compiler artifacts may require format-specific parsers and expert review.",
     "Extracted strings are never written to reports to avoid leaking possible secrets.",
     "No source files are modified."
   ],
-  "pending_count": 5,
+  "pending_count": 0,
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
   "status_counts": {
-    "DEEP_STATIC_METADATA_CAPTURED": 900
+    "DEEP_STATIC_METADATA_CAPTURED": 905
   },
   "total_eligible": 905
 }

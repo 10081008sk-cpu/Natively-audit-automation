@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 212,
-  "evidence_backed_file_reviews": 212,
-  "gemini_semantic_reviews": 210,
-  "generated_at_utc": "2026-12-16T22:58:50.620253+00:00",
+  "ai_file_reviews": 217,
+  "evidence_backed_file_reviews": 217,
+  "gemini_semantic_reviews": 215,
+  "generated_at_utc": "2026-12-16T23:15:41.753992+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1279,9 +1279,39 @@
       "path": "electron/services/SettingsManager.ts",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/SettingsWindowHelper.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/sidecar/audioRingBuffer.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/sidecar/sidecarIntegration.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/SilenceDetector.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 210,
+  "semantic_state_completed": 215,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

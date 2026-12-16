@@ -1,10 +1,10 @@
 {
-  "ai_reported_finding_count": 118,
+  "ai_reported_finding_count": 121,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 2,
-    "INFO": 2,
-    "LOW": 95,
+    "INFO": 3,
+    "LOW": 97,
     "MEDIUM": 18
   },
   "ai_reported_findings": [
@@ -1423,6 +1423,42 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__SettingsManager.ts.md",
       "severity": "LOW",
       "title": "Broad Type Assignment on JSON Parse"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": 0.95,
+      "evidence": "electron/sidecar/OrchestrationSidecarWorker.ts:544",
+      "id": "ORCH-01",
+      "impact": "Requests sent to handleLLMRequest, handleEmbed, handleRerank, and handleWebSearch immediately return a 'NOT_IMPLEMENTED' failure code, which could cause caller failures if those features are expected to be operational.",
+      "path": "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "recommendation": "Implement the missing provider logic or ensure callers gracefully handle the 'NOT_IMPLEMENTED' error response.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__sidecar__OrchestrationSidecarWorker.ts.md",
+      "severity": "LOW",
+      "title": "Incomplete/Stubbed LLM, Embedding, Rerank, and Web Search Handlers"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": 0.95,
+      "evidence": "electron/sidecar/OrchestrationSidecarWorker.ts:589",
+      "id": "ORCH-02",
+      "impact": "The `getCache` and `setCache` methods inside `OrchestrationWorker` are placeholders returning null/no-op, rendering worker-level caching non-functional despite having an `LRUCache` class defined earlier in the file.",
+      "path": "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "recommendation": "Wire up the `LRUCache` instance inside `OrchestrationWorker` to `getCache` and `setCache` methods.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__sidecar__OrchestrationSidecarWorker.ts.md",
+      "severity": "LOW",
+      "title": "Placeholder Cache Methods in OrchestrationWorker"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": 0.9,
+      "evidence": "electron/sidecar/OrchestrationSidecarWorker.ts:208",
+      "id": "ORCH-03",
+      "impact": "Unused or placeholder loops computing TF-IDF with empty query tokens exist in NLPMatcher, which may confuse future maintenance or dead code analysis.",
+      "path": "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "recommendation": "Clean up unused placeholder functions or fully integrate standard TF-IDF similarity scoring.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__sidecar__OrchestrationSidecarWorker.ts.md",
+      "severity": "INFO",
+      "title": "Incomplete TF-IDF Calculation Stubs in NLPMatcher"
     }
   ],
   "architecture_evidence": {
@@ -1436,19 +1472,19 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 212,
-    "PENDING": 2710
+    "AI_REVIEWED": 217,
+    "PENDING": 2705
   },
-  "blocker_count": 5432,
+  "blocker_count": 5422,
   "deep_format_inspection": {
     "eligible": 905,
-    "inspected": 900,
-    "pending": 5,
+    "inspected": 905,
+    "pending": 0,
     "status_counts": {
-      "DEEP_STATIC_METADATA_CAPTURED": 900
+      "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 212,
+  "evidence_backed_ai_file_reviews": 217,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1459,8 +1495,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 210,
-  "generated_at_utc": "2026-12-16T22:58:52.345044+00:00",
+  "gemini_successful_reviews": 215,
+  "generated_at_utc": "2026-12-16T23:15:43.309787+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1484,7 +1520,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 210,
+  "parsed_ai_review_documents": 215,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1492,12 +1528,12 @@
     "per_area": {
       "audio_stt_models_native_binaries": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 42,
-        "ai_pending_file_count": 38,
+        "ai_evidence_backed_file_count": 43,
+        "ai_pending_file_count": 37,
         "candidate_files": 80,
-        "coverage_percent": 52.5,
-        "evidence_backed_files": 42,
-        "pending_files": 38,
+        "coverage_percent": 53.75,
+        "evidence_backed_files": 43,
+        "pending_files": 37,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1525,12 +1561,12 @@
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 211,
-        "ai_pending_file_count": 187,
+        "ai_evidence_backed_file_count": 216,
+        "ai_pending_file_count": 182,
         "candidate_files": 398,
-        "coverage_percent": 53.02,
-        "evidence_backed_files": 211,
-        "pending_files": 187,
+        "coverage_percent": 54.27,
+        "evidence_backed_files": 216,
+        "pending_files": 182,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1547,23 +1583,23 @@
       },
       "electron_main_preload_browserwindow": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 23,
-        "ai_pending_file_count": 15,
+        "ai_evidence_backed_file_count": 25,
+        "ai_pending_file_count": 13,
         "candidate_files": 38,
-        "coverage_percent": 60.53,
-        "evidence_backed_files": 23,
-        "pending_files": 15,
+        "coverage_percent": 65.79,
+        "evidence_backed_files": 25,
+        "pending_files": 13,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 92,
-        "ai_pending_file_count": 67,
+        "ai_evidence_backed_file_count": 93,
+        "ai_pending_file_count": 66,
         "candidate_files": 159,
-        "coverage_percent": 57.86,
-        "evidence_backed_files": 92,
-        "pending_files": 67,
+        "coverage_percent": 58.49,
+        "evidence_backed_files": 93,
+        "pending_files": 66,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
