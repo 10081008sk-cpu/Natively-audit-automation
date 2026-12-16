@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 145,
-  "evidence_backed_file_reviews": 145,
-  "gemini_semantic_reviews": 143,
-  "generated_at_utc": "2026-12-16T21:06:38.304521+00:00",
+  "ai_file_reviews": 153,
+  "evidence_backed_file_reviews": 153,
+  "gemini_semantic_reviews": 151,
+  "generated_at_utc": "2026-12-16T21:09:26.527452+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -850,6 +850,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/KnowledgeOrchestratorIngest.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/services/__tests__/LiveInterview.test.mjs",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -877,9 +883,51 @@
       "path": "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeBatchEmbedding.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeBleeding.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeBleedingMatrix.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeContextRetriever.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeFixtureIntegrity.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeHybridRetriever.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeLongSession.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 143,
+  "semantic_state_completed": 151,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }
