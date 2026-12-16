@@ -54,7 +54,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 ## Legacy report reconciliation — 2026-12-16
 
 - Historical reports reconciled: 6 (Module 02A, 03, 04, 04A, 04B, 04C); originals remain unchanged in `natively-private-work`.
-- Historical path references: 78; current source-manifest matches: 67; dependency/generated/backup references outside the manifest: 11.
+- Historical path references: 78; current source-manifest matches: 69; dependency/generated/backup references outside the manifest: 9.
 - `HISTORICAL_REVIEW_VERIFIED`: 17 paths (exact SHA-256 match).
 - `NEEDS_REVALIDATION`: 61 references, including 1 known SHA-256 mismatch and 9 references outside the current source manifest.
 - Additional unresolved reference: `preload/index.js` (two possible targets; excluded from the 78 until resolved).
