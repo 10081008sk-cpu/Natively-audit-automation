@@ -171,8 +171,14 @@ def main():
     current_commit = state.get("source_commit")
     inventory_history = load_json(INVENTORY_HISTORY, {})
     if inventory_history.get("source_commit") == commit:
-        state.setdefault("last_full_inventory_completed_at", inventory_history.get("last_full_inventory_completed_at"))
-        state.setdefault("completed_inventory_cycles", inventory_history.get("completed_inventory_cycles", 0))
+        if not state.get("last_full_inventory_completed_at"):
+            state["last_full_inventory_completed_at"] = inventory_history.get("last_full_inventory_completed_at")
+        state["completed_inventory_cycles"] = max(
+            int(state.get("completed_inventory_cycles", 0)),
+            int(inventory_history.get("completed_inventory_cycles", 0))
+        )
+        if state.get("last_full_inventory_completed_at") and not state.get("inventory_complete"):
+            state["inventory_pass_type"] = "REVALIDATION"
     records = dict(state.get("files", {}))
 
     history_dir = Path("state/history")
@@ -212,8 +218,7 @@ def main():
         state["files"] = records
 
     saved_index = int(state.get("next_index", 0))
-    if (state.get("last_full_inventory_completed_at") and not state.get("inventory_complete")
-            and not state.get("inventory_pass_type")):
+    if state.get("last_full_inventory_completed_at") and not state.get("inventory_complete"):
         state["inventory_pass_type"] = "REVALIDATION"
     previous_cycle_complete = bool(state.get("inventory_complete")) and saved_index >= len(files)
     if previous_cycle_complete:
@@ -330,7 +335,7 @@ def main():
         f"- Blocked and hash-verified: {state['blocked_count']}\n"
         f"- Pending revalidation: {state['pending_revalidation_count']}\n"
         f"- Not started: {state['not_started_count']}\n"
-        f"- Inventory cycle complete: {complete}\n"
+        f"- Current inventory pass complete: {complete}\n"
         f"- Heuristic indicators recorded: {len(findings['items'])}\n\n"
         "**This is static scanning only, not a completed source-code audit. No file is marked AUDITED.**\n",
         encoding="utf-8"
