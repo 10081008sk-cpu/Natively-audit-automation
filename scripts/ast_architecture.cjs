@@ -156,9 +156,10 @@ function main() {
   let state = fs.existsSync(statePath) ? JSON.parse(fs.readFileSync(statePath, "utf8")) : {};
   if (state.source_commit !== commit) state = { source_commit: commit, scanner_version: 1, next_index: 0, records: {} };
   const records = Object.assign({}, state.records || {});
+  const terminalStatuses = new Set(["AST_PARSED", "AST_PARSED_WITH_SYNTAX_DIAGNOSTICS", "AST_SKIPPED_OVERSIZE", "HASH_MISMATCH_REQUIRES_REINVENTORY"]);
   const pending = eligible.filter(row => {
     const old = records[row.path];
-    return !old || old.expected_sha256 !== row.sha256 || old.scanner_version !== 1;
+    return !old || old.expected_sha256 !== row.sha256 || old.scanner_version !== 1 || !terminalStatuses.has(old.status);
   });
   const batch = pending.slice(0, batchSize);
   for (const row of batch) {
@@ -198,12 +199,14 @@ function main() {
     if (refs.filter(x => /ipcMain\.(handle|on|once)/.test(x.api)).length > 1) duplicateIpc[channel] = refs;
   }
   const parsedCount = Object.values(records).filter(x => x.source_commit === commit && ["AST_PARSED", "AST_PARSED_WITH_SYNTAX_DIAGNOSTICS"].includes(x.status)).length;
-  const pendingCount = eligible.length - parsedCount;
+  const processedCount = Object.values(records).filter(x => x.source_commit === commit && terminalStatuses.has(x.status)).length;
+  const blockedCount = Object.values(records).filter(x => x.source_commit === commit && ["AST_SKIPPED_OVERSIZE", "HASH_MISMATCH_REQUIRES_REINVENTORY"].includes(x.status)).length;
+  const pendingCount = eligible.length - processedCount;
   const complete = pendingCount === 0;
   const report = {
     source_commit: commit, generated_at_utc: new Date().toISOString(),
     parser: "TypeScript Compiler API 5.9.3", eligible_js_ts_files: eligible.length,
-    parsed_files: parsedCount, pending_or_blocked_files: pendingCount, stage_complete: complete,
+    parsed_files: parsedCount, processed_files: processedCount, blocked_files: blockedCount, pending_files: pendingCount, stage_complete: complete,
     import_edges: importEdges, unresolved_relative_imports: unresolvedImports,
     symbol_count: Object.keys(symbolIndex).length,
     candidate_call_edges: callEdges, ipc_channels: ipcIndex,
@@ -219,7 +222,7 @@ function main() {
   fs.mkdirSync(path.dirname(reportPath), { recursive: true });
   fs.writeFileSync(statePath, JSON.stringify({
     source_commit: commit, scanner_version: 1, eligible_files: eligible.length,
-    parsed_files: parsedCount, pending_files: pendingCount, next_index: parsedCount,
+    parsed_files: parsedCount, processed_files: processedCount, pending_files: pendingCount, next_index: processedCount,
     last_batch_processed: batch.length, last_run_at: new Date().toISOString(),
     complete: complete, records: records
   }, null, 2) + "\n");
@@ -231,7 +234,9 @@ function main() {
     "- Parser: TypeScript Compiler API 5.9.3",
     "- Eligible JS/TS files: " + eligible.length,
     "- Parsed files: " + parsedCount,
-    "- Pending or blocked: " + pendingCount,
+    "- Processed: " + processedCount,
+    "- Blocked for follow-up: " + blockedCount,
+    "- Pending: " + pendingCount,
     "- Stage complete: " + complete,
     "- Import edges: " + importEdges.length,
     "- Unresolved relative imports: " + unresolvedImports.length,
@@ -249,7 +254,9 @@ function main() {
       "", "## AST architecture evidence", "",
       "- Eligible JS/TS files: " + eligible.length,
       "- Parsed files: " + parsedCount,
-      "- Pending or blocked: " + pendingCount,
+      "- Processed: " + processedCount,
+      "- Blocked for follow-up: " + blockedCount,
+      "- Pending: " + pendingCount,
       "- Stage complete: " + complete,
       "- Import edges: " + importEdges.length,
       "- Candidate call edges: " + callEdges.length,
