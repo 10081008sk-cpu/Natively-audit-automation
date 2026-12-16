@@ -204,12 +204,16 @@ def main() -> None:
         ],
         "files": saved,
     }, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    fields = ["path", "source_commit", "expected_sha256", "current_sha256", "expected_bytes", "current_bytes", "status", "sample_entropy_bits_per_byte", "header_hex", "inspected_at", "notes"]
+    fields = ["path", "source_commit", "expected_sha256", "current_sha256", "expected_bytes", "current_bytes", "status", "sample_entropy_bits_per_byte", "header_hex", "inspected_at", "notes", "tools", "strings_scan", "error_type"]
     with CSV_REPORT.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=fields)
         writer.writeheader()
         for rel, item in sorted(saved.items()):
-            writer.writerow({**item, "notes": "; ".join(item.get("notes", []))})
+            output = {key: item.get(key, "") for key in fields}
+            output["notes"] = "; ".join(item.get("notes", []))
+            output["tools"] = json.dumps(item.get("tools", {}), sort_keys=True)
+            output["strings_scan"] = json.dumps(item.get("strings_scan", {}), sort_keys=True)
+            writer.writerow(output)
     if TRACKER.exists():
         base = TRACKER.read_text(encoding="utf-8").split("\n## Deep format inspection\n", 1)[0]
         section = [
