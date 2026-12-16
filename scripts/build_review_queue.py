@@ -71,7 +71,18 @@ def main() -> None:
         raise SystemExit(f"Manifest missing: {MANIFEST}")
     with MANIFEST.open(newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
+    previous = {}
+    if QUEUE.is_file():
+        with QUEUE.open(newline="", encoding="utf-8") as f:
+            previous = {r.get("path"): r for r in csv.DictReader(f)}
     queue = build_rows(rows)
+    # Carry attempt outcomes forward only when the immutable source hash is unchanged.
+    for item in queue:
+        old = previous.get(item["path"], {})
+        if (item["priority"] != "DONE" and old.get("sha256") == item["sha256"]
+                and old.get("review_status") in {"FAILED_RETRYABLE", "FAILED_PERMANENT"}):
+            item["review_status"] = old["review_status"]
+            item["review_reason"] = old.get("review_reason", "Prior semantic attempt failed; see semantic_review_state.json")
     fields = ["priority", "path", "source_commit", "sha256", "bytes", "lines",
               "static_status", "audit_disposition", "audit_evidence", "review_status",
               "review_reason"]
