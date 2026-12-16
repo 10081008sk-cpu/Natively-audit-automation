@@ -19,6 +19,7 @@ on:
       - "scripts/deep_format_review.py"
       - "scripts/ast_architecture.cjs"
       - "scripts/review_area_matrix.py"
+      - "scripts/generate_audit_report.py"
   workflow_dispatch:
     inputs:
       batch_size:
@@ -141,7 +142,7 @@ jobs:
 
       - name: Validate audit scripts compile and queue tests
         run: |
-          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/deep_format_review.py scripts/review_area_matrix.py tests/test_review_queue.py tests/test_ai_semantic_review.py
+          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/deep_format_review.py scripts/review_area_matrix.py scripts/generate_audit_report.py tests/test_review_queue.py tests/test_ai_semantic_review.py
           node --check scripts/ast_architecture.cjs
           python -m unittest discover -s tests
 
@@ -234,6 +235,9 @@ jobs:
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
         run: python scripts/audit_completion_gate.py
 
+      - name: Generate evidence-backed audit report and repair roadmap
+        run: python scripts/generate_audit_report.py
+
       - name: Commit checkpoint with stale-run recovery
         shell: bash
         env:
@@ -274,6 +278,7 @@ jobs:
               python scripts/reconcile_review_evidence.py
               python scripts/review_area_matrix.py
               python scripts/audit_completion_gate.py
+              python scripts/generate_audit_report.py
             fi
 
             git add state reports AUDIT
