@@ -1862,8 +1862,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 198,
-      "ai_pending_file_count": 200,
+      "ai_evidence_backed_file_count": 199,
+      "ai_pending_file_count": 199,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -3667,12 +3667,12 @@
           "sha256": "035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__LastPromptOutputWriter.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/LastPromptOutputWriter.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d"
         },
         {
@@ -5449,14 +5449,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 49.75,
+      "coverage_percent": 50.0,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 198,
-        "PENDING": 200
+        "AI_REVIEWED": 199,
+        "PENDING": 199
       },
-      "evidence_backed_file_count": 198,
-      "pending_file_count": 200,
+      "evidence_backed_file_count": 199,
+      "pending_file_count": 199,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -6034,8 +6034,8 @@
     "filesystem_path_symlink_deletion": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 85,
-      "ai_pending_file_count": 74,
+      "ai_evidence_backed_file_count": 86,
+      "ai_pending_file_count": 73,
       "candidate_file_count": 159,
       "candidate_files": [
         {
@@ -6948,12 +6948,12 @@
           "sha256": "035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__LastPromptOutputWriter.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/LastPromptOutputWriter.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "def4d6bce8b2acca8d51717e13e7f30043a96ccc2b32fe93de4a8b093684498d"
         },
         {
@@ -7470,14 +7470,14 @@
           "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c"
         }
       ],
-      "coverage_percent": 53.46,
+      "coverage_percent": 54.09,
       "description": "Filesystem boundaries, path traversal, symlinks, deletion, screenshot and archive handling",
       "disposition_counts": {
-        "AI_REVIEWED": 85,
-        "PENDING": 74
+        "AI_REVIEWED": 86,
+        "PENDING": 73
       },
-      "evidence_backed_file_count": 85,
-      "pending_file_count": 74,
+      "evidence_backed_file_count": 86,
+      "pending_file_count": 73,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10556,7 +10556,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 0,
-  "generated_at_utc": "2026-12-16T21:55:08.112222+00:00",
+  "generated_at_utc": "2026-12-16T22:09:14.946957+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",
