@@ -96,15 +96,27 @@ def main() -> None:
     })
     records = dict(state.get("records", {}))
 
-    # Queue only files that are new, changed, or not yet reviewed by this ruleset.
-    queue = [
-        row for row in eligible
-        if not (
-            records.get(row["path"], {}).get("sha256") == row.get("sha256")
-            and records.get(row["path"], {}).get("scanner_version") == SCANNER_VERSION
-            and records.get(row["path"], {}).get("status") == "RULES_REVIEWED"
+    # A record counts only when it belongs to a currently eligible path and
+    # matches this exact source commit, manifest hash, on-disk hash and ruleset.
+    def is_current_reviewed(row, record):
+        expected = row.get("sha256", "")
+        return (
+            record.get("path") == row.get("path")
+            and record.get("source_commit") == source_commit
+            and record.get("expected_sha256") == expected
+            and record.get("sha256") == expected
+            and record.get("scanner_version") == SCANNER_VERSION
+            and record.get("status") == "RULES_REVIEWED"
+            and record.get("review_stage") == "RULE_BASED_STATIC_REVIEW"
         )
-    ]
+
+    eligible_by_path = {row["path"]: row for row in eligible}
+    current_reviewed = {
+        rel: records[rel]
+        for rel, row in eligible_by_path.items()
+        if rel in records and is_current_reviewed(row, records[rel])
+    }
+    queue = [row for row in eligible if row["path"] not in current_reviewed]
     batch = queue[:BATCH_SIZE]
     processed = 0
     for row in batch:
@@ -157,19 +169,27 @@ def main() -> None:
         records[rel] = record
         processed += 1
 
+    # Recompute from current eligible paths only; preserve historical records.
+    current_reviewed = {
+        rel: records[rel]
+        for rel, row in eligible_by_path.items()
+        if rel in records and is_current_reviewed(row, records[rel])
+    }
+    all_findings = []
+    for rel, record in sorted(current_reviewed.items()):
+        all_findings.extend(record.get("findings", []))
+
     state.update({
         "schema": 1, "source_commit": source_commit, "scanner_version": SCANNER_VERSION,
         "records": records, "eligible_text_files": len(eligible),
-        "rules_reviewed_count": sum(1 for r in records.values() if r.get("status") == "RULES_REVIEWED"),
-        "pending_text_files": max(0, len(queue) - processed),
+        "rules_reviewed_count": len(current_reviewed),
+        "historical_or_stale_record_count": len(records) - len(current_reviewed),
+        "pending_text_files": len(eligible) - len(current_reviewed),
         "last_batch_processed": processed, "last_run_at": now(),
-        "stage_complete": len(queue) <= processed,
+        "stage_complete": len(eligible) == len(current_reviewed),
         "semantic_audit_complete": False,
+        "current_eligible_reviewed_paths": sorted(current_reviewed),
     })
-
-    all_findings = []
-    for rel, record in sorted(records.items()):
-        all_findings.extend(record.get("findings", []))
     all_findings.sort(key=lambda item: (item["path"].lower(), item["line"], item["rule"]))
 
     STATE.parent.mkdir(parents=True, exist_ok=True)
