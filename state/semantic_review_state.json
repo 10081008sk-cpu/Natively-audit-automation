@@ -13,8 +13,13 @@
     "electron/audio/MicrophoneCapture -Backup.ts",
     "electron/audio/MicrophoneCapture.ts",
     "electron/audio/NativelyProSTT.ts",
+    "electron/audio/NodeWhisperSTT.ts",
+    "electron/audio/OpenAIStreamingSTT.ts",
+    "electron/audio/RestSTT.ts",
+    "electron/audio/SherpaSTT.ts",
     "electron/audio/dnsHelpers.ts",
-    "electron/audio/nativeModuleLoader.ts"
+    "electron/audio/nativeModuleLoader.ts",
+    "electron/audio/noiseSuppressor.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -122,6 +127,46 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.md",
       "completed_at": "2026-12-16T18:02:51.349088+00:00"
+    },
+    "electron/audio/OpenAIStreamingSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:04:53.010237+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__OpenAIStreamingSTT.ts.md",
+      "completed_at": "2026-12-16T18:04:21.436513+00:00"
+    },
+    "electron/audio/RestSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:04:53.010262+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__RestSTT.ts.md",
+      "completed_at": "2026-12-16T18:04:22.640954+00:00"
+    },
+    "electron/audio/SherpaSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:04:53.010275+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.md",
+      "completed_at": "2026-12-16T18:04:22.966462+00:00"
+    },
+    "electron/audio/NodeWhisperSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:04:53.010286+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.md",
+      "completed_at": "2026-12-16T18:04:25.080277+00:00"
+    },
+    "electron/audio/noiseSuppressor.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:04:53.010299+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.md",
+      "completed_at": "2026-12-16T18:04:53.009747+00:00"
     }
   },
   "success_timestamps": [
@@ -137,24 +182,29 @@
     "2026-12-16T18:02:16.613516+00:00",
     "2026-12-16T18:02:16.919594+00:00",
     "2026-12-16T18:02:46.890641+00:00",
-    "2026-12-16T18:02:51.349088+00:00"
+    "2026-12-16T18:02:51.349088+00:00",
+    "2026-12-16T18:04:21.436513+00:00",
+    "2026-12-16T18:04:22.640954+00:00",
+    "2026-12-16T18:04:22.966462+00:00",
+    "2026-12-16T18:04:25.080277+00:00",
+    "2026-12-16T18:04:53.009747+00:00"
   ],
-  "last_run_at": "2026-12-16T18:02:51.376800+00:00",
+  "last_run_at": "2026-12-16T18:04:53.046279+00:00",
   "last_batch": [
     {
-      "path": "electron/audio/MicrophoneCapture.ts",
+      "path": "electron/audio/OpenAIStreamingSTT.ts",
       "status": "COMPLETE",
-      "sha256": "1d9dafac2f150ebe54f3b3308503e27d742ac9da5475a6642cd86ad43691d2f1",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture.ts.md",
-      "reviewed_at": "2026-12-16T18:02:16.222352+00:00",
+      "sha256": "d023798ffc18bfef088d6247e842bd33767d4a1a6d83ef9a83d6050ece1cf29a",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__OpenAIStreamingSTT.ts.md",
+      "reviewed_at": "2026-12-16T18:04:21.436513+00:00",
       "usage": {
-        "promptTokenCount": 34729,
-        "candidatesTokenCount": 1024,
-        "totalTokenCount": 35753,
+        "promptTokenCount": 36897,
+        "candidatesTokenCount": 1007,
+        "totalTokenCount": 37904,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 34729
+            "tokenCount": 36897
           }
         ],
         "serviceTier": "standard"
@@ -162,19 +212,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/LocalWhisperSTT.ts",
+      "path": "electron/audio/RestSTT.ts",
       "status": "COMPLETE",
-      "sha256": "d4f260bc63965bbb332dc75f8fdf0d3863fa5e7c1a3e32afc60cc15facb3c261",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
-      "reviewed_at": "2026-12-16T18:02:16.613516+00:00",
+      "sha256": "f5d584a3c1163c97d17ad9176acffeac26ea941b07b9aee071c04ad3656d486f",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__RestSTT.ts.md",
+      "reviewed_at": "2026-12-16T18:04:22.640954+00:00",
       "usage": {
-        "promptTokenCount": 32025,
-        "candidatesTokenCount": 1017,
-        "totalTokenCount": 33042,
+        "promptTokenCount": 36833,
+        "candidatesTokenCount": 801,
+        "totalTokenCount": 37634,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 32025
+            "tokenCount": 36833
           }
         ],
         "serviceTier": "standard"
@@ -182,19 +232,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/LocalWhisperSTT - backup2.ts",
+      "path": "electron/audio/SherpaSTT.ts",
       "status": "COMPLETE",
-      "sha256": "a9e3a8c76be140c0f4a5835e8f36550d797212df380b6d9d7038b1b7a0262d69",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.md",
-      "reviewed_at": "2026-12-16T18:02:16.919594+00:00",
+      "sha256": "dee032a1fc157ceca45bc945cb9e87b80f459737bbca900e53c726b8c4f635a7",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.md",
+      "reviewed_at": "2026-12-16T18:04:22.966462+00:00",
       "usage": {
-        "promptTokenCount": 28166,
-        "candidatesTokenCount": 1163,
-        "totalTokenCount": 29329,
+        "promptTokenCount": 30498,
+        "candidatesTokenCount": 1397,
+        "totalTokenCount": 31895,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 28166
+            "tokenCount": 30498
           }
         ],
         "serviceTier": "standard"
@@ -202,26 +252,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/nativeModuleLoader.ts",
+      "path": "electron/audio/NodeWhisperSTT.ts",
       "status": "COMPLETE",
-      "sha256": "9d44f1804a70ec1ce57acfd536c30139812addbf0c6a2e570469a63ca6350d3e",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
-      "reviewed_at": "2026-12-16T18:02:46.890641+00:00",
+      "sha256": "6a21c13ef298c57eef2b7a202da9594f895d78e938cc560a6576890cdb9a5d31",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.md",
+      "reviewed_at": "2026-12-16T18:04:25.080277+00:00",
       "usage": {
-        "promptTokenCount": 27492,
-        "candidatesTokenCount": 911,
-        "totalTokenCount": 28403,
-        "cachedContentTokenCount": 24483,
+        "promptTokenCount": 7227,
+        "candidatesTokenCount": 371,
+        "totalTokenCount": 7598,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 27492
-          }
-        ],
-        "cacheTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 24483
+            "tokenCount": 7227
           }
         ],
         "serviceTier": "standard"
@@ -229,19 +272,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/NativelyProSTT.ts",
+      "path": "electron/audio/noiseSuppressor.ts",
       "status": "COMPLETE",
-      "sha256": "82b7903c8b64831fb62b52567ecf22c437121b157af11fc67caa5f10e7aa1b8d",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.md",
-      "reviewed_at": "2026-12-16T18:02:51.349088+00:00",
+      "sha256": "51ca2236f1d1c19528fdd314d697bb99cfb8c6b49451df30b9ae5a468640b430",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.md",
+      "reviewed_at": "2026-12-16T18:04:53.009747+00:00",
       "usage": {
-        "promptTokenCount": 43581,
-        "candidatesTokenCount": 1217,
-        "totalTokenCount": 44798,
+        "promptTokenCount": 19496,
+        "candidatesTokenCount": 692,
+        "totalTokenCount": 20188,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 43581
+            "tokenCount": 19496
           }
         ],
         "serviceTier": "standard"
