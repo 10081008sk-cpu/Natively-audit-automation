@@ -68,7 +68,23 @@ def review(row):
             b=(SOURCE/dep).read_bytes()
             if b"\0" not in b: context.append({"path":dep,"sha256":digest(b),"content":b.decode("utf-8")[:14000]})
         except Exception as e: context.append({"path":dep,"unavailable":str(e)})
-    result=api(f"Approved source commit: {COMMIT}\nTarget path: {rel}\nTarget SHA-256: {digest(raw)}\nComplete target file:\n{src}\nDirect relative import context (may be truncated):\n{json.dumps(context,ensure_ascii=False)}")
+    arch=load(ARCH,{})
+    candidate_edges=[e for e in arch.get("candidate_call_edges",[]) if e.get("from")==rel or e.get("to")==rel][:80]
+    related=[]
+    for edge in candidate_edges:
+        other=edge.get("from") if edge.get("to")==rel else edge.get("to")
+        if other and other!=rel and other not in related: related.append(other)
+    callers=[]
+    for other in related[:4]:
+        try:
+            b=(SOURCE/other).read_bytes()
+            if b"\\0" not in b: callers.append({"path":other,"sha256":digest(b),"content":b.decode("utf-8")[:12000]})
+        except Exception as e: callers.append({"path":other,"unavailable":str(e)})
+    prompt=(f"Approved source commit: {COMMIT}\\nTarget path: {rel}\\nTarget SHA-256: {digest(raw)}"
+      f"\\nComplete target file:\\n{src}\\nDirect relative import context (may be truncated):\\n{json.dumps(context,ensure_ascii=False)}"
+      f"\\nPotential caller/callee source context from heuristic architecture edges (verify each edge):\\n{json.dumps(callers,ensure_ascii=False)}"
+      f"\\nHeuristic architecture edge candidates (verify against source):\\n{json.dumps(candidate_edges,ensure_ascii=False)}")
+    result=api(prompt)
     status=result.get("review_status")
     if status not in ("COMPLETE","NEEDS_CONTEXT"): raise ValueError("invalid model review_status")
     if status=="COMPLETE" and (not result.get("summary") or not result.get("reviewed_line_ranges")): raise ValueError("review lacks completeness evidence")
