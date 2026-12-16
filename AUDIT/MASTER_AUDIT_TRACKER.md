@@ -4,22 +4,22 @@
 - Branch: source-audit-NativelyTrial-1
 - Source commit: 5db0175283281d6f196f5149042f0950a310e2e1
 - Total inventory paths: 2922
-- Current inventory-cycle progress: 200 / 2922 (6.8%)
-- Static-reviewed and hash-verified (cumulative status): 177
-- Blocked from text scanning and hash-verified: 23
-- Pending revalidation: 2722
+- Current inventory-cycle progress: 400 / 2922 (13.7%)
+- Static-reviewed and hash-verified (cumulative status): 363
+- Blocked from text scanning and hash-verified: 37
+- Pending revalidation: 2522
 - Not started: 0
-- Last batch: 0–200
-- Last run (UTC): 2026-12-16T03:21:21.317553+00:00
+- Last batch: 200–400
+- Last run (UTC): 2026-12-16T03:24:08.250904+00:00
 - Inventory cycle complete: False
 - Heuristic indicators: 0
 
 ## Status counts
 
-- BLOCKED_NON_UTF8: 21
-- BLOCKED_OVERSIZE: 2
-- PENDING_REVALIDATION: 2722
-- STATIC_REVIEWED: 177
+- BLOCKED_NON_UTF8: 34
+- BLOCKED_OVERSIZE: 3
+- PENDING_REVALIDATION: 2522
+- STATIC_REVIEWED: 363
 
 ## Audit interpretation
 
@@ -33,37 +33,38 @@ A completed inventory cycle does not mean the full source-code audit is complete
 
 ## Format-aware inspection
 
-- Blocked files in scope: 23
-- Inspected in this cycle: 23 / 23
-- Current batch cursor: 23 / 23
+- Blocked files in scope: 37
+- Inspected in this cycle: 37 / 37
+- Current batch cursor: 37 / 37
 - Inspection complete: True
 - This stage identifies formats and extracts limited metadata; it does not mark files AUDITED.
 
 ### Format inspection statuses
 
-- FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 1
+- FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 2
 - FORMAT_IDENTIFIED_METADATA_ONLY: 22
+- FORMAT_UNRESOLVED: 13
 
 ## Incremental rule-based review
 
-- Eligible text files: 172
+- Eligible text files: 327
 - Reviewed by version 1 ruleset: 869
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T03:21:21.754650+00:00
+- Last run (UTC): 2026-12-16T03:24:08.623332+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
 
-- Eligible text files: 172
-- Mapped files: 150
-- Pending files: 22
+- Eligible text files: 327
+- Mapped files: 300
+- Pending files: 27
 - Processed but unresolved files: 0
-- Local import edges: 175
-- Candidate cross-file call edges: 150
-- IPC channels observed: 297
+- Local import edges: 430
+- Candidate cross-file call edges: 1273
+- IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 150
-- Last run (UTC): 2026-12-16T03:21:22.561405+00:00
+- Last run (UTC): 2026-12-16T03:24:09.497921+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
