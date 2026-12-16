@@ -118,7 +118,7 @@ def main() -> None:
         "evidence_backed_ai_file_reviews": gate.get("ai_reviewed_files", 0),
         "parsed_ai_review_documents": parsed_reviews,
         "unparsed_or_missing_ai_review_documents": skipped_reviews,
-        "ai_reported_findings": len(findings),
+        "ai_reported_finding_count": len(findings),
         "ai_reported_finding_severity_counts": dict(severity_counts),
         "unverified_static_heuristic_indicators": deep_static.get("heuristic_indicator_count", 0),
         "format_inspection": {
