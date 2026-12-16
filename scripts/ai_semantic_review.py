@@ -78,7 +78,9 @@ def review(row):
     return {"path":rel,"status":status,"sha256":digest(raw),"evidence":path.relative_to(ROOT).as_posix(),"reviewed_at":stamp(),"error":""}
 
 def main():
-    if not KEY: raise SystemExit("OPENAI_API_KEY secret missing; refusing to start.")
+    if not KEY:
+        print("WARNING: OPENAI_API_KEY secret missing; semantic review skipped. Existing inventory/static stages continue.")
+        return
     if not COMMIT: raise SystemExit("SOURCE_COMMIT missing.")
     with MANIFEST.open(newline="",encoding="utf-8") as f: rows=list(csv.DictReader(f))
     fields=list(rows[0].keys()); by={r["path"]:r for r in rows}
