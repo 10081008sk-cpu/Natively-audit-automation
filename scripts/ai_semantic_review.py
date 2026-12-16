@@ -121,6 +121,11 @@ def read_context(rel, src):
             pass
     return files,edges
 
+def is_recoverable_legacy_failure(reason: str) -> bool:
+    """Retry old oversized-file failures now that sequential chunk review is supported."""
+    return "chunked review required" in (reason or "").lower()
+
+
 def split_review_chunks(src, max_chars=60000):
     """Split large UTF-8 text into complete-line chunks with stable 1-based line ranges."""
     chunks=[]
@@ -216,16 +221,19 @@ def main():
     eligible=[]
     for item in q:
         path=item.get("path","")
-        if path not in by or item.get("audit_disposition")=="AI_REVIEWED" or path in completed: continue
+        if path not in by or item.get("audit_disposition") in {"AI_REVIEWED", "HUMAN_REVIEWED", "FORMAT_REVIEWED", "EXCLUDED_WITH_REASON"} or path in completed: continue
         # Gemini semantic review is limited to hash-verified UTF-8 text files.
         # Binary/non-UTF8/oversized items are handled by the format-review pipeline.
         if item.get("static_status") != "STATIC_REVIEWED": continue
         rec=records.get(path,{})
         status=rec.get("status","PENDING")
         retry_at=rec.get("retry_at")
+        if status=="FAILED_PERMANENT" and is_recoverable_legacy_failure(rec.get("reason","")):
+            rec.update({"status":"PENDING","reason":"Requeued: current reviewer supports sequential chunk review for oversized text files.","retry_at":None})
+            status="PENDING"
         if status=="FAILED_PERMANENT": continue
         if status=="FAILED_RETRYABLE" and retry_at and datetime.fromisoformat(retry_at)>now_dt: continue
-        if item.get("review_status")=="PENDING" or status=="FAILED_RETRYABLE": eligible.append(item)
+        if status in {"PENDING", "FAILED_RETRYABLE"}: eligible.append(item)
     batch=eligible[:BATCH]
     started=time.monotonic()
     results=[]
