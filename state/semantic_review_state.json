@@ -8,8 +8,13 @@
     "electron/audio/ElevenLabsStreamingSTT.ts",
     "electron/audio/GoogleSTT.ts",
     "electron/audio/LocalWhisperSTT - Backup.ts",
+    "electron/audio/LocalWhisperSTT - backup2.ts",
+    "electron/audio/LocalWhisperSTT.ts",
     "electron/audio/MicrophoneCapture -Backup.ts",
-    "electron/audio/dnsHelpers.ts"
+    "electron/audio/MicrophoneCapture.ts",
+    "electron/audio/NativelyProSTT.ts",
+    "electron/audio/dnsHelpers.ts",
+    "electron/audio/nativeModuleLoader.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -77,18 +82,46 @@
       "completed_at": "2026-12-16T17:55:24.647004+00:00"
     },
     "electron/audio/LocalWhisperSTT - backup2.ts": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-16T17:56:33.946109+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-16T18:01:33.946115+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T18:02:51.349526+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T18:01:33.946115+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.md",
+      "completed_at": "2026-12-16T18:02:16.919594+00:00"
     },
     "electron/audio/LocalWhisperSTT.ts": {
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T18:02:51.349514+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T18:01:33.946126+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
+      "completed_at": "2026-12-16T18:02:16.613516+00:00"
+    },
+    "electron/audio/MicrophoneCapture.ts": {
       "attempts": 1,
-      "last_attempt_at": "2026-12-16T17:56:33.946123+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-16T18:01:33.946126+00:00"
+      "last_attempt_at": "2026-12-16T18:02:51.349486+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture.ts.md",
+      "completed_at": "2026-12-16T18:02:16.222352+00:00"
+    },
+    "electron/audio/nativeModuleLoader.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:02:51.349535+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
+      "completed_at": "2026-12-16T18:02:46.890641+00:00"
+    },
+    "electron/audio/NativelyProSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T18:02:51.349543+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.md",
+      "completed_at": "2026-12-16T18:02:51.349088+00:00"
     }
   },
   "success_timestamps": [
@@ -99,24 +132,29 @@
     "2026-12-16T17:44:23.659666+00:00",
     "2026-12-16T17:53:18.454743+00:00",
     "2026-12-16T17:53:47.269027+00:00",
-    "2026-12-16T17:55:24.647004+00:00"
+    "2026-12-16T17:55:24.647004+00:00",
+    "2026-12-16T18:02:16.222352+00:00",
+    "2026-12-16T18:02:16.613516+00:00",
+    "2026-12-16T18:02:16.919594+00:00",
+    "2026-12-16T18:02:46.890641+00:00",
+    "2026-12-16T18:02:51.349088+00:00"
   ],
-  "last_run_at": "2026-12-16T17:56:33.970326+00:00",
+  "last_run_at": "2026-12-16T18:02:51.376800+00:00",
   "last_batch": [
     {
-      "path": "electron/audio/LocalWhisperSTT - Backup.ts",
+      "path": "electron/audio/MicrophoneCapture.ts",
       "status": "COMPLETE",
-      "sha256": "7b94c5ad4aa8c25835c1d944798a196f95721dd13b03377f91bef6cb1a909a8c",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.md",
-      "reviewed_at": "2026-12-16T17:53:18.454743+00:00",
+      "sha256": "1d9dafac2f150ebe54f3b3308503e27d742ac9da5475a6642cd86ad43691d2f1",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture.ts.md",
+      "reviewed_at": "2026-12-16T18:02:16.222352+00:00",
       "usage": {
-        "promptTokenCount": 27960,
-        "candidatesTokenCount": 975,
-        "totalTokenCount": 28935,
+        "promptTokenCount": 34729,
+        "candidatesTokenCount": 1024,
+        "totalTokenCount": 35753,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 27960
+            "tokenCount": 34729
           }
         ],
         "serviceTier": "standard"
@@ -124,39 +162,19 @@
       "reason": ""
     },
     {
-      "path": "electron/audio/MicrophoneCapture -Backup.ts",
+      "path": "electron/audio/LocalWhisperSTT.ts",
       "status": "COMPLETE",
-      "sha256": "5034e88bc5ec0b518516f779e79d6a0c05458787227625c35de3416dc9a1b198",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture_-Backup.ts.md",
-      "reviewed_at": "2026-12-16T17:53:47.269027+00:00",
+      "sha256": "d4f260bc63965bbb332dc75f8fdf0d3863fa5e7c1a3e32afc60cc15facb3c261",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
+      "reviewed_at": "2026-12-16T18:02:16.613516+00:00",
       "usage": {
-        "promptTokenCount": 35304,
-        "candidatesTokenCount": 836,
-        "totalTokenCount": 36140,
+        "promptTokenCount": 32025,
+        "candidatesTokenCount": 1017,
+        "totalTokenCount": 33042,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 35304
-          }
-        ],
-        "serviceTier": "standard"
-      },
-      "reason": ""
-    },
-    {
-      "path": "electron/audio/GoogleSTT.ts",
-      "status": "COMPLETE",
-      "sha256": "a9349e2e66d62dd4dbcd4acda56ca442a86fec17bbc6f5ca93f3904224c7a856",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__GoogleSTT.ts.md",
-      "reviewed_at": "2026-12-16T17:55:24.647004+00:00",
-      "usage": {
-        "promptTokenCount": 36781,
-        "candidatesTokenCount": 970,
-        "totalTokenCount": 37751,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 36781
+            "tokenCount": 32025
           }
         ],
         "serviceTier": "standard"
@@ -165,13 +183,70 @@
     },
     {
       "path": "electron/audio/LocalWhisperSTT - backup2.ts",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "status": "COMPLETE",
+      "sha256": "a9e3a8c76be140c0f4a5835e8f36550d797212df380b6d9d7038b1b7a0262d69",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.md",
+      "reviewed_at": "2026-12-16T18:02:16.919594+00:00",
+      "usage": {
+        "promptTokenCount": 28166,
+        "candidatesTokenCount": 1163,
+        "totalTokenCount": 29329,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 28166
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
     },
     {
-      "path": "electron/audio/LocalWhisperSTT.ts",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "path": "electron/audio/nativeModuleLoader.ts",
+      "status": "COMPLETE",
+      "sha256": "9d44f1804a70ec1ce57acfd536c30139812addbf0c6a2e570469a63ca6350d3e",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
+      "reviewed_at": "2026-12-16T18:02:46.890641+00:00",
+      "usage": {
+        "promptTokenCount": 27492,
+        "candidatesTokenCount": 911,
+        "totalTokenCount": 28403,
+        "cachedContentTokenCount": 24483,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 27492
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24483
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/audio/NativelyProSTT.ts",
+      "status": "COMPLETE",
+      "sha256": "82b7903c8b64831fb62b52567ecf22c437121b157af11fc67caa5f10e7aa1b8d",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.md",
+      "reviewed_at": "2026-12-16T18:02:51.349088+00:00",
+      "usage": {
+        "promptTokenCount": 43581,
+        "candidatesTokenCount": 1217,
+        "totalTokenCount": 44798,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 43581
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
     }
   ]
 }
