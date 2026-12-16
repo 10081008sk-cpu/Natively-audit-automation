@@ -4,14 +4,14 @@
 - Branch: source-audit-NativelyTrial-1
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Total inventory paths: 2922
-- Current inventory-cycle progress: 2922 / 2922 (100.0%)
+- Current inventory-cycle progress: 400 / 2922 (13.7%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 2600–2922
-- Last run (UTC): 2026-12-16T12:15:06.220748+00:00
-- Inventory cycle complete: True
+- Last batch: 0–400
+- Last run (UTC): 2026-12-16T12:17:54.556075+00:00
+- Inventory cycle complete: False
 - Heuristic indicators: 0
 - Evidence-backed file dispositions: 0
 - AI-reviewed files: 0
@@ -37,15 +37,15 @@ A completed inventory cycle does not mean the full source-code audit is complete
 ## Format-aware inspection
 
 - Blocked files in scope: 1115
-- Inspected in this cycle: 828 / 1115
-- Current batch cursor: 828 / 1115
+- Inspected in this cycle: 928 / 1115
+- Current batch cursor: 928 / 1115
 - Inspection complete: False
 - This stage identifies formats and extracts limited metadata; it does not mark files AUDITED.
 
 ### Format inspection statuses
 
-- FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 502
-- FORMAT_IDENTIFIED_METADATA_ONLY: 22
+- FORMAT_IDENTIFIED_DEEP_REVIEW_REQUIRED: 599
+- FORMAT_IDENTIFIED_METADATA_ONLY: 25
 - FORMAT_UNRESOLVED: 304
 
 ## Incremental rule-based review
@@ -55,7 +55,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T12:15:06.730582+00:00
+- Last run (UTC): 2026-12-16T12:17:55.654011+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -68,6 +68,6 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Candidate cross-file call edges: 2580
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
-- Last batch processed: 136
-- Last run (UTC): 2026-12-16T12:15:07.301928+00:00
+- Last batch processed: 0
+- Last run (UTC): 2026-12-16T12:17:55.838430+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
