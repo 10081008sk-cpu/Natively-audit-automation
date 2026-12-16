@@ -76,6 +76,10 @@
     "electron/llm/GeminiPromptCache.ts",
     "electron/llm/IntentClassifier.ts",
     "electron/llm/PlannerDecision.ts",
+    "electron/llm/ProviderRouter.ts",
+    "electron/llm/RecapLLM.ts",
+    "electron/llm/ScreenCaptureRouter.ts",
+    "electron/llm/TemporalContextBuilder.ts",
     "electron/llm/__tests__/CodeSanityCheck.test.mjs",
     "electron/llm/__tests__/ConversationSummarizer.test.mjs",
     "electron/llm/__tests__/IdentityGuard.test.mjs",
@@ -85,7 +89,8 @@
     "electron/llm/__tests__/suggestionPromptAssembly.test.mjs",
     "electron/llm/index.ts",
     "electron/llm/modelCapabilities.ts",
-    "electron/llm/postProcessor.ts"
+    "electron/llm/postProcessor.ts",
+    "electron/llm/tinyPrompts.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -777,6 +782,46 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__llm__modelCapabilities.ts.md",
       "completed_at": "2026-12-16T19:25:57.615127+00:00"
+    },
+    "electron/llm/RecapLLM.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:33:38.417518+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__RecapLLM.ts.md",
+      "completed_at": "2026-12-16T19:31:57.727197+00:00"
+    },
+    "electron/llm/ScreenCaptureRouter.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:33:38.417550+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__ScreenCaptureRouter.ts.md",
+      "completed_at": "2026-12-16T19:32:29.615712+00:00"
+    },
+    "electron/llm/TemporalContextBuilder.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:33:38.417563+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__TemporalContextBuilder.ts.md",
+      "completed_at": "2026-12-16T19:32:31.082776+00:00"
+    },
+    "electron/llm/tinyPrompts.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:33:38.417573+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__tinyPrompts.ts.md",
+      "completed_at": "2026-12-16T19:33:29.897320+00:00"
+    },
+    "electron/llm/ProviderRouter.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T19:33:38.417583+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__ProviderRouter.ts.md",
+      "completed_at": "2026-12-16T19:33:38.416865+00:00"
     }
   },
   "success_timestamps": [
@@ -863,29 +908,29 @@
     "2026-12-16T19:24:22.873789+00:00",
     "2026-12-16T19:24:24.910681+00:00",
     "2026-12-16T19:24:55.432864+00:00",
-    "2026-12-16T19:25:57.615127+00:00"
+    "2026-12-16T19:25:57.615127+00:00",
+    "2026-12-16T19:31:57.727197+00:00",
+    "2026-12-16T19:32:29.615712+00:00",
+    "2026-12-16T19:32:31.082776+00:00",
+    "2026-12-16T19:33:29.897320+00:00",
+    "2026-12-16T19:33:38.416865+00:00"
   ],
-  "last_run_at": "2026-12-16T19:25:57.652640+00:00",
+  "last_run_at": "2026-12-16T19:33:38.454258+00:00",
   "last_batch": [
     {
-      "path": "electron/llm/prompts.ts",
-      "status": "FAILED_PERMANENT",
-      "reason": "file exceeds 90k characters; chunked review required"
-    },
-    {
-      "path": "electron/llm/PlannerDecision.ts",
+      "path": "electron/llm/RecapLLM.ts",
       "status": "COMPLETE",
-      "sha256": "b3592f6b56bfe2df9aa14e3cfc9b2569d13c1fdfab7e4296199b96337edc3cfc",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__PlannerDecision.ts.md",
-      "reviewed_at": "2026-12-16T19:24:22.873789+00:00",
+      "sha256": "81935665990559d703d12b3a027031a6c88103bb4aea2b881057c2cc8e1ab199",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__RecapLLM.ts.md",
+      "reviewed_at": "2026-12-16T19:31:57.727197+00:00",
       "usage": {
-        "promptTokenCount": 28513,
-        "candidatesTokenCount": 757,
-        "totalTokenCount": 29270,
+        "promptTokenCount": 36442,
+        "candidatesTokenCount": 623,
+        "totalTokenCount": 37065,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 28513
+            "tokenCount": 36442
           }
         ],
         "serviceTier": "standard"
@@ -893,19 +938,19 @@
       "reason": ""
     },
     {
-      "path": "electron/llm/postProcessor.ts",
+      "path": "electron/llm/ScreenCaptureRouter.ts",
       "status": "COMPLETE",
-      "sha256": "ed7250188a4d5ef7dbbc18ecbb7279860bfcd2bb1e8c782fad66cedd2425a99e",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.md",
-      "reviewed_at": "2026-12-16T19:24:24.910681+00:00",
+      "sha256": "8b522caaeab1563594d38ad60fc554e6b7ce7ca63620d29a288807bdcaaf5629",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__ScreenCaptureRouter.ts.md",
+      "reviewed_at": "2026-12-16T19:32:29.615712+00:00",
       "usage": {
-        "promptTokenCount": 31164,
-        "candidatesTokenCount": 1071,
-        "totalTokenCount": 32235,
+        "promptTokenCount": 25791,
+        "candidatesTokenCount": 837,
+        "totalTokenCount": 26628,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 31164
+            "tokenCount": 25791
           }
         ],
         "serviceTier": "standard"
@@ -913,19 +958,19 @@
       "reason": ""
     },
     {
-      "path": "electron/llm/IntentClassifier.ts",
+      "path": "electron/llm/TemporalContextBuilder.ts",
       "status": "COMPLETE",
-      "sha256": "83858cf66f49d8582c49f572bca43a8fb286751514f2b6fd54d276f771e22caf",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__IntentClassifier.ts.md",
-      "reviewed_at": "2026-12-16T19:24:55.432864+00:00",
+      "sha256": "8aa4d06f604f9b97ea6cea642a44ecf465cb513ef49e4b4a0c6edb2b40170a3f",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__TemporalContextBuilder.ts.md",
+      "reviewed_at": "2026-12-16T19:32:31.082776+00:00",
       "usage": {
-        "promptTokenCount": 25028,
-        "candidatesTokenCount": 858,
-        "totalTokenCount": 25886,
+        "promptTokenCount": 18284,
+        "candidatesTokenCount": 1078,
+        "totalTokenCount": 19362,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 25028
+            "tokenCount": 18284
           }
         ],
         "serviceTier": "standard"
@@ -933,19 +978,39 @@
       "reason": ""
     },
     {
-      "path": "electron/llm/modelCapabilities.ts",
+      "path": "electron/llm/tinyPrompts.ts",
       "status": "COMPLETE",
-      "sha256": "86f1a1ac0886f98b3a075fc0b303d88f2d6d21b430076c95686b85809067fe0a",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__modelCapabilities.ts.md",
-      "reviewed_at": "2026-12-16T19:25:57.615127+00:00",
+      "sha256": "1ed6e0acb182371cd3071043d85e9e485ed18e111b391b825d26bb416fe013e1",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__tinyPrompts.ts.md",
+      "reviewed_at": "2026-12-16T19:33:29.897320+00:00",
       "usage": {
-        "promptTokenCount": 29487,
-        "candidatesTokenCount": 724,
-        "totalTokenCount": 30211,
+        "promptTokenCount": 13511,
+        "candidatesTokenCount": 546,
+        "totalTokenCount": 14057,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 29487
+            "tokenCount": 13511
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "reason": ""
+    },
+    {
+      "path": "electron/llm/ProviderRouter.ts",
+      "status": "COMPLETE",
+      "sha256": "f52e9a3d89b72d9faf75e6dc614cf7199812f846be459ba3995e68fd3cdb5c9b",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__ProviderRouter.ts.md",
+      "reviewed_at": "2026-12-16T19:33:38.416865+00:00",
+      "usage": {
+        "promptTokenCount": 29359,
+        "candidatesTokenCount": 792,
+        "totalTokenCount": 30151,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 29359
           }
         ],
         "serviceTier": "standard"
