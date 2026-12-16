@@ -50,20 +50,38 @@ def build_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
         same_hash = row.get("audit_sha256") == row.get("sha256") and bool(row.get("sha256"))
         accepted = disposition in {"AI_REVIEWED", "HUMAN_REVIEWED", "FORMAT_REVIEWED", "EXCLUDED_WITH_REASON"}
         complete = bool(accepted and evidence and same_commit and same_hash)
+        static_status = row.get("status", "")
+        if complete:
+            queue_priority = "DONE"
+            review_status = disposition
+            queue_reason = "Evidence-backed disposition matches current source commit and SHA-256"
+        elif static_status != "STATIC_REVIEWED":
+            if static_status.startswith("BLOCKED"):
+                queue_priority = "FORMAT"
+                review_status = "FORMAT_REVIEW_REQUIRED"
+                queue_reason = "Not eligible for Gemini text review; routed to format-aware/deep-format inspection."
+            else:
+                queue_priority = "MANUAL"
+                review_status = "MANUAL_DISPOSITION_REQUIRED"
+                queue_reason = "Static scan status is not eligible for automated semantic review."
+        else:
+            queue_priority = priority
+            review_status = "PENDING"
+            queue_reason = reason
         result.append({
-            "priority": "DONE" if complete else priority,
+            "priority": queue_priority,
             "path": row.get("path", ""),
             "source_commit": row.get("source_commit", ""),
             "sha256": row.get("sha256", ""),
             "bytes": row.get("bytes", ""),
             "lines": row.get("lines", ""),
-            "static_status": row.get("status", ""),
+            "static_status": static_status,
             "audit_disposition": disposition,
             "audit_evidence": evidence,
-            "review_status": disposition if complete else "PENDING",
-            "review_reason": reason if not complete else "Evidence-backed disposition matches current source commit and SHA-256",
+            "review_status": review_status,
+            "review_reason": queue_reason,
         })
-    order = {"DONE": -1, "P0": 0, "P1": 1, "P2": 2, "P3": 3}
+    order = {"DONE": -1, "P0": 0, "P1": 1, "P2": 2, "P3": 3, "FORMAT": 4, "MANUAL": 5}
     return sorted(result, key=lambda x: (order[x["priority"]], x["path"].casefold()))
 
 def main() -> None:
@@ -92,13 +110,19 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(queue)
     counts = Counter(r["priority"] for r in queue)
+    semantic_pending = sum(1 for r in queue if r["review_status"] in {"PENDING", "FAILED_RETRYABLE"})
+    format_pending = sum(1 for r in queue if r["review_status"] == "FORMAT_REVIEW_REQUIRED")
+    manual_pending = sum(1 for r in queue if r["review_status"] == "MANUAL_DISPOSITION_REQUIRED")
     pending = len(queue) - counts.get("DONE", 0)
     lines = [
         "# Natively priority review queue", "",
         "- Source baseline: e28476ffbeb21698f44a8eaa726e90ba803cc84d",
         f"- Manifest records queued: {len(queue)}",
         f"- Evidence-backed completed dispositions: {counts.get('DONE', 0)}",
-        f"- Pending semantic/format/human review: {pending}", "",
+        f"- Pending eligible semantic reviews: {semantic_pending}",
+        f"- Routed to format-aware/deep-format review: {format_pending}",
+        f"- Requiring manual disposition: {manual_pending}",
+        f"- Total non-DONE dispositions: {pending}", "",
         "## Priority counts", "",
     ]
     lines.extend(f"- {k}: {counts.get(k, 0)}" for k in ("P0", "P1", "P2", "P3"))
@@ -113,7 +137,7 @@ def main() -> None:
         "This file is regenerated from the manifest after each controller batch; it never edits the source repository.", ""
     ])
     SUMMARY.write_text("\n".join(lines), encoding="utf-8")
-    print(f"review_queue_rows={len(queue)} done={counts.get('DONE', 0)} pending={pending} priorities={dict(counts)}")
+    print(f"review_queue_rows={len(queue)} done={counts.get('DONE', 0)} semantic_pending={semantic_pending} format_pending={format_pending} manual_pending={manual_pending} priorities={dict(counts)}")
 
 if __name__ == "__main__":
     main()
