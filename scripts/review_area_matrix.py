@@ -68,7 +68,7 @@ AREAS = {
     },
     "build_test_packaging_release": {
         "description": "Build configuration, packaging, signing, release workflows and distributable integrity",
-        "paths": [r"(?:^|/)(?:scripts|\.github/workflows|tests?|build|release|packaging)(?:/|$)", r"(?:vite|electron-builder|webpack|rollup|tsconfig|package\.json)"],
+        "paths": [r"(?:^|/)(?:scripts|\.github/workflows|tests?|packaging)(?:/|$)", r"(?:vite|electron-builder|webpack|rollup|tsconfig|package\.json|playwright|cypress|jest|vitest)"],
         "markers": [],
     },
     "privacy_data_retention_logging": {
@@ -103,8 +103,11 @@ def main() -> None:
     for area, spec in AREAS.items():
         patterns = [re.compile(p, re.I) for p in spec["paths"]]
         candidates = []
+        excluded_parts = {"node_modules", "target", "dist", "build", "coverage", ".git", ".cache", "vendor", "out", "artifacts", "__pycache__"}
         for row in rows:
             rel = row.get("path", "")
+            if any(part.lower() in excluded_parts for part in rel.split("/")):
+                continue
             path_match = any(p.search(rel) for p in patterns)
             ast_record = ast_records.get(rel, {})
             arch_record = arch_records.get(rel, {})
