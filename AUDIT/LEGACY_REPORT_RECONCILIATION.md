@@ -75,7 +75,7 @@ The complete per-path mapping, source commit, current SHA-256, historical SHA-25
 - The controller enforces **400 inventory paths per run**. Run #487 completed successfully; its saved tracker records 400 hash revalidations (indices 0–400).
 - GitHub Actions history for workflow ID `450202028`: 488 runs returned; 451 `workflow_dispatch`, 33 `push`, and only 4 `schedule` events. This is strong evidence that GitHub cron is not firing at the configured five-minute cadence. The event type alone cannot prove whether each dispatch was triggered by Apps Script or by a person.
 - The last full inventory pass completed at `2026-12-16T13:02:06Z`. The latest saved pass is a **revalidation cycle**, not semantic-review progress: 400/2,922 (13.7%).
-- Current stage counts: 1,807 static-pattern-reviewed; 1,115 binary/oversized files hash-verified and format-inspected; 869 expanded rule-based text reviews; 869 architecture maps; 1 evidence-backed semantic file review; 2,921 queue entries pending semantic/format/human review.
+- Current stage counts: 1,807 static-pattern-reviewed; 1,115 binary/oversized files hash-verified and format-inspected; 869 expanded rule-based text reviews; 869 architecture maps; 2 evidence-backed semantic file reviews; 2,921 queue entries pending semantic/format/human review.
 - Format-aware statuses: 600 deep-review-required, 210 metadata-only, 305 unresolved. Format inspection completion is not semantic review completion.
 - Architecture extraction: 502 local import edges, 2,580 candidate cross-file call edges, 299 IPC channels, and 36 possible duplicate IPC-handler channels. These are lexical/candidate signals, not confirmed defects.
 - Priority queue: P0 415, P1 134, P2 29, P3 2,343. Priority is path-based triage, not review completion.
@@ -96,3 +96,9 @@ The complete per-path mapping, source commit, current SHA-256, historical SHA-25
 - Disposition: 7 baseline-backed VERIFIED* entries are `HISTORICAL_REVIEW_VERIFIED`; 3 remain `OPEN_REVIEW`; 22 are `NEEDS_REVALIDATION` because status or baseline is missing.
 - Detailed line anchors and entry-by-entry mapping: `AUDIT/LEGACY_FINDINGS_RECONCILIATION.md`.
 - The `premium` submodule is declared but no root gitlink is present in the approved source tree; the declared repository is inaccessible to the connected GitHub account. Premium KnowledgeOrchestrator review remains blocked.
+
+## Additional semantic file review
+
+- `electron/preload.ts` was fully read and cross-file traced at SHA-256 `e77b2422daa87ece21c825ba5f98d7fe0e7f2f88988e9076900fb14d20fd7d3a` (approved commit `e28476ffbeb21698f44a8eaa726e90ba803cc84d`).
+- Evidence: `AUDIT/FILE_REVIEWS/electron_preload_ts.md`; disposition `AI_REVIEWED`.
+- Total evidence-backed semantic file reviews: 2. This does not convert static-reviewed inventory paths into semantic reviews.
