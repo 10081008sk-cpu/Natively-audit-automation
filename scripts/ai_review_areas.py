@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import json
 import os
+import hashlib
+from datetime import timedelta
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -70,6 +72,18 @@ def main() -> None:
             if prior.get("source_commit") == coverage["source_commit"] and prior.get("assessment_status") == "COMPLETE":
                 completed.add(area)
                 continue
+            fingerprint = hashlib.sha256(json.dumps([
+                (x.get("path"), x.get("sha256"), x.get("disposition"), x.get("evidence"))
+                for x in item.get("candidate_files", [])
+            ], sort_keys=True).encode("utf-8")).hexdigest()
+            previous = attempted.get(area, {})
+            retry_at = previous.get("retry_at")
+            if previous.get("fingerprint") == fingerprint and previous.get("status") == "NEEDS_CONTEXT":
+                continue
+            if previous.get("fingerprint") == fingerprint and previous.get("status") == "FAILED_RETRYABLE" and retry_at:
+                if datetime.fromisoformat(retry_at) > datetime.now(timezone.utc):
+                    continue
+            item["_fingerprint"] = fingerprint
             ready.append((area, item))
     batch = ready[:BATCH_SIZE]
     if not batch:
@@ -139,13 +153,27 @@ def main() -> None:
             prompt_payload["instruction"] += " The per-file summaries were compressed for context limits; explicitly list any limitation this creates."
             prompt = json.dumps(prompt_payload, ensure_ascii=False, separators=(",", ":"))
         if len(prompt) > MAX_PROMPT_CHARS:
-            attempted[area] = {"status": "NEEDS_CONTEXT", "reason": "Evidence set exceeds safe Gemini prompt bound.", "at": datetime.now(timezone.utc).isoformat()}
+            attempted[area] = {"status": "NEEDS_CONTEXT", "reason": "Evidence set exceeds safe Gemini prompt bound.", "at": datetime.now(timezone.utc).isoformat(), "fingerprint": item.get("_fingerprint")}
             continue
 
-        result, usage = gemini_api(prompt, system=AREA_SYSTEM)
+        try:
+            result, usage = gemini_api(prompt, system=AREA_SYSTEM)
+        except Exception as exc:
+            attempted[area] = {
+                "status": "FAILED_RETRYABLE",
+                "reason": type(exc).__name__,
+                "at": datetime.now(timezone.utc).isoformat(),
+                "retry_at": (datetime.now(timezone.utc) + timedelta(minutes=15)).isoformat(),
+                "fingerprint": item.get("_fingerprint"),
+            }
+            continue
         assessment_status = result.get("assessment_status")
         if assessment_status not in {"COMPLETE", "NEEDS_CONTEXT"} or not result.get("summary"):
-            raise ValueError("Gemini area assessment returned incomplete or invalid structured output.")
+            assessment_status = "NEEDS_CONTEXT"
+            result = {"summary": "Gemini did not return complete structured area evidence.", "unresolved_gaps": ["Invalid or incomplete model response."]}
+        if result.get("reviewed_file_count") != len(evidence_set) or unresolved_evidence:
+            assessment_status = "NEEDS_CONTEXT"
+            result.setdefault("unresolved_gaps", []).append("The model did not verify every candidate file or one or more review evidence documents could not be parsed.")
         report = {
             "schema_version": 1,
             "area": area,
@@ -191,7 +219,7 @@ def main() -> None:
         md.extend("- " + x["path"] + " — SHA-256 " + x["sha256"] for x in report["evidence_files"])
         md += ["", "This is automated AI synthesis, not human sign-off or runtime validation.", ""]
         (OUTPUT / (area + ".md")).write_text("\n".join(md), encoding="utf-8")
-        attempted[area] = {"status": assessment_status, "at": report["generated_at_utc"], "evidence_count": len(evidence_set)}
+        attempted[area] = {"status": assessment_status, "at": report["generated_at_utc"], "evidence_count": len(evidence_set), "fingerprint": item.get("_fingerprint")}
         if assessment_status == "COMPLETE":
             completed.add(area)
 
