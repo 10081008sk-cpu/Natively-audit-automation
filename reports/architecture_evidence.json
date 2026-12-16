@@ -82,6 +82,11 @@
     },
     {
       "from": "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
       "symbol_candidate": "handleCodeHint",
       "to": "src/_pages/Queue.tsx"
     },
@@ -522,6 +527,11 @@
     },
     {
       "from": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
       "symbol_candidate": "test",
       "to": "electron/services/__tests__/OcrRealFixtures.test.mjs"
     },
@@ -591,9 +601,24 @@
       "to": "src/components/NativelyInterface.tsx"
     },
     {
+      "from": "electron/DonationManager.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
       "from": "electron/EnterpriseArchitecture.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/EnterpriseArchitecture.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/EnterpriseArchitecture.ts",
+      "symbol_candidate": "getKnowledgeBaseParser",
+      "to": "src/main/services/KnowledgeBaseParser.ts"
     },
     {
       "from": "electron/EnterpriseArchitecture.ts",
@@ -612,6 +637,21 @@
     },
     {
       "from": "electron/EnterpriseArchitecture.ts",
+      "symbol_candidate": "initializeIntelligentRouter",
+      "to": "src/main/services/IntelligentRouter.ts"
+    },
+    {
+      "from": "electron/EnterpriseArchitecture.ts",
+      "symbol_candidate": "initializeKnowledgeBase",
+      "to": "src/main/services/KnowledgeBase.ts"
+    },
+    {
+      "from": "electron/EnterpriseArchitecture.ts",
+      "symbol_candidate": "initializeOrchestratorService",
+      "to": "src/main/services/OrchestratorService.ts"
+    },
+    {
+      "from": "electron/EnterpriseArchitecture.ts",
       "symbol_candidate": "initializeSTTErrorHandler",
       "to": "electron/main/STTErrorHandler.ts"
     },
@@ -627,8 +667,18 @@
     },
     {
       "from": "electron/EnterpriseArchitecture.ts",
+      "symbol_candidate": "initializeSpeechProviderValidator",
+      "to": "src/main/services/SpeechProviderValidator.ts"
+    },
+    {
+      "from": "electron/EnterpriseArchitecture.ts",
       "symbol_candidate": "initializeWindowManager",
       "to": "electron/WindowManager.ts"
+    },
+    {
+      "from": "electron/EnterpriseArchitecture.ts",
+      "symbol_candidate": "load",
+      "to": "src/components/SettingsOverlay.tsx"
     },
     {
       "from": "electron/EnterpriseArchitecture.ts",
@@ -689,6 +739,11 @@
       "from": "electron/IntelligenceEngine.ts",
       "symbol_candidate": "WhatToAnswerLLM",
       "to": "electron/llm/WhatToAnswerLLM.ts"
+    },
+    {
+      "from": "electron/IntelligenceEngine.ts",
+      "symbol_candidate": "WhatToAnswerLLM",
+      "to": "tests/fixtures/modes/custom/code-review/debug_code_snippet.ts"
     },
     {
       "from": "electron/IntelligenceEngine.ts",
@@ -764,6 +819,11 @@
       "from": "electron/IntelligenceManager.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/IntelligenceManager.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/IntelligenceManager.ts",
@@ -872,6 +932,11 @@
     },
     {
       "from": "electron/LLMHelper.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/LLMHelper.ts",
       "symbol_candidate": "getModelCapabilities",
       "to": "electron/llm/modelCapabilities.ts"
     },
@@ -939,6 +1004,11 @@
       "from": "electron/MeetingPersistence.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/MeetingPersistence.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/MeetingPersistence.ts",
@@ -1036,9 +1106,19 @@
       "to": "src/components/NativelyInterface.tsx"
     },
     {
+      "from": "electron/ProcessingHelper.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
       "from": "electron/ScreenshotHelper.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/ScreenshotHelper.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/ScreenshotHelper.ts",
@@ -1142,6 +1222,21 @@
     },
     {
       "from": "electron/WindowHelper.ts",
+      "symbol_candidate": "Window",
+      "to": "src/lib/analytics/analytics.service.ts"
+    },
+    {
+      "from": "electron/WindowHelper.ts",
+      "symbol_candidate": "Window",
+      "to": "src/types/electron.d.ts"
+    },
+    {
+      "from": "electron/WindowHelper.ts",
+      "symbol_candidate": "Window",
+      "to": "src/vite-env.d.ts"
+    },
+    {
+      "from": "electron/WindowHelper.ts",
       "symbol_candidate": "loadUrlWithRetry",
       "to": "electron/SettingsWindowHelper.ts"
     },
@@ -1159,6 +1254,11 @@
       "from": "electron/WindowManager.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/WindowManager.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/WindowManager.ts",
@@ -1382,8 +1482,18 @@
     },
     {
       "from": "electron/audio/LocalWhisperSTT - Backup.ts",
+      "symbol_candidate": "fmt",
+      "to": "src/components/trial/FreeTrialBanner.tsx"
+    },
+    {
+      "from": "electron/audio/LocalWhisperSTT - Backup.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/audio/LocalWhisperSTT - Backup.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/audio/LocalWhisperSTT - Backup.ts",
@@ -1482,6 +1592,11 @@
     },
     {
       "from": "electron/audio/LocalWhisperSTT - backup2.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/audio/LocalWhisperSTT - backup2.ts",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
     },
@@ -1567,8 +1682,18 @@
     },
     {
       "from": "electron/audio/LocalWhisperSTT.ts",
+      "symbol_candidate": "fmt",
+      "to": "src/components/trial/FreeTrialBanner.tsx"
+    },
+    {
+      "from": "electron/audio/LocalWhisperSTT.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/audio/LocalWhisperSTT.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/audio/LocalWhisperSTT.ts",
@@ -1794,6 +1919,11 @@
       "from": "electron/audio/NativelyProSTT.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/audio/NativelyProSTT.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/audio/NativelyProSTT.ts",
@@ -2117,6 +2247,11 @@
     },
     {
       "from": "electron/audio/WebSpeechSTT.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/audio/WebSpeechSTT.ts",
       "symbol_candidate": "start",
       "to": "native-module/src/keyboard_tap.rs"
     },
@@ -2144,6 +2279,11 @@
       "from": "electron/audio/nativeModuleLoader.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/audio/nativeModuleLoader.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/audio/nativeModuleLoader.ts",
@@ -2209,6 +2349,11 @@
       "from": "electron/audio/whisper/faster_transcriber.py",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/audio/whisper/faster_transcriber.py",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/audio/whisper/faster_transcriber.py",
@@ -2331,6 +2476,11 @@
       "to": "src/components/NativelyInterface.tsx"
     },
     {
+      "from": "electron/audio/whisper/sentence_corrector.py",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
       "from": "electron/audio/whisper/transcript_stabilizer.py",
       "symbol_candidate": "process",
       "to": "native-module/src/silence_suppression.rs"
@@ -2382,6 +2532,11 @@
     },
     {
       "from": "electron/audio/whisper/whisperWorker - Backup.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/audio/whisper/whisperWorker - Backup.ts",
       "symbol_candidate": "isMoonshineModel",
       "to": "electron/audio/whisper/whisperWorker - Backup2.ts"
     },
@@ -2447,6 +2602,11 @@
     },
     {
       "from": "electron/audio/whisper/whisperWorker - Backup2.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/audio/whisper/whisperWorker - Backup2.ts",
       "symbol_candidate": "isMoonshineModel",
       "to": "electron/audio/whisper/whisperWorker - Backup.ts"
     },
@@ -2507,6 +2667,11 @@
     },
     {
       "from": "electron/audio/whisper/whisperWorker.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/audio/whisper/whisperWorker.ts",
       "symbol_candidate": "isMoonshineModel",
       "to": "electron/audio/whisper/whisperWorker - Backup.ts"
     },
@@ -2564,6 +2729,11 @@
       "from": "electron/audio/whisper/whisperWorker.ts",
       "symbol_candidate": "updatePromptCache",
       "to": "electron/audio/whisper/whisperWorker - Backup2.ts"
+    },
+    {
+      "from": "electron/db/DatabaseManager.ts",
+      "symbol_candidate": "DatabaseManager",
+      "to": "src/main/db/database.ts"
     },
     {
       "from": "electron/db/DatabaseManager.ts",
@@ -2574,6 +2744,11 @@
       "from": "electron/db/DatabaseManager.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/db/DatabaseManager.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/db/DatabaseManager.ts",
@@ -2599,6 +2774,11 @@
       "from": "electron/ipcHandlers.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/ipcHandlers.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/ipcHandlers.ts",
@@ -2882,6 +3062,11 @@
     },
     {
       "from": "electron/live-interview/capture.py",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/live-interview/capture.py",
       "symbol_candidate": "main",
       "to": "electron/test/erp-1hour-real.test.ts"
     },
@@ -3002,8 +3187,18 @@
     },
     {
       "from": "electron/llm/GeminiPromptCache.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/llm/GeminiPromptCache.ts",
       "symbol_candidate": "update",
       "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "electron/llm/GeminiPromptCache.ts",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
     },
     {
       "from": "electron/llm/IntentClassifier.ts",
@@ -3047,8 +3242,23 @@
     },
     {
       "from": "electron/llm/ProviderRouter.ts",
+      "symbol_candidate": "CircuitBreaker",
+      "to": "src/main/services/CircuitBreaker.ts"
+    },
+    {
+      "from": "electron/llm/ProviderRouter.ts",
+      "symbol_candidate": "CircuitBreaker",
+      "to": "src/main/services/OrchestratorService.ts"
+    },
+    {
+      "from": "electron/llm/ProviderRouter.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/llm/ProviderRouter.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/llm/RecapLLM.ts",
@@ -3074,6 +3284,16 @@
       "from": "electron/llm/RecapLLM.ts",
       "symbol_candidate": "test",
       "to": "electron/services/__tests__/ScreenUnderstandingService.test.mjs"
+    },
+    {
+      "from": "electron/llm/ScreenCaptureRouter.ts",
+      "symbol_candidate": "Solution",
+      "to": "src/types/index.tsx"
+    },
+    {
+      "from": "electron/llm/ScreenCaptureRouter.ts",
+      "symbol_candidate": "Solution",
+      "to": "src/types/solutions.ts"
     },
     {
       "from": "electron/llm/ScreenCaptureRouter.ts",
@@ -3422,6 +3642,11 @@
     },
     {
       "from": "electron/llm/__tests__/suggestionPromptAssembly.test.mjs",
+      "symbol_candidate": "WhatToAnswerLLM",
+      "to": "tests/fixtures/modes/custom/code-review/debug_code_snippet.ts"
+    },
+    {
+      "from": "electron/llm/__tests__/suggestionPromptAssembly.test.mjs",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
     },
@@ -3561,6 +3786,11 @@
       "to": "native-module/src/speaker/mod.rs"
     },
     {
+      "from": "electron/llm/tinyPrompts.ts",
+      "symbol_candidate": "load",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
       "from": "electron/llm/transcriptCleaner.ts",
       "symbol_candidate": "cleanText",
       "to": "electron/rag/TranscriptPreprocessor.ts"
@@ -3612,8 +3842,18 @@
     },
     {
       "from": "electron/main.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/main.ts",
       "symbol_candidate": "isModelCached",
       "to": "electron/audio/whisper/modelManager.ts"
+    },
+    {
+      "from": "electron/main.ts",
+      "symbol_candidate": "load",
+      "to": "src/components/SettingsOverlay.tsx"
     },
     {
       "from": "electron/main.ts",
@@ -3649,6 +3889,11 @@
       "from": "electron/main.ts",
       "symbol_candidate": "stop",
       "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "electron/main/AnalyticsService.ts",
+      "symbol_candidate": "AnalyticsService",
+      "to": "src/lib/analytics/analytics.service.ts"
     },
     {
       "from": "electron/main/AnalyticsService.ts",
@@ -3692,13 +3937,28 @@
     },
     {
       "from": "electron/main/STTErrorHandler.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/main/STTErrorHandler.ts",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
     {
       "from": "electron/main/SafeIPC.ts",
+      "symbol_candidate": "format",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "electron/main/SafeIPC.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/main/SafeIPC.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/main/SafeIPC.ts",
@@ -3714,6 +3974,11 @@
       "from": "electron/main/SidecarManager.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/main/SidecarManager.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/main/SidecarManager.ts",
@@ -3772,6 +4037,11 @@
     },
     {
       "from": "electron/preload/index.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/preload/index.ts",
       "symbol_candidate": "listener",
       "to": "electron/preload.ts"
     },
@@ -3819,6 +4089,11 @@
       "from": "electron/rag/EmbeddingPipeline.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/rag/EmbeddingPipeline.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/rag/EmbeddingPipeline.ts",
@@ -3916,6 +4191,11 @@
       "to": "src/components/NativelyInterface.tsx"
     },
     {
+      "from": "electron/rag/LiveRAGIndexer.ts",
+      "symbol_candidate": "tick",
+      "to": "src/components/trial/FreeTrialBanner.tsx"
+    },
+    {
       "from": "electron/rag/OllamaBootstrap.ts",
       "symbol_candidate": "ollama",
       "to": "electron/services/screen/VisionProviderRegistry.ts"
@@ -3994,6 +4274,11 @@
       "from": "electron/rag/OllamaBootstrap.ts",
       "symbol_candidate": "read",
       "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "electron/rag/OllamaBootstrap.ts",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
     },
     {
       "from": "electron/rag/OllamaBootstrap.ts",
@@ -4084,6 +4369,11 @@
       "from": "electron/rag/RAGRetriever.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/rag/RAGRetriever.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/rag/RAGRetriever.ts",
@@ -4207,6 +4497,11 @@
     },
     {
       "from": "electron/rag/VectorStore.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/rag/VectorStore.ts",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
     },
@@ -4237,6 +4532,11 @@
     },
     {
       "from": "electron/rag/vectorSearchWorker.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/rag/vectorSearchWorker.ts",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
     },
@@ -4244,6 +4544,11 @@
       "from": "electron/services/CalendarManager.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/services/CalendarManager.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/services/CalendarManager.ts",
@@ -4287,6 +4592,11 @@
     },
     {
       "from": "electron/services/CodexCliService.ts",
+      "symbol_candidate": "sanitize",
+      "to": "tests/utils/internetFixtureCollector.mjs"
+    },
+    {
+      "from": "electron/services/CodexCliService.ts",
       "symbol_candidate": "stream",
       "to": "native-module/src/speaker/core_audio.rs"
     },
@@ -4314,6 +4624,11 @@
       "from": "electron/services/CredentialsManager.ts",
       "symbol_candidate": "hasKey",
       "to": "electron/ipcHandlers.ts"
+    },
+    {
+      "from": "electron/services/CredentialsManager.ts",
+      "symbol_candidate": "loadCredentials",
+      "to": "src/components/SettingsPopup.tsx"
     },
     {
       "from": "electron/services/CredentialsManager.ts",
@@ -4381,9 +4696,24 @@
       "to": "electron/rag/OllamaBootstrap.ts"
     },
     {
+      "from": "electron/services/InstallPingManager.ts",
+      "symbol_candidate": "persist",
+      "to": "src/components/settings/WhisperSettings.tsx"
+    },
+    {
       "from": "electron/services/KeybindManager.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/services/KeybindManager.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/services/KeybindManager.ts",
+      "symbol_candidate": "load",
+      "to": "src/components/SettingsOverlay.tsx"
     },
     {
       "from": "electron/services/KeybindManager.ts",
@@ -4512,6 +4842,11 @@
     },
     {
       "from": "electron/services/ModelVersionManager.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/services/ModelVersionManager.ts",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
     },
@@ -4527,6 +4862,11 @@
     },
     {
       "from": "electron/services/ModelVersionManager.ts",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
+    },
+    {
+      "from": "electron/services/ModelVersionManager.ts",
       "symbol_candidate": "vision",
       "to": "src/components/NativelyInterface.tsx"
     },
@@ -4539,6 +4879,16 @@
       "from": "electron/services/ModesManager.ts",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "electron/services/ModesManager.ts",
+      "symbol_candidate": "rowToFile",
+      "to": "tests/utils/createModeTestFixtures.mjs"
+    },
+    {
+      "from": "electron/services/ModesManager.ts",
+      "symbol_candidate": "rowToMode",
+      "to": "tests/utils/createModeTestFixtures.mjs"
     },
     {
       "from": "electron/services/OllamaManager.ts",
@@ -4564,6 +4914,11 @@
       "from": "electron/services/PhoneMirrorService.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/services/PhoneMirrorService.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/services/PhoneMirrorService.ts",
@@ -4634,6 +4989,11 @@
       "from": "electron/services/SettingsManager.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/services/SettingsManager.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/services/StealthKeyboardManager.ts",
@@ -4758,6 +5118,11 @@
     {
       "from": "electron/services/__tests__/CredentialStorage.test.mjs",
       "symbol_candidate": "loadCredentials",
+      "to": "src/components/SettingsPopup.tsx"
+    },
+    {
+      "from": "electron/services/__tests__/CredentialStorage.test.mjs",
+      "symbol_candidate": "loadCredentials",
       "to": "src/components/settings/AIProvidersSettings.tsx"
     },
     {
@@ -4832,6 +5197,11 @@
     },
     {
       "from": "electron/services/__tests__/CredentialStorage.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/CredentialStorage.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
@@ -4857,8 +5227,18 @@
     },
     {
       "from": "electron/services/__tests__/CustomModes.test.mjs",
+      "symbol_candidate": "asReferenceFiles",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/CustomModes.test.mjs",
       "symbol_candidate": "describe",
       "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/CustomModes.test.mjs",
+      "symbol_candidate": "makeMode",
+      "to": "tests/utils/scenarioRunner.mjs"
     },
     {
       "from": "electron/services/__tests__/CustomModes.test.mjs",
@@ -4869,6 +5249,11 @@
       "from": "electron/services/__tests__/CustomModes.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
+    },
+    {
+      "from": "electron/services/__tests__/CustomModes.test.mjs",
+      "symbol_candidate": "runScenario",
+      "to": "tests/utils/scenarioRunner.mjs"
     },
     {
       "from": "electron/services/__tests__/CustomModes.test.mjs",
@@ -4997,6 +5382,11 @@
     },
     {
       "from": "electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
@@ -5097,6 +5487,11 @@
     },
     {
       "from": "electron/services/__tests__/E2EParityEvidence.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/E2EParityEvidence.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
@@ -5189,6 +5584,11 @@
       "from": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
       "symbol_candidate": "read",
       "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
     },
     {
       "from": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
@@ -5319,6 +5719,11 @@
       "from": "electron/services/__tests__/ImagePathValidation.test.mjs",
       "symbol_candidate": "read",
       "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ImagePathValidation.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
     },
     {
       "from": "electron/services/__tests__/ImagePathValidation.test.mjs",
@@ -5882,8 +6287,28 @@
     },
     {
       "from": "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs",
+      "symbol_candidate": "asReferenceFiles",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs",
       "symbol_candidate": "describe",
       "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs",
+      "symbol_candidate": "loadReferenceFiles",
+      "to": "tests/utils/referenceFileFactory.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs",
+      "symbol_candidate": "makeMode",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs",
+      "symbol_candidate": "runScenario",
+      "to": "tests/utils/scenarioRunner.mjs"
     },
     {
       "from": "electron/services/__tests__/ModeAdaptiveThreshold.test.mjs",
@@ -6002,8 +6427,28 @@
     },
     {
       "from": "electron/services/__tests__/ModeBleedingMatrix.test.mjs",
+      "symbol_candidate": "asReferenceFiles",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeBleedingMatrix.test.mjs",
       "symbol_candidate": "describe",
       "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeBleedingMatrix.test.mjs",
+      "symbol_candidate": "loadReferenceFiles",
+      "to": "tests/utils/referenceFileFactory.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeBleedingMatrix.test.mjs",
+      "symbol_candidate": "makeMode",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeBleedingMatrix.test.mjs",
+      "symbol_candidate": "runScenario",
+      "to": "tests/utils/scenarioRunner.mjs"
     },
     {
       "from": "electron/services/__tests__/ModeBleedingMatrix.test.mjs",
@@ -6064,6 +6509,11 @@
       "from": "electron/services/__tests__/ModeFixtureIntegrity.test.mjs",
       "symbol_candidate": "describe",
       "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeFixtureIntegrity.test.mjs",
+      "symbol_candidate": "loadReferenceFiles",
+      "to": "tests/utils/referenceFileFactory.mjs"
     },
     {
       "from": "electron/services/__tests__/ModeFixtureIntegrity.test.mjs",
@@ -6132,13 +6582,33 @@
     },
     {
       "from": "electron/services/__tests__/ModeLongSession.test.mjs",
+      "symbol_candidate": "asReferenceFiles",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeLongSession.test.mjs",
       "symbol_candidate": "describe",
       "to": "electron/services/__tests__/ScreenContextService.test.mjs"
     },
     {
       "from": "electron/services/__tests__/ModeLongSession.test.mjs",
+      "symbol_candidate": "loadReferenceFiles",
+      "to": "tests/utils/referenceFileFactory.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeLongSession.test.mjs",
+      "symbol_candidate": "makeMode",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeLongSession.test.mjs",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeLongSession.test.mjs",
+      "symbol_candidate": "runScenario",
+      "to": "tests/utils/scenarioRunner.mjs"
     },
     {
       "from": "electron/services/__tests__/ModeLongSession.test.mjs",
@@ -6159,6 +6629,51 @@
       "from": "electron/services/__tests__/ModeLongSession.test.mjs",
       "symbol_candidate": "test",
       "to": "electron/services/__tests__/ScreenUnderstandingService.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "asReferenceFiles",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "buildGeneralFounderContext",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "buildLectureContext",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "buildLookingForWorkContext",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "buildNegotiationOverlayContext",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "buildRecruitingScreenContext",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "buildSalesNegotiationContext",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "buildTeamMeetContext",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "buildTechnicalInterviewContext",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
     },
     {
       "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
@@ -6184,6 +6699,26 @@
       "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
       "symbol_candidate": "fail",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "foreignSentinels",
+      "to": "tests/utils/referenceFileFactory.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "loadReferenceFiles",
+      "to": "tests/utils/referenceFileFactory.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "makeMode",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "symbol_candidate": "runScenario",
+      "to": "tests/utils/scenarioRunner.mjs"
     },
     {
       "from": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
@@ -6242,13 +6777,38 @@
     },
     {
       "from": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
+      "symbol_candidate": "asReferenceFiles",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
       "symbol_candidate": "describe",
       "to": "electron/services/__tests__/ScreenContextService.test.mjs"
     },
     {
       "from": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
+      "symbol_candidate": "format",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
+      "symbol_candidate": "makeMode",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
+      "symbol_candidate": "maliciousInjectionFile",
+      "to": "tests/utils/referenceFileFactory.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
+      "symbol_candidate": "runScenario",
+      "to": "tests/utils/scenarioRunner.mjs"
     },
     {
       "from": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
@@ -6272,8 +6832,33 @@
     },
     {
       "from": "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
+      "symbol_candidate": "asReferenceFiles",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
       "symbol_candidate": "describe",
       "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
+      "symbol_candidate": "foreignSentinels",
+      "to": "tests/utils/referenceFileFactory.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
+      "symbol_candidate": "loadReferenceFiles",
+      "to": "tests/utils/referenceFileFactory.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
+      "symbol_candidate": "makeMode",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
+      "symbol_candidate": "runScenario",
+      "to": "tests/utils/scenarioRunner.mjs"
     },
     {
       "from": "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
@@ -6302,8 +6887,28 @@
     },
     {
       "from": "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
+      "symbol_candidate": "asReferenceFiles",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
       "symbol_candidate": "describe",
       "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
+      "symbol_candidate": "loadReferenceFiles",
+      "to": "tests/utils/referenceFileFactory.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
+      "symbol_candidate": "makeMode",
+      "to": "tests/utils/scenarioRunner.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
+      "symbol_candidate": "runScenario",
+      "to": "tests/utils/scenarioRunner.mjs"
     },
     {
       "from": "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
@@ -6432,6 +7037,11 @@
     },
     {
       "from": "electron/services/__tests__/OcrRealFixtures.test.mjs",
+      "symbol_candidate": "ensureFixtures",
+      "to": "tests/fixtures/screen/generateOcrFixtures.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/OcrRealFixtures.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
@@ -6519,6 +7129,11 @@
       "from": "electron/services/__tests__/PostCallSummarySafety.test.mjs",
       "symbol_candidate": "read",
       "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/PostCallSummarySafety.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
     },
     {
       "from": "electron/services/__tests__/PostCallSummarySafety.test.mjs",
@@ -6752,6 +7367,11 @@
     },
     {
       "from": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
@@ -6784,6 +7404,16 @@
       "from": "electron/services/__tests__/ProviderRouting.test.mjs",
       "symbol_candidate": "CircuitBreaker",
       "to": "electron/llm/ProviderRouter.ts"
+    },
+    {
+      "from": "electron/services/__tests__/ProviderRouting.test.mjs",
+      "symbol_candidate": "CircuitBreaker",
+      "to": "src/main/services/CircuitBreaker.ts"
+    },
+    {
+      "from": "electron/services/__tests__/ProviderRouting.test.mjs",
+      "symbol_candidate": "CircuitBreaker",
+      "to": "src/main/services/OrchestratorService.ts"
     },
     {
       "from": "electron/services/__tests__/ProviderRouting.test.mjs",
@@ -6922,6 +7552,11 @@
     },
     {
       "from": "electron/services/__tests__/RedactForLog.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/RedactForLog.test.mjs",
       "symbol_candidate": "redactForLog",
       "to": "electron/utils/redactForLog.ts"
     },
@@ -7027,6 +7662,11 @@
     },
     {
       "from": "electron/services/__tests__/RetentionAndHybridRag.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/RetentionAndHybridRag.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
@@ -7119,6 +7759,11 @@
       "from": "electron/services/__tests__/RetentionUiReachability.test.mjs",
       "symbol_candidate": "read",
       "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/RetentionUiReachability.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
     },
     {
       "from": "electron/services/__tests__/RetentionUiReachability.test.mjs",
@@ -7327,6 +7972,11 @@
     },
     {
       "from": "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
@@ -7424,6 +8074,11 @@
       "from": "electron/services/__tests__/SsrfProtection.test.mjs",
       "symbol_candidate": "read",
       "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/SsrfProtection.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
     },
     {
       "from": "electron/services/__tests__/SsrfProtection.test.mjs",
@@ -7532,6 +8187,11 @@
     },
     {
       "from": "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
@@ -7634,6 +8294,11 @@
       "from": "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
       "symbol_candidate": "read",
       "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
     },
     {
       "from": "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
@@ -7802,6 +8467,11 @@
     },
     {
       "from": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
     },
@@ -7874,6 +8544,11 @@
       "from": "electron/services/context/PromptAssembler.ts",
       "symbol_candidate": "TEXT",
       "to": "electron/db/DatabaseManager.ts"
+    },
+    {
+      "from": "electron/services/context/PromptAssembler.ts",
+      "symbol_candidate": "TEXT",
+      "to": "src/main/db/database.ts"
     },
     {
       "from": "electron/services/context/PromptAssembler.ts",
@@ -7961,6 +8636,11 @@
       "to": "src/components/NativelyInterface.tsx"
     },
     {
+      "from": "electron/services/dynamic-actions/DynamicActionStore.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
       "from": "electron/services/modes/ModeHybridRetriever.ts",
       "symbol_candidate": "add",
       "to": "electron/services/post-call/PostCallWorkflow.ts"
@@ -8022,6 +8702,11 @@
     },
     {
       "from": "electron/services/modes/ModeHybridRetriever.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/services/modes/ModeHybridRetriever.ts",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
     },
@@ -8062,8 +8747,18 @@
     },
     {
       "from": "electron/services/phoneMirrorClient.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/services/phoneMirrorClient.ts",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "electron/services/phoneMirrorClient.ts",
+      "symbol_candidate": "scale",
+      "to": "src/lib/overlayAppearance.ts"
     },
     {
       "from": "electron/services/phoneMirrorClient.ts",
@@ -8197,8 +8892,18 @@
     },
     {
       "from": "electron/services/screen/ImageHashService.ts",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/services/screen/ImageHashService.ts",
       "symbol_candidate": "update",
       "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "electron/services/screen/ImageHashService.ts",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
     },
     {
       "from": "electron/services/screen/ImageOptimizer.ts",
@@ -8214,6 +8919,11 @@
       "from": "electron/services/screen/ImageOptimizer.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/services/screen/ImageOptimizer.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/services/screen/ImageOptimizer.ts",
@@ -8254,6 +8964,11 @@
       "from": "electron/services/screen/ScreenContextService.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/services/screen/ScreenContextService.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/services/screen/ScreenContextService.ts",
@@ -8417,8 +9132,18 @@
     },
     {
       "from": "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "symbol_candidate": "NLPMatcher",
+      "to": "src/main/services/NLPMatcher.ts"
+    },
+    {
+      "from": "electron/sidecar/OrchestrationSidecarWorker.ts",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "electron/sidecar/OrchestrationSidecarWorker.ts",
@@ -8459,6 +9184,11 @@
       "from": "electron/sidecar/OrchestrationSidecarWorker.ts",
       "symbol_candidate": "update",
       "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
     },
     {
       "from": "electron/sidecar/audioRingBuffer.ts",
@@ -8547,6 +9277,11 @@
     },
     {
       "from": "electron/sidecar/audioRingBuffer.ts",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "electron/sidecar/audioRingBuffer.ts",
       "symbol_candidate": "reset",
       "to": "native-module/src/silence_suppression.rs"
     },
@@ -8594,6 +9329,16 @@
       "from": "electron/sidecar/sttSidecarWorker.ts",
       "symbol_candidate": "AudioRingBuffer",
       "to": "electron/sidecar/audioRingBuffer.ts"
+    },
+    {
+      "from": "electron/sidecar/sttSidecarWorker.ts",
+      "symbol_candidate": "OfflineRecognizer",
+      "to": "src/types/sherpa-onnx-node.d.ts"
+    },
+    {
+      "from": "electron/sidecar/sttSidecarWorker.ts",
+      "symbol_candidate": "Vad",
+      "to": "src/types/sherpa-onnx-node.d.ts"
     },
     {
       "from": "electron/sidecar/sttSidecarWorker.ts",
@@ -8679,6 +9424,11 @@
       "from": "electron/sidecar/sttSidecarWorker.ts",
       "symbol_candidate": "read",
       "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "electron/sidecar/sttSidecarWorker.ts",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
     },
     {
       "from": "electron/sidecar/sttSidecarWorker.ts",
@@ -8779,6 +9529,11 @@
       "from": "electron/test/erp-1hour-real.test.ts",
       "symbol_candidate": "WhatToAnswerLLM",
       "to": "electron/llm/WhatToAnswerLLM.ts"
+    },
+    {
+      "from": "electron/test/erp-1hour-real.test.ts",
+      "symbol_candidate": "WhatToAnswerLLM",
+      "to": "tests/fixtures/modes/custom/code-review/debug_code_snippet.ts"
     },
     {
       "from": "electron/test/erp-1hour-real.test.ts",
@@ -9011,6 +9766,11 @@
       "to": "native-module/src/vad.rs"
     },
     {
+      "from": "electron/test/input-fuzzing.test.ts",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
+    },
+    {
       "from": "electron/test/memory-leak-long-session.test.ts",
       "symbol_candidate": "SessionTracker",
       "to": "electron/SessionTracker.ts"
@@ -9232,6 +9992,11 @@
     },
     {
       "from": "electron/test/what-to-answer-latency.test.ts",
+      "symbol_candidate": "WhatToAnswerLLM",
+      "to": "tests/fixtures/modes/custom/code-review/debug_code_snippet.ts"
+    },
+    {
+      "from": "electron/test/what-to-answer-latency.test.ts",
       "symbol_candidate": "main",
       "to": "electron/live-interview/capture.py"
     },
@@ -9362,6 +10127,11 @@
     },
     {
       "from": "electron/utils/modelFetcher.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "electron/utils/modelFetcher.ts",
       "symbol_candidate": "test",
       "to": "electron/services/__tests__/OcrRealFixtures.test.mjs"
     },
@@ -9384,6 +10154,11 @@
       "from": "electron/utils/redactForLog.ts",
       "symbol_candidate": "add",
       "to": "electron/services/post-call/PostCallWorkflow.ts"
+    },
+    {
+      "from": "electron/utils/redactForLog.ts",
+      "symbol_candidate": "sanitize",
+      "to": "tests/utils/internetFixtureCollector.mjs"
     },
     {
       "from": "electron/utils/redactForLog.ts",
@@ -9447,6 +10222,11 @@
     },
     {
       "from": "native-module/src/keyboard_tap.rs",
+      "symbol_candidate": "load",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "native-module/src/keyboard_tap.rs",
       "symbol_candidate": "start",
       "to": "native-module/src/lib.rs"
     },
@@ -9459,6 +10239,11 @@
       "from": "native-module/src/keyboard_tap.rs",
       "symbol_candidate": "stop",
       "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "native-module/src/lib.rs",
+      "symbol_candidate": "clamp",
+      "to": "src/lib/overlayAppearance.ts"
     },
     {
       "from": "native-module/src/lib.rs",
@@ -9529,6 +10314,11 @@
       "from": "native-module/src/lib.rs",
       "symbol_candidate": "list_output_devices",
       "to": "native-module/src/speaker/windows.rs"
+    },
+    {
+      "from": "native-module/src/lib.rs",
+      "symbol_candidate": "load",
+      "to": "src/components/SettingsOverlay.tsx"
     },
     {
       "from": "native-module/src/lib.rs",
@@ -9687,8 +10477,18 @@
     },
     {
       "from": "native-module/src/license.rs",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "native-module/src/license.rs",
       "symbol_candidate": "update",
       "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "native-module/src/license.rs",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
     },
     {
       "from": "native-module/src/microphone.rs",
@@ -9714,6 +10514,16 @@
       "from": "native-module/src/microphone.rs",
       "symbol_candidate": "drop",
       "to": "native-module/src/speaker/windows.rs"
+    },
+    {
+      "from": "native-module/src/microphone.rs",
+      "symbol_candidate": "format",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "native-module/src/microphone.rs",
+      "symbol_candidate": "load",
+      "to": "src/components/SettingsOverlay.tsx"
     },
     {
       "from": "native-module/src/microphone.rs",
@@ -9787,6 +10597,11 @@
     },
     {
       "from": "native-module/src/resampler.rs",
+      "symbol_candidate": "clamp",
+      "to": "src/lib/overlayAppearance.ts"
+    },
+    {
+      "from": "native-module/src/resampler.rs",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
     },
@@ -9857,6 +10672,11 @@
     },
     {
       "from": "native-module/src/speaker/core_audio.rs",
+      "symbol_candidate": "load",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "native-module/src/speaker/core_audio.rs",
       "symbol_candidate": "pause",
       "to": "native-module/src/microphone.rs"
     },
@@ -10189,6 +11009,11 @@
       "from": "native-module/src/speaker/sck.rs",
       "symbol_candidate": "drop",
       "to": "native-module/src/speaker/windows.rs"
+    },
+    {
+      "from": "native-module/src/speaker/sck.rs",
+      "symbol_candidate": "format",
+      "to": "src/components/SettingsOverlay.tsx"
     },
     {
       "from": "native-module/src/speaker/sck.rs",
@@ -10421,6 +11246,11 @@
       "to": "native-module/src/silence_suppression.rs"
     },
     {
+      "from": "native-module/src/vad.rs",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
+    },
+    {
       "from": "renderer/src/App.test.tsx",
       "symbol_candidate": "render",
       "to": "electron/services/phoneMirrorClient.ts"
@@ -10459,6 +11289,11 @@
       "from": "scripts/VectorStoreRebuild.js",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "scripts/VectorStoreRebuild.js",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
     },
     {
       "from": "scripts/VectorStoreRebuild.js",
@@ -10607,8 +11442,18 @@
     },
     {
       "from": "scripts/export-prompt-output.mjs",
+      "symbol_candidate": "fmt",
+      "to": "src/components/trial/FreeTrialBanner.tsx"
+    },
+    {
+      "from": "scripts/export-prompt-output.mjs",
       "symbol_candidate": "resolve",
       "to": "native-module/src/license.rs"
+    },
+    {
+      "from": "src/App.tsx",
+      "symbol_candidate": "clampOverlayOpacity",
+      "to": "src/lib/overlayAppearance.ts"
     },
     {
       "from": "src/App.tsx",
@@ -10624,6 +11469,26 @@
       "from": "src/App.tsx",
       "symbol_candidate": "get",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/App.tsx",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/App.tsx",
+      "symbol_candidate": "getMeetingInterfaceTheme",
+      "to": "src/lib/meetingInterfaceTheme.ts"
+    },
+    {
+      "from": "src/UI_comp/NativelyInterfaceStandalone.html",
+      "symbol_candidate": "TopPill",
+      "to": "src/components/ui/TopPill.tsx"
+    },
+    {
+      "from": "src/UI_comp/NativelyInterfaceStandalone.html",
+      "symbol_candidate": "scale",
+      "to": "src/lib/overlayAppearance.ts"
     },
     {
       "from": "src/_pages/Debug.tsx",
@@ -10756,14 +11621,39 @@
       "to": "native-module/src/vad.rs"
     },
     {
+      "from": "src/components/GlobalChatOverlay.tsx",
+      "symbol_candidate": "useStreamBuffer",
+      "to": "src/hooks/useStreamBuffer.ts"
+    },
+    {
+      "from": "src/components/Launcher.tsx",
+      "symbol_candidate": "fetchEvents",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "src/components/Launcher.tsx",
+      "symbol_candidate": "format",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
       "from": "src/components/Launcher.tsx",
       "symbol_candidate": "push",
       "to": "native-module/src/lib.rs"
     },
     {
+      "from": "src/components/Launcher.tsx",
+      "symbol_candidate": "useShortcuts",
+      "to": "src/hooks/useShortcuts.ts"
+    },
+    {
       "from": "src/components/LocalWhisperModelPanel.tsx",
       "symbol_candidate": "handleDelete",
       "to": "src/components/Queue/ScreenshotItem.tsx"
+    },
+    {
+      "from": "src/components/LocalWhisperModelPanel.tsx",
+      "symbol_candidate": "loadData",
+      "to": "src/components/ui/ModelSelector.tsx"
     },
     {
       "from": "src/components/LocalWhisperModelPanel.tsx",
@@ -10774,6 +11664,11 @@
       "from": "src/components/MeetingChatOverlay.tsx",
       "symbol_candidate": "delay",
       "to": "electron/test/tcc-edge-cases.test.ts"
+    },
+    {
+      "from": "src/components/MeetingChatOverlay.tsx",
+      "symbol_candidate": "handleClose",
+      "to": "src/components/WindowControls.tsx"
     },
     {
       "from": "src/components/MeetingChatOverlay.tsx",
@@ -10789,6 +11684,11 @@
       "from": "src/components/MeetingChatOverlay.tsx",
       "symbol_candidate": "reset",
       "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/components/MeetingChatOverlay.tsx",
+      "symbol_candidate": "useStreamBuffer",
+      "to": "src/hooks/useStreamBuffer.ts"
     },
     {
       "from": "src/components/MeetingDetails.tsx",
@@ -10841,6 +11741,16 @@
       "to": "electron/services/__tests__/ScreenUnderstandingService.test.mjs"
     },
     {
+      "from": "src/components/NativelyInterface.tsx",
+      "symbol_candidate": "useShortcuts",
+      "to": "src/hooks/useShortcuts.ts"
+    },
+    {
+      "from": "src/components/NativelyInterfaceCard.tsx",
+      "symbol_candidate": "scale",
+      "to": "src/lib/overlayAppearance.ts"
+    },
+    {
       "from": "src/components/NativelyQuotaBanner.tsx",
       "symbol_candidate": "round",
       "to": "scripts/bench-screen-understanding.mjs"
@@ -10849,6 +11759,11 @@
       "from": "src/components/ProfileIntelligenceSettings.tsx",
       "symbol_candidate": "round",
       "to": "scripts/bench-screen-understanding.mjs"
+    },
+    {
+      "from": "src/components/ProfileIntelligenceSettings.tsx",
+      "symbol_candidate": "scale",
+      "to": "src/lib/overlayAppearance.ts"
     },
     {
       "from": "src/components/Queue/QueueCommands.tsx",
@@ -10861,6 +11776,151 @@
       "to": "src/components/LocalWhisperModelPanel.tsx"
     },
     {
+      "from": "src/components/SettingsOverlay.tsx",
+      "symbol_candidate": "add",
+      "to": "electron/services/post-call/PostCallWorkflow.ts"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "symbol_candidate": "clampOverlayOpacity",
+      "to": "src/lib/overlayAppearance.ts"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "symbol_candidate": "fetchEvents",
+      "to": "src/components/Launcher.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "symbol_candidate": "getBadgeStyle",
+      "to": "src/components/settings/HelpSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "symbol_candidate": "resolve",
+      "to": "native-module/src/license.rs"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "symbol_candidate": "round",
+      "to": "scripts/bench-screen-understanding.mjs"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "symbol_candidate": "useShortcuts",
+      "to": "src/hooks/useShortcuts.ts"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "symbol_candidate": "Mode",
+      "to": "electron/audio/OpenAIStreamingSTT.ts"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "symbol_candidate": "Mode",
+      "to": "electron/services/ModesManager.ts"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "symbol_candidate": "loadCredentials",
+      "to": "src/components/settings/AIProvidersSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "symbol_candidate": "openExternal",
+      "to": "src/components/settings/NativelyApiSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "symbol_candidate": "openExternal",
+      "to": "src/components/settings/NativelyProSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "symbol_candidate": "process",
+      "to": "electron/audio/whisper/transcript_stabilizer.py"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "symbol_candidate": "process",
+      "to": "native-module/src/silence_suppression.rs"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "symbol_candidate": "process",
+      "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "symbol_candidate": "useShortcuts",
+      "to": "src/hooks/useShortcuts.ts"
+    },
+    {
+      "from": "src/components/StartupSequence.tsx",
+      "symbol_candidate": "format",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "src/components/SuggestionOverlay.tsx",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/components/SuggestionOverlay.tsx",
+      "symbol_candidate": "round",
+      "to": "scripts/bench-screen-understanding.mjs"
+    },
+    {
+      "from": "src/components/SupportToaster.tsx",
+      "symbol_candidate": "cn",
+      "to": "src/lib/utils.ts"
+    },
+    {
+      "from": "src/components/SupportToaster.tsx",
+      "symbol_candidate": "openExternal",
+      "to": "src/components/settings/NativelyApiSettings.tsx"
+    },
+    {
+      "from": "src/components/SupportToaster.tsx",
+      "symbol_candidate": "openExternal",
+      "to": "src/components/settings/NativelyProSettings.tsx"
+    },
+    {
+      "from": "src/components/TopSearchPill.tsx",
+      "symbol_candidate": "add",
+      "to": "electron/services/post-call/PostCallWorkflow.ts"
+    },
+    {
+      "from": "src/components/TopSearchPill.tsx",
+      "symbol_candidate": "handleSelect",
+      "to": "src/components/ui/ModelSelector.tsx"
+    },
+    {
+      "from": "src/components/TopSearchPill.tsx",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/components/UpdateBanner.tsx",
+      "symbol_candidate": "openExternal",
+      "to": "src/components/settings/NativelyApiSettings.tsx"
+    },
+    {
+      "from": "src/components/UpdateBanner.tsx",
+      "symbol_candidate": "openExternal",
+      "to": "src/components/settings/NativelyProSettings.tsx"
+    },
+    {
+      "from": "src/components/UpdateModal.tsx",
+      "symbol_candidate": "round",
+      "to": "scripts/bench-screen-understanding.mjs"
+    },
+    {
+      "from": "src/components/WindowControls.tsx",
+      "symbol_candidate": "guard",
+      "to": "electron/audio/NativelyProSTT.ts"
+    },
+    {
       "from": "src/components/dynamic-actions/DynamicActionCard.tsx",
       "symbol_candidate": "card",
       "to": "src/components/NativelyInterface.tsx"
@@ -10869,6 +11929,21 @@
       "from": "src/components/dynamic-actions/DynamicActionCard.tsx",
       "symbol_candidate": "round",
       "to": "scripts/bench-screen-understanding.mjs"
+    },
+    {
+      "from": "src/components/onboarding/PermissionsToaster.tsx",
+      "symbol_candidate": "handleDismiss",
+      "to": "src/components/SupportToaster.tsx"
+    },
+    {
+      "from": "src/components/onboarding/PermissionsToaster.tsx",
+      "symbol_candidate": "handleDismiss",
+      "to": "src/components/UpdateBanner.tsx"
+    },
+    {
+      "from": "src/components/onboarding/PermissionsToaster.tsx",
+      "symbol_candidate": "handleDismiss",
+      "to": "src/components/trial/TrialPromoToaster.tsx"
     },
     {
       "from": "src/components/settings/AIProvidersSettings.tsx",
@@ -10897,6 +11972,11 @@
     },
     {
       "from": "src/components/settings/AIProvidersSettings.tsx",
+      "symbol_candidate": "loadCredentials",
+      "to": "src/components/SettingsPopup.tsx"
+    },
+    {
+      "from": "src/components/settings/AIProvidersSettings.tsx",
       "symbol_candidate": "openExternal",
       "to": "src/components/settings/NativelyApiSettings.tsx"
     },
@@ -10919,6 +11999,11 @@
       "from": "src/components/settings/HelpSettings.tsx",
       "symbol_candidate": "Mode",
       "to": "electron/services/ModesManager.ts"
+    },
+    {
+      "from": "src/components/settings/HelpSettings.tsx",
+      "symbol_candidate": "getBadgeStyle",
+      "to": "src/components/SettingsOverlay.tsx"
     },
     {
       "from": "src/components/settings/HelpSettings.tsx",
@@ -10949,6 +12034,11 @@
       "from": "src/components/settings/HelpSettings.tsx",
       "symbol_candidate": "test",
       "to": "electron/services/__tests__/ScreenUnderstandingService.test.mjs"
+    },
+    {
+      "from": "src/components/settings/HelpSettings.tsx",
+      "symbol_candidate": "useShortcuts",
+      "to": "src/hooks/useShortcuts.ts"
     },
     {
       "from": "src/components/settings/NativelyApiSettings.tsx",
@@ -10984,10 +12074,835 @@
       "from": "src/components/settings/NativelyProSettings.tsx",
       "symbol_candidate": "openExternal",
       "to": "src/components/settings/NativelyApiSettings.tsx"
+    },
+    {
+      "from": "src/components/settings/PhoneMirrorSettings.tsx",
+      "symbol_candidate": "apply",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/components/settings/PhoneMirrorSettings.tsx",
+      "symbol_candidate": "connect",
+      "to": "electron/services/phoneMirrorClient.ts"
+    },
+    {
+      "from": "src/components/settings/ProviderCard.tsx",
+      "symbol_candidate": "fetchProviderModels",
+      "to": "electron/utils/modelFetcher.ts"
+    },
+    {
+      "from": "src/components/settings/ProviderCard.tsx",
+      "symbol_candidate": "openExternal",
+      "to": "src/components/settings/NativelyApiSettings.tsx"
+    },
+    {
+      "from": "src/components/settings/ProviderCard.tsx",
+      "symbol_candidate": "openExternal",
+      "to": "src/components/settings/NativelyProSettings.tsx"
+    },
+    {
+      "from": "src/components/trial/FreeTrialBanner.tsx",
+      "symbol_candidate": "fmt",
+      "to": "electron/audio/LocalWhisperSTT - Backup.ts"
+    },
+    {
+      "from": "src/components/trial/FreeTrialBanner.tsx",
+      "symbol_candidate": "fmt",
+      "to": "electron/audio/LocalWhisperSTT.ts"
+    },
+    {
+      "from": "src/components/trial/FreeTrialBanner.tsx",
+      "symbol_candidate": "fmt",
+      "to": "scripts/export-prompt-output.mjs"
+    },
+    {
+      "from": "src/components/trial/FreeTrialBanner.tsx",
+      "symbol_candidate": "tick",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/components/trial/FreeTrialModal.tsx",
+      "symbol_candidate": "card",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/components/trial/TrialPromoToaster.tsx",
+      "symbol_candidate": "handleDismiss",
+      "to": "src/components/SupportToaster.tsx"
+    },
+    {
+      "from": "src/components/trial/TrialPromoToaster.tsx",
+      "symbol_candidate": "handleDismiss",
+      "to": "src/components/UpdateBanner.tsx"
+    },
+    {
+      "from": "src/components/trial/TrialPromoToaster.tsx",
+      "symbol_candidate": "handleDismiss",
+      "to": "src/components/onboarding/PermissionsToaster.tsx"
+    },
+    {
+      "from": "src/components/ui/ChannelCard.tsx",
+      "symbol_candidate": "handleCopy",
+      "to": "src/components/GlobalChatOverlay.tsx"
+    },
+    {
+      "from": "src/components/ui/ChannelCard.tsx",
+      "symbol_candidate": "handleCopy",
+      "to": "src/components/MeetingChatOverlay.tsx"
+    },
+    {
+      "from": "src/components/ui/ChannelCard.tsx",
+      "symbol_candidate": "handleCopy",
+      "to": "src/components/MeetingDetails.tsx"
+    },
+    {
+      "from": "src/components/ui/ChannelCard.tsx",
+      "symbol_candidate": "handleCopy",
+      "to": "src/components/UpdateModal.tsx"
+    },
+    {
+      "from": "src/components/ui/ChannelCard.tsx",
+      "symbol_candidate": "handleCopy",
+      "to": "src/components/ui/RollingTranscript.tsx"
+    },
+    {
+      "from": "src/components/ui/ConnectCalendarButton.tsx",
+      "symbol_candidate": "setConnected",
+      "to": "electron/services/phoneMirrorClient.ts"
+    },
+    {
+      "from": "src/components/ui/KeyRecorder.tsx",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/components/ui/ModelSelector.tsx",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/components/ui/RollingTranscript.tsx",
+      "symbol_candidate": "categorizeSttError",
+      "to": "src/lib/sttErrorMapper.ts"
+    },
+    {
+      "from": "src/components/ui/dialog.tsx",
+      "symbol_candidate": "cn",
+      "to": "src/lib/utils.ts"
+    },
+    {
+      "from": "src/components/ui/toast.tsx",
+      "symbol_candidate": "cn",
+      "to": "src/lib/utils.ts"
+    },
+    {
+      "from": "src/font/Inter-4.1/web/inter.css",
+      "symbol_candidate": "format",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "src/hooks/useShortcuts.ts",
+      "symbol_candidate": "acceleratorToKeys",
+      "to": "src/utils/keyboardUtils.ts"
+    },
+    {
+      "from": "src/hooks/useShortcuts.ts",
+      "symbol_candidate": "keysToAccelerator",
+      "to": "src/utils/keyboardUtils.ts"
+    },
+    {
+      "from": "src/index.css",
+      "symbol_candidate": "format",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "src/index.css",
+      "symbol_candidate": "scale",
+      "to": "src/lib/overlayAppearance.ts"
+    },
+    {
+      "from": "src/lib/analytics/analytics.service.ts",
+      "symbol_candidate": "AnalyticsService",
+      "to": "electron/main/AnalyticsService.ts"
+    },
+    {
+      "from": "src/lib/analytics/analytics.service.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/lib/analytics/analytics.service.ts",
+      "symbol_candidate": "round",
+      "to": "scripts/bench-screen-understanding.mjs"
+    },
+    {
+      "from": "src/main.tsx",
+      "symbol_candidate": "process",
+      "to": "electron/audio/whisper/transcript_stabilizer.py"
+    },
+    {
+      "from": "src/main.tsx",
+      "symbol_candidate": "process",
+      "to": "native-module/src/silence_suppression.rs"
+    },
+    {
+      "from": "src/main.tsx",
+      "symbol_candidate": "process",
+      "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/main.tsx",
+      "symbol_candidate": "render",
+      "to": "electron/services/phoneMirrorClient.ts"
+    },
+    {
+      "from": "src/main.tsx",
+      "symbol_candidate": "resolve",
+      "to": "native-module/src/license.rs"
+    },
+    {
+      "from": "src/main/db/database.ts",
+      "symbol_candidate": "DatabaseManager",
+      "to": "electron/db/DatabaseManager.ts"
+    },
+    {
+      "from": "src/main/db/database.ts",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/db/database.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/main/db/database.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/main/db/database.ts",
+      "symbol_candidate": "run",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/services/CircuitBreaker.ts",
+      "symbol_candidate": "CircuitBreaker",
+      "to": "electron/llm/ProviderRouter.ts"
+    },
+    {
+      "from": "src/main/services/CircuitBreaker.ts",
+      "symbol_candidate": "CircuitBreaker",
+      "to": "src/main/services/OrchestratorService.ts"
+    },
+    {
+      "from": "src/main/services/CircuitBreaker.ts",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/services/CircuitBreaker.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/main/services/CircuitBreaker.ts",
+      "symbol_candidate": "reset",
+      "to": "native-module/src/silence_suppression.rs"
+    },
+    {
+      "from": "src/main/services/CircuitBreaker.ts",
+      "symbol_candidate": "reset",
+      "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/main/services/KnowledgeBase.ts",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/services/KnowledgeBase.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/main/services/KnowledgeBase.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/main/services/KnowledgeBase.ts",
+      "symbol_candidate": "update",
+      "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/main/services/KnowledgeBase.ts",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "add",
+      "to": "electron/services/post-call/PostCallWorkflow.ts"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "format",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/OcrRealFixtures.test.mjs"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenUnderstandingService.test.mjs"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "update",
+      "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/main/services/KnowledgeBaseParser.ts",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "NLPMatcher",
+      "to": "electron/sidecar/OrchestrationSidecarWorker.ts"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/OcrRealFixtures.test.mjs"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenUnderstandingService.test.mjs"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "tokenize",
+      "to": "electron/onnx/EmbeddingEngine.ts"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "update",
+      "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/main/services/NLPMatcher.ts",
+      "symbol_candidate": "update",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "symbol_candidate": "CircuitBreaker",
+      "to": "electron/llm/ProviderRouter.ts"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "symbol_candidate": "CircuitBreaker",
+      "to": "src/main/services/CircuitBreaker.ts"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "symbol_candidate": "reset",
+      "to": "native-module/src/silence_suppression.rs"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "symbol_candidate": "reset",
+      "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "symbol_candidate": "searchKnowledgeBase",
+      "to": "electron/ipcHandlers.ts"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "symbol_candidate": "withTimeout",
+      "to": "electron/ipcHandlers.ts"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "OfflineRecognizer",
+      "to": "electron/sidecar/sttSidecarWorker.ts"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "OfflineRecognizer",
+      "to": "src/types/sherpa-onnx-node.d.ts"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "Vad",
+      "to": "electron/sidecar/sttSidecarWorker.ts"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "Vad",
+      "to": "src/types/sherpa-onnx-node.d.ts"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "add",
+      "to": "electron/services/post-call/PostCallWorkflow.ts"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "flush",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/CredentialStorage.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/E2EParityEvidence.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/ExternalUrlIpc.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/ImagePathValidation.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/PostCallSummarySafety.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/RedactForLog.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/RetentionAndHybridRag.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/RetentionUiReachability.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/SensitiveLogRedaction.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/SsrfProtection.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/SttApiKeyRedaction.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/TelemetryEmissionSites.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "read",
+      "to": "tests/utils/profileIntelligenceSeeder.mjs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "reset",
+      "to": "native-module/src/silence_suppression.rs"
+    },
+    {
+      "from": "src/main/services/SherpaAutoService.ts",
+      "symbol_candidate": "reset",
+      "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/main/services/SpeechProviderValidator.ts",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/main/services/SpeechProviderValidator.ts",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "src/main/services/SpeechProviderValidator.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/main/services/SpeechProviderValidator.ts",
+      "symbol_candidate": "resolve",
+      "to": "native-module/src/license.rs"
+    },
+    {
+      "from": "src/main/services/SpeechProviderValidator.ts",
+      "symbol_candidate": "round",
+      "to": "scripts/bench-screen-understanding.mjs"
+    },
+    {
+      "from": "src/premium/index.tsx",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/types/sherpa-onnx-node.d.ts",
+      "symbol_candidate": "flush",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "src/types/sherpa-onnx-node.d.ts",
+      "symbol_candidate": "reset",
+      "to": "native-module/src/silence_suppression.rs"
+    },
+    {
+      "from": "src/types/sherpa-onnx-node.d.ts",
+      "symbol_candidate": "reset",
+      "to": "native-module/src/vad.rs"
+    },
+    {
+      "from": "src/utils/keyboardUtils.ts",
+      "symbol_candidate": "getModifierSymbol",
+      "to": "src/utils/platformUtils.ts"
+    },
+    {
+      "from": "src/utils/keyboardUtils.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "tests/e2e/basic-smoke.spec.ts",
+      "symbol_candidate": "describe",
+      "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "tests/e2e/basic-smoke.spec.ts",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "tests/e2e/basic-smoke.spec.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/OcrRealFixtures.test.mjs"
+    },
+    {
+      "from": "tests/e2e/basic-smoke.spec.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "tests/e2e/basic-smoke.spec.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs"
+    },
+    {
+      "from": "tests/e2e/basic-smoke.spec.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenUnderstandingService.test.mjs"
+    },
+    {
+      "from": "tests/e2e/parity-gaps-evidence.spec.ts",
+      "symbol_candidate": "describe",
+      "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "tests/e2e/parity-gaps-evidence.spec.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/OcrRealFixtures.test.mjs"
+    },
+    {
+      "from": "tests/e2e/parity-gaps-evidence.spec.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenContextService.test.mjs"
+    },
+    {
+      "from": "tests/e2e/parity-gaps-evidence.spec.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs"
+    },
+    {
+      "from": "tests/e2e/parity-gaps-evidence.spec.ts",
+      "symbol_candidate": "test",
+      "to": "electron/services/__tests__/ScreenUnderstandingService.test.mjs"
+    },
+    {
+      "from": "tests/fixtures/modes/sales/sales_playbook.txt",
+      "symbol_candidate": "step",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "tests/fixtures/screen/generateOcrFixtures.mjs",
+      "symbol_candidate": "ensureFixtures",
+      "to": "electron/services/__tests__/OcrRealFixtures.test.mjs"
+    },
+    {
+      "from": "tests/fixtures/screen/generateOcrFixtures.mjs",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "tests/utils/createModeTestFixtures.mjs",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "tests/utils/createModeTestFixtures.mjs",
+      "symbol_candidate": "rowToFile",
+      "to": "electron/services/ModesManager.ts"
+    },
+    {
+      "from": "tests/utils/createModeTestFixtures.mjs",
+      "symbol_candidate": "rowToMode",
+      "to": "electron/services/ModesManager.ts"
+    },
+    {
+      "from": "tests/utils/internetFixtureCollector.mjs",
+      "symbol_candidate": "get",
+      "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "tests/utils/internetFixtureCollector.mjs",
+      "symbol_candidate": "get",
+      "to": "src/premium/index.tsx"
+    },
+    {
+      "from": "tests/utils/internetFixtureCollector.mjs",
+      "symbol_candidate": "resolve",
+      "to": "native-module/src/license.rs"
+    },
+    {
+      "from": "tests/utils/internetFixtureCollector.mjs",
+      "symbol_candidate": "sanitize",
+      "to": "electron/utils/redactForLog.ts"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/CredentialStorage.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/E2EParityEvidence.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/ExternalUrlIpc.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/ImagePathValidation.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/PostCallSummarySafety.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/RedactForLog.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/RetentionAndHybridRag.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/RetentionUiReachability.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/SensitiveLogRedaction.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/SsrfProtection.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/SttApiKeyRedaction.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/TelemetryEmissionSites.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "read",
+      "to": "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+    },
+    {
+      "from": "tests/utils/profileIntelligenceSeeder.mjs",
+      "symbol_candidate": "resolve",
+      "to": "native-module/src/license.rs"
+    },
+    {
+      "from": "tests/utils/referenceFileFactory.mjs",
+      "symbol_candidate": "push",
+      "to": "native-module/src/lib.rs"
+    },
+    {
+      "from": "tests/utils/referenceFileFactory.mjs",
+      "symbol_candidate": "resolve",
+      "to": "native-module/src/license.rs"
+    },
+    {
+      "from": "tests/utils/scenarioRunner.mjs",
+      "symbol_candidate": "ModeContextRetriever",
+      "to": "electron/services/ModeContextRetriever.ts"
     }
   ],
-  "eligible_text_files": 733,
-  "generated_at_utc": "2026-12-16T12:14:09.326453+00:00",
+  "eligible_text_files": 869,
+  "generated_at_utc": "2026-12-16T12:15:07.300815+00:00",
   "import_edges": [
     {
       "from": "electron/CropperWindowHelper.ts",
@@ -13607,9 +15522,21 @@
     },
     {
       "from": "src/App.tsx",
+      "line": 3,
+      "specifier": "./components/ui/toast",
+      "to": "src/components/ui/toast.tsx"
+    },
+    {
+      "from": "src/App.tsx",
       "line": 4,
       "specifier": "./components/NativelyInterface",
       "to": "src/components/NativelyInterface.tsx"
+    },
+    {
+      "from": "src/App.tsx",
+      "line": 5,
+      "specifier": "./components/SettingsPopup",
+      "to": "src/components/SettingsPopup.tsx"
     },
     {
       "from": "src/App.tsx",
@@ -13625,15 +15552,69 @@
     },
     {
       "from": "src/App.tsx",
+      "line": 8,
+      "specifier": "./components/SettingsOverlay",
+      "to": "src/components/SettingsOverlay.tsx"
+    },
+    {
+      "from": "src/App.tsx",
+      "line": 9,
+      "specifier": "./components/StartupSequence",
+      "to": "src/components/StartupSequence.tsx"
+    },
+    {
+      "from": "src/App.tsx",
+      "line": 11,
+      "specifier": "./components/UpdateBanner",
+      "to": "src/components/UpdateBanner.tsx"
+    },
+    {
+      "from": "src/App.tsx",
+      "line": 12,
+      "specifier": "./components/SupportToaster",
+      "to": "src/components/SupportToaster.tsx"
+    },
+    {
+      "from": "src/App.tsx",
       "line": 13,
       "specifier": "./components/NativelyQuotaBanner",
       "to": "src/components/NativelyQuotaBanner.tsx"
     },
     {
       "from": "src/App.tsx",
+      "line": 14,
+      "specifier": "./components/trial/FreeTrialBanner",
+      "to": "src/components/trial/FreeTrialBanner.tsx"
+    },
+    {
+      "from": "src/App.tsx",
+      "line": 15,
+      "specifier": "./components/trial/FreeTrialModal",
+      "to": "src/components/trial/FreeTrialModal.tsx"
+    },
+    {
+      "from": "src/App.tsx",
+      "line": 16,
+      "specifier": "./components/trial/TrialPromoToaster",
+      "to": "src/components/trial/TrialPromoToaster.tsx"
+    },
+    {
+      "from": "src/App.tsx",
       "line": 17,
       "specifier": "./components/onboarding/PermissionsToaster",
       "to": "src/components/onboarding/PermissionsToaster.tsx"
+    },
+    {
+      "from": "src/App.tsx",
+      "line": 19,
+      "specifier": "./lib/overlayAppearance",
+      "to": "src/lib/overlayAppearance.ts"
+    },
+    {
+      "from": "src/App.tsx",
+      "line": 20,
+      "specifier": "./lib/meetingInterfaceTheme",
+      "to": "src/lib/meetingInterfaceTheme.ts"
     },
     {
       "from": "src/App.tsx",
@@ -13661,9 +15642,21 @@
     },
     {
       "from": "src/components/Launcher.tsx",
+      "line": 7,
+      "specifier": "./ui/ConnectCalendarButton",
+      "to": "src/components/ui/ConnectCalendarButton.tsx"
+    },
+    {
+      "from": "src/components/Launcher.tsx",
       "line": 8,
       "specifier": "./MeetingDetails",
       "to": "src/components/MeetingDetails.tsx"
+    },
+    {
+      "from": "src/components/Launcher.tsx",
+      "line": 9,
+      "specifier": "./TopSearchPill",
+      "to": "src/components/TopSearchPill.tsx"
     },
     {
       "from": "src/components/Launcher.tsx",
@@ -13678,6 +15671,12 @@
       "to": "src/components/FeatureSpotlight.tsx"
     },
     {
+      "from": "src/components/Launcher.tsx",
+      "line": 17,
+      "specifier": "./WindowControls",
+      "to": "src/components/WindowControls.tsx"
+    },
+    {
       "from": "src/components/MeetingDetails.tsx",
       "line": 5,
       "specifier": "./MeetingChatOverlay",
@@ -13688,6 +15687,30 @@
       "line": 6,
       "specifier": "./EditableTextBlock",
       "to": "src/components/EditableTextBlock.tsx"
+    },
+    {
+      "from": "src/components/NativelyInterface.tsx",
+      "line": 15,
+      "specifier": "./ui/TopPill",
+      "to": "src/components/ui/TopPill.tsx"
+    },
+    {
+      "from": "src/components/NativelyInterface.tsx",
+      "line": 16,
+      "specifier": "./WindowControls",
+      "to": "src/components/WindowControls.tsx"
+    },
+    {
+      "from": "src/components/NativelyInterface.tsx",
+      "line": 17,
+      "specifier": "./ui/RollingTranscript",
+      "to": "src/components/ui/RollingTranscript.tsx"
+    },
+    {
+      "from": "src/components/NativelyInterface.tsx",
+      "line": 18,
+      "specifier": "./ui/GlassEffectLayer",
+      "to": "src/components/ui/GlassEffectLayer.tsx"
     },
     {
       "from": "src/components/NativelyInterface.tsx",
@@ -13714,10 +15737,184 @@
       "to": "src/components/Queue/ScreenshotItem.tsx"
     },
     {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 4,
+      "specifier": "./AboutSection",
+      "to": "src/components/AboutSection.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 5,
+      "specifier": "./settings/HelpSettings",
+      "to": "src/components/settings/HelpSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 6,
+      "specifier": "./settings/AIProvidersSettings",
+      "to": "src/components/settings/AIProvidersSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 7,
+      "specifier": "./settings/WhisperSettings",
+      "to": "src/components/settings/WhisperSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 8,
+      "specifier": "./settings/NativelyApiSettings",
+      "to": "src/components/settings/NativelyApiSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 9,
+      "specifier": "./settings/NativelyProSettings",
+      "to": "src/components/settings/NativelyProSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 10,
+      "specifier": "./settings/PhoneMirrorSettings",
+      "to": "src/components/settings/PhoneMirrorSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 11,
+      "specifier": "./settings/ExecutionEnginesSettings",
+      "to": "src/components/settings/ExecutionEnginesSettings.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 12,
+      "specifier": "./LocalWhisperModelPanel",
+      "to": "src/components/LocalWhisperModelPanel.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 13,
+      "specifier": "./NativelyLogoMark",
+      "to": "src/components/NativelyLogoMark.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 74,
+      "specifier": "./ui/KeyRecorder",
+      "to": "src/components/ui/KeyRecorder.tsx"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 75,
+      "specifier": "./KnowledgeBaseTab",
+      "to": "src/components/KnowledgeBaseTab.tsx"
+    },
+    {
+      "from": "src/components/StartupSequence.tsx",
+      "line": 10,
+      "specifier": "./NativelyInterfaceCard",
+      "to": "src/components/NativelyInterfaceCard.tsx"
+    },
+    {
+      "from": "src/components/UpdateBanner.tsx",
+      "line": 2,
+      "specifier": "./UpdateModal",
+      "to": "src/components/UpdateModal.tsx"
+    },
+    {
       "from": "src/components/dynamic-actions/DynamicActionBar.tsx",
       "line": 3,
       "specifier": "./DynamicActionCard",
       "to": "src/components/dynamic-actions/DynamicActionCard.tsx"
+    },
+    {
+      "from": "src/components/settings/AIProvidersSettings.tsx",
+      "line": 5,
+      "specifier": "./ProviderCard",
+      "to": "src/components/settings/ProviderCard.tsx"
+    },
+    {
+      "from": "src/components/ui/RollingTranscript.tsx",
+      "line": 5,
+      "specifier": "./ChannelCard",
+      "to": "src/components/ui/ChannelCard.tsx"
+    },
+    {
+      "from": "src/main.tsx",
+      "line": 25,
+      "specifier": "./App",
+      "to": "src/App.tsx"
+    },
+    {
+      "from": "src/main.tsx",
+      "line": 26,
+      "specifier": "./components/ErrorBoundary",
+      "to": "src/components/ErrorBoundary.tsx"
+    },
+    {
+      "from": "src/main.tsx",
+      "line": 27,
+      "specifier": "./index.css",
+      "to": "src/index.css"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 6,
+      "specifier": "./CircuitBreaker",
+      "to": "src/main/services/CircuitBreaker.ts"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 7,
+      "specifier": "./KnowledgeBase",
+      "to": "src/main/services/KnowledgeBase.ts"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 65,
+      "specifier": "./KnowledgeBase",
+      "to": "src/main/services/KnowledgeBase.ts"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 378,
+      "specifier": "./CircuitBreaker",
+      "to": "src/main/services/CircuitBreaker.ts"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 420,
+      "specifier": "./CircuitBreaker",
+      "to": "src/main/services/CircuitBreaker.ts"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 436,
+      "specifier": "./CircuitBreaker",
+      "to": "src/main/services/CircuitBreaker.ts"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "line": 8,
+      "specifier": "./NLPMatcher",
+      "to": "src/main/services/NLPMatcher.ts"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "line": 9,
+      "specifier": "./KnowledgeBase",
+      "to": "src/main/services/KnowledgeBase.ts"
+    },
+    {
+      "from": "src/main/services/SpeechProviderValidator.ts",
+      "line": 674,
+      "specifier": "./CircuitBreaker",
+      "to": "src/main/services/CircuitBreaker.ts"
+    },
+    {
+      "from": "src/utils/keyboardUtils.ts",
+      "line": 1,
+      "specifier": "./platformUtils",
+      "to": "src/utils/platformUtils.ts"
     }
   ],
   "ipc_channels": {
@@ -16894,7 +19091,7 @@
     "Only relative imports resolvable inside the mapped text-file set become import edges.",
     "No source code is transmitted to an external AI service."
   ],
-  "mapped_files": 733,
+  "mapped_files": 869,
   "pending_files": 0,
   "possible_duplicate_ipc_handlers": {
     "analytics:track": [
@@ -17899,6 +20096,14 @@
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
   "stage_complete": true,
   "symbol_index": {
+    "AIRequest": [
+      "src/main/services/IntelligentRouter.ts",
+      "src/main/services/OrchestratorService.ts"
+    ],
+    "AIResponse": [
+      "src/main/services/IntelligentRouter.ts",
+      "src/main/services/OrchestratorService.ts"
+    ],
     "AXIsProcessTrusted": [
       "native-module/src/keyboard_tap.rs"
     ],
@@ -17926,11 +20131,15 @@
     "AnalyticsEvent": [
       "electron/main/AnalyticsService.ts"
     ],
+    "AnalyticsEventName": [
+      "src/lib/analytics/analytics.service.ts"
+    ],
     "AnalyticsEventType": [
       "electron/main/AnalyticsService.ts"
     ],
     "AnalyticsService": [
-      "electron/main/AnalyticsService.ts"
+      "electron/main/AnalyticsService.ts",
+      "src/lib/analytics/analytics.service.ts"
     ],
     "AnswerCheck": [
       "electron/test/erp-mode-stress.ts"
@@ -17956,9 +20165,15 @@
     "AssistLLM": [
       "electron/llm/AssistLLM.ts"
     ],
+    "AssistantMode": [
+      "src/lib/analytics/analytics.service.ts"
+    ],
     "AssistantResponse": [
       "electron/SessionTracker.ts",
       "electron/llm/TemporalContextBuilder.ts"
+    ],
+    "AudioChunk": [
+      "src/main/db/database.ts"
     ],
     "AudioDevice": [
       "electron/audio/AudioDevices.ts"
@@ -17972,6 +20187,9 @@
     ],
     "AudioPipeline": [
       "electron/live-interview/AudioPipeline.ts"
+    ],
+    "AudioResult": [
+      "src/types/audio.ts"
     ],
     "AudioRingBuffer": [
       "electron/sidecar/audioRingBuffer.ts",
@@ -18001,6 +20219,9 @@
     "BrainstormLLM": [
       "electron/llm/BrainstormLLM.ts"
     ],
+    "ByokRow": [
+      "src/components/trial/FreeTrialModal.tsx"
+    ],
     "CFMachPortCreateRunLoopSource": [
       "native-module/src/keyboard_tap.rs"
     ],
@@ -18018,6 +20239,10 @@
       "electron/services/screen/ScreenContextService.ts",
       "electron/sidecar/OrchestrationSidecarWorker.ts"
     ],
+    "CachedResult": [
+      "src/main/services/KnowledgeBase.ts",
+      "src/main/services/NLPMatcher.ts"
+    ],
     "CalendarAttendee": [
       "electron/services/CalendarManager.ts"
     ],
@@ -18034,12 +20259,21 @@
       "src/components/settings/NativelyApiSettings.tsx",
       "src/components/settings/NativelyProSettings.tsx"
     ],
+    "ChannelCardProps": [
+      "src/components/ui/ChannelCard.tsx"
+    ],
     "ChannelConfig": [
       "src/components/LocalWhisperModelPanel.tsx"
+    ],
+    "ChannelStatus": [
+      "src/components/ui/RollingTranscript.tsx"
     ],
     "ChatState": [
       "src/components/GlobalChatOverlay.tsx",
       "src/components/MeetingChatOverlay.tsx"
+    ],
+    "ChooseState": [
+      "src/components/trial/FreeTrialModal.tsx"
     ],
     "Chunk": [
       "electron/rag/SemanticChunker.ts"
@@ -18048,13 +20282,28 @@
       "electron/services/modes/ModeHybridRetriever.ts"
     ],
     "CircuitBreaker": [
-      "electron/llm/ProviderRouter.ts"
+      "electron/llm/ProviderRouter.ts",
+      "src/main/services/CircuitBreaker.ts",
+      "src/main/services/OrchestratorService.ts"
     ],
     "CircuitBreakerConfig": [
-      "electron/llm/ProviderRouter.ts"
+      "electron/llm/ProviderRouter.ts",
+      "src/main/services/CircuitBreaker.ts"
     ],
     "CircuitBreakerEvent": [
       "electron/main/AnalyticsService.ts"
+    ],
+    "CircuitBreakerMetrics": [
+      "src/main/services/CircuitBreaker.ts"
+    ],
+    "CircuitBreakerRegistry": [
+      "src/main/services/CircuitBreaker.ts"
+    ],
+    "CircuitBreakerState": [
+      "src/main/services/OrchestratorService.ts"
+    ],
+    "CircuitState": [
+      "src/main/services/CircuitBreaker.ts"
     ],
     "ClarifyLLM": [
       "electron/llm/ClarifyLLM.ts"
@@ -18110,6 +20359,9 @@
     "ComplexitySection": [
       "src/_pages/Debug.tsx"
     ],
+    "ConnectCalendarButtonProps": [
+      "src/components/ui/ConnectCalendarButton.tsx"
+    ],
     "ContentSection": [
       "src/_pages/Debug.tsx"
     ],
@@ -18129,6 +20381,9 @@
     "ConversationStateManager": [
       "electron/ConversationStateManager.ts"
     ],
+    "CopyBlock": [
+      "src/components/UpdateModal.tsx"
+    ],
     "CredentialsManager": [
       "electron/services/CredentialsManager.ts"
     ],
@@ -18139,17 +20394,29 @@
       "electron/services/CredentialsManager.ts"
     ],
     "CurlValidationResult": [
-      "electron/utils/curlUtils.ts"
+      "electron/utils/curlUtils.ts",
+      "src/lib/curl-validator.ts"
     ],
     "CustomEngine": [
       "src/components/settings/ExecutionEnginesSettings.tsx"
     ],
+    "CustomGhost": [
+      "src/components/SettingsPopup.tsx"
+    ],
+    "CustomGhostProps": [
+      "src/components/SettingsPopup.tsx"
+    ],
     "CustomProvider": [
       "electron/services/CredentialsManager.ts",
-      "src/components/settings/AIProvidersSettings.tsx"
+      "src/components/settings/AIProvidersSettings.tsx",
+      "src/components/ui/ModelSelector.tsx"
+    ],
+    "CustomSelectProps": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "DatabaseManager": [
-      "electron/db/DatabaseManager.ts"
+      "electron/db/DatabaseManager.ts",
+      "src/main/db/database.ts"
     ],
     "DebugProps": [
       "src/_pages/Debug.tsx"
@@ -18181,6 +20448,9 @@
     "DonationState": [
       "electron/DonationManager.ts"
     ],
+    "DoneState": [
+      "src/components/trial/FreeTrialModal.tsx"
+    ],
     "DynamicAction": [
       "electron/services/dynamic-actions/DynamicAction.ts"
     ],
@@ -18190,6 +20460,12 @@
     "DynamicActionEngine": [
       "electron/services/dynamic-actions/DynamicActionEngine.ts"
     ],
+    "DynamicActionEvidenceRef": [
+      "src/types/electron.d.ts"
+    ],
+    "DynamicActionPayload": [
+      "src/types/electron.d.ts"
+    ],
     "DynamicActionStore": [
       "electron/services/dynamic-actions/DynamicActionStore.ts"
     ],
@@ -18198,7 +20474,8 @@
     ],
     "ElectronAPI": [
       "electron/preload.ts",
-      "electron/preload/index.ts"
+      "electron/preload/index.ts",
+      "src/types/electron.d.ts"
     ],
     "ElevenLabsPermissionsMock": [
       "src/components/settings/HelpSettings.tsx"
@@ -18219,7 +20496,8 @@
       "src/components/settings/ExecutionEnginesSettings.tsx"
     ],
     "EnglishVariant": [
-      "electron/config/languages.ts"
+      "electron/config/languages.ts",
+      "src/config/languages.ts"
     ],
     "EnterpriseArchitecture": [
       "electron/EnterpriseArchitecture.ts"
@@ -18271,11 +20549,17 @@
     "FamilyState": [
       "electron/services/ModelVersionManager.ts"
     ],
+    "FeatureConfig": [
+      "src/types/sherpa-onnx-node.d.ts"
+    ],
     "FeatureSlide": [
       "src/components/FeatureSpotlight.tsx"
     ],
     "FencedBlock": [
       "electron/llm/CodeSanityCheck.ts"
+    ],
+    "FetchedModel": [
+      "src/components/settings/ProviderCard.tsx"
     ],
     "FollowUpEmailInput": [
       "electron/utils/emailUtils.ts"
@@ -18301,8 +20585,14 @@
     "GeminiPromptCache": [
       "electron/llm/GeminiPromptCache.ts"
     ],
+    "GeneratedSuggestion": [
+      "src/components/SuggestionOverlay.tsx"
+    ],
     "GenerationConfig": [
       "electron/llm/types.ts"
+    ],
+    "GlassEffectLayerProps": [
+      "src/components/ui/GlassEffectLayer.tsx"
     ],
     "GlobalChatOverlayProps": [
       "src/components/GlobalChatOverlay.tsx"
@@ -18319,6 +20609,15 @@
     ],
     "HardwareTier": [
       "electron/audio/whisper/hardwareDetect.ts"
+    ],
+    "HealthCheck": [
+      "src/main/services/SpeechProviderValidator.ts"
+    ],
+    "HealthCheckResult": [
+      "src/main/services/SpeechProviderValidator.ts"
+    ],
+    "HeroCard": [
+      "src/components/trial/FreeTrialModal.tsx"
     ],
     "IEmbeddingProvider": [
       "electron/rag/providers/IEmbeddingProvider.ts"
@@ -18353,6 +20652,9 @@
     "ImageOptimizer": [
       "electron/services/screen/ImageOptimizer.ts"
     ],
+    "ImportResult": [
+      "src/main/services/KnowledgeBase.ts"
+    ],
     "InferenceConfig": [
       "electron/audio/whisper/inferenceConfig.ts"
     ],
@@ -18371,6 +20673,9 @@
     "IntelligenceModeEvents": [
       "electron/IntelligenceEngine.ts"
     ],
+    "IntelligentRouter": [
+      "src/main/services/IntelligentRouter.ts"
+    ],
     "IntentClassifier": [
       "electron/IntentClassifier.ts"
     ],
@@ -18383,11 +20688,20 @@
     "JsValue": [
       "native-module/src/license.rs"
     ],
+    "KeyBadgeProps": [
+      "src/components/ui/KeyBadge.tsx"
+    ],
+    "KeyRecorderProps": [
+      "src/components/ui/KeyRecorder.tsx"
+    ],
     "KeybindConfig": [
       "electron/services/KeybindManager.ts"
     ],
     "KeybindManager": [
       "electron/services/KeybindManager.ts"
+    ],
+    "KnowledgeBase": [
+      "src/main/services/KnowledgeBase.ts"
     ],
     "KnowledgeBaseChunk": [
       "electron/services/KnowledgeBaseService.ts"
@@ -18402,17 +20716,25 @@
     "KnowledgeBaseMatch": [
       "electron/services/KnowledgeBaseService.ts"
     ],
+    "KnowledgeBaseParser": [
+      "src/main/services/KnowledgeBaseParser.ts"
+    ],
     "KnowledgeBaseService": [
       "electron/services/KnowledgeBaseService.ts"
     ],
     "KnowledgeBaseSettings": [
-      "src/components/KnowledgeBaseTab.tsx"
+      "src/components/KnowledgeBaseTab.tsx",
+      "src/components/SettingsOverlay.tsx"
     ],
     "KnowledgeBaseTabProps": [
       "src/components/KnowledgeBaseTab.tsx"
     ],
     "KnowledgeEntry": [
-      "electron/sidecar/OrchestrationSidecarWorker.ts"
+      "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "src/main/services/KnowledgeBase.ts"
+    ],
+    "KnowledgeResult": [
+      "src/main/services/KnowledgeBase.ts"
     ],
     "LLMClient": [
       "electron/llm/types.ts"
@@ -18476,11 +20798,16 @@
     "MagneticButton": [
       "src/components/ProfileIntelligenceSettings.tsx"
     ],
+    "MatchResult": [
+      "src/main/services/NLPMatcher.ts"
+    ],
     "Meeting": [
       "electron/db/DatabaseManager.ts",
       "src/components/FollowUpEmailModal.tsx",
       "src/components/Launcher.tsx",
-      "src/components/MeetingDetails.tsx"
+      "src/components/MeetingDetails.tsx",
+      "src/components/TopSearchPill.tsx",
+      "src/utils/pdfGenerator.ts"
     ],
     "MeetingChatOverlayProps": [
       "src/components/MeetingChatOverlay.tsx"
@@ -18490,6 +20817,9 @@
     ],
     "MeetingDetailsProps": [
       "src/components/MeetingDetails.tsx"
+    ],
+    "MeetingInterfaceTheme": [
+      "src/lib/meetingInterfaceTheme.ts"
     ],
     "MeetingPersistence": [
       "electron/MeetingPersistence.ts"
@@ -18536,6 +20866,9 @@
     ],
     "MockSystemPreferences": [
       "electron/test/tcc-edge-cases.test.ts"
+    ],
+    "MockupNativelyInterface": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "Mode": [
       "electron/audio/OpenAIStreamingSTT.ts",
@@ -18593,11 +20926,24 @@
       "src/components/ModelSelectorWindow.tsx",
       "src/components/settings/AIProvidersSettings.tsx"
     ],
+    "ModelOptionProps": [
+      "src/components/ui/ModelSelector.tsx"
+    ],
+    "ModelPerformance": [
+      "src/main/db/database.ts"
+    ],
     "ModelPreloader": [
       "electron/audio/whisper/modelPreloader.ts"
     ],
+    "ModelProviderType": [
+      "src/lib/analytics/analytics.service.ts"
+    ],
     "ModelSelectProps": [
-      "src/components/settings/AIProvidersSettings.tsx"
+      "src/components/settings/AIProvidersSettings.tsx",
+      "src/components/settings/WhisperSettings.tsx"
+    ],
+    "ModelSelectorProps": [
+      "src/components/ui/ModelSelector.tsx"
     ],
     "ModelSelectorWindow": [
       "src/components/ModelSelectorWindow.tsx"
@@ -18607,6 +20953,9 @@
     ],
     "ModelTier": [
       "electron/llm/modelCapabilities.ts"
+    ],
+    "ModelUsedPayload": [
+      "src/lib/analytics/analytics.service.ts"
     ],
     "ModelVersion": [
       "electron/services/ModelVersionManager.ts"
@@ -18621,7 +20970,11 @@
       "electron/llm/WhatToAnswerLLM.ts"
     ],
     "NLPMatcher": [
-      "electron/sidecar/OrchestrationSidecarWorker.ts"
+      "electron/sidecar/OrchestrationSidecarWorker.ts",
+      "src/main/services/NLPMatcher.ts"
+    ],
+    "NLPMatcherConfig": [
+      "src/main/services/NLPMatcher.ts"
     ],
     "NativeModule": [
       "electron/audio/nativeModuleLoader.ts"
@@ -18681,8 +21034,24 @@
     "OcrResult": [
       "electron/services/screen/OcrProvider.ts"
     ],
+    "OfflineModelConfig": [
+      "src/types/sherpa-onnx-node.d.ts"
+    ],
     "OfflineRecognizer": [
-      "electron/sidecar/sttSidecarWorker.ts"
+      "electron/sidecar/sttSidecarWorker.ts",
+      "src/types/sherpa-onnx-node.d.ts"
+    ],
+    "OfflineRecognizerConfig": [
+      "src/types/sherpa-onnx-node.d.ts"
+    ],
+    "OfflineRecognizerResult": [
+      "src/types/sherpa-onnx-node.d.ts"
+    ],
+    "OfflineStream": [
+      "src/types/sherpa-onnx-node.d.ts"
+    ],
+    "OfflineWhisperModelConfig": [
+      "src/types/sherpa-onnx-node.d.ts"
     ],
     "OllamaBootstrap": [
       "electron/rag/OllamaBootstrap.ts"
@@ -18723,11 +21092,30 @@
     "OrchestrationWorker": [
       "electron/sidecar/OrchestrationSidecarWorker.ts"
     ],
+    "OrchestratorService": [
+      "src/main/services/OrchestratorService.ts"
+    ],
     "Output": [
       "native-module/src/license.rs"
     ],
+    "OverlayAppearance": [
+      "src/lib/overlayAppearance.ts"
+    ],
+    "OverlayTheme": [
+      "src/lib/overlayAppearance.ts"
+    ],
+    "ParseResult": [
+      "src/main/services/KnowledgeBaseParser.ts"
+    ],
+    "ParsedKnowledgeEntry": [
+      "src/main/services/KnowledgeBaseParser.ts"
+    ],
     "ParsedReleaseNotes": [
-      "electron/update/ReleaseNotesManager.ts"
+      "electron/update/ReleaseNotesManager.ts",
+      "src/components/UpdateModal.tsx"
+    ],
+    "ParserOptions": [
+      "src/main/services/KnowledgeBaseParser.ts"
     ],
     "PerformanceAlert": [
       "electron/live-interview/LiveInterviewService.ts"
@@ -18748,10 +21136,14 @@
       "src/_pages/Solutions.tsx"
     ],
     "PhoneMirrorInfo": [
-      "electron/services/PhoneMirrorService.ts"
+      "electron/services/PhoneMirrorService.ts",
+      "src/types/electron.d.ts"
     ],
     "PhoneMirrorService": [
       "electron/services/PhoneMirrorService.ts"
+    ],
+    "PillState": [
+      "src/components/TopSearchPill.tsx"
     ],
     "PipelineConfig": [
       "electron/NativePipelineManager.ts"
@@ -18777,6 +21169,9 @@
     "PremiumSelect": [
       "src/components/LocalWhisperModelPanel.tsx"
     ],
+    "ProblemStatementData": [
+      "src/types/solutions.ts"
+    ],
     "ProcessingHelper": [
       "electron/ProcessingHelper.ts"
     ],
@@ -18796,7 +21191,8 @@
       "src/components/NativelyInterfaceCard.tsx",
       "src/components/dynamic-actions/DynamicActionBar.tsx",
       "src/components/dynamic-actions/DynamicActionCard.tsx",
-      "src/components/onboarding/PermissionsToaster.tsx"
+      "src/components/onboarding/PermissionsToaster.tsx",
+      "src/components/trial/TrialPromoToaster.tsx"
     ],
     "Provider": [
       "electron/utils/modelFetcher.ts"
@@ -18814,8 +21210,15 @@
     "ProviderCapability": [
       "electron/llm/ProviderRouter.ts"
     ],
+    "ProviderCardProps": [
+      "src/components/settings/ProviderCard.tsx"
+    ],
     "ProviderChoice": [
       "electron/llm/ProviderRouter.ts"
+    ],
+    "ProviderConfig": [
+      "src/main/services/IntelligentRouter.ts",
+      "src/main/services/OrchestratorService.ts"
     ],
     "ProviderConfigFactory": [
       "electron/audio/RestSTT.ts"
@@ -18838,6 +21241,9 @@
     "ProviderModelState": [
       "electron/llm/ProviderRouter.ts"
     ],
+    "ProviderOption": [
+      "src/components/SettingsOverlay.tsx"
+    ],
     "ProviderPolicy": [
       "electron/services/screen/ScreenUnderstandingService.ts"
     ],
@@ -18855,6 +21261,9 @@
     ],
     "ProviderUnavailableReason": [
       "electron/llm/ProviderRouter.ts"
+    ],
+    "QAEntry": [
+      "src/main/db/database.ts"
     ],
     "QualityMode": [
       "electron/services/screen/ScreenUnderstandingService.ts"
@@ -18900,13 +21309,15 @@
       "electron/sidecar/sttSidecarWorker.ts"
     ],
     "ReleaseNoteSection": [
-      "electron/update/ReleaseNotesManager.ts"
+      "electron/update/ReleaseNotesManager.ts",
+      "src/components/UpdateModal.tsx"
     ],
     "ReleaseNotesManager": [
       "electron/update/ReleaseNotesManager.ts"
     ],
     "ResolvedTheme": [
-      "electron/ThemeManager.ts"
+      "electron/ThemeManager.ts",
+      "src/hooks/useResolvedTheme.ts"
     ],
     "ResourceMonitor": [
       "electron/live-interview/ResourceMonitor.ts"
@@ -18937,6 +21348,9 @@
     ],
     "RingBufferStats": [
       "electron/sidecar/audioRingBuffer.ts"
+    ],
+    "RollingTranscriptProps": [
+      "src/components/ui/RollingTranscript.tsx"
     ],
     "RoutedTranscript": [
       "electron/live-interview/LanguageRouter.ts"
@@ -19012,7 +21426,8 @@
     ],
     "Screenshot": [
       "src/components/Queue/ScreenshotItem.tsx",
-      "src/components/Queue/ScreenshotQueue.tsx"
+      "src/components/Queue/ScreenshotQueue.tsx",
+      "src/types/index.tsx"
     ],
     "ScreenshotAnalysisMode": [
       "src/components/NativelyInterface.tsx"
@@ -19038,11 +21453,17 @@
     "SearchChunksMessage": [
       "electron/rag/vectorSearchWorker.ts"
     ],
+    "SearchResult": [
+      "src/components/TopSearchPill.tsx"
+    ],
     "SearchSummariesMessage": [
       "electron/rag/vectorSearchWorker.ts"
     ],
     "SemanticContext": [
       "electron/llm/VisionPipeline.ts"
+    ],
+    "SessionDurationPayload": [
+      "src/lib/analytics/analytics.service.ts"
     ],
     "SessionTracker": [
       "electron/SessionTracker.ts"
@@ -19050,11 +21471,20 @@
     "SettingsManager": [
       "electron/services/SettingsManager.ts"
     ],
+    "SettingsOverlayProps": [
+      "src/components/SettingsOverlay.tsx"
+    ],
+    "SettingsPopup": [
+      "src/components/SettingsPopup.tsx"
+    ],
     "SettingsWindowHelper": [
       "electron/SettingsWindowHelper.ts"
     ],
     "SetupGuide": [
       "src/components/settings/HelpSettings.tsx"
+    ],
+    "SherpaAutoService": [
+      "src/main/services/SherpaAutoService.ts"
     ],
     "SherpaOnnxModule": [
       "electron/sidecar/sttSidecarWorker.ts"
@@ -19065,11 +21495,17 @@
     "SherpaTranscript": [
       "electron/audio/SherpaSTT.ts"
     ],
+    "ShortcutConfig": [
+      "src/hooks/useShortcuts.ts"
+    ],
     "Shot": [
       "src/components/NativelyInterface.tsx"
     ],
     "SiOpenai": [
       "src/components/settings/HelpSettings.tsx"
+    ],
+    "SidebarProps": [
+      "src/components/settings/Sidebar.tsx"
     ],
     "SidecarConfig": [
       "electron/main/SidecarManager.ts",
@@ -19095,11 +21531,25 @@
     "SilenceDetector": [
       "electron/SilenceDetector.ts"
     ],
+    "SileroVadModelConfig": [
+      "src/types/sherpa-onnx-node.d.ts"
+    ],
+    "SlimCard": [
+      "src/components/trial/FreeTrialModal.tsx"
+    ],
     "Solution": [
-      "electron/llm/ScreenCaptureRouter.ts"
+      "electron/llm/ScreenCaptureRouter.ts",
+      "src/types/index.tsx",
+      "src/types/solutions.ts"
+    ],
+    "SolutionCommandsProps": [
+      "src/components/Solutions/SolutionCommands.tsx"
     ],
     "SolutionsProps": [
       "src/_pages/Solutions.tsx"
+    ],
+    "SolutionsResponse": [
+      "src/types/solutions.ts"
     ],
     "SonioxStreamingSTT": [
       "electron/audio/SonioxStreamingSTT.ts"
@@ -19107,12 +21557,22 @@
     "SpeakerDiarization": [
       "electron/SpeakerDiarization.ts"
     ],
+    "SpeechProviderConfig": [
+      "src/main/services/SpeechProviderValidator.ts"
+    ],
+    "SpeechProviderValidator": [
+      "src/main/services/SpeechProviderValidator.ts"
+    ],
     "SpeechSegment": [
       "electron/audio/whisper/vadProcessor.ts",
-      "electron/sidecar/sttSidecarWorker.ts"
+      "electron/sidecar/sttSidecarWorker.ts",
+      "src/types/sherpa-onnx-node.d.ts"
     ],
     "StarRating": [
       "src/components/ProfileIntelligenceSettings.tsx"
+    ],
+    "StartupSequenceProps": [
+      "src/components/StartupSequence.tsx"
     ],
     "StatusEvent": [
       "electron/sidecar/sttSidecarWorker.ts"
@@ -19122,6 +21582,9 @@
     ],
     "StealthKeyboardManager": [
       "electron/services/StealthKeyboardManager.ts"
+    ],
+    "Step": [
+      "src/components/trial/FreeTrialModal.tsx"
     ],
     "StoredChunk": [
       "electron/rag/VectorStore.ts",
@@ -19136,6 +21599,21 @@
     "StructuredActionItem": [
       "electron/services/post-call/PostCallWorkflow.ts"
     ],
+    "SttErrorCategory": [
+      "src/lib/sttErrorMapper.ts"
+    ],
+    "SttErrorCategoryId": [
+      "src/lib/sttErrorMapper.ts"
+    ],
+    "SttProviderConfig": [
+      "src/config/stt.constants.ts"
+    ],
+    "SttProviderId": [
+      "src/config/stt.constants.ts"
+    ],
+    "SttProviderType": [
+      "src/components/SettingsOverlay.tsx"
+    ],
     "SttState": [
       "src/components/NativelyInterface.tsx"
     ],
@@ -19146,8 +21624,14 @@
       "electron/services/__tests__/IntelligenceEngineDynamicActions.test.mjs",
       "electron/services/__tests__/IntelligenceEngineScreenContext.test.mjs"
     ],
+    "SuggestionOverlayProps": [
+      "src/components/SuggestionOverlay.tsx"
+    ],
     "SuggestionTrigger": [
       "electron/SessionTracker.ts"
+    ],
+    "SupportToasterProps": [
+      "src/components/SupportToaster.tsx"
     ],
     "SuppressionState": [
       "native-module/src/silence_suppression.rs"
@@ -19159,7 +21643,8 @@
       "electron/audio/SystemAudioCapture.ts"
     ],
     "TEXT": [
-      "electron/db/DatabaseManager.ts"
+      "electron/db/DatabaseManager.ts",
+      "src/main/db/database.ts"
     ],
     "TechnicalQuestionEvent": [
       "electron/live-interview/LiveInterviewService.ts"
@@ -19216,8 +21701,20 @@
     "ThreadSafeQueue": [
       "electron/live-interview/captureWorker.ts"
     ],
+    "TierCard": [
+      "src/components/trial/FreeTrialModal.tsx"
+    ],
     "TieredModels": [
       "electron/services/ModelVersionManager.ts"
+    ],
+    "ToastMessage": [
+      "src/components/ui/toast.tsx"
+    ],
+    "ToastProps": [
+      "src/components/ui/toast.tsx"
+    ],
+    "ToastVariant": [
+      "src/components/ui/toast.tsx"
     ],
     "Tone": [
       "src/components/NativelyInterface.tsx"
@@ -19225,8 +21722,21 @@
     "ToneSignal": [
       "electron/llm/TemporalContextBuilder.ts"
     ],
+    "TopPill": [
+      "src/components/ui/TopPill.tsx"
+    ],
+    "TopPillProps": [
+      "src/components/ui/TopPill.tsx"
+    ],
+    "TopSearchPillProps": [
+      "src/components/TopSearchPill.tsx"
+    ],
     "Transcript": [
-      "src/components/Queue/QueueCommands.tsx"
+      "src/components/Queue/QueueCommands.tsx",
+      "src/components/SuggestionOverlay.tsx"
+    ],
+    "TranscriptChunk": [
+      "src/main/db/database.ts"
     ],
     "TranscriptEvent": [
       "electron/live-interview/LiveInterviewService.ts"
@@ -19237,14 +21747,23 @@
     "TranscriptSegment": [
       "electron/SessionTracker.ts"
     ],
+    "TranscriptSession": [
+      "src/main/db/database.ts"
+    ],
     "TranscriptStabilizer": [
       "electron/audio/whisper/transcript_stabilizer.py"
     ],
     "TranscriptTurn": [
       "electron/llm/transcriptCleaner.ts"
     ],
+    "TrialBannerProps": [
+      "src/components/trial/FreeTrialBanner.tsx"
+    ],
     "TrialCountdown": [
       "src/components/settings/NativelyApiSettings.tsx"
+    ],
+    "TrialModalProps": [
+      "src/components/trial/FreeTrialModal.tsx"
     ],
     "TrialUsagePill": [
       "src/components/settings/NativelyApiSettings.tsx"
@@ -19258,26 +21777,50 @@
     "TurnSummary": [
       "electron/llm/ConversationSummarizer.ts"
     ],
+    "UpdateModalProps": [
+      "src/components/UpdateModal.tsx"
+    ],
     "UsageData": [
       "src/components/settings/NativelyApiSettings.tsx"
     ],
+    "UsagePip": [
+      "src/components/trial/FreeTrialBanner.tsx"
+    ],
+    "UseLazyLoadOptions": [
+      "src/hooks/useLazyLoad.ts"
+    ],
     "UserAction": [
       "electron/services/screen/ScreenUnderstandingService.ts"
+    ],
+    "UserPreferences": [
+      "src/main/services/IntelligentRouter.ts",
+      "src/main/services/OrchestratorService.ts"
     ],
     "UtteranceState": [
       "electron/SilenceDetector.ts"
     ],
     "VADEvent": [
-      "electron/sidecar/sttSidecarWorker.ts"
+      "electron/sidecar/sttSidecarWorker.ts",
+      "src/main/db/database.ts"
     ],
     "VADTriggerEvent": [
       "electron/main/AnalyticsService.ts"
     ],
     "Vad": [
-      "electron/sidecar/sttSidecarWorker.ts"
+      "electron/sidecar/sttSidecarWorker.ts",
+      "src/types/sherpa-onnx-node.d.ts"
+    ],
+    "VadConfig": [
+      "src/types/sherpa-onnx-node.d.ts"
     ],
     "VadProcessor": [
       "electron/audio/whisper/vadProcessor.ts"
+    ],
+    "ValidationCheck": [
+      "src/main/services/SpeechProviderValidator.ts"
+    ],
+    "ValidationResult": [
+      "src/main/services/SpeechProviderValidator.ts"
     ],
     "VectorStore": [
       "electron/rag/VectorStore.ts",
@@ -19325,11 +21868,18 @@
     "WaitSlot": [
       "native-module/src/speaker/sck.rs"
     ],
+    "Waveform": [
+      "src/types/sherpa-onnx-node.d.ts"
+    ],
     "WebSpeechSTT": [
       "electron/audio/WebSpeechSTT.ts"
     ],
     "WhatToAnswerLLM": [
-      "electron/llm/WhatToAnswerLLM.ts"
+      "electron/llm/WhatToAnswerLLM.ts",
+      "tests/fixtures/modes/custom/code-review/debug_code_snippet.ts"
+    ],
+    "WhisperConfig": [
+      "src/components/settings/WhisperSettings.tsx"
     ],
     "WhisperModelId": [
       "electron/audio/whisper/types.ts"
@@ -19341,7 +21891,10 @@
       "electron/audio/whisper/types.ts"
     ],
     "Window": [
-      "electron/preload/index.ts"
+      "electron/preload/index.ts",
+      "src/lib/analytics/analytics.service.ts",
+      "src/types/electron.d.ts",
+      "src/vite-env.d.ts"
     ],
     "WindowActivationOptions": [
       "electron/ModelSelectorWindowHelper.ts",
@@ -19361,6 +21914,9 @@
     ],
     "WindowsOcrAdapter": [
       "electron/services/screen/OcrProvider.ts"
+    ],
+    "WipingState": [
+      "src/components/trial/FreeTrialModal.tsx"
     ],
     "WorkerErrorResponse": [
       "electron/audio/whisper/types.ts"
@@ -19413,6 +21969,9 @@
     "abort": [
       "electron/rag/OllamaBootstrap.ts"
     ],
+    "acceleratorToKeys": [
+      "src/utils/keyboardUtils.ts"
+    ],
     "adaptive_threshold": [
       "native-module/src/silence_suppression.rs"
     ],
@@ -19424,6 +21983,12 @@
     ],
     "addItem": [
       "electron/services/post-call/PostCallWorkflow.ts"
+    ],
+    "addText": [
+      "src/utils/pdfGenerator.ts"
+    ],
+    "addVerticalSpace": [
+      "src/utils/pdfGenerator.ts"
     ],
     "appendLiveToken": [
       "electron/services/phoneMirrorClient.ts"
@@ -19439,6 +22004,9 @@
     ],
     "armStuckWatchdog": [
       "electron/main.ts"
+    ],
+    "asReferenceFiles": [
+      "tests/utils/scenarioRunner.mjs"
     ],
     "ask": [
       "electron/test/modes-live-response-eval.ts"
@@ -19513,6 +22081,9 @@
     "buildDefaultAnalysisPrompt": [
       "electron/llm/ScreenCaptureRouter.ts"
     ],
+    "buildDefaultShortcuts": [
+      "src/hooks/useShortcuts.ts"
+    ],
     "buildDocumentSummaryPrompt": [
       "electron/llm/ScreenCaptureRouter.ts"
     ],
@@ -19528,11 +22099,20 @@
     "buildGeminiNaturalImagePrompt": [
       "electron/llm/ScreenCaptureRouter.ts"
     ],
+    "buildGeneralFounderContext": [
+      "tests/utils/profileIntelligenceSeeder.mjs"
+    ],
     "buildGmailComposeUrl": [
       "electron/utils/emailUtils.ts"
     ],
     "buildHelper": [
       "electron/test/modes-live-response-eval.ts"
+    ],
+    "buildLectureContext": [
+      "tests/utils/profileIntelligenceSeeder.mjs"
+    ],
+    "buildLookingForWorkContext": [
+      "tests/utils/profileIntelligenceSeeder.mjs"
     ],
     "buildMailtoLink": [
       "electron/utils/emailUtils.ts"
@@ -19540,11 +22120,26 @@
     "buildMessage": [
       "electron/LLMHelper.ts"
     ],
+    "buildNegotiationOverlayContext": [
+      "tests/utils/profileIntelligenceSeeder.mjs"
+    ],
     "buildPostCallEnhancements": [
       "electron/services/post-call/PostCallWorkflow.ts"
     ],
     "buildRAGPrompt": [
       "electron/rag/prompts.ts"
+    ],
+    "buildRecruitingScreenContext": [
+      "tests/utils/profileIntelligenceSeeder.mjs"
+    ],
+    "buildSalesNegotiationContext": [
+      "tests/utils/profileIntelligenceSeeder.mjs"
+    ],
+    "buildTeamMeetContext": [
+      "tests/utils/profileIntelligenceSeeder.mjs"
+    ],
+    "buildTechnicalInterviewContext": [
+      "tests/utils/profileIntelligenceSeeder.mjs"
     ],
     "buildTemporalContext": [
       "electron/llm/TemporalContextBuilder.ts"
@@ -19599,6 +22194,9 @@
     "card": [
       "src/components/NativelyInterface.tsx"
     ],
+    "categorizeSttError": [
+      "src/lib/sttErrorMapper.ts"
+    ],
     "cge_get_flags": [
       "native-module/src/keyboard_tap.rs"
     ],
@@ -19635,6 +22233,9 @@
     "checkPolishPresence": [
       "electron/test/erp-mode-stress.ts"
     ],
+    "checkStatus": [
+      "src/components/SupportToaster.tsx"
+    ],
     "checkTrial": [
       "src/App.tsx"
     ],
@@ -19643,6 +22244,12 @@
     ],
     "chunkTranscript": [
       "electron/rag/SemanticChunker.ts"
+    ],
+    "clamp": [
+      "src/lib/overlayAppearance.ts"
+    ],
+    "clampOverlayOpacity": [
+      "src/lib/overlayAppearance.ts"
     ],
     "clampResponse": [
       "electron/llm/postProcessor.ts"
@@ -19675,8 +22282,17 @@
     "clearTimer": [
       "src/components/NativelyInterface.tsx"
     ],
+    "closeDatabase": [
+      "src/main/db/database.ts"
+    ],
+    "cn": [
+      "src/lib/utils.ts"
+    ],
     "codex": [
       "electron/services/screen/VisionProviderRegistry.ts"
+    ],
+    "collectFixture": [
+      "tests/utils/internetFixtureCollector.mjs"
     ],
     "colorFor": [
       "src/components/Launcher.tsx"
@@ -19752,6 +22368,12 @@
     "createIPCWrapper": [
       "electron/preload/index.ts"
     ],
+    "createNLPMatcher": [
+      "src/main/services/NLPMatcher.ts"
+    ],
+    "createParser": [
+      "src/main/services/KnowledgeBaseParser.ts"
+    ],
     "createProviderRateLimiters": [
       "electron/services/RateLimiter.ts"
     ],
@@ -19825,6 +22447,9 @@
     "detectLanguage": [
       "electron/live-interview/LanguageRouter.ts"
     ],
+    "detectProviderType": [
+      "src/lib/analytics/analytics.service.ts"
+    ],
     "detectQuestion": [
       "electron/rag/TranscriptPreprocessor.ts"
     ],
@@ -19882,7 +22507,8 @@
       "electron/services/__tests__/VisionProviderFallbackChain.test.mjs"
     ],
     "ensureFixtures": [
-      "electron/services/__tests__/OcrRealFixtures.test.mjs"
+      "electron/services/__tests__/OcrRealFixtures.test.mjs",
+      "tests/fixtures/screen/generateOcrFixtures.mjs"
     ],
     "ensureLogDirectory": [
       "electron/logger.ts"
@@ -19965,13 +22591,17 @@
       "electron/utils/modelFetcher.ts"
     ],
     "fetchEvents": [
-      "src/components/Launcher.tsx"
+      "src/components/Launcher.tsx",
+      "src/components/SettingsOverlay.tsx"
     ],
     "fetchGeminiModels": [
       "electron/utils/modelFetcher.ts"
     ],
     "fetchGroqModels": [
       "electron/utils/modelFetcher.ts"
+    ],
+    "fetchKeybinds": [
+      "src/hooks/useShortcuts.ts"
     ],
     "fetchMeetings": [
       "src/components/Launcher.tsx"
@@ -20034,7 +22664,8 @@
     "fmt": [
       "electron/audio/LocalWhisperSTT - Backup.ts",
       "electron/audio/LocalWhisperSTT.ts",
-      "scripts/export-prompt-output.mjs"
+      "scripts/export-prompt-output.mjs",
+      "src/components/trial/FreeTrialBanner.tsx"
     ],
     "fmtDate": [
       "src/components/settings/NativelyApiSettings.tsx"
@@ -20048,8 +22679,14 @@
     "for_system_audio": [
       "native-module/src/silence_suppression.rs"
     ],
+    "foreignSentinels": [
+      "tests/utils/referenceFileFactory.mjs"
+    ],
     "foreignSentinelsFor": [
       "electron/services/__tests__/CustomModes.test.mjs"
+    ],
+    "format": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "formatAccel": [
       "electron/main.ts"
@@ -20095,6 +22732,12 @@
     "formatTranscriptForLLM": [
       "electron/llm/transcriptCleaner.ts"
     ],
+    "formatVersion": [
+      "src/components/UpdateModal.tsx"
+    ],
+    "fuzzyMatch": [
+      "src/components/TopSearchPill.tsx"
+    ],
     "geminiFlash": [
       "electron/services/screen/VisionProviderRegistry.ts"
     ],
@@ -20113,6 +22756,9 @@
     "generateExtendedInterview": [
       "electron/test/erp-3hour-stress.test.ts"
     ],
+    "generateMeetingPDF": [
+      "src/utils/pdfGenerator.ts"
+    ],
     "generateMultiLanguageCode": [
       "electron/llm/ScreenCaptureRouter.ts"
     ],
@@ -20126,7 +22772,8 @@
       "native-module/src/silence_suppression.rs"
     ],
     "get": [
-      "src/components/NativelyInterface.tsx"
+      "src/components/NativelyInterface.tsx",
+      "src/premium/index.tsx"
     ],
     "getActiveLLMHelper": [
       "electron/services/screen/VisionProviderRegistry.ts"
@@ -20141,6 +22788,7 @@
       "electron/audio/whisper/modelManager.ts"
     ],
     "getBadgeStyle": [
+      "src/components/SettingsOverlay.tsx",
       "src/components/settings/HelpSettings.tsx"
     ],
     "getByPath": [
@@ -20151,6 +22799,9 @@
     ],
     "getCombinedDisplayBounds": [
       "electron/CropperWindowHelper.ts"
+    ],
+    "getDatabaseManager": [
+      "src/main/db/database.ts"
     ],
     "getDb": [
       "electron/rag/vectorSearchWorker.ts"
@@ -20185,6 +22836,15 @@
     "getImageOptimizer": [
       "electron/services/screen/ImageOptimizer.ts"
     ],
+    "getIntelligentRouter": [
+      "src/main/services/IntelligentRouter.ts"
+    ],
+    "getKnowledgeBase": [
+      "src/main/services/KnowledgeBase.ts"
+    ],
+    "getKnowledgeBaseParser": [
+      "src/main/services/KnowledgeBaseParser.ts"
+    ],
     "getLanIPs": [
       "electron/services/PhoneMirrorService.ts"
     ],
@@ -20200,14 +22860,23 @@
     "getMacScreenCaptureStatusTEST": [
       "electron/test/tcc-edge-cases.test.ts"
     ],
+    "getMeetingInterfaceTheme": [
+      "src/lib/meetingInterfaceTheme.ts"
+    ],
     "getMicWorker": [
       "electron/sidecar/sttSidecarWorker.ts"
     ],
     "getModelCapabilities": [
       "electron/llm/modelCapabilities.ts"
     ],
+    "getModelDisplayName": [
+      "src/components/ui/ModelSelector.tsx"
+    ],
     "getModelsDir": [
       "electron/audio/whisper/modelManager.ts"
+    ],
+    "getModifierSymbol": [
+      "src/utils/platformUtils.ts"
     ],
     "getNativeBinaryName": [
       "electron/audio/nativeModuleLoader.ts"
@@ -20217,6 +22886,12 @@
     ],
     "getOrCreateInstallId": [
       "electron/services/InstallPingManager.ts"
+    ],
+    "getOrchestratorService": [
+      "src/main/services/OrchestratorService.ts"
+    ],
+    "getPlatformShortcut": [
+      "src/utils/platformUtils.ts"
     ],
     "getPromptOutputHistoryPath": [
       "electron/services/LastPromptOutputWriter.ts"
@@ -20235,6 +22910,9 @@
     ],
     "getSidecarManager": [
       "electron/main/SidecarManager.ts"
+    ],
+    "getSpeechProviderValidator": [
+      "src/main/services/SpeechProviderValidator.ts"
     ],
     "getStatusIcon": [
       "src/components/KnowledgeBaseTab.tsx"
@@ -20295,7 +22973,8 @@
       "src/components/NativelyInterface.tsx"
     ],
     "handleByok": [
-      "src/components/settings/NativelyApiSettings.tsx"
+      "src/components/settings/NativelyApiSettings.tsx",
+      "src/components/trial/FreeTrialModal.tsx"
     ],
     "handleChatSend": [
       "src/_pages/Queue.tsx"
@@ -20314,12 +22993,21 @@
       "src/components/KnowledgeBaseTab.tsx"
     ],
     "handleClick": [
-      "src/components/EditableTextBlock.tsx"
+      "src/components/EditableTextBlock.tsx",
+      "src/components/SettingsOverlay.tsx",
+      "src/components/ui/ConnectCalendarButton.tsx"
     ],
     "handleClickOutside": [
       "src/components/Launcher.tsx",
       "src/components/LocalWhisperModelPanel.tsx",
-      "src/components/settings/AIProvidersSettings.tsx"
+      "src/components/TopSearchPill.tsx",
+      "src/components/settings/AIProvidersSettings.tsx",
+      "src/components/settings/ProviderCard.tsx",
+      "src/components/settings/WhisperSettings.tsx",
+      "src/components/ui/ModelSelector.tsx"
+    ],
+    "handleClose": [
+      "src/components/WindowControls.tsx"
     ],
     "handleCodeHint": [
       "src/_pages/Queue.tsx",
@@ -20334,7 +23022,16 @@
     "handleCopy": [
       "src/components/GlobalChatOverlay.tsx",
       "src/components/MeetingChatOverlay.tsx",
-      "src/components/MeetingDetails.tsx"
+      "src/components/MeetingDetails.tsx",
+      "src/components/UpdateModal.tsx",
+      "src/components/ui/ChannelCard.tsx",
+      "src/components/ui/RollingTranscript.tsx"
+    ],
+    "handleCopyCommand": [
+      "src/components/UpdateModal.tsx"
+    ],
+    "handleCustomSttSave": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "handleDeactivate": [
       "src/components/settings/NativelyProSettings.tsx"
@@ -20354,10 +23051,16 @@
       "src/_pages/Queue.tsx"
     ],
     "handleDismiss": [
-      "src/components/onboarding/PermissionsToaster.tsx"
+      "src/components/SupportToaster.tsx",
+      "src/components/UpdateBanner.tsx",
+      "src/components/onboarding/PermissionsToaster.tsx",
+      "src/components/trial/TrialPromoToaster.tsx"
     ],
     "handleDownload": [
       "src/components/LocalWhisperModelPanel.tsx"
+    ],
+    "handleDownloadModel": [
+      "src/components/settings/WhisperSettings.tsx"
     ],
     "handleDrop": [
       "src/components/KnowledgeBaseTab.tsx"
@@ -20371,6 +23074,9 @@
     "handleEvent": [
       "electron/services/phoneMirrorClient.ts"
     ],
+    "handleFetchModels": [
+      "src/components/settings/ProviderCard.tsx"
+    ],
     "handleFileSelect": [
       "src/components/KnowledgeBaseTab.tsx"
     ],
@@ -20381,7 +23087,9 @@
       "src/components/settings/AIProvidersSettings.tsx"
     ],
     "handleFocus": [
-      "src/components/AboutSection.tsx"
+      "src/components/AboutSection.tsx",
+      "src/components/SettingsPopup.tsx",
+      "src/components/SupportToaster.tsx"
     ],
     "handleFollowUp": [
       "src/components/NativelyInterface.tsx"
@@ -20396,6 +23104,9 @@
       "src/components/GlobalChatOverlay.tsx",
       "src/components/MeetingDetails.tsx"
     ],
+    "handleInstall": [
+      "src/components/UpdateBanner.tsx"
+    ],
     "handleJudge0Test": [
       "src/components/settings/ExecutionEnginesSettings.tsx"
     ],
@@ -20405,16 +23116,29 @@
       "src/components/EditableTextBlock.tsx",
       "src/components/GlobalChatOverlay.tsx",
       "src/components/Launcher.tsx",
-      "src/components/MeetingChatOverlay.tsx"
+      "src/components/MeetingChatOverlay.tsx",
+      "src/components/SupportToaster.tsx",
+      "src/components/TopSearchPill.tsx",
+      "src/components/UpdateBanner.tsx",
+      "src/components/ui/KeyRecorder.tsx"
     ],
     "handleKeyPointSave": [
       "src/components/MeetingDetails.tsx"
     ],
+    "handleManual": [
+      "src/components/trial/TrialPromoToaster.tsx"
+    ],
     "handleManualSubmit": [
       "src/components/NativelyInterface.tsx"
     ],
+    "handleMaximize": [
+      "src/components/WindowControls.tsx"
+    ],
     "handleMicRequest": [
       "src/components/onboarding/PermissionsToaster.tsx"
+    ],
+    "handleMinimize": [
+      "src/components/WindowControls.tsx"
     ],
     "handleModelChange": [
       "src/_pages/Queue.tsx"
@@ -20423,10 +23147,12 @@
       "src/components/Cropper.tsx"
     ],
     "handleMouseEnter": [
-      "src/components/Queue/QueueCommands.tsx"
+      "src/components/Queue/QueueCommands.tsx",
+      "src/components/Solutions/SolutionCommands.tsx"
     ],
     "handleMouseLeave": [
-      "src/components/Queue/QueueCommands.tsx"
+      "src/components/Queue/QueueCommands.tsx",
+      "src/components/Solutions/SolutionCommands.tsx"
     ],
     "handleMouseMove": [
       "src/components/Cropper.tsx"
@@ -20434,11 +23160,17 @@
     "handleNewProvider": [
       "src/components/settings/AIProvidersSettings.tsx"
     ],
+    "handleOpacityChange": [
+      "src/components/SettingsOverlay.tsx"
+    ],
     "handleOpenLink": [
       "src/components/AboutSection.tsx"
     ],
     "handleOpenMeeting": [
       "src/components/Launcher.tsx"
+    ],
+    "handleOutside": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "handleOverviewSave": [
       "src/components/MeetingDetails.tsx"
@@ -20461,6 +23193,9 @@
     "handleRemoveKey": [
       "src/components/settings/AIProvidersSettings.tsx"
     ],
+    "handleRemoveSttKey": [
+      "src/components/SettingsOverlay.tsx"
+    ],
     "handleRemoveTavilyKey": [
       "src/components/ProfileIntelligenceSettings.tsx"
     ],
@@ -20476,8 +23211,14 @@
     "handleSaveKey": [
       "src/components/settings/AIProvidersSettings.tsx"
     ],
+    "handleSelect": [
+      "src/components/ui/ModelSelector.tsx"
+    ],
     "handleSelectFn": [
       "src/components/ModelSelectorWindow.tsx"
+    ],
+    "handleSelectModel": [
+      "src/components/settings/ProviderCard.tsx"
     ],
     "handleSendDefault": [
       "src/components/FollowUpEmailModal.tsx"
@@ -20498,19 +23239,36 @@
       "src/App.tsx"
     ],
     "handleStartTrial": [
-      "src/components/settings/NativelyApiSettings.tsx"
+      "src/components/settings/NativelyApiSettings.tsx",
+      "src/components/trial/TrialPromoToaster.tsx"
     ],
     "handleStorage": [
-      "src/App.tsx"
+      "src/App.tsx",
+      "src/components/SettingsPopup.tsx"
+    ],
+    "handleSttKeySubmit": [
+      "src/components/SettingsOverlay.tsx"
+    ],
+    "handleSttProviderChange": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "handleSubmitQuestion": [
       "src/components/MeetingDetails.tsx"
+    ],
+    "handleSupport": [
+      "src/components/SupportToaster.tsx"
     ],
     "handleTestCodexCli": [
       "src/components/settings/AIProvidersSettings.tsx"
     ],
     "handleTestConnection": [
       "src/components/settings/AIProvidersSettings.tsx"
+    ],
+    "handleTestEndpoint": [
+      "src/components/settings/WhisperSettings.tsx"
+    ],
+    "handleTestSttConnection": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "handleTitleSave": [
       "src/components/MeetingDetails.tsx"
@@ -20528,6 +23286,12 @@
     ],
     "handleUnload": [
       "src/App.tsx"
+    ],
+    "handleUpdateClick": [
+      "src/components/UpdateModal.tsx"
+    ],
+    "handleUserScrollInteraction": [
+      "src/components/UpdateModal.tsx"
     ],
     "handleWhatToSay": [
       "src/components/NativelyInterface.tsx"
@@ -20586,6 +23350,9 @@
     "initializeApp": [
       "electron/main.ts"
     ],
+    "initializeDatabase": [
+      "src/main/db/database.ts"
+    ],
     "initializeEnterpriseArchitecture": [
       "electron/EnterpriseArchitecture.ts"
     ],
@@ -20598,8 +23365,17 @@
     "initializeGlobalErrorHandler": [
       "electron/main/GlobalErrorHandler.ts"
     ],
+    "initializeIntelligentRouter": [
+      "src/main/services/IntelligentRouter.ts"
+    ],
     "initializeIpcHandlers": [
       "electron/ipcHandlers.ts"
+    ],
+    "initializeKnowledgeBase": [
+      "src/main/services/KnowledgeBase.ts"
+    ],
+    "initializeOrchestratorService": [
+      "src/main/services/OrchestratorService.ts"
     ],
     "initializeSTTErrorHandler": [
       "electron/main/STTErrorHandler.ts"
@@ -20613,6 +23389,9 @@
     "initializeSidecarWorkers": [
       "electron/sidecar/sttSidecarWorker.ts"
     ],
+    "initializeSpeechProviderValidator": [
+      "src/main/services/SpeechProviderValidator.ts"
+    ],
     "initializeWindowManager": [
       "electron/WindowManager.ts"
     ],
@@ -20624,6 +23403,9 @@
     ],
     "installDb": [
       "electron/services/__tests__/ModesManager.test.mjs"
+    ],
+    "installModesManager": [
+      "tests/utils/createModeTestFixtures.mjs"
     ],
     "installPackage": [
       "scripts/ensure-sharp-mac-deps.js"
@@ -20646,11 +23428,17 @@
     "isCloudIdentifier": [
       "electron/llm/modelCapabilities.ts"
     ],
+    "isCommandOrControl": [
+      "src/hooks/useShortcuts.ts"
+    ],
     "isConflicting": [
       "electron/main.ts"
     ],
     "isCoreMode": [
       "electron/services/__tests__/ModeFixtureIntegrity.test.mjs"
+    ],
+    "isCtrl": [
+      "src/hooks/useShortcuts.ts"
     ],
     "isDirectQuestion": [
       "electron/live-interview/LanguageRouter.ts"
@@ -20672,6 +23460,9 @@
     ],
     "isModelCached": [
       "electron/audio/whisper/modelManager.ts"
+    ],
+    "isModifier": [
+      "src/components/ui/KeyBadge.tsx"
     ],
     "isMoonshineModel": [
       "electron/audio/whisper/whisperWorker - Backup.ts",
@@ -20739,6 +23530,9 @@
     "jumpBottom": [
       "src/components/NativelyInterface.tsx"
     ],
+    "keysToAccelerator": [
+      "src/utils/keyboardUtils.ts"
+    ],
     "kick": [
       "src/components/NativelyInterface.tsx"
     ],
@@ -20765,6 +23559,9 @@
     "listener": [
       "electron/preload.ts"
     ],
+    "load": [
+      "src/components/SettingsOverlay.tsx"
+    ],
     "loadChain": [
       "electron/services/__tests__/VisionProviderFallbackChain.test.mjs"
     ],
@@ -20772,10 +23569,17 @@
       "src/components/settings/ExecutionEnginesSettings.tsx"
     ],
     "loadCredentials": [
+      "src/components/SettingsPopup.tsx",
       "src/components/settings/AIProvidersSettings.tsx"
+    ],
+    "loadCreds": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "loadCustomFiles": [
       "electron/services/__tests__/CustomModes.test.mjs"
+    ],
+    "loadData": [
+      "src/components/ui/ModelSelector.tsx"
     ],
     "loadDefaultModel": [
       "src/_pages/Queue.tsx"
@@ -20804,6 +23608,9 @@
     "loadPlanner": [
       "electron/llm/__tests__/PlannerDecision.test.mjs"
     ],
+    "loadProfile": [
+      "src/components/SettingsPopup.tsx"
+    ],
     "loadPromptAssembler": [
       "electron/services/__tests__/PromptAssembler.test.mjs"
     ],
@@ -20812,6 +23619,9 @@
     ],
     "loadRedactor": [
       "electron/services/__tests__/RedactForLog.test.mjs"
+    ],
+    "loadReferenceFiles": [
+      "tests/utils/referenceFileFactory.mjs"
     ],
     "loadRetriever": [
       "electron/services/__tests__/ModeContextRetriever.test.mjs",
@@ -20897,11 +23707,20 @@
       "electron/services/__tests__/IntelligenceEnginePlanner.test.mjs",
       "electron/services/__tests__/IntelligenceEngineSentinel.test.mjs"
     ],
+    "makeMockDb": [
+      "tests/utils/createModeTestFixtures.mjs"
+    ],
+    "makeMode": [
+      "tests/utils/scenarioRunner.mjs"
+    ],
     "makeNoiseChunk": [
       "electron/test/tcc-edge-cases.test.ts"
     ],
     "makeRetriever": [
       "electron/services/__tests__/ModeRagFallbackTelemetry.test.mjs"
+    ],
+    "makeRow": [
+      "tests/utils/createModeTestFixtures.mjs"
     ],
     "makeService": [
       "electron/services/__tests__/ScreenUnderstandingMode.test.mjs",
@@ -20925,6 +23744,9 @@
     "makeZerofillDetector": [
       "electron/test/tcc-edge-cases.test.ts"
     ],
+    "maliciousInjectionFile": [
+      "tests/utils/referenceFileFactory.mjs"
+    ],
     "markInstallPingSent": [
       "electron/services/InstallPingManager.ts"
     ],
@@ -20939,6 +23761,9 @@
     ],
     "mergeConsecutiveSpeakerSegments": [
       "electron/rag/TranscriptPreprocessor.ts"
+    ],
+    "mix": [
+      "src/lib/overlayAppearance.ts"
     ],
     "modePromptFor": [
       "electron/test/modes-live-response-eval.ts"
@@ -20980,8 +23805,14 @@
     "normalizeCode": [
       "src/_pages/Debug.tsx"
     ],
+    "normalizeOpacity": [
+      "src/lib/overlayAppearance.ts"
+    ],
     "normalizeOwner": [
       "electron/services/post-call/PostCallWorkflow.ts"
+    ],
+    "normalizePlatform": [
+      "src/utils/platformUtils.ts"
     ],
     "normalizeSpeaker": [
       "electron/rag/TranscriptPreprocessor.ts"
@@ -21041,6 +23872,9 @@
     "onMouseDown": [
       "src/components/NativelyInterface.tsx"
     ],
+    "onMove": [
+      "src/components/ui/GlassEffectLayer.tsx"
+    ],
     "onResize": [
       "src/components/NativelyInterface.tsx"
     ],
@@ -21065,6 +23899,9 @@
     ],
     "openScreenSettings": [
       "src/components/onboarding/PermissionsToaster.tsx"
+    ],
+    "openUrl": [
+      "src/components/trial/FreeTrialModal.tsx"
     ],
     "openai": [
       "electron/services/screen/VisionProviderRegistry.ts"
@@ -21101,6 +23938,9 @@
     ],
     "percentile": [
       "scripts/bench-screen-understanding.mjs"
+    ],
+    "persist": [
+      "src/components/settings/WhisperSettings.tsx"
     ],
     "pick_supported_config": [
       "native-module/src/microphone.rs"
@@ -21140,6 +23980,9 @@
     "processAudioChunk": [
       "electron/live-interview/captureWorker.ts"
     ],
+    "processTask": [
+      "worker-script/node/index.js"
+    ],
     "providerDataScopes": [
       "electron/main.ts"
     ],
@@ -21167,7 +24010,8 @@
       "electron/services/__tests__/SsrfProtection.test.mjs",
       "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
       "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
-      "electron/services/__tests__/TrialIpcRedaction.test.mjs"
+      "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+      "tests/utils/profileIntelligenceSeeder.mjs"
     ],
     "readActiveCustomProviderSync": [
       "electron/services/screen/VisionProviderRegistry.ts"
@@ -21225,6 +24069,9 @@
     ],
     "render": [
       "electron/services/phoneMirrorClient.ts"
+    ],
+    "renderFixture": [
+      "tests/fixtures/screen/generateOcrFixtures.mjs"
     ],
     "renderInline": [
       "electron/services/phoneMirrorClient.ts"
@@ -21294,10 +24141,12 @@
       "electron/live-interview/LanguageRouter.ts"
     ],
     "rowToFile": [
-      "electron/services/ModesManager.ts"
+      "electron/services/ModesManager.ts",
+      "tests/utils/createModeTestFixtures.mjs"
     ],
     "rowToMode": [
-      "electron/services/ModesManager.ts"
+      "electron/services/ModesManager.ts",
+      "tests/utils/createModeTestFixtures.mjs"
     ],
     "rowToSection": [
       "electron/services/ModesManager.ts"
@@ -21316,6 +24165,9 @@
     ],
     "runCustom": [
       "electron/services/__tests__/CustomModes.test.mjs"
+    ],
+    "runScenario": [
+      "tests/utils/scenarioRunner.mjs"
     ],
     "runStressTest": [
       "electron/test/erp-mode-stress.test.ts"
@@ -21350,7 +24202,8 @@
       "native-module/src/speaker/windows.rs"
     ],
     "sanitize": [
-      "electron/utils/redactForLog.ts"
+      "electron/utils/redactForLog.ts",
+      "tests/utils/internetFixtureCollector.mjs"
     ],
     "sanitizeInput": [
       "src/components/NativelyInterface.tsx"
@@ -21370,6 +24223,9 @@
     "saveLastPromptOutput": [
       "electron/services/LastPromptOutputWriter.ts"
     ],
+    "scale": [
+      "src/lib/overlayAppearance.ts"
+    ],
     "scheduleLiveRender": [
       "electron/services/phoneMirrorClient.ts"
     ],
@@ -21382,6 +24238,9 @@
     "scoreChunk": [
       "electron/services/ModeContextRetriever.ts"
     ],
+    "scroll": [
+      "src/components/UpdateModal.tsx"
+    ],
     "scrollToBottom": [
       "src/components/ChatLayout.tsx"
     ],
@@ -21393,6 +24252,9 @@
     ],
     "searchKnowledgeBase": [
       "electron/ipcHandlers.ts"
+    ],
+    "searchMeetings": [
+      "src/components/TopSearchPill.tsx"
     ],
     "sectionHasContent": [
       "electron/services/post-call/PostCallWorkflow.ts"
@@ -21417,6 +24279,9 @@
     ],
     "setGlobalModel": [
       "src/components/LocalWhisperModelPanel.tsx"
+    ],
+    "setMeetingInterfaceTheme": [
+      "src/lib/meetingInterfaceTheme.ts"
     ],
     "setMicModel": [
       "src/components/LocalWhisperModelPanel.tsx"
@@ -21445,6 +24310,9 @@
     ],
     "shutdownEnterpriseArchitecture": [
       "electron/EnterpriseArchitecture.ts"
+    ],
+    "shutdownOrchestratorService": [
+      "src/main/services/OrchestratorService.ts"
     ],
     "shutdownSTTErrorHandler": [
       "electron/main/STTErrorHandler.ts"
@@ -21487,6 +24355,9 @@
     "startCaptureThread": [
       "electron/live-interview/captureWorker.ts"
     ],
+    "startPreviewingOpacity": [
+      "src/components/SettingsOverlay.tsx"
+    ],
     "stats": [
       "native-module/src/silence_suppression.rs"
     ],
@@ -21508,6 +24379,9 @@
     ],
     "stopLiveInterviewService": [
       "electron/ipcHandlers.ts"
+    ],
+    "stopPreviewingOpacity": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "stopStreaming": [
       "src/components/NativelyInterface.tsx"
@@ -21551,6 +24425,9 @@
     ],
     "summarizeNarrative": [
       "electron/llm/ConversationSummarizer.ts"
+    ],
+    "svgFor": [
+      "tests/fixtures/screen/generateOcrFixtures.mjs"
     ],
     "tag": [
       "src/components/NativelyInterface.tsx"
@@ -21660,7 +24537,8 @@
       "native-module/src/silence_suppression.rs"
     ],
     "tick": [
-      "src/components/NativelyInterface.tsx"
+      "src/components/NativelyInterface.tsx",
+      "src/components/trial/FreeTrialBanner.tsx"
     ],
     "timingSafeEqualStr": [
       "electron/services/PhoneMirrorService.ts"
@@ -21676,6 +24554,9 @@
     ],
     "toggleDualChannel": [
       "src/components/LocalWhisperModelPanel.tsx"
+    ],
+    "toggleEl": [
+      "src/components/SettingsOverlay.tsx"
     ],
     "tokenize": [
       "electron/onnx/EmbeddingEngine.ts"
@@ -21699,7 +24580,8 @@
       "electron/services/PhoneMirrorService.ts"
     ],
     "update": [
-      "native-module/src/vad.rs"
+      "native-module/src/vad.rs",
+      "src/components/ui/GlassEffectLayer.tsx"
     ],
     "updateDimensions": [
       "src/_pages/Debug.tsx",
@@ -21716,6 +24598,15 @@
     ],
     "useIpc": [
       "src/components/NativelyInterface.tsx"
+    ],
+    "useLazyLoad": [
+      "src/hooks/useLazyLoad.ts"
+    ],
+    "useShortcuts": [
+      "src/hooks/useShortcuts.ts"
+    ],
+    "useStreamBuffer": [
+      "src/hooks/useStreamBuffer.ts"
     ],
     "validateImagePath": [
       "docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md",
@@ -21775,6 +24666,9 @@
     ],
     "wouldCauseSQLInjection": [
       "electron/test/input-fuzzing.test.ts"
+    ],
+    "writeFallback": [
+      "tests/utils/internetFixtureCollector.mjs"
     ],
     "writePremiumCache": [
       "src/components/ProfileIntelligenceSettings.tsx"
@@ -22519,61 +25413,6 @@
     },
     {
       "from": "src/App.tsx",
-      "line": 3,
-      "specifier": "./components/ui/toast"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 5,
-      "specifier": "./components/SettingsPopup"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 8,
-      "specifier": "./components/SettingsOverlay"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 9,
-      "specifier": "./components/StartupSequence"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 11,
-      "specifier": "./components/UpdateBanner"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 12,
-      "specifier": "./components/SupportToaster"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 14,
-      "specifier": "./components/trial/FreeTrialBanner"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 15,
-      "specifier": "./components/trial/FreeTrialModal"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 16,
-      "specifier": "./components/trial/TrialPromoToaster"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 19,
-      "specifier": "./lib/overlayAppearance"
-    },
-    {
-      "from": "src/App.tsx",
-      "line": 20,
-      "specifier": "./lib/meetingInterfaceTheme"
-    },
-    {
-      "from": "src/App.tsx",
       "line": 31,
       "specifier": "./lib/analytics/analytics.service"
     },
@@ -22654,16 +25493,6 @@
     },
     {
       "from": "src/components/Launcher.tsx",
-      "line": 7,
-      "specifier": "./ui/ConnectCalendarButton"
-    },
-    {
-      "from": "src/components/Launcher.tsx",
-      "line": 9,
-      "specifier": "./TopSearchPill"
-    },
-    {
-      "from": "src/components/Launcher.tsx",
       "line": 13,
       "specifier": "../lib/analytics/analytics.service"
     },
@@ -22681,11 +25510,6 @@
       "from": "src/components/Launcher.tsx",
       "line": 16,
       "specifier": "../utils/platformUtils"
-    },
-    {
-      "from": "src/components/Launcher.tsx",
-      "line": 17,
-      "specifier": "./WindowControls"
     },
     {
       "from": "src/components/MeetingChatOverlay.tsx",
@@ -22706,26 +25530,6 @@
       "from": "src/components/ModelSelectorWindow.tsx",
       "line": 4,
       "specifier": "../hooks/useResolvedTheme"
-    },
-    {
-      "from": "src/components/NativelyInterface.tsx",
-      "line": 15,
-      "specifier": "./ui/TopPill"
-    },
-    {
-      "from": "src/components/NativelyInterface.tsx",
-      "line": 16,
-      "specifier": "./WindowControls"
-    },
-    {
-      "from": "src/components/NativelyInterface.tsx",
-      "line": 17,
-      "specifier": "./ui/RollingTranscript"
-    },
-    {
-      "from": "src/components/NativelyInterface.tsx",
-      "line": 18,
-      "specifier": "./ui/GlassEffectLayer"
     },
     {
       "from": "src/components/NativelyInterface.tsx",
@@ -22783,6 +25587,86 @@
       "specifier": "../ui/dialog"
     },
     {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 2,
+      "specifier": "../../package.json"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 3,
+      "specifier": "../lib/analytics/analytics.service"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 15,
+      "specifier": "../hooks/useShortcuts"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 16,
+      "specifier": "../hooks/useResolvedTheme"
+    },
+    {
+      "from": "src/components/SettingsOverlay.tsx",
+      "line": 73,
+      "specifier": "../lib/meetingInterfaceTheme"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "line": 3,
+      "specifier": "../hooks/useShortcuts"
+    },
+    {
+      "from": "src/components/SettingsPopup.tsx",
+      "line": 4,
+      "specifier": "../hooks/useResolvedTheme"
+    },
+    {
+      "from": "src/components/StartupSequence.tsx",
+      "line": 3,
+      "specifier": "../assets/logo.png"
+    },
+    {
+      "from": "src/components/StartupSequence.tsx",
+      "line": 4,
+      "specifier": "../font/Masterfont - Celeb MF Medium.otf?url"
+    },
+    {
+      "from": "src/components/StartupSequence.tsx",
+      "line": 5,
+      "specifier": "../font/Masterfont - Celeb MF Light.otf?url"
+    },
+    {
+      "from": "src/components/StartupSequence.tsx",
+      "line": 6,
+      "specifier": "../font/Inter-4.1/web/Inter-Medium.woff2?url"
+    },
+    {
+      "from": "src/components/StartupSequence.tsx",
+      "line": 7,
+      "specifier": "../font/Inter-4.1/web/Inter-Light.woff2?url"
+    },
+    {
+      "from": "src/components/StartupSequence.tsx",
+      "line": 9,
+      "specifier": "../assets/hero.webm"
+    },
+    {
+      "from": "src/components/SupportToaster.tsx",
+      "line": 5,
+      "specifier": "../lib/utils"
+    },
+    {
+      "from": "src/components/TopSearchPill.tsx",
+      "line": 5,
+      "specifier": "../hooks/useResolvedTheme"
+    },
+    {
+      "from": "src/components/WindowControls.tsx",
+      "line": 3,
+      "specifier": "../utils/platformUtils"
+    },
+    {
       "from": "src/components/settings/AIProvidersSettings.tsx",
       "line": 3,
       "specifier": "../../utils/modelUtils"
@@ -22791,11 +25675,6 @@
       "from": "src/components/settings/AIProvidersSettings.tsx",
       "line": 4,
       "specifier": "../../lib/curl-validator"
-    },
-    {
-      "from": "src/components/settings/AIProvidersSettings.tsx",
-      "line": 5,
-      "specifier": "./ProviderCard"
     },
     {
       "from": "src/components/settings/HelpSettings.tsx",
@@ -22836,6 +25715,131 @@
       "from": "src/components/settings/NativelyProSettings.tsx",
       "line": 8,
       "specifier": "../NativelyLogoMark"
+    },
+    {
+      "from": "src/components/settings/PhoneMirrorSettings.tsx",
+      "line": 3,
+      "specifier": "../../types/electron"
+    },
+    {
+      "from": "src/components/settings/Sidebar.tsx",
+      "line": 3,
+      "specifier": "../NativelyLogoMark"
+    },
+    {
+      "from": "src/components/trial/FreeTrialModal.tsx",
+      "line": 13,
+      "specifier": "../NativelyLogoMark"
+    },
+    {
+      "from": "src/components/ui/ChannelCard.tsx",
+      "line": 2,
+      "specifier": "../../lib/sttErrorMapper"
+    },
+    {
+      "from": "src/components/ui/KeyBadge.tsx",
+      "line": 2,
+      "specifier": "../../utils/platformUtils"
+    },
+    {
+      "from": "src/components/ui/ModelSelector.tsx",
+      "line": 3,
+      "specifier": "../../utils/modelUtils"
+    },
+    {
+      "from": "src/components/ui/RollingTranscript.tsx",
+      "line": 3,
+      "specifier": "../../lib/sttErrorMapper"
+    },
+    {
+      "from": "src/components/ui/TopPill.tsx",
+      "line": 2,
+      "specifier": "../NativelyLogoMark"
+    },
+    {
+      "from": "src/components/ui/TopPill.tsx",
+      "line": 3,
+      "specifier": "../../lib/overlayAppearance"
+    },
+    {
+      "from": "src/components/ui/dialog.tsx",
+      "line": 5,
+      "specifier": "../../lib/utils"
+    },
+    {
+      "from": "src/components/ui/toast.tsx",
+      "line": 3,
+      "specifier": "../../lib/utils"
+    },
+    {
+      "from": "src/hooks/useShortcuts.ts",
+      "line": 2,
+      "specifier": "../utils/keyboardUtils"
+    },
+    {
+      "from": "src/hooks/useShortcuts.ts",
+      "line": 3,
+      "specifier": "../utils/platformUtils"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 329,
+      "specifier": "../../../electron/LLMHelper"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 336,
+      "specifier": "../../../electron/LLMHelper"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 344,
+      "specifier": "../../../electron/LLMHelper"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 351,
+      "specifier": "../../../electron/LLMHelper"
+    },
+    {
+      "from": "src/main/services/IntelligentRouter.ts",
+      "line": 358,
+      "specifier": "../../../electron/LLMHelper"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "line": 477,
+      "specifier": "../LLMHelper"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "line": 488,
+      "specifier": "../LLMHelper"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "line": 500,
+      "specifier": "../LLMHelper"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "line": 511,
+      "specifier": "../LLMHelper"
+    },
+    {
+      "from": "src/main/services/OrchestratorService.ts",
+      "line": 522,
+      "specifier": "../LLMHelper"
+    },
+    {
+      "from": "src/vite-env.d.ts",
+      "line": 2,
+      "specifier": "./types/electron"
+    },
+    {
+      "from": "tests/utils/scenarioRunner.mjs",
+      "line": 14,
+      "specifier": "../../dist-electron/electron/services/ModeContextRetriever.js"
     }
   ]
 }

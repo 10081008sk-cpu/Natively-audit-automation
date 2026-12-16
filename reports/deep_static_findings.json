@@ -1,5 +1,5 @@
 {
-  "eligible_text_files": 733,
+  "eligible_text_files": 869,
   "findings": [
     {
       "line": 19,
@@ -39429,11 +39429,1001 @@
       "sha256": "88a3f18b2638515814938f0b410443d5af69e3353afdeabec1a763ef4f2af2d9",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 126,
+      "path": "src/components/settings/WhisperSettings.tsx",
+      "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+      "severity": "LOW",
+      "sha256": "0a80cfd0e482ec72de4a53706214e82409730782ae873ffe40e675ef552a6b88",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 15,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 55,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 56,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 57,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 58,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 304,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 307,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 308,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 310,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 314,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 322,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 323,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 325,
+      "path": "src/components/SettingsPopup.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 31,
+      "path": "src/components/StartupSequence.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "a8b572436c23a3b170876fa9b423d2d0de899b0590190493d165db2a2c90900d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 5,
+      "path": "src/components/trial/TrialPromoToaster.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "64dafb616e57502f35a3a04caa7442170c85e41a7d8051acebd87eb01c934d31",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 64,
+      "path": "src/components/ui/ConnectCalendarButton.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "79e7f584c04d0b74db72b4c723fe7cd41909cd2e689d44a93b4fca71b29457cc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 146,
+      "path": "src/components/UpdateModal.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "59d63ddc787e6bc54361465db849a3712005fd515817a569d6e1bb9293476410",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 226,
+      "path": "src/components/UpdateModal.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "59d63ddc787e6bc54361465db849a3712005fd515817a569d6e1bb9293476410",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 11,
+      "path": "src/font/Inter-4.1/help.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 146,
+      "path": "src/font/Inter-4.1/help.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 149,
+      "path": "src/font/Inter-4.1/help.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 150,
+      "path": "src/font/Inter-4.1/help.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 155,
+      "path": "src/font/Inter-4.1/help.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 156,
+      "path": "src/font/Inter-4.1/help.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 160,
+      "path": "src/font/Inter-4.1/help.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 3,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 4,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 8,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 12,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 23,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 24,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 29,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 57,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 74,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 75,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 76,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 80,
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 1,
+      "path": "src/lib/curl-validator.ts",
+      "rule": "CURL_OR_EXTERNAL_COMMAND",
+      "severity": "MEDIUM",
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 9,
+      "path": "src/lib/curl-validator.ts",
+      "rule": "CURL_OR_EXTERNAL_COMMAND",
+      "severity": "MEDIUM",
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 10,
+      "path": "src/lib/curl-validator.ts",
+      "rule": "CURL_OR_EXTERNAL_COMMAND",
+      "severity": "MEDIUM",
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 14,
+      "path": "src/lib/curl-validator.ts",
+      "rule": "CURL_OR_EXTERNAL_COMMAND",
+      "severity": "MEDIUM",
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 15,
+      "path": "src/lib/curl-validator.ts",
+      "rule": "CURL_OR_EXTERNAL_COMMAND",
+      "severity": "MEDIUM",
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 18,
+      "path": "src/lib/curl-validator.ts",
+      "rule": "CURL_OR_EXTERNAL_COMMAND",
+      "severity": "MEDIUM",
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 23,
+      "path": "src/lib/curl-validator.ts",
+      "rule": "CURL_OR_EXTERNAL_COMMAND",
+      "severity": "MEDIUM",
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 26,
+      "path": "src/lib/curl-validator.ts",
+      "rule": "CURL_OR_EXTERNAL_COMMAND",
+      "severity": "MEDIUM",
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 4,
+      "path": "src/lib/featureFlags.ts",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 6,
+      "path": "src/lib/featureFlags.ts",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 8,
+      "path": "src/lib/featureFlags.ts",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 9,
+      "path": "src/lib/featureFlags.ts",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 14,
+      "path": "src/lib/featureFlags.ts",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 104,
+      "path": "src/main/db/database.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 252,
+      "path": "src/main/db/database.ts",
+      "rule": "SHELL_OR_PROCESS_EXECUTION",
+      "severity": "HIGH",
+      "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 276,
+      "path": "src/main/db/database.ts",
+      "rule": "SHELL_OR_PROCESS_EXECUTION",
+      "severity": "HIGH",
+      "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 559,
+      "path": "src/main/db/database.ts",
+      "rule": "SHELL_OR_PROCESS_EXECUTION",
+      "severity": "HIGH",
+      "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 43,
+      "path": "src/main/services/KnowledgeBase.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 71,
+      "path": "src/main/services/KnowledgeBase.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 480,
+      "path": "src/main/services/KnowledgeBase.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 481,
+      "path": "src/main/services/KnowledgeBase.ts",
+      "rule": "FILESYSTEM_WRITE_OR_DELETE",
+      "severity": "MEDIUM",
+      "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 123,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 124,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 128,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 129,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 132,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 135,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 137,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 153,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 183,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 184,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 188,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 212,
+      "path": "src/main/services/SherpaAutoService.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 8,
+      "path": "src/main/services/SpeechProviderValidator.ts",
+      "rule": "CURL_OR_EXTERNAL_COMMAND",
+      "severity": "MEDIUM",
+      "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 225,
+      "path": "src/main/services/SpeechProviderValidator.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 242,
+      "path": "src/main/services/SpeechProviderValidator.ts",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 2,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 4,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 5,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 15,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 28,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 30,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 34,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 38,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 42,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 46,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 50,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 54,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 58,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 62,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 66,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 70,
+      "path": "src/premium/index.tsx",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 423,
+      "path": "src/types/electron.d.ts",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 426,
+      "path": "src/types/electron.d.ts",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 429,
+      "path": "src/types/electron.d.ts",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 107,
+      "path": "tests/fixtures/screen/generateOcrFixtures.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "a2f3f0b86b9fc6c8b59885989135890b343d6a42fe91a1644438e61124cdf191",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 120,
+      "path": "tests/fixtures/screen/generateOcrFixtures.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "a2f3f0b86b9fc6c8b59885989135890b343d6a42fe91a1644438e61124cdf191",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 21,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 44,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 62,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "NETWORK_REQUEST_OR_URL_FETCH",
+      "severity": "LOW",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 68,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_WRITE_OR_DELETE",
+      "severity": "MEDIUM",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 69,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_WRITE_OR_DELETE",
+      "severity": "MEDIUM",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 88,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_WRITE_OR_DELETE",
+      "severity": "MEDIUM",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 89,
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "rule": "FILESYSTEM_WRITE_OR_DELETE",
+      "severity": "MEDIUM",
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 4,
+      "path": "tests/utils/profileIntelligenceSeeder.mjs",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "69ceb680410a91113f49f96a7be44be442860c62c2bd3abded8f5753f75284d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 5,
+      "path": "tests/utils/profileIntelligenceSeeder.mjs",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "69ceb680410a91113f49f96a7be44be442860c62c2bd3abded8f5753f75284d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 13,
+      "path": "tests/utils/profileIntelligenceSeeder.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "69ceb680410a91113f49f96a7be44be442860c62c2bd3abded8f5753f75284d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 16,
+      "path": "tests/utils/profileIntelligenceSeeder.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "69ceb680410a91113f49f96a7be44be442860c62c2bd3abded8f5753f75284d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 14,
+      "path": "tests/utils/referenceFileFactory.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 86,
+      "path": "tests/utils/referenceFileFactory.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 95,
+      "path": "tests/utils/referenceFileFactory.mjs",
+      "rule": "FILESYSTEM_PATH_CONSTRUCTION",
+      "severity": "LOW",
+      "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
+    },
+    {
+      "line": 23,
+      "path": "tsconfig.json",
+      "rule": "LICENSE_OR_PREMIUM_GATE",
+      "severity": "MEDIUM",
+      "sha256": "bef975f73b75794c048fe0a70b07a8c5ca3968e8447d6643803c70dec5cfaa1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "triage": "UNVERIFIED_HEURISTIC"
     }
   ],
-  "heuristic_indicator_count": 4381,
+  "heuristic_indicator_count": 4491,
   "pending_text_files": 0,
-  "rules_reviewed_count": 733,
+  "rules_reviewed_count": 869,
   "scanner_version": 1,
   "semantic_audit_complete": false,
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"

@@ -1,8 +1,8 @@
 {
-  "eligible_text_files": 733,
-  "last_batch_processed": 81,
-  "last_run_at": "2026-12-16T12:14:09.327039+00:00",
-  "mapped_files": 733,
+  "eligible_text_files": 869,
+  "last_batch_processed": 136,
+  "last_run_at": "2026-12-16T12:15:07.301928+00:00",
+  "mapped_files": 869,
   "pending_files": 0,
   "records": {
     ".github/FUNDING.yml": {
@@ -35480,6 +35480,51 @@
         }
       ]
     },
+    "src/UI_comp/NativelyInterfaceStandalone.html": {
+      "call_name_candidates": [
+        "Banners",
+        "Bar",
+        "Controls",
+        "Indicator",
+        "NOW",
+        "O",
+        "Panel",
+        "States",
+        "TopPill",
+        "URLs",
+        "VARCHAR",
+        "approach",
+        "base62Encode",
+        "bezier",
+        "choice",
+        "createIcons",
+        "generateShortUrl",
+        "gradient",
+        "layer",
+        "md5",
+        "message",
+        "pill",
+        "rgba",
+        "scale",
+        "selector",
+        "slice",
+        "spacer",
+        "state",
+        "topic",
+        "url_mappings"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 634,
+      "mapped_at": "2026-12-16T12:15:07.213724+00:00",
+      "path": "src/UI_comp/NativelyInterfaceStandalone.html",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "265d9368e01e3073db4217c57a885f9b6c9c0818846fe14163d909f7c75c7a32",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
     "src/_pages/Debug.tsx": {
       "call_name_candidates": [
         "ResizeObserver",
@@ -38437,6 +38482,1024 @@
         }
       ]
     },
+    "src/components/SettingsOverlay.tsx": {
+      "call_name_candidates": [
+        "O",
+        "Set",
+        "add",
+        "addEventListener",
+        "all",
+        "async",
+        "await",
+        "clampOverlayOpacity",
+        "clearInterval",
+        "confirm",
+        "contains",
+        "entries",
+        "error",
+        "fetchEvents",
+        "filter",
+        "find",
+        "forEach",
+        "format",
+        "from",
+        "getBadgeStyle",
+        "getDefaultOverlayOpacity",
+        "getElementById",
+        "getItem",
+        "getOverlayAppearance",
+        "includes",
+        "isFinite",
+        "load",
+        "loadCreds",
+        "localeCompare",
+        "map",
+        "max",
+        "min",
+        "onChange",
+        "parseFloat",
+        "querySelectorAll",
+        "remove",
+        "removeEventListener",
+        "resolve",
+        "round",
+        "setActiveTab",
+        "setAiResponseLanguage",
+        "setAvailableAiLanguages",
+        "setAvailableLanguages",
+        "setCalendarEvents",
+        "setCustomSttApiKey",
+        "setCustomSttApiKeyHeader",
+        "setCustomSttEndpoint",
+        "setCustomSttModel",
+        "setCustomSttPayloadType",
+        "setCustomSttResponsePath",
+        "setDeviceFallbackNotice",
+        "setGoogleServiceAccountPath",
+        "setGroqSttModel",
+        "setHasNativelyKey",
+        "setHasStoredCustomSttKey",
+        "setInputDevices",
+        "setInterval",
+        "setIsInterfaceThemeDropdownOpen",
+        "setIsOpen",
+        "setIsPreviewingOpacity",
+        "setIsThemeDropdownOpen",
+        "setItem",
+        "setMicLevel",
+        "setMockInterviewMode",
+        "setNoiseCancellationEnabled",
+        "setOnlyInterviewerMode",
+        "setOutputDevices",
+        "setOverlayOpacity",
+        "setPipelineDiag",
+        "setPreviewOverlayOpacity",
+        "setRecognitionLanguage",
+        "setSelectedInput",
+        "setSelectedOutput",
+        "setSelectedSttGroup",
+        "setStoredKeysStatus",
+        "setSttAzureRegion",
+        "setSttKeys",
+        "setSttOpenaiBaseUrl",
+        "setSttProvider",
+        "setSttSaved",
+        "setSttSaving",
+        "setSttTestError",
+        "setSttTestStatus",
+        "setThemeMode",
+        "setTimeout",
+        "setUpdateStatus",
+        "slice",
+        "some",
+        "sort",
+        "then",
+        "toggleEl",
+        "trim",
+        "u",
+        "useEffect",
+        "useMemo",
+        "useRef",
+        "useResolvedTheme",
+        "useShortcuts",
+        "useState",
+        "values"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "../../package.json"
+        },
+        {
+          "line": 3,
+          "specifier": "../lib/analytics/analytics.service"
+        },
+        {
+          "line": 4,
+          "specifier": "./AboutSection"
+        },
+        {
+          "line": 5,
+          "specifier": "./settings/HelpSettings"
+        },
+        {
+          "line": 6,
+          "specifier": "./settings/AIProvidersSettings"
+        },
+        {
+          "line": 7,
+          "specifier": "./settings/WhisperSettings"
+        },
+        {
+          "line": 8,
+          "specifier": "./settings/NativelyApiSettings"
+        },
+        {
+          "line": 9,
+          "specifier": "./settings/NativelyProSettings"
+        },
+        {
+          "line": 10,
+          "specifier": "./settings/PhoneMirrorSettings"
+        },
+        {
+          "line": 11,
+          "specifier": "./settings/ExecutionEnginesSettings"
+        },
+        {
+          "line": 12,
+          "specifier": "./LocalWhisperModelPanel"
+        },
+        {
+          "line": 13,
+          "specifier": "./NativelyLogoMark"
+        },
+        {
+          "line": 14,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 15,
+          "specifier": "../hooks/useShortcuts"
+        },
+        {
+          "line": 16,
+          "specifier": "../hooks/useResolvedTheme"
+        },
+        {
+          "line": 73,
+          "specifier": "../lib/meetingInterfaceTheme"
+        },
+        {
+          "line": 74,
+          "specifier": "./ui/KeyRecorder"
+        },
+        {
+          "line": 75,
+          "specifier": "./KnowledgeBaseTab"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 1624,
+      "mapped_at": "2026-12-16T12:15:06.942783+00:00",
+      "path": "src/components/SettingsOverlay.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "826433b824b7f6e21b995af6a173a23c17d64ef657ea634f69e1713a5e855bd2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 80,
+          "name": "MockupNativelyInterface"
+        },
+        {
+          "kind": "interface",
+          "line": 150,
+          "name": "CustomSelectProps"
+        },
+        {
+          "kind": "function",
+          "line": 164,
+          "name": "handleClick"
+        },
+        {
+          "kind": "interface",
+          "line": 217,
+          "name": "ProviderOption"
+        },
+        {
+          "kind": "function",
+          "line": 233,
+          "name": "handleClick"
+        },
+        {
+          "kind": "function",
+          "line": 241,
+          "name": "getBadgeStyle"
+        },
+        {
+          "kind": "interface",
+          "line": 312,
+          "name": "KnowledgeBaseSettings"
+        },
+        {
+          "kind": "interface",
+          "line": 318,
+          "name": "SettingsOverlayProps"
+        },
+        {
+          "kind": "type",
+          "line": 326,
+          "name": "SttProviderType"
+        },
+        {
+          "kind": "function",
+          "line": 449,
+          "name": "loadCreds"
+        },
+        {
+          "kind": "function",
+          "line": 501,
+          "name": "format"
+        },
+        {
+          "kind": "function",
+          "line": 580,
+          "name": "load"
+        },
+        {
+          "kind": "function",
+          "line": 592,
+          "name": "handleOutside"
+        },
+        {
+          "kind": "function",
+          "line": 621,
+          "name": "fetchEvents"
+        },
+        {
+          "kind": "function",
+          "line": 630,
+          "name": "handleOpacityChange"
+        },
+        {
+          "kind": "function",
+          "line": 637,
+          "name": "startPreviewingOpacity"
+        },
+        {
+          "kind": "function",
+          "line": 640,
+          "name": "toggleEl"
+        },
+        {
+          "kind": "function",
+          "line": 652,
+          "name": "stopPreviewingOpacity"
+        },
+        {
+          "kind": "function",
+          "line": 654,
+          "name": "toggleEl"
+        },
+        {
+          "kind": "function",
+          "line": 668,
+          "name": "handleSttProviderChange"
+        },
+        {
+          "kind": "function",
+          "line": 675,
+          "name": "handleSttKeySubmit"
+        },
+        {
+          "kind": "function",
+          "line": 715,
+          "name": "handleRemoveSttKey"
+        },
+        {
+          "kind": "function",
+          "line": 734,
+          "name": "handleTestSttConnection"
+        },
+        {
+          "kind": "function",
+          "line": 767,
+          "name": "handleCustomSttSave"
+        }
+      ]
+    },
+    "src/components/SettingsPopup.tsx": {
+      "call_name_candidates": [
+        "Event",
+        "Groq",
+        "Mode",
+        "ResizeObserver",
+        "addEventListener",
+        "async",
+        "ceil",
+        "disconnect",
+        "dispatchEvent",
+        "error",
+        "getBoundingClientRect",
+        "getItem",
+        "getUndetectable",
+        "loadCredentials",
+        "loadProfile",
+        "map",
+        "mount",
+        "observe",
+        "onActionButtonModeChanged",
+        "onGroqFastTextChanged",
+        "onUndetectableChanged",
+        "openExternal",
+        "process",
+        "removeEventListener",
+        "setActionButtonModeState",
+        "setHasProfile",
+        "setHasStoredKey",
+        "setIsPremium",
+        "setIsUndetectable",
+        "setItem",
+        "setProfileMode",
+        "setShowTranscript",
+        "setUndetectable",
+        "setUseGroqFastText",
+        "then",
+        "unsubscribe",
+        "updateContentDimensions",
+        "useEffect",
+        "useLayoutEffect",
+        "useRef",
+        "useResolvedTheme",
+        "useShortcuts",
+        "useState",
+        "var",
+        "warn",
+        "windows"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../hooks/useShortcuts"
+        },
+        {
+          "line": 4,
+          "specifier": "../hooks/useResolvedTheme"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 418,
+      "mapped_at": "2026-12-16T12:15:06.953062+00:00",
+      "path": "src/components/SettingsPopup.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "6681ee9467675101d55c4734c0d079615af774642edb186410ce674c57f5875a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 6,
+          "name": "SettingsPopup"
+        },
+        {
+          "kind": "function",
+          "line": 22,
+          "name": "loadCredentials"
+        },
+        {
+          "kind": "function",
+          "line": 43,
+          "name": "handleFocus"
+        },
+        {
+          "kind": "function",
+          "line": 47,
+          "name": "loadProfile"
+        },
+        {
+          "kind": "function",
+          "line": 128,
+          "name": "handleStorage"
+        },
+        {
+          "kind": "interface",
+          "line": 387,
+          "name": "CustomGhostProps"
+        },
+        {
+          "kind": "function",
+          "line": 395,
+          "name": "CustomGhost"
+        }
+      ]
+    },
+    "src/components/Solutions/SolutionCommands.tsx": {
+      "call_name_candidates": [
+        "first",
+        "onTooltipVisibilityChange",
+        "quitApp",
+        "setIsTooltipVisible",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "react-icons/io5"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 259,
+      "mapped_at": "2026-12-16T12:15:06.959202+00:00",
+      "path": "src/components/Solutions/SolutionCommands.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d249c7584adcd9c11f6b0f44c78b4641f765cabadd46da710bc8a5d096b885aa",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "SolutionCommandsProps"
+        },
+        {
+          "kind": "function",
+          "line": 30,
+          "name": "handleMouseEnter"
+        },
+        {
+          "kind": "function",
+          "line": 34,
+          "name": "handleMouseLeave"
+        }
+      ]
+    },
+    "src/components/StartupSequence.tsx": {
+      "call_name_candidates": [
+        "Architecture",
+        "Gloss",
+        "Tokens",
+        "format",
+        "gradient",
+        "rgba",
+        "translateY",
+        "url"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 3,
+          "specifier": "../assets/logo.png"
+        },
+        {
+          "line": 4,
+          "specifier": "../font/Masterfont - Celeb MF Medium.otf?url"
+        },
+        {
+          "line": 5,
+          "specifier": "../font/Masterfont - Celeb MF Light.otf?url"
+        },
+        {
+          "line": 6,
+          "specifier": "../font/Inter-4.1/web/Inter-Medium.woff2?url"
+        },
+        {
+          "line": 7,
+          "specifier": "../font/Inter-4.1/web/Inter-Light.woff2?url"
+        },
+        {
+          "line": 9,
+          "specifier": "../assets/hero.webm"
+        },
+        {
+          "line": 10,
+          "specifier": "./NativelyInterfaceCard"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 282,
+      "mapped_at": "2026-12-16T12:15:06.967015+00:00",
+      "path": "src/components/StartupSequence.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a8b572436c23a3b170876fa9b423d2d0de899b0590190493d165db2a2c90900d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 12,
+          "name": "StartupSequenceProps"
+        }
+      ]
+    },
+    "src/components/SuggestionOverlay.tsx": {
+      "call_name_candidates": [
+        "cleanup",
+        "forEach",
+        "log",
+        "onNativeAudioConnected",
+        "onNativeAudioDisconnected",
+        "onNativeAudioTranscript",
+        "onSuggestionError",
+        "onSuggestionGenerated",
+        "onSuggestionProcessingStart",
+        "push",
+        "round",
+        "setCurrentTranscript",
+        "setError",
+        "setIsConnected",
+        "setIsProcessing",
+        "setSuggestion",
+        "setTimeout",
+        "substring",
+        "transcript",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 160,
+      "mapped_at": "2026-12-16T12:15:06.970456+00:00",
+      "path": "src/components/SuggestionOverlay.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b6505155bc100ae846f6309a1568d3d91579b8ac4b93d14701d74d286ba69df3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 3,
+          "name": "SuggestionOverlayProps"
+        },
+        {
+          "kind": "interface",
+          "line": 7,
+          "name": "Transcript"
+        },
+        {
+          "kind": "interface",
+          "line": 13,
+          "name": "GeneratedSuggestion"
+        }
+      ]
+    },
+    "src/components/SupportToaster.tsx": {
+      "call_name_candidates": [
+        "Container",
+        "Footer",
+        "Overlay",
+        "Section",
+        "addEventListener",
+        "async",
+        "checkStatus",
+        "cn",
+        "error",
+        "getDonationStatus",
+        "inset_0_1px_0_rgba",
+        "log",
+        "markDonationToastShown",
+        "now",
+        "open",
+        "openExternal",
+        "preventDefault",
+        "removeEventListener",
+        "setDonationComplete",
+        "setHasDonated",
+        "setIsButtonHovered",
+        "setIsVisible",
+        "setTimeout",
+        "url",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 2,
+          "specifier": "react"
+        },
+        {
+          "line": 3,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 4,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 5,
+          "specifier": "../lib/utils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 220,
+      "mapped_at": "2026-12-16T12:15:06.976528+00:00",
+      "path": "src/components/SupportToaster.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "9e7202a57b73c80b515657434d7e6bd29310053e9ba05e500a91dfd604a56e34",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 7,
+          "name": "SupportToasterProps"
+        },
+        {
+          "kind": "function",
+          "line": 19,
+          "name": "checkStatus"
+        },
+        {
+          "kind": "function",
+          "line": 45,
+          "name": "handleKeyDown"
+        },
+        {
+          "kind": "function",
+          "line": 61,
+          "name": "handleFocus"
+        },
+        {
+          "kind": "function",
+          "line": 77,
+          "name": "handleDismiss"
+        },
+        {
+          "kind": "function",
+          "line": 81,
+          "name": "handleSupport"
+        }
+      ]
+    },
+    "src/components/TopSearchPill.tsx": {
+      "call_name_candidates": [
+        "add",
+        "addEventListener",
+        "blur",
+        "clearTimeout",
+        "close",
+        "contains",
+        "createPortal",
+        "focus",
+        "fuzzyMatch",
+        "handleSelect",
+        "has",
+        "includes",
+        "map",
+        "match",
+        "max",
+        "min",
+        "onAIQuery",
+        "onLiteralSearch",
+        "onOpenMeeting",
+        "open",
+        "preventDefault",
+        "push",
+        "removeEventListener",
+        "searchMeetings",
+        "setQuery",
+        "setSelectedIndex",
+        "setState",
+        "setTimeout",
+        "toLocaleDateString",
+        "toLowerCase",
+        "trim",
+        "useCallback",
+        "useEffect",
+        "useMemo",
+        "useResolvedTheme",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "react-dom"
+        },
+        {
+          "line": 3,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 4,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 5,
+          "specifier": "../hooks/useResolvedTheme"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 438,
+      "mapped_at": "2026-12-16T12:15:06.988140+00:00",
+      "path": "src/components/TopSearchPill.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "418c43f2ed4077d2947becd6b6b91e2bdb539377331905da68ea8de5c343bc48",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 11,
+          "name": "PillState"
+        },
+        {
+          "kind": "interface",
+          "line": 13,
+          "name": "Meeting"
+        },
+        {
+          "kind": "interface",
+          "line": 20,
+          "name": "SearchResult"
+        },
+        {
+          "kind": "interface",
+          "line": 28,
+          "name": "TopSearchPillProps"
+        },
+        {
+          "kind": "function",
+          "line": 40,
+          "name": "fuzzyMatch"
+        },
+        {
+          "kind": "function",
+          "line": 53,
+          "name": "searchMeetings"
+        },
+        {
+          "kind": "function",
+          "line": 169,
+          "name": "handleKeyDown"
+        },
+        {
+          "kind": "function",
+          "line": 213,
+          "name": "handleClickOutside"
+        }
+      ]
+    },
+    "src/components/UpdateBanner.tsx": {
+      "call_name_candidates": [
+        "addEventListener",
+        "async",
+        "downloadUpdate",
+        "error",
+        "getArch",
+        "log",
+        "object",
+        "onDownloadProgress",
+        "onUpdateAvailable",
+        "onUpdateDownloaded",
+        "onUpdateError",
+        "openExternal",
+        "preventDefault",
+        "removeEventListener",
+        "replace",
+        "setDownloadProgress",
+        "setErrorMessage",
+        "setInstructionsArch",
+        "setIsVisible",
+        "setParsedNotes",
+        "setStatus",
+        "setUpdateInfo",
+        "testReleaseFetch",
+        "toLowerCase",
+        "unsubAvailable",
+        "unsubDownloaded",
+        "unsubError",
+        "unsubProgress",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "./UpdateModal"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 129,
+      "mapped_at": "2026-12-16T12:15:07.048174+00:00",
+      "path": "src/components/UpdateBanner.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "30aae43bd30e9a21fce39007e0ade153902569d86946d1c5191c8308f411186e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 62,
+          "name": "handleKeyDown"
+        },
+        {
+          "kind": "function",
+          "line": 84,
+          "name": "handleInstall"
+        },
+        {
+          "kind": "function",
+          "line": 107,
+          "name": "handleDismiss"
+        }
+      ]
+    },
+    "src/components/UpdateModal.tsx": {
+      "call_name_candidates": [
+        "bottom",
+        "cancelAnimationFrame",
+        "clearTimeout",
+        "formatVersion",
+        "map",
+        "onInstall",
+        "replace",
+        "requestAnimationFrame",
+        "restartAndInstall",
+        "round",
+        "setCopied",
+        "setTimeout",
+        "startsWith",
+        "useEffect",
+        "useRef",
+        "useState",
+        "writeText"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "framer-motion"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 375,
+      "mapped_at": "2026-12-16T12:15:07.058800+00:00",
+      "path": "src/components/UpdateModal.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "59d63ddc787e6bc54361465db849a3712005fd515817a569d6e1bb9293476410",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "ReleaseNoteSection"
+        },
+        {
+          "kind": "interface",
+          "line": 9,
+          "name": "ParsedReleaseNotes"
+        },
+        {
+          "kind": "interface",
+          "line": 17,
+          "name": "UpdateModalProps"
+        },
+        {
+          "kind": "function",
+          "line": 29,
+          "name": "CopyBlock"
+        },
+        {
+          "kind": "function",
+          "line": 31,
+          "name": "handleCopy"
+        },
+        {
+          "kind": "function",
+          "line": 68,
+          "name": "formatVersion"
+        },
+        {
+          "kind": "function",
+          "line": 82,
+          "name": "handleUpdateClick"
+        },
+        {
+          "kind": "function",
+          "line": 86,
+          "name": "handleCopyCommand"
+        },
+        {
+          "kind": "function",
+          "line": 101,
+          "name": "scroll"
+        },
+        {
+          "kind": "function",
+          "line": 127,
+          "name": "handleUserScrollInteraction"
+        }
+      ]
+    },
+    "src/components/WindowControls.tsx": {
+      "call_name_candidates": [
+        "guard",
+        "macOS",
+        "onWindowMaximizedChanged",
+        "setIsMaximized",
+        "state",
+        "then",
+        "useEffect",
+        "useState",
+        "windowClose",
+        "windowIsMaximized",
+        "windowMaximize",
+        "windowMinimize"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../utils/platformUtils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 77,
+      "mapped_at": "2026-12-16T12:15:07.060396+00:00",
+      "path": "src/components/WindowControls.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b12d16d5ae3e12db4b891edc99b1d003796c7b7003f5c55e53c60b8d1b8663ce",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 37,
+          "name": "handleMinimize"
+        },
+        {
+          "kind": "function",
+          "line": 38,
+          "name": "handleMaximize"
+        },
+        {
+          "kind": "function",
+          "line": 39,
+          "name": "handleClose"
+        }
+      ]
+    },
     "src/components/dynamic-actions/DynamicActionBar.tsx": {
       "call_name_candidates": [
         "accept",
@@ -39383,6 +40446,4811 @@
           "kind": "function",
           "line": 98,
           "name": "openExternal"
+        }
+      ]
+    },
+    "src/components/settings/PhoneMirrorSettings.tsx": {
+      "call_name_candidates": [
+        "addresses",
+        "apply",
+        "async",
+        "connect",
+        "fn",
+        "map",
+        "onPhoneMirrorStatus",
+        "phone",
+        "phoneMirrorDisable",
+        "phoneMirrorEnable",
+        "phoneMirrorGetInfo",
+        "phoneMirrorRotateToken",
+        "phoneMirrorSetLan",
+        "refresh",
+        "setBusy",
+        "setCopied",
+        "setError",
+        "setInfo",
+        "setTimeout",
+        "slice",
+        "useCallback",
+        "useEffect",
+        "useState",
+        "writeText"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../../types/electron"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 266,
+      "mapped_at": "2026-12-16T12:15:06.889277+00:00",
+      "path": "src/components/settings/PhoneMirrorSettings.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "923d211e7b91516957cde9d7c9f38ecc6340314eb996f145bc5b698fca2091ee",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/components/settings/ProviderCard.tsx": {
+      "call_name_candidates": [
+        "addEventListener",
+        "async",
+        "clearTimeout",
+        "contains",
+        "error",
+        "fetchProviderModels",
+        "find",
+        "handleSelectModel",
+        "key",
+        "map",
+        "onKeyChange",
+        "onPreferredModelChange",
+        "onSaveKey",
+        "openExternal",
+        "removeEventListener",
+        "setFetchError",
+        "setFetchedModels",
+        "setIsDropdownOpen",
+        "setIsFetching",
+        "setProviderPreferredModel",
+        "setSelectedModel",
+        "setTimeout",
+        "some",
+        "trim",
+        "useEffect",
+        "useRef",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 269,
+      "mapped_at": "2026-12-16T12:15:06.895505+00:00",
+      "path": "src/components/settings/ProviderCard.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "aa10d9293dd4ec0ca6955e4029f5a8574bf89130b5229c091bd11297708b519a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "FetchedModel"
+        },
+        {
+          "kind": "interface",
+          "line": 9,
+          "name": "ProviderCardProps"
+        },
+        {
+          "kind": "function",
+          "line": 77,
+          "name": "handleClickOutside"
+        },
+        {
+          "kind": "function",
+          "line": 86,
+          "name": "handleFetchModels"
+        },
+        {
+          "kind": "function",
+          "line": 126,
+          "name": "handleSelectModel"
+        }
+      ]
+    },
+    "src/components/settings/Sidebar.tsx": {
+      "call_name_candidates": [
+        "setActiveTab"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../NativelyLogoMark"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 49,
+      "mapped_at": "2026-12-16T12:15:06.896927+00:00",
+      "path": "src/components/settings/Sidebar.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c1f45902cae048dcefdf2820c3e8cdf21adc65e24731c005fb644f6258c635b5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 5,
+          "name": "SidebarProps"
+        }
+      ]
+    },
+    "src/components/settings/WhisperSettings.tsx": {
+      "call_name_candidates": [
+        "API",
+        "Base",
+        "English",
+        "Large",
+        "Medium",
+        "Small",
+        "Text",
+        "Tiny",
+        "addEventListener",
+        "async",
+        "contains",
+        "fetch",
+        "find",
+        "getItem",
+        "map",
+        "onChange",
+        "parse",
+        "persist",
+        "removeEventListener",
+        "setConfig",
+        "setDownloadError",
+        "setDownloadStatus",
+        "setIsOpen",
+        "setItem",
+        "setSaved",
+        "setTimeout",
+        "stringify",
+        "timeout",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 270,
+      "mapped_at": "2026-12-16T12:15:06.902453+00:00",
+      "path": "src/components/settings/WhisperSettings.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "0a80cfd0e482ec72de4a53706214e82409730782ae873ffe40e675ef552a6b88",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 16,
+          "name": "WhisperConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 23,
+          "name": "ModelSelectProps"
+        },
+        {
+          "kind": "function",
+          "line": 35,
+          "name": "handleClickOutside"
+        },
+        {
+          "kind": "function",
+          "line": 98,
+          "name": "persist"
+        },
+        {
+          "kind": "function",
+          "line": 105,
+          "name": "handleDownloadModel"
+        },
+        {
+          "kind": "function",
+          "line": 123,
+          "name": "handleTestEndpoint"
+        }
+      ]
+    },
+    "src/components/trial/FreeTrialBanner.tsx": {
+      "call_name_candidates": [
+        "UsagePip",
+        "ceil",
+        "clearInterval",
+        "floor",
+        "fmt",
+        "getTime",
+        "max",
+        "min",
+        "now",
+        "padStart",
+        "setInterval",
+        "setRemaining",
+        "tick",
+        "toFixed",
+        "toString",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 5,
+          "specifier": "react"
+        },
+        {
+          "line": 6,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 7,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 136,
+      "mapped_at": "2026-12-16T12:15:06.991180+00:00",
+      "path": "src/components/trial/FreeTrialBanner.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "90aef3f68e2b8f37050166294b8cfb69a7d3a8776594bf5ac929e73324c46f93",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 11,
+          "name": "TrialBannerProps"
+        },
+        {
+          "kind": "function",
+          "line": 17,
+          "name": "fmt"
+        },
+        {
+          "kind": "function",
+          "line": 32,
+          "name": "tick"
+        },
+        {
+          "kind": "function",
+          "line": 109,
+          "name": "UsagePip"
+        }
+      ]
+    },
+    "src/components/trial/FreeTrialModal.tsx": {
+      "call_name_candidates": [
+        "ByokRow",
+        "ChooseState",
+        "DoneState",
+        "HeroCard",
+        "SlimCard",
+        "TierCard",
+        "WipingState",
+        "async",
+        "bezier",
+        "blur",
+        "brightness",
+        "card",
+        "gradient",
+        "onByok",
+        "onStandard",
+        "openUrl",
+        "rgba",
+        "setError",
+        "setHov",
+        "setStep",
+        "skewX",
+        "toFixed",
+        "translateX",
+        "translateY",
+        "url",
+        "useReducedMotion",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 10,
+          "specifier": "react"
+        },
+        {
+          "line": 11,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 12,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 13,
+          "specifier": "../NativelyLogoMark"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 558,
+      "mapped_at": "2026-12-16T12:15:07.002511+00:00",
+      "path": "src/components/trial/FreeTrialModal.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a5de5d0b311930491e8cbecf74c7909731266e0c7239c30cdca6c60c79f82fe1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 98,
+          "name": "TrialModalProps"
+        },
+        {
+          "kind": "type",
+          "line": 105,
+          "name": "Step"
+        },
+        {
+          "kind": "function",
+          "line": 112,
+          "name": "openUrl"
+        },
+        {
+          "kind": "function",
+          "line": 114,
+          "name": "handleByok"
+        },
+        {
+          "kind": "function",
+          "line": 204,
+          "name": "ChooseState"
+        },
+        {
+          "kind": "function",
+          "line": 266,
+          "name": "HeroCard"
+        },
+        {
+          "kind": "function",
+          "line": 344,
+          "name": "TierCard"
+        },
+        {
+          "kind": "function",
+          "line": 419,
+          "name": "SlimCard"
+        },
+        {
+          "kind": "function",
+          "line": 468,
+          "name": "ByokRow"
+        },
+        {
+          "kind": "function",
+          "line": 516,
+          "name": "WipingState"
+        },
+        {
+          "kind": "function",
+          "line": 530,
+          "name": "DoneState"
+        }
+      ]
+    },
+    "src/components/trial/TrialPromoToaster.tsx": {
+      "call_name_candidates": [
+        "async",
+        "blur",
+        "brightness",
+        "clearTimeout",
+        "getItem",
+        "gradient",
+        "handleDismiss",
+        "launch",
+        "map",
+        "now",
+        "onDismiss",
+        "onManualSetup",
+        "onStartTrial",
+        "parseInt",
+        "rgba",
+        "setError",
+        "setHovered",
+        "setItem",
+        "setStarting",
+        "setTimeout",
+        "setVisible",
+        "skewX",
+        "translateX",
+        "url",
+        "useEffect",
+        "useReducedMotion",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 10,
+          "specifier": "react"
+        },
+        {
+          "line": 11,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 12,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 334,
+      "mapped_at": "2026-12-16T12:15:07.009980+00:00",
+      "path": "src/components/trial/TrialPromoToaster.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "64dafb616e57502f35a3a04caa7442170c85e41a7d8051acebd87eb01c934d31",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 48,
+          "name": "Props"
+        },
+        {
+          "kind": "function",
+          "line": 83,
+          "name": "handleDismiss"
+        },
+        {
+          "kind": "function",
+          "line": 89,
+          "name": "handleStartTrial"
+        },
+        {
+          "kind": "function",
+          "line": 102,
+          "name": "handleManual"
+        }
+      ]
+    },
+    "src/components/ui/ChannelCard.tsx": {
+      "call_name_candidates": [
+        "handleCopy",
+        "info",
+        "name",
+        "providerLabel",
+        "replace",
+        "setCopied",
+        "setTimeout",
+        "stopPropagation",
+        "toLowerCase",
+        "useState",
+        "writeText"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "../../lib/sttErrorMapper"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 151,
+      "mapped_at": "2026-12-16T12:15:07.013733+00:00",
+      "path": "src/components/ui/ChannelCard.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "88967be9fffc209c61db80e7bc9c09300f3fb0183c1b2308ccedb1c02f7d4578",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "ChannelCardProps"
+        },
+        {
+          "kind": "function",
+          "line": 46,
+          "name": "handleCopy"
+        }
+      ]
+    },
+    "src/components/ui/ConnectCalendarButton.tsx": {
+      "call_name_candidates": [
+        "Border",
+        "Highlight",
+        "Texture",
+        "async",
+        "blur",
+        "calendarConnect",
+        "error",
+        "getCalendarStatus",
+        "gradient",
+        "onClick",
+        "rgba",
+        "setConnected",
+        "setLoading",
+        "then",
+        "trackCalendarConnected",
+        "url",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "framer-motion"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 212,
+      "mapped_at": "2026-12-16T12:15:07.018790+00:00",
+      "path": "src/components/ui/ConnectCalendarButton.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "79e7f584c04d0b74db72b4c723fe7cd41909cd2e689d44a93b4fca71b29457cc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 5,
+          "name": "ConnectCalendarButtonProps"
+        },
+        {
+          "kind": "function",
+          "line": 25,
+          "name": "handleClick"
+        }
+      ]
+    },
+    "src/components/ui/GlassEffectLayer.tsx": {
+      "call_name_candidates": [
+        "abs",
+        "addEventListener",
+        "cancelAnimationFrame",
+        "component",
+        "getBoundingClientRect",
+        "gradient",
+        "max",
+        "min",
+        "offset",
+        "removeEventListener",
+        "requestAnimationFrame",
+        "rgba",
+        "setMouseOffset",
+        "toFixed",
+        "useEffect",
+        "useRef",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 19,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 127,
+      "mapped_at": "2026-12-16T12:15:07.022332+00:00",
+      "path": "src/components/ui/GlassEffectLayer.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "electron"
+      ],
+      "sha256": "ee7a60f19908686610223b2667e97d6e1df61ffc06ca82c03d1e3c36b8253cc6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 21,
+          "name": "GlassEffectLayerProps"
+        },
+        {
+          "kind": "function",
+          "line": 41,
+          "name": "update"
+        },
+        {
+          "kind": "function",
+          "line": 52,
+          "name": "onMove"
+        }
+      ]
+    },
+    "src/components/ui/KeyBadge.tsx": {
+      "call_name_candidates": [
+        "Set",
+        "has",
+        "isModifier",
+        "map"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "../../utils/platformUtils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 51,
+      "mapped_at": "2026-12-16T12:15:07.023568+00:00",
+      "path": "src/components/ui/KeyBadge.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ececb7e7999b24a7f46f740be39c98594e02e08eec6e3eeb652cef25152479d7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "KeyBadgeProps"
+        },
+        {
+          "kind": "function",
+          "line": 13,
+          "name": "isModifier"
+        }
+      ]
+    },
+    "src/components/ui/KeyRecorder.tsx": {
+      "call_name_candidates": [
+        "focus",
+        "join",
+        "map",
+        "onSave",
+        "preventDefault",
+        "push",
+        "setIsRecording",
+        "setRecordedKeys",
+        "startsWith",
+        "stopPropagation",
+        "toUpperCase",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 95,
+      "mapped_at": "2026-12-16T12:15:07.025684+00:00",
+      "path": "src/components/ui/KeyRecorder.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "6f67b8cd52d1286f61ba2c556f621178699aaae45ff6cdcdedcc741fe1a37167",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "KeyRecorderProps"
+        },
+        {
+          "kind": "function",
+          "line": 21,
+          "name": "handleKeyDown"
+        }
+      ]
+    },
+    "src/components/ui/ModelSelector.tsx": {
+      "call_name_candidates": [
+        "Models",
+        "addEventListener",
+        "async",
+        "charAt",
+        "contains",
+        "entries",
+        "error",
+        "find",
+        "forEach",
+        "getAvailableOllamaModels",
+        "getCodexCliModelDisplayName",
+        "getCustomProviders",
+        "getModelDisplayName",
+        "handleSelect",
+        "hasKeyCheck",
+        "includes",
+        "loadData",
+        "logic",
+        "map",
+        "onSelectModel",
+        "prettifyModelId",
+        "push",
+        "removeEventListener",
+        "replace",
+        "setActiveTab",
+        "setCloudModels",
+        "setCustomProviders",
+        "setIsOpen",
+        "setOllamaModels",
+        "slice",
+        "startsWith",
+        "toUpperCase",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 3,
+          "specifier": "../../utils/modelUtils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 253,
+      "mapped_at": "2026-12-16T12:15:07.032278+00:00",
+      "path": "src/components/ui/ModelSelector.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ed1df58e427d1367c7d5ed494378bd6a3bf21a8d4445e9bb84c3ad08f3e131ae",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 5,
+          "name": "ModelSelectorProps"
+        },
+        {
+          "kind": "interface",
+          "line": 10,
+          "name": "CustomProvider"
+        },
+        {
+          "kind": "function",
+          "line": 26,
+          "name": "handleClickOutside"
+        },
+        {
+          "kind": "function",
+          "line": 39,
+          "name": "loadData"
+        },
+        {
+          "kind": "function",
+          "line": 73,
+          "name": "handleSelect"
+        },
+        {
+          "kind": "function",
+          "line": 85,
+          "name": "getModelDisplayName"
+        },
+        {
+          "kind": "interface",
+          "line": 228,
+          "name": "ModelOptionProps"
+        }
+      ]
+    },
+    "src/components/ui/RollingTranscript.tsx": {
+      "call_name_candidates": [
+        "audio",
+        "categorizeSttError",
+        "diagnostics",
+        "gradient",
+        "onCopyDiagnostics",
+        "preventDefault",
+        "rgba",
+        "setCopied",
+        "setExpanded",
+        "setTimeout",
+        "stopPropagation",
+        "useEffect",
+        "useState",
+        "var"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "framer-motion"
+        },
+        {
+          "line": 3,
+          "specifier": "../../lib/sttErrorMapper"
+        },
+        {
+          "line": 5,
+          "specifier": "./ChannelCard"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 319,
+      "mapped_at": "2026-12-16T12:15:07.041668+00:00",
+      "path": "src/components/ui/RollingTranscript.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "2ce0260f3b0d62486d04303742b33a62de1b5a73a437aa45cb6468ee776ccc01",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 7,
+          "name": "ChannelStatus"
+        },
+        {
+          "kind": "interface",
+          "line": 13,
+          "name": "RollingTranscriptProps"
+        },
+        {
+          "kind": "function",
+          "line": 63,
+          "name": "handleCopy"
+        }
+      ]
+    },
+    "src/components/ui/TopPill.tsx": {
+      "call_name_candidates": [
+        "TopPill"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "lucide-react"
+        },
+        {
+          "line": 2,
+          "specifier": "../NativelyLogoMark"
+        },
+        {
+          "line": 3,
+          "specifier": "../../lib/overlayAppearance"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 98,
+      "mapped_at": "2026-12-16T12:15:07.045569+00:00",
+      "path": "src/components/ui/TopPill.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "aba3efbe5a6d85f762b6e781dd99bbe5f64918387cf923b4c7ab49ad32a99ea5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 5,
+          "name": "TopPillProps"
+        },
+        {
+          "kind": "function",
+          "line": 13,
+          "name": "TopPill"
+        }
+      ]
+    },
+    "src/components/ui/card.tsx": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 0,
+      "mapped_at": "2026-12-16T12:15:07.010168+00:00",
+      "path": "src/components/ui/card.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/components/ui/dialog.tsx": {
+      "call_name_candidates": [
+        "cn"
+      ],
+      "imports": [
+        {
+          "line": 3,
+          "specifier": "react"
+        },
+        {
+          "line": 4,
+          "specifier": "@radix-ui/react-dialog"
+        },
+        {
+          "line": 5,
+          "specifier": "../../lib/utils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 46,
+      "mapped_at": "2026-12-16T12:15:07.019672+00:00",
+      "path": "src/components/ui/dialog.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d3eaab2195ff501e65ee35e5e61f1589a4d799faa499efcc359118d8aa046dbe",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/components/ui/toast.tsx": {
+      "call_name_candidates": [
+        "cn"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "@radix-ui/react-toast"
+        },
+        {
+          "line": 3,
+          "specifier": "../../lib/utils"
+        },
+        {
+          "line": 4,
+          "specifier": "lucide-react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 120,
+      "mapped_at": "2026-12-16T12:15:07.043576+00:00",
+      "path": "src/components/ui/toast.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "28c956ee85cc78dccd07f47634d3c0e406fc7aa451ddffb4dd521da126729329",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 8,
+          "name": "ToastMessage"
+        },
+        {
+          "kind": "type",
+          "line": 29,
+          "name": "ToastVariant"
+        },
+        {
+          "kind": "interface",
+          "line": 31,
+          "name": "ToastProps"
+        }
+      ]
+    },
+    "src/config/languages.ts": {
+      "call_name_candidates": [
+        "English"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 34,
+      "mapped_at": "2026-12-16T12:15:07.061116+00:00",
+      "path": "src/config/languages.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "97b0fd104477e2485e01233c0da02cd875618f84cf2bad4a2782388db9fc874d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 2,
+          "name": "EnglishVariant"
+        }
+      ]
+    },
+    "src/config/stt.constants.ts": {
+      "call_name_candidates": [
+        "Cloud",
+        "Pro",
+        "Turbo",
+        "V3",
+        "Whisper",
+        "btoa",
+        "provider",
+        "providers",
+        "values"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 142,
+      "mapped_at": "2026-12-16T12:15:07.063640+00:00",
+      "path": "src/config/stt.constants.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "57860533a8e9bf55533c2460952296b61b4c1b6247547c8748f82a300a6820d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 6,
+          "name": "SttProviderId"
+        },
+        {
+          "kind": "interface",
+          "line": 8,
+          "name": "SttProviderConfig"
+        }
+      ]
+    },
+    "src/config/urls.ts": {
+      "call_name_candidates": [
+        "Pro"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 19,
+      "mapped_at": "2026-12-16T12:15:07.064154+00:00",
+      "path": "src/config/urls.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d90a97846f9486d97b5e1bbf5e562f1486ecc8628a8528629263e11ef0cc3d2f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/font/Inter-4.1/LICENSE.txt": {
+      "call_name_candidates": [
+        "Author",
+        "Authors",
+        "Copyright",
+        "Holder",
+        "License",
+        "Name",
+        "contribution",
+        "name",
+        "statement"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 92,
+      "mapped_at": "2026-12-16T12:15:07.068546+00:00",
+      "path": "src/font/Inter-4.1/LICENSE.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/font/Inter-4.1/help.txt": {
+      "call_name_candidates": [
+        "License",
+        "directory",
+        "files",
+        "formats",
+        "supports"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 165,
+      "mapped_at": "2026-12-16T12:15:07.066824+00:00",
+      "path": "src/font/Inter-4.1/help.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "601a1930cfaafe95bd743a2883c8774a76be70a036a2c5f7b87517ffbf728a70",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/font/Inter-4.1/web/inter.css": {
+      "call_name_candidates": [
+        "Disambiguation",
+        "format",
+        "supports",
+        "url"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 148,
+      "mapped_at": "2026-12-16T12:15:07.072048+00:00",
+      "path": "src/font/Inter-4.1/web/inter.css",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "868d674eb57814ea39415af15132b4077ccdc081b1c8e15cf31e652e12bf3cc9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/hooks/useLazyLoad.ts": {
+      "call_name_candidates": [
+        "IntersectionObserver",
+        "disconnect",
+        "observe",
+        "setIsVisible",
+        "unobserve",
+        "useEffect",
+        "useState"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 39,
+      "mapped_at": "2026-12-16T12:15:07.072790+00:00",
+      "path": "src/hooks/useLazyLoad.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "204694b0d59b68f6466e7abcc94a18084aadd8ff1f1716fe57da2cbaf93933e1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 3,
+          "name": "UseLazyLoadOptions"
+        },
+        {
+          "kind": "function",
+          "line": 9,
+          "name": "useLazyLoad"
+        }
+      ]
+    },
+    "src/hooks/useResolvedTheme.ts": {
+      "call_name_candidates": [
+        "MutationObserver",
+        "disconnect",
+        "getAttribute",
+        "getResolvedTheme",
+        "observe",
+        "setResolvedTheme",
+        "useEffect"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 34,
+      "mapped_at": "2026-12-16T12:15:07.073526+00:00",
+      "path": "src/hooks/useResolvedTheme.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "1b62779cde9374b00903459f17438bf06c6dfd24bc118e2a7b4d7578d38ba95b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 3,
+          "name": "ResolvedTheme"
+        }
+      ]
+    },
+    "src/hooks/useShortcuts.ts": {
+      "call_name_candidates": [
+        "acceleratorToKeys",
+        "async",
+        "buildDefaultShortcuts",
+        "error",
+        "fetchKeybinds",
+        "find",
+        "forEach",
+        "getKeybinds",
+        "includes",
+        "isArray",
+        "keybinds",
+        "keysToAccelerator",
+        "mapBackendToFrontend",
+        "onKeybindsUpdate",
+        "resetKeybinds",
+        "setKeybind",
+        "setShortcuts",
+        "some",
+        "state",
+        "toLowerCase",
+        "unsubscribe",
+        "useCallback",
+        "useEffect"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        },
+        {
+          "line": 2,
+          "specifier": "../utils/keyboardUtils"
+        },
+        {
+          "line": 3,
+          "specifier": "../utils/platformUtils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 318,
+      "mapped_at": "2026-12-16T12:15:07.079844+00:00",
+      "path": "src/hooks/useShortcuts.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "network"
+      ],
+      "sha256": "701dbc869671ee2519540d6b37e269865872eaeb7ceaa45e184a712cf7302dcf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 6,
+          "name": "ShortcutConfig"
+        },
+        {
+          "kind": "function",
+          "line": 37,
+          "name": "buildDefaultShortcuts"
+        },
+        {
+          "kind": "function",
+          "line": 99,
+          "name": "useShortcuts"
+        },
+        {
+          "kind": "function",
+          "line": 161,
+          "name": "fetchKeybinds"
+        },
+        {
+          "kind": "function",
+          "line": 265,
+          "name": "isCommandOrControl"
+        },
+        {
+          "kind": "function",
+          "line": 267,
+          "name": "isCtrl"
+        }
+      ]
+    },
+    "src/hooks/useStreamBuffer.ts": {
+      "call_name_candidates": [
+        "appendToken",
+        "buffer",
+        "cancelAnimationFrame",
+        "content",
+        "frame",
+        "map",
+        "onFlush",
+        "requestAnimationFrame",
+        "setMessages",
+        "token",
+        "useCallback",
+        "useStreamBuffer"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 59,
+      "mapped_at": "2026-12-16T12:15:07.081005+00:00",
+      "path": "src/hooks/useStreamBuffer.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "46f22d4db83077d6996fc9d46f89eddd3b9ab998d46796b7f64fdd6849889a78",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 21,
+          "name": "useStreamBuffer"
+        }
+      ]
+    },
+    "src/index.css": {
+      "call_name_candidates": [
+        "Button",
+        "Defaults",
+        "SYSTEM",
+        "bezier",
+        "blur",
+        "brightness",
+        "calc",
+        "child",
+        "format",
+        "gradient",
+        "invert",
+        "rgb",
+        "rgba",
+        "saturate",
+        "scale",
+        "scaleX",
+        "scaleY",
+        "skewX",
+        "translate3d",
+        "translateX",
+        "translateY",
+        "url",
+        "var"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 1159,
+      "mapped_at": "2026-12-16T12:15:07.096825+00:00",
+      "path": "src/index.css",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "4780ad074937640b5bc49126ef6a71dc5bfa5f947c88834f282db0ce19270afc",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/lib/analytics/analytics.service.ts": {
+      "call_name_candidates": [
+        "AnalyticsService",
+        "Initialized",
+        "appendChild",
+        "createElement",
+        "detectProviderType",
+        "getInstance",
+        "getItem",
+        "gtag",
+        "includes",
+        "initAnalytics",
+        "locally",
+        "log",
+        "models",
+        "now",
+        "push",
+        "round",
+        "setItem",
+        "startsWith",
+        "toLowerCase",
+        "trackAppClose",
+        "trackAppOpen",
+        "trackAssistantStart",
+        "trackAssistantStop",
+        "trackCalendarConnected",
+        "trackCommandExecuted",
+        "trackConversationStarted",
+        "trackCopyAnswer",
+        "trackEvent",
+        "trackMeetingEnded",
+        "trackMeetingStarted",
+        "trackModeSelected",
+        "trackModelUsed",
+        "trackPdfExported",
+        "trackSessionDuration",
+        "warn"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 259,
+      "mapped_at": "2026-12-16T12:15:07.101069+00:00",
+      "path": "src/lib/analytics/analytics.service.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "546917aa8312d13016cc26d1633aac86547444a25ee2c73c174d905ee7f502a0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 7,
+          "name": "ModelProviderType"
+        },
+        {
+          "kind": "type",
+          "line": 9,
+          "name": "AssistantMode"
+        },
+        {
+          "kind": "type",
+          "line": 11,
+          "name": "AnalyticsEventName"
+        },
+        {
+          "kind": "interface",
+          "line": 34,
+          "name": "ModelUsedPayload"
+        },
+        {
+          "kind": "interface",
+          "line": 41,
+          "name": "SessionDurationPayload"
+        },
+        {
+          "kind": "interface",
+          "line": 54,
+          "name": "Window"
+        },
+        {
+          "kind": "function",
+          "line": 63,
+          "name": "detectProviderType"
+        },
+        {
+          "kind": "class",
+          "line": 85,
+          "name": "AnalyticsService"
+        }
+      ]
+    },
+    "src/lib/curl-validator.ts": {
+      "call_name_candidates": [
+        "curl2Json",
+        "includes",
+        "startsWith",
+        "toLowerCase",
+        "trim"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "@bany/curl-to-json"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 41,
+      "mapped_at": "2026-12-16T12:15:07.101901+00:00",
+      "path": "src/lib/curl-validator.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "334dfeedd3bf7836d3c971629e64fb044a98ea300a49adfe4ec1fa30e9736c1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 3,
+          "name": "CurlValidationResult"
+        }
+      ]
+    },
+    "src/lib/featureFlags.ts": {
+      "call_name_candidates": [
+        "control"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 16,
+      "mapped_at": "2026-12-16T12:15:07.102315+00:00",
+      "path": "src/lib/featureFlags.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e80119a7a82285ae92f812bb09f6af64ff9226e0477f22f25fb2c8373d5a9c22",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/lib/glassDisplacementMap.ts": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 2,
+      "mapped_at": "2026-12-16T12:15:07.103312+00:00",
+      "path": "src/lib/glassDisplacementMap.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "954d176f36fd79d68ced10cb28f036a5172238c9972f25ff15baa5a8fe532800",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/lib/meetingInterfaceTheme.ts": {
+      "call_name_candidates": [
+        "Event",
+        "dispatchEvent",
+        "getItem",
+        "getMeetingInterfaceTheme",
+        "setItem",
+        "setMeetingInterfaceTheme"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 12,
+      "mapped_at": "2026-12-16T12:15:07.103662+00:00",
+      "path": "src/lib/meetingInterfaceTheme.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c8597902ead7bfa7528d4f066e1e8fac6aebcc1350b30a0232973c4dddcdea7f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 1,
+          "name": "MeetingInterfaceTheme"
+        },
+        {
+          "kind": "function",
+          "line": 5,
+          "name": "getMeetingInterfaceTheme"
+        },
+        {
+          "kind": "function",
+          "line": 9,
+          "name": "setMeetingInterfaceTheme"
+        }
+      ]
+    },
+    "src/lib/overlayAppearance.ts": {
+      "call_name_candidates": [
+        "blur",
+        "clamp",
+        "clampOverlayOpacity",
+        "getAttribute",
+        "getDefaultOverlayOpacity",
+        "max",
+        "min",
+        "mix",
+        "normalizeOpacity",
+        "pow",
+        "rgba",
+        "saturate",
+        "scale"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 170,
+      "mapped_at": "2026-12-16T12:15:07.107302+00:00",
+      "path": "src/lib/overlayAppearance.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "6f87505ec43ce7d65e10142d5036a998b6afa00ad4218492ea2e712b31fbea1e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 3,
+          "name": "OverlayTheme"
+        },
+        {
+          "kind": "interface",
+          "line": 5,
+          "name": "OverlayAppearance"
+        },
+        {
+          "kind": "function",
+          "line": 19,
+          "name": "clamp"
+        },
+        {
+          "kind": "function",
+          "line": 20,
+          "name": "mix"
+        },
+        {
+          "kind": "function",
+          "line": 35,
+          "name": "clampOverlayOpacity"
+        },
+        {
+          "kind": "function",
+          "line": 37,
+          "name": "normalizeOpacity"
+        },
+        {
+          "kind": "function",
+          "line": 39,
+          "name": "scale"
+        }
+      ]
+    },
+    "src/lib/sttErrorMapper.ts": {
+      "call_name_candidates": [
+        "categorizeSttError",
+        "conflict",
+        "includes",
+        "startsWith",
+        "title",
+        "toLowerCase",
+        "unavailable"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 158,
+      "mapped_at": "2026-12-16T12:15:07.110057+00:00",
+      "path": "src/lib/sttErrorMapper.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "190bfc7409bd8d3ceebdec54f3b6c39761dc0a8b18e9c94aaac1013b07d55c60",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 10,
+          "name": "SttErrorCategory"
+        },
+        {
+          "kind": "type",
+          "line": 19,
+          "name": "SttErrorCategoryId"
+        },
+        {
+          "kind": "function",
+          "line": 35,
+          "name": "categorizeSttError"
+        }
+      ]
+    },
+    "src/lib/utils.ts": {
+      "call_name_candidates": [
+        "cn",
+        "filter",
+        "join"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 5,
+      "mapped_at": "2026-12-16T12:15:07.110297+00:00",
+      "path": "src/lib/utils.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "94a85b9a68173d8b4ee964e6a55c661c564f1d57a3dbcec199d4939815f3537a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 3,
+          "name": "cn"
+        }
+      ]
+    },
+    "src/main.tsx": {
+      "call_name_candidates": [
+        "Proxy",
+        "browser",
+        "calls",
+        "createRoot",
+        "getElementById",
+        "getItem",
+        "getThemeMode",
+        "process",
+        "render",
+        "resolve",
+        "setAttribute",
+        "setItem",
+        "startsWith",
+        "subscriptions",
+        "then"
+      ],
+      "imports": [
+        {
+          "line": 23,
+          "specifier": "react"
+        },
+        {
+          "line": 24,
+          "specifier": "react-dom/client"
+        },
+        {
+          "line": 25,
+          "specifier": "./App"
+        },
+        {
+          "line": 26,
+          "specifier": "./components/ErrorBoundary"
+        },
+        {
+          "line": 27,
+          "specifier": "./index.css"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 65,
+      "mapped_at": "2026-12-16T12:15:07.111501+00:00",
+      "path": "src/main.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8a7932f730ecd450443640bda8f414c859629114a107d7bd61f382766d650929",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/main/db/database.ts": {
+      "call_name_candidates": [
+        "CONFLICT",
+        "Database",
+        "DatabaseManager",
+        "KEY",
+        "VALUES",
+        "all",
+        "app_settings",
+        "audio_chunks",
+        "backup",
+        "close",
+        "closeDatabase",
+        "createConnection",
+        "createIndexes",
+        "createSession",
+        "createTables",
+        "dirname",
+        "ensureDirectory",
+        "entries",
+        "exec",
+        "existsSync",
+        "get",
+        "getAudioChunks",
+        "getDatabaseManager",
+        "getModelPerformance",
+        "getPath",
+        "getQAEntry",
+        "getRecentSessions",
+        "getSession",
+        "getStats",
+        "getTranscriptChunks",
+        "getVADEvents",
+        "initialize",
+        "initializeDatabase",
+        "insertAudioChunk",
+        "insertQAEntry",
+        "insertTranscriptChunk",
+        "insertVADEvent",
+        "join",
+        "log",
+        "mkdirSync",
+        "model_performance",
+        "now",
+        "parse",
+        "parseFloat",
+        "pragma",
+        "prepare",
+        "push",
+        "qa_entries",
+        "recordModelPerformance",
+        "run",
+        "searchQAEntries",
+        "setSetting",
+        "statSync",
+        "stringify",
+        "transaction",
+        "transcript_chunks",
+        "transcript_sessions",
+        "updateQAEntry",
+        "updateSession",
+        "vacuum",
+        "vad_events"
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "specifier": "fs"
+        },
+        {
+          "line": 7,
+          "specifier": "path"
+        },
+        {
+          "line": 8,
+          "specifier": "better-sqlite3"
+        },
+        {
+          "line": 9,
+          "specifier": "electron"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 607,
+      "mapped_at": "2026-12-16T12:15:07.120190+00:00",
+      "path": "src/main/db/database.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem",
+        "path_handling"
+      ],
+      "sha256": "c2e08ea509dfad508dd2177e06acc68713f3abf766b66d1514dd413140b7735a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 11,
+          "name": "TranscriptSession"
+        },
+        {
+          "kind": "interface",
+          "line": 27,
+          "name": "AudioChunk"
+        },
+        {
+          "kind": "interface",
+          "line": 42,
+          "name": "TranscriptChunk"
+        },
+        {
+          "kind": "interface",
+          "line": 58,
+          "name": "QAEntry"
+        },
+        {
+          "kind": "interface",
+          "line": 73,
+          "name": "ModelPerformance"
+        },
+        {
+          "kind": "interface",
+          "line": 86,
+          "name": "VADEvent"
+        },
+        {
+          "kind": "class",
+          "line": 98,
+          "name": "DatabaseManager"
+        },
+        {
+          "kind": "type",
+          "line": 246,
+          "name": "TEXT"
+        },
+        {
+          "kind": "function",
+          "line": 590,
+          "name": "getDatabaseManager"
+        },
+        {
+          "kind": "function",
+          "line": 597,
+          "name": "initializeDatabase"
+        },
+        {
+          "kind": "function",
+          "line": 602,
+          "name": "closeDatabase"
+        }
+      ]
+    },
+    "src/main/services/CircuitBreaker.ts": {
+      "call_name_candidates": [
+        "CircuitBreaker",
+        "CircuitBreakerRegistry",
+        "get",
+        "getAllMetrics",
+        "getAllStates",
+        "getMetrics",
+        "getOrCreate",
+        "getState",
+        "has",
+        "isHealthy",
+        "log",
+        "now",
+        "onFailure",
+        "onSuccess",
+        "operation",
+        "reset",
+        "resetAll",
+        "set",
+        "shouldAttemptReset",
+        "transitionToClosed",
+        "transitionToHalfOpen",
+        "transitionToOpen",
+        "values"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 175,
+      "mapped_at": "2026-12-16T12:15:07.122825+00:00",
+      "path": "src/main/services/CircuitBreaker.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "1c943b5af333c21b414c4f05f87947aff48184c0d47a1ccc0e8f8858c4da2721",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "type",
+          "line": 6,
+          "name": "CircuitState"
+        },
+        {
+          "kind": "interface",
+          "line": 8,
+          "name": "CircuitBreakerConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 15,
+          "name": "CircuitBreakerMetrics"
+        },
+        {
+          "kind": "class",
+          "line": 31,
+          "name": "CircuitBreaker"
+        },
+        {
+          "kind": "class",
+          "line": 138,
+          "name": "CircuitBreakerRegistry"
+        }
+      ]
+    },
+    "src/main/services/IntelligentRouter.ts": {
+      "call_name_candidates": [
+        "Base",
+        "IntelligentRouter",
+        "Map",
+        "Providers",
+        "Search",
+        "async",
+        "callClaude",
+        "callGemini",
+        "callGroq",
+        "callLLMProvider",
+        "callOllama",
+        "callOpenAI",
+        "disableProvider",
+        "emergencyFallback",
+        "enableProvider",
+        "error",
+        "execute",
+        "executeRouting",
+        "finally",
+        "from",
+        "generateSuggestion",
+        "get",
+        "getAllMetrics",
+        "getAllProviders",
+        "getAllStates",
+        "getInstance",
+        "getIntelligentRouter",
+        "getLLMProviders",
+        "getOrCreate",
+        "getOrCreateBreaker",
+        "getProviderStatus",
+        "initializeIntelligentRouter",
+        "initializeProviders",
+        "now",
+        "processQueue",
+        "push",
+        "queueRequest",
+        "resetAll",
+        "resetAllCircuits",
+        "routeRequest",
+        "search",
+        "set",
+        "setGroqFastTextMode",
+        "shift",
+        "sort",
+        "then",
+        "tryKnowledgeBase",
+        "tryLLMFallbackChain",
+        "tryWebSearch",
+        "values",
+        "warn"
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "specifier": "./CircuitBreaker"
+        },
+        {
+          "line": 7,
+          "specifier": "./KnowledgeBase"
+        },
+        {
+          "line": 65,
+          "specifier": "./KnowledgeBase"
+        },
+        {
+          "line": 329,
+          "specifier": "../../../electron/LLMHelper"
+        },
+        {
+          "line": 336,
+          "specifier": "../../../electron/LLMHelper"
+        },
+        {
+          "line": 344,
+          "specifier": "../../../electron/LLMHelper"
+        },
+        {
+          "line": 351,
+          "specifier": "../../../electron/LLMHelper"
+        },
+        {
+          "line": 358,
+          "specifier": "../../../electron/LLMHelper"
+        },
+        {
+          "line": 378,
+          "specifier": "./CircuitBreaker"
+        },
+        {
+          "line": 420,
+          "specifier": "./CircuitBreaker"
+        },
+        {
+          "line": 436,
+          "specifier": "./CircuitBreaker"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 476,
+      "mapped_at": "2026-12-16T12:15:07.130499+00:00",
+      "path": "src/main/services/IntelligentRouter.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "37df2b86d07ac7e110c5859e0e459bba8ec30ecca913267c127aa8da9dd542e1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 9,
+          "name": "AIRequest"
+        },
+        {
+          "kind": "interface",
+          "line": 18,
+          "name": "AIResponse"
+        },
+        {
+          "kind": "interface",
+          "line": 29,
+          "name": "UserPreferences"
+        },
+        {
+          "kind": "interface",
+          "line": 36,
+          "name": "ProviderConfig"
+        },
+        {
+          "kind": "class",
+          "line": 56,
+          "name": "IntelligentRouter"
+        },
+        {
+          "kind": "function",
+          "line": 466,
+          "name": "getIntelligentRouter"
+        },
+        {
+          "kind": "function",
+          "line": 473,
+          "name": "initializeIntelligentRouter"
+        }
+      ]
+    },
+    "src/main/services/KnowledgeBase.ts": {
+      "call_name_candidates": [
+        "KnowledgeBase",
+        "Set",
+        "addEntry",
+        "cacheResult",
+        "calculateContextRelevance",
+        "calculateKeywordMatch",
+        "calculateOverallConfidence",
+        "calculateRelevance",
+        "cleanupCache",
+        "clear",
+        "createHash",
+        "delete",
+        "deleteEntry",
+        "digest",
+        "endsWith",
+        "entries",
+        "error",
+        "existsSync",
+        "extname",
+        "filter",
+        "findIndex",
+        "from",
+        "generateCacheKey",
+        "generateId",
+        "get",
+        "getAllEntries",
+        "getCategories",
+        "getEntryCount",
+        "getKnowledgeBase",
+        "has",
+        "importFromFile",
+        "includes",
+        "indexOf",
+        "initialize",
+        "initializeKnowledgeBase",
+        "invalidateCacheForEntry",
+        "isArray",
+        "isCacheExpired",
+        "join",
+        "loadKnowledgeBase",
+        "log",
+        "map",
+        "match",
+        "max",
+        "mkdirSync",
+        "normalizeText",
+        "now",
+        "parse",
+        "parseCSVFile",
+        "parseCSVLine",
+        "parseFloat",
+        "parseJSONFile",
+        "parseTextFile",
+        "performHybridSearch",
+        "push",
+        "random",
+        "readFileSync",
+        "readdirSync",
+        "reduce",
+        "replace",
+        "saveKnowledgeBase",
+        "search",
+        "set",
+        "setInterval",
+        "shift",
+        "slice",
+        "sort",
+        "splice",
+        "split",
+        "stringify",
+        "substr",
+        "toLowerCase",
+        "toString",
+        "trim",
+        "update",
+        "updateEntry",
+        "writeFileSync"
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "specifier": "fs"
+        },
+        {
+          "line": 7,
+          "specifier": "path"
+        },
+        {
+          "line": 8,
+          "specifier": "crypto"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 533,
+      "mapped_at": "2026-12-16T12:15:07.138247+00:00",
+      "path": "src/main/services/KnowledgeBase.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem",
+        "path_handling"
+      ],
+      "sha256": "bd414b6e1d577599f57eec44ede0698500066cb1bd9e58194710b93df8bbf386",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 10,
+          "name": "KnowledgeEntry"
+        },
+        {
+          "kind": "interface",
+          "line": 22,
+          "name": "KnowledgeResult"
+        },
+        {
+          "kind": "interface",
+          "line": 28,
+          "name": "CachedResult"
+        },
+        {
+          "kind": "class",
+          "line": 34,
+          "name": "KnowledgeBase"
+        },
+        {
+          "kind": "interface",
+          "line": 514,
+          "name": "ImportResult"
+        },
+        {
+          "kind": "function",
+          "line": 523,
+          "name": "getKnowledgeBase"
+        },
+        {
+          "kind": "function",
+          "line": 530,
+          "name": "initializeKnowledgeBase"
+        }
+      ]
+    },
+    "src/main/services/KnowledgeBaseParser.ts": {
+      "call_name_candidates": [
+        "KnowledgeBaseParser",
+        "Set",
+        "add",
+        "addEntry",
+        "createHash",
+        "createParser",
+        "digest",
+        "entries",
+        "extname",
+        "extractKeywords",
+        "filter",
+        "format",
+        "from",
+        "generateQuestionFromAnswer",
+        "get",
+        "getKnowledgeBaseParser",
+        "has",
+        "hashEntry",
+        "indexOf",
+        "isArray",
+        "isFile",
+        "join",
+        "keys",
+        "map",
+        "match",
+        "max",
+        "now",
+        "parse",
+        "parseCSV",
+        "parseCSVLine",
+        "parseFile",
+        "parseFloat",
+        "parseJSON",
+        "parseMultipleFiles",
+        "parseText",
+        "push",
+        "readFileSync",
+        "replace",
+        "set",
+        "short",
+        "slice",
+        "sort",
+        "split",
+        "startsWith",
+        "statSync",
+        "substring",
+        "test",
+        "toLowerCase",
+        "trim",
+        "update",
+        "validateEntries"
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "specifier": "fs"
+        },
+        {
+          "line": 7,
+          "specifier": "path"
+        },
+        {
+          "line": 8,
+          "specifier": "crypto"
+        },
+        {
+          "line": 560,
+          "specifier": "crypto"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 612,
+      "mapped_at": "2026-12-16T12:15:07.147870+00:00",
+      "path": "src/main/services/KnowledgeBaseParser.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem"
+      ],
+      "sha256": "d3e13c2647c6f9df8c8fef084ade8c1f163c25f9d515f5744370f626358122ee",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 10,
+          "name": "ParsedKnowledgeEntry"
+        },
+        {
+          "kind": "interface",
+          "line": 20,
+          "name": "ParseResult"
+        },
+        {
+          "kind": "interface",
+          "line": 33,
+          "name": "ParserOptions"
+        },
+        {
+          "kind": "class",
+          "line": 42,
+          "name": "KnowledgeBaseParser"
+        },
+        {
+          "kind": "function",
+          "line": 603,
+          "name": "createParser"
+        },
+        {
+          "kind": "function",
+          "line": 607,
+          "name": "getKnowledgeBaseParser"
+        }
+      ]
+    },
+    "src/main/services/NLPMatcher.ts": {
+      "call_name_candidates": [
+        "NLPMatcher",
+        "Set",
+        "buildIndex",
+        "calculateKeywordOverlap",
+        "calculateLevenshteinSimilarity",
+        "calculateTFIDFSimilarity",
+        "charAt",
+        "clear",
+        "clearCache",
+        "createHash",
+        "createNLPMatcher",
+        "delete",
+        "digest",
+        "extractAcronyms",
+        "fill",
+        "filter",
+        "findAcronymMatches",
+        "findExactKeywordMatches",
+        "from",
+        "generateCacheKey",
+        "get",
+        "getCache",
+        "getCacheStats",
+        "getNGrams",
+        "has",
+        "includes",
+        "indexOf",
+        "join",
+        "levenshteinDistance",
+        "log",
+        "map",
+        "match",
+        "max",
+        "min",
+        "now",
+        "push",
+        "reduce",
+        "replace",
+        "scoreEntry",
+        "search",
+        "set",
+        "setCache",
+        "shift",
+        "slice",
+        "sort",
+        "splice",
+        "split",
+        "sqrt",
+        "stringify",
+        "test",
+        "toLowerCase",
+        "toUpperCase",
+        "tokenize",
+        "trim",
+        "update",
+        "values"
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "specifier": "crypto"
+        },
+        {
+          "line": 405,
+          "specifier": "crypto"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 455,
+      "mapped_at": "2026-12-16T12:15:07.155468+00:00",
+      "path": "src/main/services/NLPMatcher.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "cc5ad43475fdc441edc5158174cadb3adccf059f2414df4f6d7926cd7c027459",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 8,
+          "name": "MatchResult"
+        },
+        {
+          "kind": "interface",
+          "line": 15,
+          "name": "NLPMatcherConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 28,
+          "name": "CachedResult"
+        },
+        {
+          "kind": "class",
+          "line": 35,
+          "name": "NLPMatcher"
+        },
+        {
+          "kind": "function",
+          "line": 453,
+          "name": "createNLPMatcher"
+        }
+      ]
+    },
+    "src/main/services/OrchestratorService.ts": {
+      "call_name_candidates": [
+        "API",
+        "AbortController",
+        "Base",
+        "CircuitBreaker",
+        "Map",
+        "OrchestratorService",
+        "Providers",
+        "Search",
+        "async",
+        "callClaude",
+        "callGemini",
+        "callGroq",
+        "callLLMProvider",
+        "callOllama",
+        "callOpenAI",
+        "createErrorResponse",
+        "delete",
+        "disableProvider",
+        "emergencyFallback",
+        "enableProvider",
+        "error",
+        "execute",
+        "executeRouting",
+        "finally",
+        "from",
+        "generateSuggestion",
+        "get",
+        "getAllProviders",
+        "getInstance",
+        "getLLMProviders",
+        "getMetrics",
+        "getOrCreateBreaker",
+        "getOrchestratorService",
+        "getProviderStatus",
+        "getState",
+        "has",
+        "initializeOrchestratorService",
+        "initializeProviders",
+        "now",
+        "onFailure",
+        "onSuccess",
+        "operation",
+        "processQueue",
+        "push",
+        "queueRequest",
+        "race",
+        "random",
+        "reject",
+        "removeAllListeners",
+        "reset",
+        "resetAllCircuits",
+        "routeRequest",
+        "searchKnowledgeBase",
+        "set",
+        "setGroqFastTextMode",
+        "setTimeout",
+        "shift",
+        "shouldAttemptReset",
+        "shutdownOrchestratorService",
+        "sort",
+        "substr",
+        "then",
+        "toString",
+        "transitionToClosed",
+        "transitionToHalfOpen",
+        "transitionToOpen",
+        "tryKnowledgeBase",
+        "tryLLMFallbackChain",
+        "tryWebSearch",
+        "values",
+        "warn",
+        "withTimeout"
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "specifier": "events"
+        },
+        {
+          "line": 7,
+          "specifier": "abort-controller"
+        },
+        {
+          "line": 8,
+          "specifier": "./NLPMatcher"
+        },
+        {
+          "line": 9,
+          "specifier": "./KnowledgeBase"
+        },
+        {
+          "line": 477,
+          "specifier": "../LLMHelper"
+        },
+        {
+          "line": 488,
+          "specifier": "../LLMHelper"
+        },
+        {
+          "line": 500,
+          "specifier": "../LLMHelper"
+        },
+        {
+          "line": 511,
+          "specifier": "../LLMHelper"
+        },
+        {
+          "line": 522,
+          "specifier": "../LLMHelper"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 661,
+      "mapped_at": "2026-12-16T12:15:07.165944+00:00",
+      "path": "src/main/services/OrchestratorService.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a087081c6c0a8716f10d9d3f86fafc39cb911de2d086c3c5515aada8cf1a7c32",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 11,
+          "name": "AIRequest"
+        },
+        {
+          "kind": "interface",
+          "line": 21,
+          "name": "AIResponse"
+        },
+        {
+          "kind": "interface",
+          "line": 32,
+          "name": "UserPreferences"
+        },
+        {
+          "kind": "interface",
+          "line": 40,
+          "name": "ProviderConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 60,
+          "name": "CircuitBreakerState"
+        },
+        {
+          "kind": "class",
+          "line": 68,
+          "name": "CircuitBreaker"
+        },
+        {
+          "kind": "class",
+          "line": 171,
+          "name": "OrchestratorService"
+        },
+        {
+          "kind": "function",
+          "line": 644,
+          "name": "getOrchestratorService"
+        },
+        {
+          "kind": "function",
+          "line": 651,
+          "name": "initializeOrchestratorService"
+        },
+        {
+          "kind": "function",
+          "line": 656,
+          "name": "shutdownOrchestratorService"
+        }
+      ]
+    },
+    "src/main/services/SherpaAutoService.ts": {
+      "call_name_candidates": [
+        "Electron",
+        "OfflineRecognizer",
+        "PCM",
+        "STT",
+        "SherpaAutoService",
+        "VAD",
+        "Vad",
+        "acceptWaveform",
+        "add",
+        "bundle",
+        "clear",
+        "createStream",
+        "createVad",
+        "cwd",
+        "decode",
+        "decodeSegment",
+        "delete",
+        "drainSegments",
+        "ensureInitialized",
+        "error",
+        "every",
+        "existsSync",
+        "flush",
+        "from",
+        "front",
+        "get",
+        "getAppPath",
+        "getDiagnostics",
+        "getInitError",
+        "getInstance",
+        "getModelDir",
+        "getOrCreateVad",
+        "getResult",
+        "has",
+        "init",
+        "isEmpty",
+        "isReady",
+        "join",
+        "js",
+        "keys",
+        "log",
+        "looksLikeModelDir",
+        "now",
+        "pop",
+        "processChunk",
+        "push",
+        "read",
+        "ready",
+        "replace",
+        "reset",
+        "resolveModelDir",
+        "safe",
+        "set",
+        "switching",
+        "trim",
+        "values"
+      ],
+      "imports": [
+        {
+          "line": 4,
+          "specifier": "fs"
+        },
+        {
+          "line": 5,
+          "specifier": "path"
+        },
+        {
+          "line": 6,
+          "specifier": "electron"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 363,
+      "mapped_at": "2026-12-16T12:15:07.171628+00:00",
+      "path": "src/main/services/SherpaAutoService.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem",
+        "path_handling"
+      ],
+      "sha256": "3584cf367c21f49f55810997f2e292c608aac60bff7f3884f1a1ab38891f73e2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "class",
+          "line": 34,
+          "name": "SherpaAutoService"
+        }
+      ]
+    },
+    "src/main/services/SpeechProviderValidator.ts": {
+      "call_name_candidates": [
+        "SpeechProviderValidator",
+        "available",
+        "checkConnectivity",
+        "checkErrorRate",
+        "checkLatency",
+        "checkMemoryRequirements",
+        "checkModelCompatibility",
+        "checkNodeModule",
+        "checkProviderHealth",
+        "checkResourceUsage",
+        "clear",
+        "clearHealthCache",
+        "every",
+        "execAsync",
+        "existsSync",
+        "find",
+        "freemem",
+        "get",
+        "getAllProviders",
+        "getMetrics",
+        "getProvider",
+        "getSpeechProviderValidator",
+        "includes",
+        "initializeProviders",
+        "initializeSpeechProviderValidator",
+        "invalid",
+        "isArray",
+        "join",
+        "now",
+        "promisify",
+        "push",
+        "rate",
+        "resolve",
+        "round",
+        "set",
+        "sizes",
+        "some",
+        "startsWith",
+        "statSync",
+        "toFixed",
+        "totalmem",
+        "trim",
+        "validateAllProviders",
+        "validateApiKey",
+        "validateDependencies",
+        "validateModelFiles",
+        "validateOllama",
+        "validateProvider",
+        "validateSystemCommands",
+        "validation"
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "specifier": "fs"
+        },
+        {
+          "line": 7,
+          "specifier": "path"
+        },
+        {
+          "line": 8,
+          "specifier": "child_process"
+        },
+        {
+          "line": 9,
+          "specifier": "util"
+        },
+        {
+          "line": 509,
+          "specifier": "os"
+        },
+        {
+          "line": 674,
+          "specifier": "./CircuitBreaker"
+        },
+        {
+          "line": 729,
+          "specifier": "os"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 784,
+      "mapped_at": "2026-12-16T12:15:07.182629+00:00",
+      "path": "src/main/services/SpeechProviderValidator.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem",
+        "process_execution",
+        "path_handling"
+      ],
+      "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 13,
+          "name": "SpeechProviderConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 28,
+          "name": "ValidationResult"
+        },
+        {
+          "kind": "interface",
+          "line": 35,
+          "name": "ValidationCheck"
+        },
+        {
+          "kind": "interface",
+          "line": 42,
+          "name": "HealthCheckResult"
+        },
+        {
+          "kind": "interface",
+          "line": 50,
+          "name": "HealthCheck"
+        },
+        {
+          "kind": "class",
+          "line": 57,
+          "name": "SpeechProviderValidator"
+        },
+        {
+          "kind": "function",
+          "line": 774,
+          "name": "getSpeechProviderValidator"
+        },
+        {
+          "kind": "function",
+          "line": 781,
+          "name": "initializeSpeechProviderValidator"
+        }
+      ]
+    },
+    "src/premium/index.tsx": {
+      "call_name_candidates": [
+        "Exports",
+        "get",
+        "modules",
+        "values"
+      ],
+      "imports": [
+        {
+          "line": 9,
+          "specifier": "react"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 112,
+      "mapped_at": "2026-12-16T12:15:07.184552+00:00",
+      "path": "src/premium/index.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "180e32a532370ea3911ebdaec90289fbbe3a8ba00d992bcec0a397264fc9f7a6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 75,
+          "name": "get"
+        }
+      ]
+    },
+    "src/types/audio.ts": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 4,
+      "mapped_at": "2026-12-16T12:15:07.184774+00:00",
+      "path": "src/types/audio.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "4be857a7b79be3c78580af0fbdbfe36d9a8458fcb2eb7150897a3bdcf25c864b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 1,
+          "name": "AudioResult"
+        }
+      ]
+    },
+    "src/types/electron.d.ts": {
+      "call_name_candidates": [
+        "Events",
+        "IME",
+        "Opacity",
+        "RAG",
+        "interface",
+        "typing"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 512,
+      "mapped_at": "2026-12-16T12:15:07.195957+00:00",
+      "path": "src/types/electron.d.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5a40c3b74ec00c33279fefad12980606aef7c234f699588bacc1d2a8214723e3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "DynamicActionEvidenceRef"
+        },
+        {
+          "kind": "interface",
+          "line": 13,
+          "name": "DynamicActionPayload"
+        },
+        {
+          "kind": "interface",
+          "line": 35,
+          "name": "ElectronAPI"
+        },
+        {
+          "kind": "interface",
+          "line": 495,
+          "name": "PhoneMirrorInfo"
+        },
+        {
+          "kind": "interface",
+          "line": 509,
+          "name": "Window"
+        }
+      ]
+    },
+    "src/types/index.tsx": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 15,
+      "mapped_at": "2026-12-16T12:15:07.196347+00:00",
+      "path": "src/types/index.tsx",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "fcda1cb70f86cf564963cd62dda483af327c8f59d4f489073e807e30afe81010",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 1,
+          "name": "Screenshot"
+        },
+        {
+          "kind": "interface",
+          "line": 8,
+          "name": "Solution"
+        }
+      ]
+    },
+    "src/types/rehype-katex.d.ts": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 4,
+      "mapped_at": "2026-12-16T12:15:07.196552+00:00",
+      "path": "src/types/rehype-katex.d.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a76928316b64166da5094bd8aa4cb421650537be05de0079b756c97e0bbf11b1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/types/sherpa-onnx-node.d.ts": {
+      "call_name_candidates": [
+        "acceptWaveform",
+        "clear",
+        "createAsync",
+        "createStream",
+        "decode",
+        "decodeAsync",
+        "flush",
+        "front",
+        "getResult",
+        "isDetected",
+        "isEmpty",
+        "pop",
+        "recognizer",
+        "reset",
+        "setConfig",
+        "setOption"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 114,
+      "mapped_at": "2026-12-16T12:15:07.198245+00:00",
+      "path": "src/types/sherpa-onnx-node.d.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a710eafd385265116fcc95e7f16cb913a6b980438720ca0e18e2f57e91d466f3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 10,
+          "name": "FeatureConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 15,
+          "name": "SileroVadModelConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 24,
+          "name": "VadConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 33,
+          "name": "SpeechSegment"
+        },
+        {
+          "kind": "class",
+          "line": 38,
+          "name": "Vad"
+        },
+        {
+          "kind": "interface",
+          "line": 50,
+          "name": "OfflineWhisperModelConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 58,
+          "name": "OfflineModelConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 66,
+          "name": "OfflineRecognizerConfig"
+        },
+        {
+          "kind": "interface",
+          "line": 77,
+          "name": "OfflineRecognizerResult"
+        },
+        {
+          "kind": "interface",
+          "line": 88,
+          "name": "Waveform"
+        },
+        {
+          "kind": "class",
+          "line": 93,
+          "name": "OfflineStream"
+        },
+        {
+          "kind": "class",
+          "line": 98,
+          "name": "OfflineRecognizer"
+        }
+      ]
+    },
+    "src/types/solutions.ts": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 32,
+      "mapped_at": "2026-12-16T12:15:07.198820+00:00",
+      "path": "src/types/solutions.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "1215de71db3a306f4f44907e3465ace32d8169ce581ede7f8c7d88084cd8033e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 1,
+          "name": "Solution"
+        },
+        {
+          "kind": "interface",
+          "line": 10,
+          "name": "SolutionsResponse"
+        },
+        {
+          "kind": "interface",
+          "line": 14,
+          "name": "ProblemStatementData"
+        }
+      ]
+    },
+    "src/utils/keyboardUtils.ts": {
+      "call_name_candidates": [
+        "acceleratorToKeys",
+        "filter",
+        "forEach",
+        "getModifierSymbol",
+        "join",
+        "keysToAccelerator",
+        "map",
+        "platform",
+        "push",
+        "split",
+        "toLowerCase",
+        "toUpperCase"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "./platformUtils"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 106,
+      "mapped_at": "2026-12-16T12:15:07.215902+00:00",
+      "path": "src/utils/keyboardUtils.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8fc6aeddf9ac939d0cff1360881785b0eaeac4f17a787e0fc5964a1ec49912df",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 7,
+          "name": "acceleratorToKeys"
+        },
+        {
+          "kind": "function",
+          "line": 51,
+          "name": "keysToAccelerator"
+        }
+      ]
+    },
+    "src/utils/modelUtils.ts": {
+      "call_name_candidates": [
+        "find",
+        "prettifyModelId",
+        "replace",
+        "slice",
+        "startsWith",
+        "toUpperCase"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 65,
+      "mapped_at": "2026-12-16T12:15:07.217171+00:00",
+      "path": "src/utils/modelUtils.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "10386b115fbbb2094b2136dd067c2f6ebf1948848c4e9545a80b865de1684f82",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "src/utils/pdfGenerator.ts": {
+      "call_name_candidates": [
+        "Usage",
+        "addPage",
+        "addText",
+        "addVerticalSpace",
+        "forEach",
+        "getHeight",
+        "getWidth",
+        "jsPDF",
+        "replace",
+        "save",
+        "setFont",
+        "setFontSize",
+        "setTextColor",
+        "splitTextToSize",
+        "text",
+        "toLocaleTimeString",
+        "toLowerCase"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "jspdf"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 126,
+      "mapped_at": "2026-12-16T12:15:07.219554+00:00",
+      "path": "src/utils/pdfGenerator.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "3b07d879e3b1386f3016c089de10fa223cd589225c7012f8a88dd04e35fbc7c7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 3,
+          "name": "Meeting"
+        },
+        {
+          "kind": "function",
+          "line": 27,
+          "name": "generateMeetingPDF"
+        },
+        {
+          "kind": "function",
+          "line": 35,
+          "name": "addText"
+        },
+        {
+          "kind": "function",
+          "line": 52,
+          "name": "addVerticalSpace"
+        }
+      ]
+    },
+    "src/utils/platformUtils.ts": {
+      "call_name_candidates": [
+        "getModifierSymbol",
+        "getPlatformShortcut",
+        "includes",
+        "map",
+        "normalizePlatform",
+        "startsWith",
+        "toLowerCase"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 47,
+      "mapped_at": "2026-12-16T12:15:07.220593+00:00",
+      "path": "src/utils/platformUtils.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "7363f32babb72b534e4d9e4dded8170567635d17e588e808a1acf8ffb642de5b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 1,
+          "name": "normalizePlatform"
+        },
+        {
+          "kind": "function",
+          "line": 16,
+          "name": "getModifierSymbol"
+        },
+        {
+          "kind": "function",
+          "line": 30,
+          "name": "getPlatformShortcut"
+        }
+      ]
+    },
+    "src/vite-env.d.ts": {
+      "call_name_candidates": [],
+      "imports": [
+        {
+          "line": 2,
+          "specifier": "./types/electron"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 19,
+      "mapped_at": "2026-12-16T12:15:07.220979+00:00",
+      "path": "src/vite-env.d.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "c153d40f85444d641ca18ae42337c81de89fac44468035a3b15c581c19be70d9",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "interface",
+          "line": 4,
+          "name": "Window"
+        }
+      ]
+    },
+    "tests/e2e/basic-smoke.spec.ts": {
+      "call_name_candidates": [
+        "async",
+        "beforeEach",
+        "bridge",
+        "click",
+        "conditions",
+        "describe",
+        "dev",
+        "evaluate",
+        "expect",
+        "filter",
+        "first",
+        "goto",
+        "includes",
+        "isVisible",
+        "join",
+        "locator",
+        "on",
+        "parseInt",
+        "port",
+        "push",
+        "skip",
+        "some",
+        "test",
+        "text",
+        "toBe",
+        "toHaveLength",
+        "type",
+        "waitForLoadState",
+        "waitForTimeout"
+      ],
+      "imports": [
+        {
+          "line": 22,
+          "specifier": "@playwright/test"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 117,
+      "mapped_at": "2026-12-16T12:15:07.223224+00:00",
+      "path": "tests/e2e/basic-smoke.spec.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "adadf411e66ed3745f8e9d5e5d5d379009b4491a0d0202678ef5432c968b718e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/e2e/parity-gaps-evidence.spec.ts": {
+      "call_name_candidates": [
+        "ELECTRON_APP_PORT",
+        "async",
+        "await",
+        "beforeEach",
+        "describe",
+        "entries",
+        "evaluate",
+        "exercises",
+        "expect",
+        "getMeetingRetention",
+        "getProviderDataScopes",
+        "goto",
+        "parseInt",
+        "setMeetingRetention",
+        "setProviderDataScopes",
+        "skip",
+        "test",
+        "toBe",
+        "toContain",
+        "trip",
+        "waitForLoadState"
+      ],
+      "imports": [
+        {
+          "line": 26,
+          "specifier": "@playwright/test"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 124,
+      "mapped_at": "2026-12-16T12:15:07.225504+00:00",
+      "path": "tests/e2e/parity-gaps-evidence.spec.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "689ec0c2c13fbce589142fdc49382fb44057f0209433d4142dfdbdeb9d2b5fe0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/code-review/debug_api_contract.xml": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 19,
+      "mapped_at": "2026-12-16T12:15:07.226072+00:00",
+      "path": "tests/fixtures/modes/custom/code-review/debug_api_contract.xml",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5461fb8cc7d46894cac40660383ac1a5108d57a4fbac575370f0df2fccb31922",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/code-review/debug_architecture_notes.md": {
+      "call_name_candidates": [
+        "provider"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 21,
+      "mapped_at": "2026-12-16T12:15:07.226700+00:00",
+      "path": "tests/fixtures/modes/custom/code-review/debug_architecture_notes.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "01d900e70d77bb4134b7592c1bf3cb0937dac6dd8bc6bff98ca5a6433feabf86",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/code-review/debug_code_snippet.ts": {
+      "call_name_candidates": [
+        "excerpt",
+        "generateStream",
+        "getActiveModeSystemPromptSuffix",
+        "streamChat"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 22,
+      "mapped_at": "2026-12-16T12:15:07.227336+00:00",
+      "path": "tests/fixtures/modes/custom/code-review/debug_code_snippet.ts",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "7de5631f19bf88bae96b1f8b94090c2ab16a7cc3bbd273dd0f8f5f1d38cadbe3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "class",
+          "line": 3,
+          "name": "WhatToAnswerLLM"
+        }
+      ]
+    },
+    "tests/fixtures/modes/custom/code-review/debug_error_log.txt": {
+      "call_name_candidates": [
+        "assemble",
+        "generateStream",
+        "handleQuestion",
+        "processTicksAndRejections"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 10,
+      "mapped_at": "2026-12-16T12:15:07.227748+00:00",
+      "path": "tests/fixtures/modes/custom/code-review/debug_error_log.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8982fbbce5e14c9f659b4d8beec4b683e0ab0d92505327c2f6c0b183b6395498",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/code-review/debug_test_results.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 17,
+      "mapped_at": "2026-12-16T12:15:07.228238+00:00",
+      "path": "tests/fixtures/modes/custom/code-review/debug_test_results.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "7b6cc82f019c5a575aa00812969bdefc6dd3a8449012e1bea03ee9fdc2dacb0d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/exam-tutor/exam_answer_format.md": {
+      "call_name_candidates": [
+        "clearly",
+        "discussion",
+        "example",
+        "hypothesis",
+        "outline",
+        "steps",
+        "use"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 20,
+      "mapped_at": "2026-12-16T12:15:07.228752+00:00",
+      "path": "tests/fixtures/modes/custom/exam-tutor/exam_answer_format.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "185795e67ffd3fb7689c950a95ba48bbed3cbeebce1744b8050281a50c49b1fb",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/exam-tutor/exam_formula_sheet.txt": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 15,
+      "mapped_at": "2026-12-16T12:15:07.229182+00:00",
+      "path": "tests/fixtures/modes/custom/exam-tutor/exam_formula_sheet.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "aa91f60e68e02189caac5c913f5a0870e595656b6cd8de9e263e7c2bef5f2b81",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/exam-tutor/exam_syllabus.xml": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 12,
+      "mapped_at": "2026-12-16T12:15:07.229591+00:00",
+      "path": "tests/fixtures/modes/custom/exam-tutor/exam_syllabus.xml",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "220d526563ceb96a1df7cca2f21337d3e878d76a3ad60ab22dd286df017da01e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/exam-tutor/professor_priority_notes.md": {
+      "call_name_candidates": [
+        "ODEs",
+        "notes",
+        "theory"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 13,
+      "mapped_at": "2026-12-16T12:15:07.230031+00:00",
+      "path": "tests/fixtures/modes/custom/exam-tutor/professor_priority_notes.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "e99c39065285fa6671aaacea49c10f89e03529412b12dd878733359528d7e57a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/investor/investor_competitor_landscape.xml": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 19,
+      "mapped_at": "2026-12-16T12:15:07.230649+00:00",
+      "path": "tests/fixtures/modes/custom/investor/investor_competitor_landscape.xml",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b606b75da09751fb13b573dd6bbde552b7747fbd51aa07f43840e4b2bc48d7c2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/investor/investor_metrics.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 12,
+      "mapped_at": "2026-12-16T12:15:07.231017+00:00",
+      "path": "tests/fixtures/modes/custom/investor/investor_metrics.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "432e0a75cd513a85f3dea34da84d8d250818123b43abbb1704213900ce0c5e72",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/investor/investor_pitch_deck_notes.md": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 16,
+      "mapped_at": "2026-12-16T12:15:07.231544+00:00",
+      "path": "tests/fixtures/modes/custom/investor/investor_pitch_deck_notes.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "bdf9f27da11bf743902b9e649247f73c86f39f95c4b7154328a22655264d1a7b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/investor/investor_yc_application_draft.txt": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 13,
+      "mapped_at": "2026-12-16T12:15:07.232009+00:00",
+      "path": "tests/fixtures/modes/custom/investor/investor_yc_application_draft.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "be4644f10d271ebc90c93cf528fb276da69b2da5d83a613d402f8b56d6bf3866",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/sales-demo/demo_case_study.txt": {
+      "call_name_candidates": [
+        "Labs",
+        "outcome"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 14,
+      "mapped_at": "2026-12-16T12:15:07.232509+00:00",
+      "path": "tests/fixtures/modes/custom/sales-demo/demo_case_study.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b7410a6aa47e2470d7194c2b1e841dfb1e092ce7c222f3544d2129c5ecef8afd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/sales-demo/demo_pricing_policy.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 30,
+      "mapped_at": "2026-12-16T12:15:07.233148+00:00",
+      "path": "tests/fixtures/modes/custom/sales-demo/demo_pricing_policy.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8408f4463fbbcc9610aceeb98aa5b56e10f933a69270c37e4fd2e12b5851c9af",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/sales-demo/demo_roadmap.md": {
+      "call_name_candidates": [
+        "companion",
+        "retrieval",
+        "roadmap",
+        "toggles",
+        "tokenizer",
+        "visibility"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 24,
+      "mapped_at": "2026-12-16T12:15:07.233661+00:00",
+      "path": "tests/fixtures/modes/custom/sales-demo/demo_roadmap.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d21c70b3b172d5066a1098cdcf5ea72474d933f0af371a711373d676dfcba3e8",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/sales-demo/demo_security_faq.xml": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 15,
+      "mapped_at": "2026-12-16T12:15:07.234168+00:00",
+      "path": "tests/fixtures/modes/custom/sales-demo/demo_security_faq.xml",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d14a0c415f4638aee7f5ca3c92d30b70fa85868f78654a8beccb4f7c93a3874b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/support/support_audio_troubleshooting.txt": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 18,
+      "mapped_at": "2026-12-16T12:15:07.234637+00:00",
+      "path": "tests/fixtures/modes/custom/support/support_audio_troubleshooting.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "1f8ac1de03f4dc068a71e6119aeda55d005aaf3b4c361271c62b28bc5867db1b",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/support/support_known_issues.md": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 8,
+      "mapped_at": "2026-12-16T12:15:07.235054+00:00",
+      "path": "tests/fixtures/modes/custom/support/support_known_issues.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "0fe3644f6dae6418897c95baa394fafaf5b27f861627a1b905212d3c53f41495",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/support/support_refund_policy.xml": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 12,
+      "mapped_at": "2026-12-16T12:15:07.235490+00:00",
+      "path": "tests/fixtures/modes/custom/support/support_refund_policy.xml",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "8e0943dc27e33332185afc50c199d2e1318074d7bd815b26f2a71b0f58f08886",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/custom/support/support_response_templates.html": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 11,
+      "mapped_at": "2026-12-16T12:15:07.235928+00:00",
+      "path": "tests/fixtures/modes/custom/support/support_response_templates.html",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "80e6d040f69ec1177c061c3934e3aa183a7635ac398a9f492aaacc08ba59b9a1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/general/general_meeting_agenda.md": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 7,
+      "mapped_at": "2026-12-16T12:15:07.236204+00:00",
+      "path": "tests/fixtures/modes/general/general_meeting_agenda.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "211d5ef7d2f15637f385c706379a7ca00c5183ed5fe2c07b3dcc7be785692385",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/general/general_onboarding_checklist.txt": {
+      "call_name_candidates": [
+        "Intelligence",
+        "key"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 8,
+      "mapped_at": "2026-12-16T12:15:07.236531+00:00",
+      "path": "tests/fixtures/modes/general/general_onboarding_checklist.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "43fe5b2a9125df0363d2f9ffda68cc644594e943e754f780081f13ca503ff3ac",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/general/general_project_brief.html": {
+      "call_name_candidates": [
+        "deployment"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 12,
+      "mapped_at": "2026-12-16T12:15:07.236878+00:00",
+      "path": "tests/fixtures/modes/general/general_project_brief.html",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "59628409e0bfb2d167820ffe85b0f3158a7c46c0d23a18a0a65069000d83a7b0",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/general/general_roadmap.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 10,
+      "mapped_at": "2026-12-16T12:15:07.237223+00:00",
+      "path": "tests/fixtures/modes/general/general_roadmap.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "4c85729ae95e944f323fc8af621e0a722c07e73ede8e637d960408a16dff7685",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/lecture/lecture_formula_sheet.html": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 7,
+      "mapped_at": "2026-12-16T12:15:07.237492+00:00",
+      "path": "tests/fixtures/modes/lecture/lecture_formula_sheet.html",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "3c348acc1472398d4bc980956554f58b1c172a9aac57c52e791e8e2efd2ff0d6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/lecture/lecture_notes_greens_function.txt": {
+      "call_name_candidates": [
+        "G",
+        "LG",
+        "delta",
+        "f",
+        "u"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 9,
+      "mapped_at": "2026-12-16T12:15:07.237820+00:00",
+      "path": "tests/fixtures/modes/lecture/lecture_notes_greens_function.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ce7caa2b1128c5df3a5475be232ba6094e0d310190ea8a08ffeb6c9c98ff8428",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/lecture/lecture_pde_syllabus.md": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 11,
+      "mapped_at": "2026-12-16T12:15:07.238154+00:00",
+      "path": "tests/fixtures/modes/lecture/lecture_pde_syllabus.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "bf23a5984b220c0f8e18f28be516d7a15f7941744b30060de5cb00885584cde2",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/lecture/lecture_topic_priority.xml": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 7,
+      "mapped_at": "2026-12-16T12:15:07.238431+00:00",
+      "path": "tests/fixtures/modes/lecture/lecture_topic_priority.xml",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "898b78d8389713c73cf5d5c64034d25e0af4ad59d043bfeaac9f225098be65d4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/looking-for-work/lfw_interview_prep_notes.txt": {
+      "call_name_candidates": [
+        "comparison",
+        "scope"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 5,
+      "mapped_at": "2026-12-16T12:15:07.238708+00:00",
+      "path": "tests/fixtures/modes/looking-for-work/lfw_interview_prep_notes.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a6603553ce737b0e07e9cb93f17a58443af8213b5f4466fa7096c99e0d8c694e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/looking-for-work/lfw_jd.md": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 7,
+      "mapped_at": "2026-12-16T12:15:07.238993+00:00",
+      "path": "tests/fixtures/modes/looking-for-work/lfw_jd.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b651c535728ff5aeac66812e770120b15b498a0e9ef77886038705cb683867d1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/looking-for-work/lfw_negotiation_context.xml": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 7,
+      "mapped_at": "2026-12-16T12:15:07.239283+00:00",
+      "path": "tests/fixtures/modes/looking-for-work/lfw_negotiation_context.xml",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "6bc927709f885e462d2f2d74393f0151f2c20b28524656320c3664fcca247635",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/looking-for-work/lfw_resume.txt": {
+      "call_name_candidates": [
+        "Kinsman",
+        "Natively",
+        "PriceX",
+        "Science"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 15,
+      "mapped_at": "2026-12-16T12:15:07.239690+00:00",
+      "path": "tests/fixtures/modes/looking-for-work/lfw_resume.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "d8b5083e30a551006f7c2ac7de5dc87486a4fc2a0f819cc04ca27085dbcab137",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/looking-for-work/lfw_star_stories.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 16,
+      "mapped_at": "2026-12-16T12:15:07.240138+00:00",
+      "path": "tests/fixtures/modes/looking-for-work/lfw_star_stories.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "669b615fa369228d9f971dc7f4c7f66d039e1d8ac0157c7b5d8b7f2c0a37639e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/negotiation/neg_refund_policy.html": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 10,
+      "mapped_at": "2026-12-16T12:15:07.240449+00:00",
+      "path": "tests/fixtures/modes/negotiation/neg_refund_policy.html",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "f8f7823c542848b82793f7a3191ec26e0528189f93bf5e1df02e4dea5ef3db83",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/negotiation/neg_saas_discount_policy.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 6,
+      "mapped_at": "2026-12-16T12:15:07.240682+00:00",
+      "path": "tests/fixtures/modes/negotiation/neg_saas_discount_policy.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "698795b84f0a70d53e7a21df05ec33029c7ab88d250307d99ffa089f1d64339f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/negotiation/neg_salary_plan.md": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 7,
+      "mapped_at": "2026-12-16T12:15:07.240960+00:00",
+      "path": "tests/fixtures/modes/negotiation/neg_salary_plan.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "90ee97faa1229590f48a15ffc38acc613b3fe62536ad3407f7c6d1ca8e177dda",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/negotiation/neg_statement_of_work.txt": {
+      "call_name_candidates": [
+        "architecture",
+        "documentation",
+        "integration"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 11,
+      "mapped_at": "2026-12-16T12:15:07.241281+00:00",
+      "path": "tests/fixtures/modes/negotiation/neg_statement_of_work.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "15eda4da411fbfa1a782b27a8e5b18024473409f49a88ec343a5f307c3f65c17",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/recruiting/recruiting_ats_export.xml": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 10,
+      "mapped_at": "2026-12-16T12:15:07.241584+00:00",
+      "path": "tests/fixtures/modes/recruiting/recruiting_ats_export.xml",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b3b30022105075ee8aafa9c52b5ae0934957b41f0fd9badce9215f5cef8661d1",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/recruiting/recruiting_backend_jd.md": {
+      "call_name_candidates": [
+        "pipeline",
+        "response",
+        "store"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 13,
+      "mapped_at": "2026-12-16T12:15:07.241945+00:00",
+      "path": "tests/fixtures/modes/recruiting/recruiting_backend_jd.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "ae3641f4f8e125f02ca330cbee51e08d5faa390dd74db822a41b5319a75ec194",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/recruiting/recruiting_compensation_policy.txt": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 7,
+      "mapped_at": "2026-12-16T12:15:07.242226+00:00",
+      "path": "tests/fixtures/modes/recruiting/recruiting_compensation_policy.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "5052ccad2570bed15e26f7fcd47e7471dc0beab4c50e0705f454301be179ba02",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/recruiting/recruiting_hiring_policy.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 6,
+      "mapped_at": "2026-12-16T12:15:07.242477+00:00",
+      "path": "tests/fixtures/modes/recruiting/recruiting_hiring_policy.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "0c45d1242f65b85ced8c4abac9e8e106412a855011e5348395dbfaf7273e4df3",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/sales/sales_competitor_battlecard.md": {
+      "call_name_candidates": [
+        "intelligence",
+        "workflows"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 14,
+      "mapped_at": "2026-12-16T12:15:07.242835+00:00",
+      "path": "tests/fixtures/modes/sales/sales_competitor_battlecard.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "3214e0e84b6a0a0808fb278ec87905a8ac907d730f851b58ed601d8d37e91cdf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/sales/sales_playbook.txt": {
+      "call_name_candidates": [
+        "ROI",
+        "step"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 13,
+      "mapped_at": "2026-12-16T12:15:07.243246+00:00",
+      "path": "tests/fixtures/modes/sales/sales_playbook.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "81c256c7ffee9d0e6a696ac17bcd5e814488773ac4b39e7093ac3e9197bb5a1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/sales/sales_pricing_policy.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 11,
+      "mapped_at": "2026-12-16T12:15:07.243571+00:00",
+      "path": "tests/fixtures/modes/sales/sales_pricing_policy.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "227b01604a557ecbcc9f92c10d1c6f404cb3dd731be827dc2bacacd46098d97a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/sales/sales_security_faq.html": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 12,
+      "mapped_at": "2026-12-16T12:15:07.243929+00:00",
+      "path": "tests/fixtures/modes/sales/sales_security_faq.html",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "10ea9c20533d8f855c612a4a6531212d4a40003995dc6e85c21cbf804b51569d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/team-meet/team_meet_design_spec.html": {
+      "call_name_candidates": [
+        "Chroma",
+        "pgvector"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 10,
+      "mapped_at": "2026-12-16T12:15:07.244270+00:00",
+      "path": "tests/fixtures/modes/team-meet/team_meet_design_spec.html",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b582d676b2abb276629af67187509879cc4dd7ed495b480f45d50ef825536273",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/team-meet/team_meet_incident_postmortem.txt": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 11,
+      "mapped_at": "2026-12-16T12:15:07.244624+00:00",
+      "path": "tests/fixtures/modes/team-meet/team_meet_incident_postmortem.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "6498bbd68508368059ede60e7020ab43dada34403d973a1efb2e53d6aec0c1bf",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/team-meet/team_meet_launch_checklist.md": {
+      "call_name_candidates": [
+        "dashboards",
+        "drill",
+        "email",
+        "review"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 9,
+      "mapped_at": "2026-12-16T12:15:07.244930+00:00",
+      "path": "tests/fixtures/modes/team-meet/team_meet_launch_checklist.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "a3be661de1f8eb45466320144aa3a3091886eca055d269e72b1b933956cbe7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/team-meet/team_meet_risk_register.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 7,
+      "mapped_at": "2026-12-16T12:15:07.245242+00:00",
+      "path": "tests/fixtures/modes/team-meet/team_meet_risk_register.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "3be7cca3d104b695949781cc4a7c4cac0ece087c0493d216ee5dd1e965e84870",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/technical-interview/tech_array_problem.md": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 8,
+      "mapped_at": "2026-12-16T12:15:07.245529+00:00",
+      "path": "tests/fixtures/modes/technical-interview/tech_array_problem.md",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "2735a31104fe445f684b66f7939a5aa31f96f37f02317acee57c5e855d3ef1b6",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/technical-interview/tech_complexity_cheatsheet.json": {
+      "call_name_candidates": [
+        "O"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 6,
+      "mapped_at": "2026-12-16T12:15:07.245794+00:00",
+      "path": "tests/fixtures/modes/technical-interview/tech_complexity_cheatsheet.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "91424d52dec8f13b2e69bbb406bf620f450b5029e6750e7e2dc1d171bfeda89a",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/technical-interview/tech_error_log.txt": {
+      "call_name_candidates": [
+        "processAndSaveMeeting",
+        "stopMeeting"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 5,
+      "mapped_at": "2026-12-16T12:15:07.246040+00:00",
+      "path": "tests/fixtures/modes/technical-interview/tech_error_log.txt",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "b025d99203b0db13e7f6b28d95242d5401c34e674d1194493f262417a10a300e",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/technical-interview/tech_interviewer_preferences.xml": {
+      "call_name_candidates": [
+        "O"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 6,
+      "mapped_at": "2026-12-16T12:15:07.246320+00:00",
+      "path": "tests/fixtures/modes/technical-interview/tech_interviewer_preferences.xml",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "1201af4b79b0b340bbcf5f12afe93688d491454bce90f2e5b651aee92709195d",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/modes/technical-interview/tech_system_design_notes.html": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 10,
+      "mapped_at": "2026-12-16T12:15:07.246629+00:00",
+      "path": "tests/fixtures/modes/technical-interview/tech_system_design_notes.html",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "7b272148274c1062c18a6cf7368d97443b0fece60d46b60a76dea14787b2e860",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tests/fixtures/screen/generateOcrFixtures.mjs": {
+      "call_name_candidates": [
+        "directly",
+        "dirname",
+        "ensureFixtures",
+        "enumerate",
+        "error",
+        "existsSync",
+        "exit",
+        "expectedWords",
+        "fileURLToPath",
+        "from",
+        "handleSubmit",
+        "join",
+        "log",
+        "map",
+        "mkdirSync",
+        "png",
+        "push",
+        "renderFixture",
+        "replace",
+        "sharp",
+        "statSync",
+        "svgFor",
+        "then",
+        "toFile",
+        "two_sum"
+      ],
+      "imports": [
+        {
+          "line": 10,
+          "specifier": "node:fs"
+        },
+        {
+          "line": 11,
+          "specifier": "node:path"
+        },
+        {
+          "line": 12,
+          "specifier": "node:url"
+        },
+        {
+          "line": 13,
+          "specifier": "sharp"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 139,
+      "mapped_at": "2026-12-16T12:15:07.248880+00:00",
+      "path": "tests/fixtures/screen/generateOcrFixtures.mjs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem",
+        "path_handling"
+      ],
+      "sha256": "a2f3f0b86b9fc6c8b59885989135890b343d6a42fe91a1644438e61124cdf191",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 81,
+          "name": "svgFor"
+        },
+        {
+          "kind": "function",
+          "line": 105,
+          "name": "renderFixture"
+        },
+        {
+          "kind": "function",
+          "line": 114,
+          "name": "ensureFixtures"
+        }
+      ]
+    },
+    "tests/utils/createModeTestFixtures.mjs": {
+      "call_name_candidates": [
+        "addNoteSection",
+        "addReferenceFile",
+        "calls",
+        "createMode",
+        "deleteAllNoteSections",
+        "deleteMode",
+        "deleteNoteSection",
+        "deleteReferenceFile",
+        "filter",
+        "find",
+        "getActiveMode",
+        "getInstance",
+        "getModes",
+        "getNoteSections",
+        "getReferenceFiles",
+        "installModesManager",
+        "makeMockDb",
+        "makeRow",
+        "map",
+        "now",
+        "push",
+        "random",
+        "rowToFile",
+        "rowToMode",
+        "setActiveMode",
+        "slice",
+        "toString",
+        "updateMode",
+        "updateNoteSection"
+      ],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 119,
+      "mapped_at": "2026-12-16T12:15:07.250996+00:00",
+      "path": "tests/utils/createModeTestFixtures.mjs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "7090abeae73a3fc30e8334a30ca4626b6089fe3a23530a90574cac51a1a4e6a8",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 11,
+          "name": "makeRow"
+        },
+        {
+          "kind": "function",
+          "line": 15,
+          "name": "makeMockDb"
+        },
+        {
+          "kind": "function",
+          "line": 75,
+          "name": "installModesManager"
+        },
+        {
+          "kind": "function",
+          "line": 100,
+          "name": "rowToMode"
+        },
+        {
+          "kind": "function",
+          "line": 111,
+          "name": "rowToFile"
+        }
+      ]
+    },
+    "tests/utils/internetFixtureCollector.mjs": {
+      "call_name_candidates": [
+        "Set",
+        "URL",
+        "arrayBuffer",
+        "collectFixture",
+        "dirname",
+        "existsSync",
+        "extensions",
+        "extname",
+        "fetch",
+        "fileURLToPath",
+        "from",
+        "get",
+        "has",
+        "hosts",
+        "join",
+        "mkdirSync",
+        "replace",
+        "resolve",
+        "sanitize",
+        "slice",
+        "stringify",
+        "toISOString",
+        "toLowerCase",
+        "warn",
+        "writeFallback",
+        "writeFileSync"
+      ],
+      "imports": [
+        {
+          "line": 15,
+          "specifier": "node:fs"
+        },
+        {
+          "line": 16,
+          "specifier": "node:path"
+        },
+        {
+          "line": 17,
+          "specifier": "node:url"
+        },
+        {
+          "line": 18,
+          "specifier": "node:url"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 96,
+      "mapped_at": "2026-12-16T12:15:07.252704+00:00",
+      "path": "tests/utils/internetFixtureCollector.mjs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem",
+        "path_handling",
+        "network"
+      ],
+      "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 32,
+          "name": "sanitize"
+        },
+        {
+          "kind": "function",
+          "line": 41,
+          "name": "collectFixture"
+        },
+        {
+          "kind": "function",
+          "line": 87,
+          "name": "writeFallback"
+        }
+      ]
+    },
+    "tests/utils/profileIntelligenceSeeder.mjs": {
+      "call_name_candidates": [
+        "KnowledgeOrchestrator",
+        "buildGeneralFounderContext",
+        "buildLectureContext",
+        "buildLookingForWorkContext",
+        "buildNegotiationOverlayContext",
+        "buildRecruitingScreenContext",
+        "buildSalesNegotiationContext",
+        "buildTeamMeetContext",
+        "buildTechnicalInterviewContext",
+        "dirname",
+        "fileURLToPath",
+        "join",
+        "profile",
+        "read",
+        "readFileSync",
+        "resolve",
+        "role",
+        "screen"
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "specifier": "node:fs"
+        },
+        {
+          "line": 9,
+          "specifier": "node:path"
+        },
+        {
+          "line": 10,
+          "specifier": "node:url"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 92,
+      "mapped_at": "2026-12-16T12:15:07.254176+00:00",
+      "path": "tests/utils/profileIntelligenceSeeder.mjs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem",
+        "path_handling"
+      ],
+      "sha256": "69ceb680410a91113f49f96a7be44be442860c62c2bd3abded8f5753f75284d5",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 15,
+          "name": "read"
+        },
+        {
+          "kind": "function",
+          "line": 23,
+          "name": "buildLookingForWorkContext"
+        },
+        {
+          "kind": "function",
+          "line": 38,
+          "name": "buildSalesNegotiationContext"
+        },
+        {
+          "kind": "function",
+          "line": 46,
+          "name": "buildRecruitingScreenContext"
+        },
+        {
+          "kind": "function",
+          "line": 54,
+          "name": "buildLectureContext"
+        },
+        {
+          "kind": "function",
+          "line": 62,
+          "name": "buildTechnicalInterviewContext"
+        },
+        {
+          "kind": "function",
+          "line": 70,
+          "name": "buildTeamMeetContext"
+        },
+        {
+          "kind": "function",
+          "line": 78,
+          "name": "buildGeneralFounderContext"
+        },
+        {
+          "kind": "function",
+          "line": 86,
+          "name": "buildNegotiationOverlayContext"
+        }
+      ]
+    },
+    "tests/utils/referenceFileFactory.mjs": {
+      "call_name_candidates": [
+        "O",
+        "addReferenceFile",
+        "appears",
+        "dirname",
+        "entries",
+        "existsSync",
+        "fileURLToPath",
+        "filter",
+        "foreignSentinels",
+        "join",
+        "loadReferenceFiles",
+        "maliciousInjectionFile",
+        "map",
+        "push",
+        "readFileSync",
+        "readdirSync",
+        "resolve",
+        "sort",
+        "startsWith",
+        "values"
+      ],
+      "imports": [
+        {
+          "line": 9,
+          "specifier": "node:fs"
+        },
+        {
+          "line": 10,
+          "specifier": "node:path"
+        },
+        {
+          "line": 11,
+          "specifier": "node:url"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 133,
+      "mapped_at": "2026-12-16T12:15:07.256445+00:00",
+      "path": "tests/utils/referenceFileFactory.mjs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [
+        "filesystem",
+        "path_handling"
+      ],
+      "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 85,
+          "name": "loadReferenceFiles"
+        },
+        {
+          "kind": "function",
+          "line": 104,
+          "name": "foreignSentinels"
+        },
+        {
+          "kind": "function",
+          "line": 123,
+          "name": "maliciousInjectionFile"
+        }
+      ]
+    },
+    "tests/utils/scenarioRunner.mjs": {
+      "call_name_candidates": [
+        "ModeContextRetriever",
+        "asReferenceFiles",
+        "environment",
+        "makeMode",
+        "map",
+        "retrieve",
+        "retriever",
+        "runScenario"
+      ],
+      "imports": [
+        {
+          "line": 14,
+          "specifier": "../../dist-electron/electron/services/ModeContextRetriever.js"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 65,
+      "mapped_at": "2026-12-16T12:15:07.257559+00:00",
+      "path": "tests/utils/scenarioRunner.mjs",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "808d8bb3c427e49f26f3c83333d6dbd030f2c8d779745f45493e71c672a761a7",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 24,
+          "name": "runScenario"
+        },
+        {
+          "kind": "function",
+          "line": 44,
+          "name": "makeMode"
+        },
+        {
+          "kind": "function",
+          "line": 57,
+          "name": "asReferenceFiles"
+        }
+      ]
+    },
+    "tsconfig.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 25,
+      "mapped_at": "2026-12-16T12:15:07.258048+00:00",
+      "path": "tsconfig.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "bef975f73b75794c048fe0a70b07a8c5ca3968e8447d6643803c70dec5cfaa1f",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "tsconfig.node.json": {
+      "call_name_candidates": [],
+      "imports": [],
+      "ipc_references": [],
+      "line_count": 12,
+      "mapped_at": "2026-12-16T12:15:07.258319+00:00",
+      "path": "tsconfig.node.json",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "3164581c9d2b11472dbd38ec1731974a412f47ace568053a0cdbb080f67261ab",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": []
+    },
+    "worker-script/node/index.js": {
+      "call_name_candidates": [
+        "async",
+        "on",
+        "postMessage",
+        "processTask",
+        "stringify"
+      ],
+      "imports": [
+        {
+          "line": 1,
+          "specifier": "worker_threads"
+        }
+      ],
+      "ipc_references": [],
+      "line_count": 49,
+      "mapped_at": "2026-12-16T12:15:07.259157+00:00",
+      "path": "worker-script/node/index.js",
+      "scanner_version": 1,
+      "sensitive_api_markers": [],
+      "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd",
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "MAPPED",
+      "symbols": [
+        {
+          "kind": "function",
+          "line": 28,
+          "name": "processTask"
         }
       ]
     }
