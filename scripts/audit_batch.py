@@ -67,19 +67,50 @@ def scan_file(path: Path, rel: str, raw: bytes, digest: str, commit: str):
 
 def write_tracker(files, records, commit, state, findings):
     counts = {}
+    # Preserve completed file-review evidence across every inventory batch.
+    # The evidence is valid only for the exact approved source commit and
+    # current file SHA-256; changed files are deliberately returned to review.
+    existing_audit = {}
+    if MANIFEST.is_file():
+        with MANIFEST.open(newline="", encoding="utf-8") as previous:
+            for old_row in csv.DictReader(previous):
+                rel = old_row.get("path", "")
+                if rel:
+                    existing_audit[rel] = old_row
+
+    disposition_counts = {}
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     with MANIFEST.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
-        writer.writerow(["source_commit", "path", "sha256", "bytes", "lines", "status", "reviewed_at", "notes"])
+        writer.writerow([
+            "source_commit", "path", "sha256", "bytes", "lines", "status", "reviewed_at", "notes",
+            "audit_disposition", "audit_evidence", "audit_reason", "audit_reviewer",
+            "audit_reviewed_at", "audit_source_commit", "audit_sha256"
+        ])
         for p in files:
             rel = p.relative_to(SOURCE).as_posix()
             rec = records.get(rel, {})
             status = rec.get("status", "NOT_STARTED")
             counts[status] = counts.get(status, 0) + 1
+            prior = existing_audit.get(rel, {})
+            digest = rec.get("sha256", "")
+            evidence_is_current = (
+                prior.get("audit_source_commit") == commit
+                and prior.get("audit_sha256") == digest
+                and bool(prior.get("audit_disposition"))
+                and bool(prior.get("audit_evidence"))
+            )
+            audit = prior if evidence_is_current else {}
+            disposition = audit.get("audit_disposition", "")
+            if disposition:
+                disposition_counts[disposition] = disposition_counts.get(disposition, 0) + 1
             writer.writerow([
-                commit, rel, rec.get("sha256", ""), rec.get("bytes", ""),
+                commit, rel, digest, rec.get("bytes", ""),
                 rec.get("lines", ""), status, rec.get("reviewed_at", ""),
-                "; ".join(rec.get("notes", []))
+                "; ".join(rec.get("notes", [])),
+                disposition, audit.get("audit_evidence", ""), audit.get("audit_reason", ""),
+                audit.get("audit_reviewer", ""), audit.get("audit_reviewed_at", ""),
+                audit.get("audit_source_commit", ""), audit.get("audit_sha256", "")
             ])
 
     static_count = counts.get("STATIC_REVIEWED", 0)
@@ -101,7 +132,11 @@ def write_tracker(files, records, commit, state, findings):
         f"- Last batch: {state.get('last_batch_start')}–{state.get('last_batch_end')}",
         f"- Last run (UTC): {state.get('last_run_at')}",
         f"- Inventory cycle complete: {state.get('inventory_complete')}",
-        f"- Heuristic indicators: {len(findings.get('items', []))}", "",
+        f"- Heuristic indicators: {len(findings.get('items', []))}",
+        f"- Evidence-backed file dispositions: {sum(disposition_counts.values())}",
+        f"- AI-reviewed files: {disposition_counts.get('AI_REVIEWED', 0)}",
+        f"- Human-reviewed files: {disposition_counts.get('HUMAN_REVIEWED', 0)}",
+        f"- Format-reviewed files: {disposition_counts.get('FORMAT_REVIEWED', 0)}", "",
         "## Status counts", ""
     ]
     lines.extend([f"- {k}: {v}" for k, v in sorted(counts.items())])
