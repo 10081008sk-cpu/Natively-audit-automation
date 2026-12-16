@@ -1,11 +1,11 @@
 {
-  "ai_reviewed_files": 153,
+  "ai_reviewed_files": 165,
   "architecture_evidence_complete": true,
   "architecture_mapped_files": 869,
   "architecture_pending_files": 0,
   "baseline_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
   "baseline_inventory_count": 2922,
-  "blocker_count": 5550,
+  "blocker_count": 5526,
   "blockers": [
     "Missing acceptable audit disposition: .env.example",
     "Missing review evidence reference: .env.example",
@@ -143,10 +143,6 @@
     "Missing review evidence reference: docs/testing/SETUP_ONBOARDING_DIAGNOSTICS_RESULTS.md",
     "Missing acceptable audit disposition: docs/testing/TECHNICAL_INTERVIEW_DIRECT_VISION_RESULTS.md",
     "Missing review evidence reference: docs/testing/TECHNICAL_INTERVIEW_DIRECT_VISION_RESULTS.md",
-    "Missing acceptable audit disposition: electron/LLMHelper.ts",
-    "Missing review evidence reference: electron/LLMHelper.ts",
-    "Missing acceptable audit disposition: electron/LLMHelper.ts.orig",
-    "Missing review evidence reference: electron/LLMHelper.ts.orig",
     "Missing acceptable audit disposition: electron/SessionTracker.ts",
     "Missing review evidence reference: electron/SessionTracker.ts",
     "Missing acceptable audit disposition: electron/SettingsWindowHelper.ts",
@@ -163,10 +159,6 @@
     "Missing review evidence reference: electron/WindowHelper.ts.bak",
     "Missing acceptable audit disposition: electron/WindowManager.ts",
     "Missing review evidence reference: electron/WindowManager.ts",
-    "Missing acceptable audit disposition: electron/ipcHandlers.ts",
-    "Missing review evidence reference: electron/ipcHandlers.ts",
-    "Missing acceptable audit disposition: electron/llm/prompts.ts",
-    "Missing review evidence reference: electron/llm/prompts.ts",
     "Missing acceptable audit disposition: electron/services/CalendarManager.ts",
     "Missing review evidence reference: electron/services/CalendarManager.ts",
     "Missing acceptable audit disposition: electron/services/CodexCliService.ts",
@@ -201,22 +193,6 @@
     "Missing review evidence reference: electron/services/SettingsManager.ts",
     "Missing acceptable audit disposition: electron/services/StealthKeyboardManager.ts",
     "Missing review evidence reference: electron/services/StealthKeyboardManager.ts",
-    "Missing acceptable audit disposition: electron/services/__tests__/ModePersonaScenarios.test.mjs",
-    "Missing review evidence reference: electron/services/__tests__/ModePersonaScenarios.test.mjs",
-    "Missing acceptable audit disposition: electron/services/__tests__/ModeRagFallbackTelemetry.test.mjs",
-    "Missing review evidence reference: electron/services/__tests__/ModeRagFallbackTelemetry.test.mjs",
-    "Missing acceptable audit disposition: electron/services/__tests__/ModeReferenceFormats.test.mjs",
-    "Missing review evidence reference: electron/services/__tests__/ModeReferenceFormats.test.mjs",
-    "Missing acceptable audit disposition: electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
-    "Missing review evidence reference: electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
-    "Missing acceptable audit disposition: electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
-    "Missing review evidence reference: electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
-    "Missing acceptable audit disposition: electron/services/__tests__/ModeUploadHardening.test.mjs",
-    "Missing review evidence reference: electron/services/__tests__/ModeUploadHardening.test.mjs",
-    "Missing acceptable audit disposition: electron/services/__tests__/ModesManager.test.mjs",
-    "Missing review evidence reference: electron/services/__tests__/ModesManager.test.mjs",
-    "Missing acceptable audit disposition: electron/services/__tests__/NativelyApiE2E.test.mjs",
-    "Missing review evidence reference: electron/services/__tests__/NativelyApiE2E.test.mjs",
     "Missing acceptable audit disposition: electron/services/__tests__/OcrRealFixtures.test.mjs",
     "Missing review evidence reference: electron/services/__tests__/OcrRealFixtures.test.mjs",
     "Missing acceptable audit disposition: electron/services/__tests__/PostCallSummarySafety.test.mjs",
@@ -5559,13 +5535,115 @@
     "Missing evidence-backed review-area sign-off: regression_validation"
   ],
   "excluded_files": 0,
-  "file_dispositions_complete": 153,
+  "file_dispositions_complete": 165,
   "format_reviewed_files": 0,
-  "generated_at_utc": "2026-12-16T21:09:27.917680+00:00",
+  "generated_at_utc": "2026-12-16T21:20:46.629767+00:00",
   "human_reviewed_files": 0,
   "live_hashes_verified": 2922,
   "manifest_path_count": 2922,
   "required_review_areas": 12,
+  "review_area_file_coverage": {
+    "areas_signed_off": 0,
+    "areas_with_complete_candidate_file_evidence": 0,
+    "per_area": {
+      "audio_stt_models_native_binaries": {
+        "candidate_file_count": 2286,
+        "coverage_percent": 2.06,
+        "evidence_backed_file_count": 47,
+        "pending_file_count": 2239,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "authentication_licensing_entitlements": {
+        "candidate_file_count": 5,
+        "coverage_percent": 20.0,
+        "evidence_backed_file_count": 1,
+        "pending_file_count": 4,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "build_test_packaging_release": {
+        "candidate_file_count": 2173,
+        "coverage_percent": 0.05,
+        "evidence_backed_file_count": 1,
+        "pending_file_count": 2172,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "cross_file_architecture_call_graph": {
+        "candidate_file_count": 324,
+        "coverage_percent": 37.65,
+        "evidence_backed_file_count": 122,
+        "pending_file_count": 202,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "dependencies_supply_chain": {
+        "candidate_file_count": 9,
+        "coverage_percent": 0.0,
+        "evidence_backed_file_count": 0,
+        "pending_file_count": 9,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "electron_main_preload_browserwindow": {
+        "candidate_file_count": 1650,
+        "coverage_percent": 1.03,
+        "evidence_backed_file_count": 17,
+        "pending_file_count": 1633,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "filesystem_path_symlink_deletion": {
+        "candidate_file_count": 24,
+        "coverage_percent": 12.5,
+        "evidence_backed_file_count": 3,
+        "pending_file_count": 21,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "ipc_authorization_validation": {
+        "candidate_file_count": 19,
+        "coverage_percent": 78.95,
+        "evidence_backed_file_count": 15,
+        "pending_file_count": 4,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "network_provider_ssrf_tls_secrets": {
+        "candidate_file_count": 231,
+        "coverage_percent": 18.61,
+        "evidence_backed_file_count": 43,
+        "pending_file_count": 188,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "privacy_data_retention_logging": {
+        "candidate_file_count": 41,
+        "coverage_percent": 17.07,
+        "evidence_backed_file_count": 7,
+        "pending_file_count": 34,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "process_execution_command_injection": {
+        "candidate_file_count": 2212,
+        "coverage_percent": 0.41,
+        "evidence_backed_file_count": 9,
+        "pending_file_count": 2203,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      },
+      "regression_validation": {
+        "candidate_file_count": 167,
+        "coverage_percent": 25.15,
+        "evidence_backed_file_count": 42,
+        "pending_file_count": 125,
+        "ready_for_area_assessment": false,
+        "signed_off": false
+      }
+    }
+  },
   "signed_review_areas": 0,
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
   "status": "BLOCKED",

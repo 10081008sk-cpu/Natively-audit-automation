@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 153,
-  "evidence_backed_file_reviews": 153,
-  "gemini_semantic_reviews": 151,
-  "generated_at_utc": "2026-12-16T21:09:26.527452+00:00",
+  "ai_file_reviews": 165,
+  "evidence_backed_file_reviews": 165,
+  "gemini_semantic_reviews": 163,
+  "generated_at_utc": "2026-12-16T21:20:45.018095+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -322,6 +322,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/ipcHandlers.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/live-interview/AudioPipeline.ts",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -514,6 +520,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/llm/prompts.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/llm/ProviderRouter.ts",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -563,6 +575,18 @@
     {
       "disposition": "AI_REVIEWED",
       "path": "electron/llm/WhatToAnswerLLM.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/LLMHelper.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/LLMHelper.ts.orig",
       "reason": "evidence and source identity verified",
       "valid": true
     },
@@ -925,9 +949,57 @@
       "path": "electron/services/__tests__/ModeLongSession.test.mjs",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeRagFallbackTelemetry.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModesManager.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ModeUploadHardening.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/NativelyApiE2E.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 151,
+  "semantic_state_completed": 163,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

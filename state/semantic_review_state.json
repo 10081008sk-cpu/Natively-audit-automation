@@ -9,6 +9,8 @@
     "electron/IntelligenceEngine.ts",
     "electron/IntelligenceManager.ts",
     "electron/IntentClassifier.ts",
+    "electron/LLMHelper.ts",
+    "electron/LLMHelper.ts.orig",
     "electron/MeetingPersistence.ts",
     "electron/ModelSelectorWindowHelper.ts",
     "electron/NativePipelineManager.ts",
@@ -59,6 +61,7 @@
     "electron/db/DatabaseManager.ts",
     "electron/db/seedDemo.ts",
     "electron/db/test-db.ts",
+    "electron/ipcHandlers.ts",
     "electron/live-interview/AudioPipeline.ts",
     "electron/live-interview/CodeExecutor.ts",
     "electron/live-interview/ComplexityAnalyzer.ts",
@@ -97,6 +100,7 @@
     "electron/llm/index.ts",
     "electron/llm/modelCapabilities.ts",
     "electron/llm/postProcessor.ts",
+    "electron/llm/prompts.ts",
     "electron/llm/tinyPrompts.ts",
     "electron/llm/transcriptCleaner.ts",
     "electron/llm/types.ts",
@@ -152,7 +156,15 @@
     "electron/services/__tests__/ModeContextRetriever.test.mjs",
     "electron/services/__tests__/ModeFixtureIntegrity.test.mjs",
     "electron/services/__tests__/ModeHybridRetriever.test.mjs",
-    "electron/services/__tests__/ModeLongSession.test.mjs"
+    "electron/services/__tests__/ModeLongSession.test.mjs",
+    "electron/services/__tests__/ModePersonaScenarios.test.mjs",
+    "electron/services/__tests__/ModeRagFallbackTelemetry.test.mjs",
+    "electron/services/__tests__/ModeReferenceFormats.test.mjs",
+    "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
+    "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
+    "electron/services/__tests__/ModeUploadHardening.test.mjs",
+    "electron/services/__tests__/ModesManager.test.mjs",
+    "electron/services/__tests__/NativelyApiE2E.test.mjs"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -542,11 +554,13 @@
       "completed_at": "2026-12-16T18:35:56.173940+00:00"
     },
     "electron/ipcHandlers.ts": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-16T18:45:11.273055+00:00",
-      "status": "FAILED_PERMANENT",
-      "reason": "file exceeds 90k characters; chunked review required",
-      "retry_at": null
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T21:20:44.912391+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": null,
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ipcHandlers.ts.md",
+      "completed_at": "2026-12-16T21:19:12.038240+00:00"
     },
     "electron/IntelligenceManager.ts": {
       "attempts": 1,
@@ -807,11 +821,13 @@
       "completed_at": "2026-12-16T19:22:01.446956+00:00"
     },
     "electron/llm/prompts.ts": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-16T19:25:57.615787+00:00",
-      "status": "FAILED_PERMANENT",
-      "reason": "file exceeds 90k characters; chunked review required",
-      "retry_at": null
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T21:20:44.912382+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": null,
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__prompts.ts.md",
+      "completed_at": "2026-12-16T21:18:35.030880+00:00"
     },
     "electron/llm/PlannerDecision.ts": {
       "attempts": 1,
@@ -886,11 +902,13 @@
       "completed_at": "2026-12-16T19:33:38.416865+00:00"
     },
     "electron/LLMHelper.ts": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-16T19:41:37.654705+00:00",
-      "status": "FAILED_PERMANENT",
-      "reason": "file exceeds 90k characters; chunked review required",
-      "retry_at": null
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T21:20:44.912414+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": null,
+      "evidence": "AUDIT/FILE_REVIEWS/electron__LLMHelper.ts.md",
+      "completed_at": "2026-12-16T21:20:37.371964+00:00"
     },
     "electron/llm/types.ts": {
       "attempts": 1,
@@ -925,11 +943,13 @@
       "completed_at": "2026-12-16T19:41:37.654101+00:00"
     },
     "electron/LLMHelper.ts.orig": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-16T19:44:31.216111+00:00",
-      "status": "FAILED_PERMANENT",
-      "reason": "file exceeds 90k characters; chunked review required",
-      "retry_at": null
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T21:20:44.912421+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": null,
+      "evidence": "AUDIT/FILE_REVIEWS/electron__LLMHelper.ts.orig.md",
+      "completed_at": "2026-12-16T21:20:44.911183+00:00"
     },
     "electron/logger.ts": {
       "attempts": 1,
@@ -1398,6 +1418,70 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeBleedingMatrix.test.mjs.md",
       "completed_at": "2026-12-16T21:09:26.411374+00:00"
+    },
+    "electron/services/__tests__/ModeReferenceFormats.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:20:44.912295+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeReferenceFormats.test.mjs.md",
+      "completed_at": "2026-12-16T21:16:23.861525+00:00"
+    },
+    "electron/services/__tests__/ModeRetrievalIsolation.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:20:44.912339+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeRetrievalIsolation.test.mjs.md",
+      "completed_at": "2026-12-16T21:16:24.633242+00:00"
+    },
+    "electron/services/__tests__/ModeRagFallbackTelemetry.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:20:44.912349+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeRagFallbackTelemetry.test.mjs.md",
+      "completed_at": "2026-12-16T21:16:27.721932+00:00"
+    },
+    "electron/services/__tests__/ModePersonaScenarios.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:20:44.912358+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModePersonaScenarios.test.mjs.md",
+      "completed_at": "2026-12-16T21:16:56.078100+00:00"
+    },
+    "electron/services/__tests__/ModesManager.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:20:44.912366+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModesManager.test.mjs.md",
+      "completed_at": "2026-12-16T21:18:01.534357+00:00"
+    },
+    "electron/services/__tests__/NativelyApiE2E.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:20:44.912374+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____NativelyApiE2E.test.mjs.md",
+      "completed_at": "2026-12-16T21:18:28.702111+00:00"
+    },
+    "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:20:44.912399+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeTokenizerApostrophe.test.mjs.md",
+      "completed_at": "2026-12-16T21:20:05.134306+00:00"
+    },
+    "electron/services/__tests__/ModeUploadHardening.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:20:44.912406+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeUploadHardening.test.mjs.md",
+      "completed_at": "2026-12-16T21:20:05.510889+00:00"
     }
   },
   "success_timestamps": [
@@ -1551,32 +1635,37 @@
     "2026-12-16T21:07:55.738803+00:00",
     "2026-12-16T21:08:00.524828+00:00",
     "2026-12-16T21:09:24.312972+00:00",
-    "2026-12-16T21:09:26.411374+00:00"
+    "2026-12-16T21:09:26.411374+00:00",
+    "2026-12-16T21:16:23.861525+00:00",
+    "2026-12-16T21:16:24.633242+00:00",
+    "2026-12-16T21:16:27.721932+00:00",
+    "2026-12-16T21:16:56.078100+00:00",
+    "2026-12-16T21:18:01.534357+00:00",
+    "2026-12-16T21:18:28.702111+00:00",
+    "2026-12-16T21:18:35.030880+00:00",
+    "2026-12-16T21:19:12.038240+00:00",
+    "2026-12-16T21:20:05.134306+00:00",
+    "2026-12-16T21:20:05.510889+00:00",
+    "2026-12-16T21:20:37.371964+00:00",
+    "2026-12-16T21:20:44.911183+00:00"
   ],
-  "last_run_at": "2026-12-16T21:09:26.440125+00:00",
+  "last_run_at": "2026-12-16T21:20:44.936405+00:00",
   "last_batch": [
     {
-      "path": "electron/services/__tests__/ModeHybridRetriever.test.mjs",
+      "path": "electron/services/__tests__/ModeReferenceFormats.test.mjs",
       "status": "COMPLETE",
-      "sha256": "e668fcecaf6c1b8b38b916488afe1c4cc01c1f34f28ab6c817965a334b35b0dd",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeHybridRetriever.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:07:51.448291+00:00",
+      "sha256": "c6941aad66fdd672c283d0f727df5f647eda4b1e30373792e02f64149280c8f5",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeReferenceFormats.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:16:23.861525+00:00",
       "usage": [
         {
-          "promptTokenCount": 25602,
-          "candidatesTokenCount": 522,
-          "totalTokenCount": 26124,
-          "cachedContentTokenCount": 22436,
+          "promptTokenCount": 22662,
+          "candidatesTokenCount": 580,
+          "totalTokenCount": 23242,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 25602
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 22436
+              "tokenCount": 22662
             }
           ],
           "serviceTier": "standard"
@@ -1585,27 +1674,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ModeFixtureIntegrity.test.mjs",
+      "path": "electron/services/__tests__/ModeRetrievalIsolation.test.mjs",
       "status": "COMPLETE",
-      "sha256": "c30f8eda3d9d08c17a68a8d39146629213f6e0c20bc3508dc85d47fa33fe88d2",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeFixtureIntegrity.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:07:52.708377+00:00",
+      "sha256": "cc18ddbc62ae9417508e0bf7efd4a9807f7923004804de315169e41044af5778",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeRetrievalIsolation.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:16:24.633242+00:00",
       "usage": [
         {
-          "promptTokenCount": 22115,
-          "candidatesTokenCount": 460,
-          "totalTokenCount": 22575,
-          "cachedContentTokenCount": 18345,
+          "promptTokenCount": 17300,
+          "candidatesTokenCount": 724,
+          "totalTokenCount": 18024,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 22115
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 18345
+              "tokenCount": 17300
             }
           ],
           "serviceTier": "standard"
@@ -1614,20 +1696,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/KnowledgeOrchestratorIngest.test.mjs",
+      "path": "electron/services/__tests__/ModeRagFallbackTelemetry.test.mjs",
       "status": "COMPLETE",
-      "sha256": "b695ea72c3d00c9ff92f52676f83220e6162fb81ff4b45ad4f09d7ad9f1f989d",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____KnowledgeOrchestratorIngest.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:07:52.945384+00:00",
+      "sha256": "0d2f138dd956806068bfba48543565784de28f987ca6cc4b617a7b65d420d5c0",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeRagFallbackTelemetry.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:16:27.721932+00:00",
       "usage": [
         {
-          "promptTokenCount": 25057,
-          "candidatesTokenCount": 790,
-          "totalTokenCount": 25847,
+          "promptTokenCount": 26471,
+          "candidatesTokenCount": 747,
+          "totalTokenCount": 27218,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 25057
+              "tokenCount": 26471
             }
           ],
           "serviceTier": "standard"
@@ -1636,27 +1718,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ModeLongSession.test.mjs",
+      "path": "electron/services/__tests__/ModePersonaScenarios.test.mjs",
       "status": "COMPLETE",
-      "sha256": "bf4c5987cbe3b5c8670ac0d971e96601e17779d2fb85392dc41f51370995164f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeLongSession.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:07:55.348478+00:00",
+      "sha256": "63d95537906ba3c5afcbda177eef5f958590fccea1bafc30dae1bd569c99f7ae",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModePersonaScenarios.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:16:56.078100+00:00",
       "usage": [
         {
-          "promptTokenCount": 21741,
-          "candidatesTokenCount": 894,
-          "totalTokenCount": 22635,
-          "cachedContentTokenCount": 18344,
+          "promptTokenCount": 24828,
+          "candidatesTokenCount": 640,
+          "totalTokenCount": 25468,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 21741
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 18344
+              "tokenCount": 24828
             }
           ],
           "serviceTier": "standard"
@@ -1665,27 +1740,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ModeBatchEmbedding.test.mjs",
+      "path": "electron/services/__tests__/ModesManager.test.mjs",
       "status": "COMPLETE",
-      "sha256": "985d4b5ebcf94ee6f435c68d5e5475380537a64c1435eb493fda53e91fb11e5f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeBatchEmbedding.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:07:55.738803+00:00",
+      "sha256": "42173edba0ce25e996a4801d201ebd4ed54f935ceec272450f41688f90dee280",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModesManager.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:18:01.534357+00:00",
       "usage": [
         {
-          "promptTokenCount": 30869,
-          "candidatesTokenCount": 587,
-          "totalTokenCount": 31456,
-          "cachedContentTokenCount": 28575,
+          "promptTokenCount": 30295,
+          "candidatesTokenCount": 1135,
+          "totalTokenCount": 31430,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 30869
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 28575
+              "tokenCount": 30295
             }
           ],
           "serviceTier": "standard"
@@ -1694,27 +1762,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ModeContextRetriever.test.mjs",
+      "path": "electron/services/__tests__/NativelyApiE2E.test.mjs",
       "status": "COMPLETE",
-      "sha256": "426b89f15286cbd7861a061f542836947bd3fd35dae803358d46de75f24ffaec",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeContextRetriever.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:08:00.524828+00:00",
+      "sha256": "36244a1b53271f6443aefd8023accbdbaf7681f1466bcb6bf4bc8f214d087b71",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____NativelyApiE2E.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:18:28.702111+00:00",
       "usage": [
         {
-          "promptTokenCount": 24287,
-          "candidatesTokenCount": 566,
-          "totalTokenCount": 24853,
-          "cachedContentTokenCount": 20392,
+          "promptTokenCount": 22900,
+          "candidatesTokenCount": 646,
+          "totalTokenCount": 23546,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 24287
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 20392
+              "tokenCount": 22900
             }
           ],
           "serviceTier": "standard"
@@ -1723,27 +1784,44 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ModeBleeding.test.mjs",
+      "path": "electron/llm/prompts.ts",
       "status": "COMPLETE",
-      "sha256": "a20e37f93f787dd422a4ce5cbed452566ee9b9012d31b0020c7f9ce8dbe18eb2",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeBleeding.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:09:24.312972+00:00",
+      "sha256": "f00ef6e85ce05d712fc712048f354e469a37a42703e9a7fa9179d4f6b73ad6f6",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__prompts.ts.md",
+      "reviewed_at": "2026-12-16T21:18:35.030880+00:00",
       "usage": [
         {
-          "promptTokenCount": 25910,
-          "candidatesTokenCount": 547,
-          "totalTokenCount": 26457,
-          "cachedContentTokenCount": 22437,
+          "promptTokenCount": 38759,
+          "candidatesTokenCount": 748,
+          "totalTokenCount": 39507,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 25910
+              "tokenCount": 38759
             }
           ],
-          "cacheTokensDetails": [
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 38226,
+          "candidatesTokenCount": 803,
+          "totalTokenCount": 39029,
+          "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 22437
+              "tokenCount": 38226
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 25475,
+          "candidatesTokenCount": 565,
+          "totalTokenCount": 26040,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 25475
             }
           ],
           "serviceTier": "standard"
@@ -1752,27 +1830,218 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/ModeBleedingMatrix.test.mjs",
+      "path": "electron/ipcHandlers.ts",
       "status": "COMPLETE",
-      "sha256": "b22a8bd0a2b02f0e049e798971da352574eb2ed92df62ad5c42d60c69448038a",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeBleedingMatrix.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:09:26.411374+00:00",
+      "sha256": "260cb234a9747d2f53d09827c11c87b67fb0f60df0b1fbb9042e64f478cdec17",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ipcHandlers.ts.md",
+      "reviewed_at": "2026-12-16T21:19:12.038240+00:00",
       "usage": [
         {
-          "promptTokenCount": 18160,
-          "candidatesTokenCount": 708,
-          "totalTokenCount": 18868,
-          "cachedContentTokenCount": 14254,
+          "promptTokenCount": 56184,
+          "candidatesTokenCount": 1034,
+          "totalTokenCount": 57218,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 18160
+              "tokenCount": 56184
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 56199,
+          "candidatesTokenCount": 962,
+          "totalTokenCount": 57161,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 56199
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 55962,
+          "candidatesTokenCount": 1501,
+          "totalTokenCount": 57463,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 55962
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 42893,
+          "candidatesTokenCount": 990,
+          "totalTokenCount": 43883,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 42893
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/__tests__/ModeTokenizerApostrophe.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "02803888b57d8c3f4ed7bd4390e52fe7786235dd2f6511374de8906c5e3b0bd6",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeTokenizerApostrophe.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:20:05.134306+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 19896,
+          "candidatesTokenCount": 730,
+          "totalTokenCount": 20626,
+          "cachedContentTokenCount": 16298,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 19896
             }
           ],
           "cacheTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 14254
+              "tokenCount": 16298
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/__tests__/ModeUploadHardening.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "398f88eeea4c955779bbebd23133d97e578f2df0070f3ed5a10f2689e7099635",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ModeUploadHardening.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:20:05.510889+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 25644,
+          "candidatesTokenCount": 763,
+          "totalTokenCount": 26407,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 25644
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/LLMHelper.ts",
+      "status": "COMPLETE",
+      "sha256": "51779dcbdeb1e84a650c0732a2a2d923b0bd2d4b0055169d2e72735e91b8e6b0",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__LLMHelper.ts.md",
+      "reviewed_at": "2026-12-16T21:20:37.371964+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 56470,
+          "candidatesTokenCount": 497,
+          "totalTokenCount": 56967,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 56470
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 55915,
+          "candidatesTokenCount": 972,
+          "totalTokenCount": 56887,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 55915
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 56188,
+          "candidatesTokenCount": 861,
+          "totalTokenCount": 57049,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 56188
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 43595,
+          "candidatesTokenCount": 975,
+          "totalTokenCount": 44570,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 43595
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/LLMHelper.ts.orig",
+      "status": "COMPLETE",
+      "sha256": "6a34dc0c64f4f1ef50c40c699d54142691ed2bf569d4753a2b6701087213804b",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__LLMHelper.ts.orig.md",
+      "reviewed_at": "2026-12-16T21:20:44.911183+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 32213,
+          "candidatesTokenCount": 849,
+          "totalTokenCount": 33062,
+          "cachedContentTokenCount": 28579,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 32213
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 28579
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 32357,
+          "candidatesTokenCount": 1302,
+          "totalTokenCount": 33659,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 32357
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        {
+          "promptTokenCount": 18878,
+          "candidatesTokenCount": 869,
+          "totalTokenCount": 19747,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 18878
             }
           ],
           "serviceTier": "standard"

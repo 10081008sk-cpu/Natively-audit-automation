@@ -1,0 +1,3261 @@
+{
+  "complete": false,
+  "files": {
+    "assets/model.onnx": {
+      "current_bytes": 90387606,
+      "current_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "expected_bytes": 90387606,
+      "expected_sha256": "759c3cd2b7fe7e93933ad23c4c9181b7396442a2ed746ec7c1d46192c469c46e",
+      "header_hex": "080612077079746f7263681a05322e302e313afbe88c2b0a490a0e617474656e",
+      "inspected_at": "2026-12-16T21:16:17.777781+00:00",
+      "notes": [
+        "Opaque model/compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "assets/model.onnx",
+      "sample_entropy_bits_per_byte": 5.534,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2381,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/index.win32-x64-msvc.node": {
+      "current_bytes": 3508736,
+      "current_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "expected_bytes": 3508736,
+      "expected_sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569",
+      "header_hex": "4d5a90000300000004000000ffff0000b8000000000000004000000000000000",
+      "inspected_at": "2026-12-16T21:16:17.984840+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/index.win32-x64-msvc.node",
+      "sample_entropy_bits_per_byte": 6.108,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 4714,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "PE32+ executable for MS Windows 6.00 (DLL), x86-64, 5 sections\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        },
+        "objdump_pe_headers": {
+          "available": true,
+          "exit_code": 0,
+          "output": "\n/home/runner/work/Natively-audit-automation/Natively-audit-automation/source/natively-source/Natively Source Code/native-module/index.win32-x64-msvc.node:     file format pei-x86-64\n\nCharacteristics 0x2022\n\texecutable\n\tlarge address aware\n\tDLL\n\nTime/Date\t\tMon Jun 22 13:58:27 2026\nMagic\t\t\t020b\t(PE32+)\nMajorLinkerVersion\t14\nMinorLinkerVersion\t51\nSizeOfCode\t\t0000000000221c00\nSizeOfInitializedData\t0000000000136c00\nSizeOfUninitializedData\t0000000000000000\nAddressOfEntryPoint\t0000000000215630\nBaseOfCode\t\t0000000000001000\nImageBase\t\t0000000180000000\nSectionAlignment\t00001000\nFileAlignment\t\t00000200\nMajorOSystemVersion\t6\nMinorOSystemVersion\t0\nMajorImageVersion\t0\nMinorImageVersion\t0\nMajorSubsystemVersion\t6\nMinorSubsystemVersion\t0\nWin32Version\t\t00000000\nSizeOfImage\t\t0035c000\nSizeOfHeaders\t\t00000400\nCheckSum\t\t00000000\nSubsystem\t\t00000002\t(Windows GUI)\nDllCharacteristics\t00000160\n\t\t\t\t\tHIGH_ENTROPY_VA\n\t\t\t\t\tDYNAMIC_BASE\n\t\t\t\t\tNX_COMPAT\nSizeOfStackReserve\t0000000000100000\nSizeOfStackCommit\t0000000000001000\nSizeOfHeapReserve\t0000000000100000\nSizeOfHeapCommit\t0000000000001000\nLoaderFlags\t\t00000000\nNumberOfRvaAndSizes\t00000010\n\nThe Data Directory\nEntry 0 0000000000333730 00000060 Export Directory [.edata (or where ever we found it)]\nEntry 1 0000000000333790 0000012c Import Directory [parts of .idata]\nEntry 2 0000000000000000 00000000 Resource Directory [.rsrc]\nEntry 3 0000000000338000 0001e0e4 Exception Directory [.pdata]\nEntry 4 0000000000000000 00000000 Security Directory\nEntry 5 0000000000357000 00004050 Base Relocation Directory [.reloc]\nEntry 6 00000000002c72b0 00000054 Debug Directory\nEntry 7 0000000000000000 00000000 Description Directory\nEntry 8 0000000000000000 00000000 Special Directory\nEntry 9 00000000002c7380 00000028 Thread Storage Directory [.tls]\nEntry a 00000000002c7170 00000140 Load Configuration Directory\nEntry b 0000000000000000 00000000 Bound Import Directory\nEntry c 0000000000223000 00000530 Import Address Table Directory\nEntry d 0000000000000000 00000000 Delay Import Directory\nEntry e 0000000000000000 00000000 CLR Runtime Header\nEntry f 0000000000000000 00000000 Reserved\n\nThere is an import table in .rdata at 0x180333790\n\nThe Import Tables (interpreted .rdata section contents)\n vma:            Hint    Time      Forward  DLL       First\n                 Table   Stamp     Chain    Name      Thunk\n 00333790\t00333a30 00000000 00000000 00334404 00223080\n\n\tDLL Name: api-ms-win-core-synch-l1-2-0.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223080  <none>  0000  WaitOnAddress\n\t00223088  <none>  0000  WakeByAddressAll\n\t00223090  <none>  0000  WakeByAddressSingle\n\n 003337a4\t00333b28 00000000 00000000 00334426 00223178\n\n\tDLL Name: kernel32.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223178  <none>  0000  ReadFile\n\t00223180  <none>  0000  WriteFile\n\t00223188  <none>  0000  CancelIoEx\n\t00223190  <none>  0000  CreateIoCompletionPort\n\t00223198  <none>  0000  SetHandleInformation\n\t002231a0  <none>  0000  GetQueuedCompletionStatusEx\n\t002231a8  <none>  0000  SetFileCompletionNotificationModes\n\t002231b0  <none>  0000  GetCurrentProcess\n\t002231b8  <none>  0000  IsWow64Process\n\t002231c0  <none>  0000  GetLastError\n\t002231c8  <none>  0000  GetProcAddress\n\t002231d0  <none>  0210  GetModuleHandleA\n\t002231d8  <none>  0000  PostQueuedCompletionStatus\n\t002231e0  <none>  0000  GetSystemTimeAsFileTime\n\t002231e8  <none>  0000  DisableThreadLibraryCalls\n\t002231f0  <none>  0000  SetNamedPipeHandleState\n\t002231f8  <none>  0000  GetProcessHeap\n\t00223200  <none>  0000  HeapAlloc\n\t00223208  <none>  0000  CreateFileW\n\t00223210  <none>  0000  HeapFree\n\t00223218  <none>  04a8  Sleep\n\t00223220  <none>  04a2  SetWaitableTimer\n\t00223228  <none>  00b4  CreateWaitableTimerExW\n\t00223230  <none>  019e  GetConsoleOutputCP\n\t00223238  <none>  019b  GetConsoleMode\n\t00223240  <none>  0518  WriteConsoleW\n\t00223248  <none>  02ff  InitializeSListHead\n\t00223250  <none>  037c  MultiByteToWideChar\n\t00223258  <none>  0000  LoadLibraryExA\n\t00223260  <none>  0000  FormatMessageW\n\t00223268  <none>  0000  CreateEventA\n\t00223270  <none>  0000  FreeLibrary\n\t00223278  <none>  0000  GetModuleHandleExW\n\t00223280  <none>  0000  SetEvent\n\t00223288  <none>  0000  CloseHandle\n\t00223290  <none>  0000  GetModuleHandleW\n\t00223298  <none>  04ed  WaitForSingleObject\n\t002232a0  <none>  0350  LoadLibraryA\n\t002232a8  <none>  01bb  GetCurrentThreadId\n\t002232b0  <none>  048b  SetThreadPriority\n\t002232b8  <none>  04ec  WaitForMultipleObjectsEx\n\t002232c0  <none>  01eb  GetFinalPathNameByHandleW\n\t002232c8  <none>  03eb  ReleaseMutex\n\t002232d0  <none>  008e  CreateMutexA\n\t002232d8  <none>  04ee  WaitForSingleObjectEx\n\t002232e0  <none>  0507  WideCharToMultiByte\n\t002232e8  <none>  04b0  SwitchToThread\n\t002232f0  <none>  053c  lstrlenW\n\t002232f8  <none>  01d5  GetEnvironmentVariableW\n\t00223300  <none>  01ae  GetCurrentDirectoryW\n\t00223308  <none>  01ba  GetCurrentThread\n\t00223310  <none>  048f  SetThreadStackGuarantee\n\t00223318  <none>  0000  GetOverlappedResult\n\t00223320  <none>  045f  SetLastError\n\t00223328  <none>  01f4  GetFullPathNameW\n\t00223330  <none>  026d  GetStdHandle\n\t00223338  <none>  044f  SetFileInformationByHandle\n\t00223340  <none>  0455  SetFileTime\n\t00223348  <none>  02ea  HeapReAlloc\n\t00223350  <none>  03c5  QueryPerformanceFrequency\n\t00223358  <none>  03c4  QueryPerformanceCounter\n\t00223360  <none>  00a6  CreateThread\n\t00223368  <none>  01b7  GetCurrentProcessId\n\t00223370  <none>  0406  RtlCaptureContext\n\t00223378  <none>  040c  RtlLookupFunctionEntry\n\t00223380  <none>  0412  RtlVirtualUnwind\n\t00223388  <none>  01e2  GetFileInformationByHandle\n\t00223390  <none>  01e3  GetFileInformationByHandleEx\n\n 003337b8\t00333e40 00000000 00000000 00334434 00223490\n\n\tDLL Name: ws2_32.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223490  <none>  0000  shutdown\n\t00223498  <none>  0000  bind\n\t002234a0  <none>  0000  WSASocketW\n\t002234a8  <none>  0000  connect\n\t002234b0  <none>  0082  getaddrinfo\n\t002234b8  <none>  0000  setsockopt\n\t002234c0  <none>  0000  send\n\t002234c8  <none>  0000  recv\n\t002234d0  <none>  0000  getsockname\n\t002234d8  <none>  0000  getpeername\n\t002234e0  <none>  0000  getsockopt\n\t002234e8  <none>  0081  freeaddrinfo\n\t002234f0  <none>  0000  WSAIoctl\n\t002234f8  <none>  0000  WSASend\n\t00223500  <none>  0000  WSAGetLastError\n\t00223508  <none>  0057  WSAStartup\n\t00223510  <none>  001d  WSACleanup\n\t00223518  <none>  0000  ioctlsocket\n\t00223520  <none>  0000  closesocket\n\n 003337cc\t00333de8 00000000 00000000 00334440 00223438\n\n\tDLL Name: secur32.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223438  <none>  0000  DecryptMessage\n\t00223440  <none>  0000  EncryptMessage\n\t00223448  <none>  0000  AcceptSecurityContext\n\t00223450  <none>  0000  InitializeSecurityContextW\n\t00223458  <none>  0000  FreeContextBuffer\n\t00223460  <none>  0000  DeleteSecurityContext\n\t00223468  <none>  0000  QueryContextAttributesW\n\t00223470  <none>  0000  FreeCredentialsHandle\n\t00223478  <none>  0000  AcquireCredentialsHandleA\n\t00223480  <none>  0000  ApplyControlToken\n\n 003337e0\t00333ac8 00000000 00000000 0033444c 00223118\n\n\tDLL Name: crypt32.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223118  <none>  0000  CertAddCertificateContextToStore\n\t00223120  <none>  0000  CertDuplicateCertificateChain\n\t00223128  <none>  0000  CertCloseStore\n\t00223130  <none>  0000  CertEnumCertificatesInStore\n\t00223138  <none>  0000  CertOpenStore\n\t00223140  <none>  0000  CertFreeCertificateChain\n\t00223148  <none>  0000  CertDuplicateStore\n\t00223150  <none>  0000  CertFreeCertificateContext\n\t00223158  <none>  0000  CertDuplicateCertificateContext\n\t00223160  <none>  0000  CertVerifyCertificateChainPolicy\n\t00223168  <none>  0000  CertGetCertificateChain\n\n 003337f4\t003339f8 00000000 00000000 00334458 00223048\n\n\tDLL Name: advapi32.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223048  <none>  0000  RegCreateKeyExW\n\t00223050  <none>  0000  RegOpenKeyExW\n\t00223058  <none>  0000  RegCloseKey\n\t00223060  <none>  0000  RegCreateKeyTransactedW\n\t00223068  <none>  0000  RegOpenKeyTransactedW\n\t00223070  <none>  0000  RegQueryValueExW\n\n 00333808\t00333d50 00000000 00000000 00334466 002233a0\n\n\tDLL Name: ntdll.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t002233a0  <none>  0000  NtCreateFile\n\t002233a8  <none>  0000  RtlNtStatusToDosError\n\t002233b0  <none>  00a0  NtWriteFile\n\t002233b8  <none>  0079  NtReadFile\n\t002233c0  <none>  0000  NtCancelIoFileEx\n\t002233c8  <none>  0000  NtDeviceIoControlFile\n\n 0033381c\t00333db8 00000000 00000000 003344c8 00223408\n\n\tDLL Name: oleaut32.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223408  <none>  0000  SysStringLen\n\t00223410  <none>  0000  SysFreeString\n\t00223418  <none>  0000  GetErrorInfo\n\n 00333830\t00333ab8 00000000 00000000 00334560 00223108\n\n\tDLL Name: bcryptprimitives.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223108  <none>  0000  ProcessPrng\n\n 00333844\t00333d88 00000000 00000000 0033497a 002233d8\n\n\tDLL Name: ole32.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t002233d8  <none>  0066  CoUninitialize\n\t002233e0  <none>  003e  CoInitializeEx\n\t002233e8  <none>  0014  CoCreateInstance\n\t002233f0  <none>  0062  CoTaskMemFree\n\t002233f8  <none>  010d  PropVariantClear\n\n 00333858\t00333dd8 00000000 00000000 00334984 00223428\n\n\tDLL Name: propsys.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223428  <none>  008f  PropVariantToStringAlloc\n\n 0033386c\t003339b0 00000000 00000000 00334a1c 00223000\n\n\tDLL Name: VCRUNTIME140.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00223000  <none>  003d  memmove\n\t00223008  <none>  0025  __std_type_info_destroy_list\n\t00223010  <none>  0008  __C_specific_handler\n\t00223018  <none>  0001  _CxxThrowException\n\t00223020  <none>  003b  memcmp\n\t00223028  <none>  000e  __CxxFrameHandler3\n\t00223030  <none>  003e  memset\n\t00223038  <none>  003c  memcpy\n\n 00333880\t00333a50 00000000 00000000 00334af2 002230a0\n\n\tDLL Name: api-ms-win-crt-heap-l1-1-0.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t002230a0  <none>  0018  free\n\t002230a8  <none>  0019  malloc\n\n 00333894\t00333a68 00000000 00000000 00334b12 002230b8\n\n\tDLL Name: api-ms-win-crt-runtime-l1-1-0.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t002230b8  <none>  0034  _initialize_onexit_table\n\t002230c0  <none>  004f  _wassert\n\t002230c8  <none>  0036  _initterm\n\t002230d0  <none>  0037  _initterm_e\n\t002230d8  <none>  003f  _seh_filter_dll\n\t002230e0  <none>  0016  _cexit\n\t002230e8  <none>  0018  _configure_narrow_argv\n\t002230f0  <none>  0033  _initialize_narrow_environment\n\t002230f8  <none>  0022  _execute_onexit_table\n\n 003338a8\t00000000 00000000 00000000 00000000 00000000\n\nThere is an export table in .rdata at 0x180333730\n\nThe Export Tables (interpreted .rdata section contents)\n\nExport Flags \t\t\t0\nTime/Date stamp \t\tffffffff\nMajor/Minor \t\t\t0/0\nName \t\t\t\t0000000000333762 natively_audio.dll\nOrdinal Base \t\t\t1\nNumber in:\n\tExport Address Table \t\t00000001\n\t[Name Pointer/Ordinal] Table\t00000001\nTable Addresses\n\tExport Address Table \t\t0000000000333758\n\tName Pointer Table \t\t000000000033375c\n\tOrdinal Table \t\t\t0000000000333760\n\nExport Address Table -- Ordinal Base 1\n\t          Ordinal  Address  Type\n\t[   0] +base[   1] 001da790 Export RVA\n\n[Ordinal/Name Pointer] Table -- Ordinal Base 1\n\t          Ordinal   Hint Name\n\t[   0] +base[   1]  0000 napi_register_module_v1\n\nThe Function Table (interpreted .pdata section contents)\nvma:\t\t\tBeginAddress\t EndAddress\t  UnwindData\n 0000000180338000:\t0000000180001020 0000000180001133 00000001802c79c8\n 000000018033800c:\t0000000180001140 00000001800011ae 00000001802c79d8\n 0000000180338018:\t00000001800011d0 0000000180001788 00000001802c79e8\n 0000000180338024:\t0000000180001790 00000001800017e3 00000001802c7a08\n 0000000180338030:\t00000001800017f0 000000018000183c 00000001802c7a1c\n 000000018033803c:\t0000000180001840 0000000180001884 00000001802c7a30\n 0000000180338048:\t0000000180001890 00000001800018c2 00000001802c7a44\n 0000000180338054:\t00000001800018d0 0000000180001909 00000001802c7a58\n 0000",
+          "timed_out": false,
+          "tool": "objdump",
+          "truncated": true
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/dep-lib-aho_corasick": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.124565+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/aho-corasick-db8016eb89c7c0fc/dep-lib-aho_corasick",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/anyhow-3a80d43dc8ce952d/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.127095+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/anyhow-3a80d43dc8ce952d/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/anyhow-5b7a4509f276f7c3/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.129176+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/anyhow-5b7a4509f276f7c3/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/autocfg-dffea52b2fef0de4/dep-lib-autocfg": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.131144+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/autocfg-dffea52b2fef0de4/dep-lib-autocfg",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/autocfg-e2156f23888faec0/dep-lib-autocfg": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.133025+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/autocfg-e2156f23888faec0/dep-lib-autocfg",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/cc-3b8c5cb93588bef4/dep-lib-cc": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.134862+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/cc-3b8c5cb93588bef4/dep-lib-cc",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/cc-8f52af495608e1a0/dep-lib-cc": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.136602+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/cc-8f52af495608e1a0/dep-lib-cc",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/cfg-if-b7ab4ef2a53904cf/dep-lib-cfg_if": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.138292+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/cfg-if-b7ab4ef2a53904cf/dep-lib-cfg_if",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/convert_case-1f8c2fba17613c17/dep-lib-convert_case": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.139979+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/convert_case-1f8c2fba17613c17/dep-lib-convert_case",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/convert_case-7876955aa6200663/dep-lib-convert_case": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.142669+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/convert_case-7876955aa6200663/dep-lib-convert_case",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/cpal-4788783ac64471d1/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.144232+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/cpal-4788783ac64471d1/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/crossbeam-utils-08c5b14fe94a685d/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.145783+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/crossbeam-utils-08c5b14fe94a685d/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/ctor-b155e639d99efde1/dep-lib-ctor": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.147310+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/ctor-b155e639d99efde1/dep-lib-ctor",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/ctor-d5b16d6174a4d70b/dep-lib-ctor": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.148861+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/ctor-d5b16d6174a4d70b/dep-lib-ctor",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/ctor-proc-macro-59e2e4053f55d219/dep-lib-ctor_proc_macro": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.150360+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/ctor-proc-macro-59e2e4053f55d219/dep-lib-ctor_proc_macro",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/displaydoc-65b6d1f7df416800/dep-lib-displaydoc": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.151894+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/displaydoc-65b6d1f7df416800/dep-lib-displaydoc",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/displaydoc-afad3f95fd00e3e4/dep-lib-displaydoc": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.153413+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/displaydoc-afad3f95fd00e3e4/dep-lib-displaydoc",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/dtor-1e591c6922ee65a5/dep-lib-dtor": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.154923+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/dtor-1e591c6922ee65a5/dep-lib-dtor",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/dtor-proc-macro-392a0603ac06d566/dep-lib-dtor_proc_macro": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.156422+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/dtor-proc-macro-392a0603ac06d566/dep-lib-dtor_proc_macro",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-87e56cbcad259dbd/dep-lib-find_msvc_tools": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.157971+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/find-msvc-tools-87e56cbcad259dbd/dep-lib-find_msvc_tools",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/find-msvc-tools-e9c94593d67b0f0b/dep-lib-find_msvc_tools": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.159474+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/find-msvc-tools-e9c94593d67b0f0b/dep-lib-find_msvc_tools",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/futures-macro-dbd34b842e6f8afc/dep-lib-futures_macro": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.161014+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/futures-macro-dbd34b842e6f8afc/dep-lib-futures_macro",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/generic-array-dee2c5123f6bec65/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.162490+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/generic-array-dee2c5123f6bec65/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/httparse-76b456a51729cf66/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.164013+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/httparse-76b456a51729cf66/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/icu_normalizer_data-33dd11c64cf0d1be/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.165516+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/icu_normalizer_data-33dd11c64cf0d1be/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/icu_normalizer_data-853de33ac60e2af5/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.167040+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/icu_normalizer_data-853de33ac60e2af5/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/icu_properties_data-b736a929507b66af/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.168529+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/icu_properties_data-b736a929507b66af/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/icu_properties_data-fcac952998c8c318/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.170057+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/icu_properties_data-fcac952998c8c318/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/libc-02556f347ab24410/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.171564+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/libc-02556f347ab24410/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/libc-493a94fefedc8ae4/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.173048+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/libc-493a94fefedc8ae4/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/memchr-8e05bccc52a9648b/dep-lib-memchr": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.174519+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/memchr-8e05bccc52a9648b/dep-lib-memchr",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/napi-build-54bfb509c3a1cfa2/dep-lib-napi_build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.176030+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/napi-build-54bfb509c3a1cfa2/dep-lib-napi_build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/napi-dc17a172072e69a7/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.177554+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/napi-dc17a172072e69a7/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/napi-derive-1b1c6432be9a3eb5/dep-lib-napi_derive": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.179066+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/napi-derive-1b1c6432be9a3eb5/dep-lib-napi_derive",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/napi-derive-backend-06808ec59fc5831d/dep-lib-napi_derive_backend": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.180574+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/napi-derive-backend-06808ec59fc5831d/dep-lib-napi_derive_backend",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/napi-derive-backend-9c4bc59a8866e39a/dep-lib-napi_derive_backend": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.182110+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/napi-derive-backend-9c4bc59a8866e39a/dep-lib-napi_derive_backend",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/napi-derive-df383d5ba4e1d9d2/dep-lib-napi_derive": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.183645+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/napi-derive-df383d5ba4e1d9d2/dep-lib-napi_derive",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/native-tls-04b02aa629fd0967/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.185138+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/native-tls-04b02aa629fd0967/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/num-traits-ddb89c7305fcc4a5/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.186680+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/num-traits-ddb89c7305fcc4a5/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/num-traits-e7f91fe6cb0da675/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.188196+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/num-traits-e7f91fe6cb0da675/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/once_cell-2afcbd1daf9e3394/dep-lib-once_cell": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.189717+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/once_cell-2afcbd1daf9e3394/dep-lib-once_cell",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/proc-macro2-7e9c9be0ebdfc812/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.191262+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/proc-macro2-7e9c9be0ebdfc812/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/proc-macro2-9c006f001fffeefb/dep-lib-proc_macro2": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.192719+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/proc-macro2-9c006f001fffeefb/dep-lib-proc_macro2",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/proc-macro2-b32490db0bdc7286/dep-lib-proc_macro2": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.194205+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/proc-macro2-b32490db0bdc7286/dep-lib-proc_macro2",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/quote-01f9bb60f00190e6/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.195636+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/quote-01f9bb60f00190e6/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/quote-b629ad00473c5c31/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.197057+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/quote-b629ad00473c5c31/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/quote-d25b7cc3b83588a9/dep-lib-quote": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.199556+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/quote-d25b7cc3b83588a9/dep-lib-quote",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/quote-d9ef1d8a31833ee2/dep-lib-quote": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.200956+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/quote-d9ef1d8a31833ee2/dep-lib-quote",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/regex-772458687e9ca4ac/dep-lib-regex": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.202361+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/regex-772458687e9ca4ac/dep-lib-regex",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/regex-automata-030c1a71414bd09c/dep-lib-regex_automata": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.203741+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/regex-automata-030c1a71414bd09c/dep-lib-regex_automata",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/regex-syntax-91006f1627c764e2/dep-lib-regex_syntax": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.205125+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/regex-syntax-91006f1627c764e2/dep-lib-regex_syntax",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/semver-501a42469de523e3/dep-lib-semver": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.206524+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/semver-501a42469de523e3/dep-lib-semver",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/semver-d88d1fdf311e2586/dep-lib-semver": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.207901+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/semver-d88d1fdf311e2586/dep-lib-semver",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/serde-95a8902092b9e849/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.209286+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/serde-95a8902092b9e849/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/serde-cf80b3a421c7cc47/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.210828+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/serde-cf80b3a421c7cc47/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/serde_core-c4e61283fcece774/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.212263+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/serde_core-c4e61283fcece774/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/serde_derive-eac91dc971b26401/dep-lib-serde_derive": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.213785+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/serde_derive-eac91dc971b26401/dep-lib-serde_derive",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/serde_json-489c94db1d079fb6/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.215210+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/serde_json-489c94db1d079fb6/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/serde_json-c9036808183e5c72/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.216605+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/serde_json-c9036808183e5c72/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/shlex-b04b117b873ba459/dep-lib-shlex": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.217988+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/shlex-b04b117b873ba459/dep-lib-shlex",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/syn-293ae6a05ca1b95f/dep-lib-syn": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.219362+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/syn-293ae6a05ca1b95f/dep-lib-syn",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/syn-326d10f34a921883/dep-lib-syn": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.220741+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/syn-326d10f34a921883/dep-lib-syn",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/syn-4c3dce4adafeb8f9/dep-lib-syn": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.222099+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/syn-4c3dce4adafeb8f9/dep-lib-syn",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/syn-d82f796e0fb447de/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.223457+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/syn-d82f796e0fb447de/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/synstructure-077adf9508a8ed17/dep-lib-synstructure": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.224833+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/synstructure-077adf9508a8ed17/dep-lib-synstructure",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/synstructure-9106f7de4cc53357/dep-lib-synstructure": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.226197+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/synstructure-9106f7de4cc53357/dep-lib-synstructure",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/tracing-attributes-48b50846f945e897/dep-lib-tracing_attributes": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.228644+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/tracing-attributes-48b50846f945e897/dep-lib-tracing_attributes",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/tracing-attributes-594ab06c55b3c04a/dep-lib-tracing_attributes": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.230002+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/tracing-attributes-594ab06c55b3c04a/dep-lib-tracing_attributes",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/typenum-e7a4492b525de6ee/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.231362+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/typenum-e7a4492b525de6ee/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/unicode-ident-4ee5db6783f06d49/dep-lib-unicode_ident": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.232724+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/unicode-ident-4ee5db6783f06d49/dep-lib-unicode_ident",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/unicode-ident-c7d0e60b5469e9ec/dep-lib-unicode_ident": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.234066+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/unicode-ident-c7d0e60b5469e9ec/dep-lib-unicode_ident",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/unicode-segmentation-581417a5af7b242e/dep-lib-unicode_segmentation": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.235417+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/unicode-segmentation-581417a5af7b242e/dep-lib-unicode_segmentation",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/unicode-segmentation-c853f62de75267eb/dep-lib-unicode_segmentation": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.236793+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/unicode-segmentation-c853f62de75267eb/dep-lib-unicode_segmentation",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/version_check-75290a5d21a10a3b/dep-lib-version_check": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.238133+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/version_check-75290a5d21a10a3b/dep-lib-version_check",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/webrtc-vad-46c1ec7640aa1bb5/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.239471+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/webrtc-vad-46c1ec7640aa1bb5/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/webrtc-vad-e0ce6031906eb356/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.240820+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/webrtc-vad-e0ce6031906eb356/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/dep-lib-windows_implement": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.242192+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/dep-lib-windows_implement",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/dep-lib-windows_implement": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.243570+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/dep-lib-windows_implement",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/dep-lib-windows_interface": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.244916+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/dep-lib-windows_interface",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/dep-lib-windows_interface": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.246250+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/dep-lib-windows_interface",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/windows_x86_64_msvc-17f685874710de12/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.248709+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-17f685874710de12/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/windows_x86_64_msvc-d2fedce17f031367/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.250042+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-d2fedce17f031367/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/windows_x86_64_msvc-f8446bfacc4f5f49/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.251367+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-f8446bfacc4f5f49/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/yoke-derive-1ca79ca8ee610fee/dep-lib-yoke_derive": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.252798+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/yoke-derive-1ca79ca8ee610fee/dep-lib-yoke_derive",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/yoke-derive-c4c43d6effa9e311/dep-lib-yoke_derive": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.254123+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/yoke-derive-c4c43d6effa9e311/dep-lib-yoke_derive",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/zerocopy-6801d8731f043b99/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.255443+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/zerocopy-6801d8731f043b99/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/zerofrom-derive-7206e688aa2d246a/dep-lib-zerofrom_derive": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.256814+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/zerofrom-derive-7206e688aa2d246a/dep-lib-zerofrom_derive",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/zerofrom-derive-f462c2c84f1368a9/dep-lib-zerofrom_derive": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.258143+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/zerofrom-derive-f462c2c84f1368a9/dep-lib-zerofrom_derive",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/zerovec-derive-9b3399b3b91a3e43/dep-lib-zerovec_derive": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.259459+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/zerovec-derive-9b3399b3b91a3e43/dep-lib-zerovec_derive",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/zerovec-derive-fd248d929bdcaaa7/dep-lib-zerovec_derive": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.260809+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/zerovec-derive-fd248d929bdcaaa7/dep-lib-zerovec_derive",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/.fingerprint/zmij-7af9eed5a26f91c2/dep-build-script-build-script-build": {
+      "current_bytes": 14,
+      "current_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "expected_bytes": 14,
+      "expected_sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab",
+      "header_hex": "01000000ff010000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.262120+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/.fingerprint/zmij-7af9eed5a26f91c2/dep-build-script-build-script-build",
+      "sample_entropy_bits_per_byte": 0.946,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 0,
+        "raw_strings_saved": false,
+        "sampled_bytes": 14
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "data\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/deps/ctor-b155e639d99efde1.dll": {
+      "current_bytes": 1536512,
+      "current_sha256": "12895582cb53da03056fd3e47b0cc3fa3a3ffb28792f44920a0c8319df3e2df0",
+      "expected_bytes": 1536512,
+      "expected_sha256": "12895582cb53da03056fd3e47b0cc3fa3a3ffb28792f44920a0c8319df3e2df0",
+      "header_hex": "4d5a90000300000004000000ffff0000b8000000000000004000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.263428+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/deps/ctor-b155e639d99efde1.dll",
+      "sample_entropy_bits_per_byte": 5.687,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 67,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "PE32+ executable for MS Windows 6.00 (DLL), x86-64, 6 sections\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        },
+        "objdump_pe_headers": {
+          "available": true,
+          "exit_code": 0,
+          "output": "\n/home/runner/work/Natively-audit-automation/Natively-audit-automation/source/natively-source/Natively Source Code/native-module/target/release/deps/ctor-b155e639d99efde1.dll:     file format pei-x86-64\n\nCharacteristics 0x2022\n\texecutable\n\tlarge address aware\n\tDLL\n\nTime/Date\t\tWed May 27 16:09:39 2026\nMagic\t\t\t020b\t(PE32+)\nMajorLinkerVersion\t14\nMinorLinkerVersion\t51\nSizeOfCode\t\t000000000011ca00\nSizeOfInitializedData\t000000000005a600\nSizeOfUninitializedData\t0000000000000000\nAddressOfEntryPoint\t000000000011ab60\nBaseOfCode\t\t0000000000001000\nImageBase\t\t0000000180000000\nSectionAlignment\t00001000\nFileAlignment\t\t00000200\nMajorOSystemVersion\t6\nMinorOSystemVersion\t0\nMajorImageVersion\t0\nMinorImageVersion\t0\nMajorSubsystemVersion\t6\nMinorSubsystemVersion\t0\nWin32Version\t\t00000000\nSizeOfImage\t\t0017a000\nSizeOfHeaders\t\t00000400\nCheckSum\t\t00000000\nSubsystem\t\t00000002\t(Windows GUI)\nDllCharacteristics\t00000160\n\t\t\t\t\tHIGH_ENTROPY_VA\n\t\t\t\t\tDYNAMIC_BASE\n\t\t\t\t\tNX_COMPAT\nSizeOfStackReserve\t0000000000100000\nSizeOfStackCommit\t0000000000001000\nSizeOfHeapReserve\t0000000000100000\nSizeOfHeapCommit\t0000000000001000\nLoaderFlags\t\t00000000\nNumberOfRvaAndSizes\t00000010\n\nThe Data Directory\nEntry 0 000000000015f440 000000a8 Export Directory [.edata (or where ever we found it)]\nEntry 1 000000000015f4e8 0000008c Import Directory [parts of .idata]\nEntry 2 0000000000000000 00000000 Resource Directory [.rsrc]\nEntry 3 0000000000161000 00015b58 Exception Directory [.pdata]\nEntry 4 0000000000000000 00000000 Security Directory\nEntry 5 0000000000179000 00000cc0 Base Relocation Directory [.reloc]\nEntry 6 00000000001329f0 00000054 Debug Directory\nEntry 7 0000000000000000 00000000 Description Directory\nEntry 8 0000000000000000 00000000 Special Directory\nEntry 9 0000000000132a80 00000028 Thread Storage Directory [.tls]\nEntry a 00000000001328b0 00000140 Load Configuration Directory\nEntry b 0000000000000000 00000000 Bound Import Directory\nEntry c 000000000011e000 000001f0 Import Address Table Directory\nEntry d 0000000000000000 00000000 Delay Import Directory\nEntry e 0000000000000000 00000000 CLR Runtime Header\nEntry f 0000000000000000 00000000 Reserved\n\nThere is an import table in .rdata at 0x18015f4e8\n\nThe Import Tables (interpreted .rdata section contents)\n vma:            Hint    Time      Forward  DLL       First\n                 Table   Stamp     Chain    Name      Thunk\n 0015f4e8\t0015f700 00000000 00000000 0015f7ca 0011e160\n\n\tDLL Name: api-ms-win-core-synch-l1-2-0.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t0011e160  <none>  0000  WakeByAddressAll\n\t0011e168  <none>  0000  WaitOnAddress\n\t0011e170  <none>  0000  WakeByAddressSingle\n\n 0015f4fc\t0015f5a0 00000000 00000000 0015fa36 0011e000\n\n\tDLL Name: KERNEL32.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t0011e000  <none>  065f  WriteConsoleW\n\t0011e008  <none>  039a  InitializeSListHead\n\t0011e010  <none>  0142  DisableThreadLibraryCalls\n\t0011e018  <none>  031a  GetSystemTimeAsFileTime\n\t0011e020  <none>  028d  GetLastError\n\t0011e028  <none>  0625  WaitForSingleObject\n\t0011e030  <none>  009d  CloseHandle\n\t0011e038  <none>  0578  SetLastError\n\t0011e040  <none>  0246  GetCurrentThreadId\n\t0011e048  <none>  02e4  GetProcessHeap\n\t0011e050  <none>  0380  HeapFree\n\t0011e058  <none>  0383  HeapReAlloc\n\t0011e060  <none>  0481  QueryPerformanceCounter\n\t0011e068  <none>  0242  GetCurrentProcessId\n\t0011e070  <none>  0241  GetCurrentProcess\n\t0011e078  <none>  0509  RtlCaptureContext\n\t0011e080  <none>  0511  RtlLookupFunctionEntry\n\t0011e088  <none>  0518  RtlVirtualUnwind\n\t0011e090  <none>  0303  GetStdHandle\n\t0011e098  <none>  023a  GetCurrentDirectoryW\n\t0011e0a0  <none>  0264  GetEnvironmentVariableW\n\t0011e0a8  <none>  068e  lstrlenW\n\t0011e0b0  <none>  02dd  GetProcAddress\n\t0011e0b8  <none>  064c  WideCharToMultiByte\n\t0011e0c0  <none>  0626  WaitForSingleObjectEx\n\t0011e0c8  <none>  03f4  LoadLibraryA\n\t0011e0d0  <none>  00f3  CreateMutexA\n\t0011e0d8  <none>  04e6  ReleaseMutex\n\t0011e0e0  <none>  037c  HeapAlloc\n\t0011e0e8  <none>  0423  MultiByteToWideChar\n\t0011e0f0  <none>  0225  GetConsoleMode\n\t0011e0f8  <none>  0229  GetConsoleOutputCP\n\t0011e100  <none>  02a5  GetModuleHandleW\n\t0011e108  <none>  01d0  FormatMessageW\n\n 0015f510\t0015f778 00000000 00000000 0015fa6a 0011e1d8\n\n\tDLL Name: ntdll.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t0011e1d8  <none>  02a7  NtWriteFile\n\t0011e1e0  <none>  052c  RtlNtStatusToDosError\n\n 0015f524\t0015f6b8 00000000 00000000 0015fb00 0011e118\n\n\tDLL Name: VCRUNTIME140.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t0011e118  <none>  000e  __CxxFrameHandler3\n\t0011e120  <none>  003d  memmove\n\t0011e128  <none>  0025  __std_type_info_destroy_list\n\t0011e130  <none>  0008  __C_specific_handler\n\t0011e138  <none>  003b  memcmp\n\t0011e140  <none>  0001  _CxxThrowException\n\t0011e148  <none>  003e  memset\n\t0011e150  <none>  003c  memcpy\n\n 0015f538\t0015f730 00000000 00000000 0015fbc0 0011e190\n\n\tDLL Name: api-ms-win-crt-runtime-l1-1-0.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t0011e190  <none>  0022  _execute_onexit_table\n\t0011e198  <none>  0016  _cexit\n\t0011e1a0  <none>  0036  _initterm\n\t0011e1a8  <none>  0037  _initterm_e\n\t0011e1b0  <none>  003f  _seh_filter_dll\n\t0011e1b8  <none>  0018  _configure_narrow_argv\n\t0011e1c0  <none>  0033  _initialize_narrow_environment\n\t0011e1c8  <none>  0034  _initialize_onexit_table\n\n 0015f54c\t0015f720 00000000 00000000 0015fbe2 0011e180\n\n\tDLL Name: api-ms-win-crt-heap-l1-1-0.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t0011e180  <none>  0018  free\n\n 0015f560\t00000000 00000000 00000000 00000000 00000000\n\nThere is an export table in .rdata at 0x18015f440\n\nThe Export Tables (interpreted .rdata section contents)\n\nExport Flags \t\t\t0\nTime/Date stamp \t\tffffffff\nMajor/Minor \t\t\t0/0\nName \t\t\t\t000000000015f47c ctor-b155e639d99efde1.dll\nOrdinal Base \t\t\t1\nNumber in:\n\tExport Address Table \t\t00000002\n\t[Name Pointer/Ordinal] Table\t00000002\nTable Addresses\n\tExport Address Table \t\t000000000015f468\n\tName Pointer Table \t\t000000000015f470\n\tOrdinal Table \t\t\t000000000015f478\n\nExport Address Table -- Ordinal Base 1\n\t          Ordinal  Address  Type\n\t[   0] +base[   1] 0011e928 Export RVA\n\t[   1] +base[   2] 00177000 Export RVA\n\n[Ordinal/Name Pointer] Table -- Ordinal Base 1\n\t          Ordinal   Hint Name\n\t[   0] +base[   1]  0000 __rustc_proc_macro_decls_916b0af213eed171__\n\t[   1] +base[   2]  0001 rust_metadata_ctor_916b0af213eed171\n\nThe Function Table (interpreted .pdata section contents)\nvma:\t\t\tBeginAddress\t EndAddress\t  UnwindData\n 0000000180161000:\t0000000180001000 0000000180001151 0000000180132fd8\n 000000018016100c:\t0000000180001160 0000000180005a81 0000000180132fe0\n 0000000180161018:\t0000000180005a90 0000000180005ab4 0000000180132ff4\n 0000000180161024:\t0000000180005ac0 0000000180005bb4 0000000180132ffc\n 0000000180161030:\t0000000180005bc0 0000000180005be4 0000000180133004\n 000000018016103c:\t0000000180005bf0 0000000180005c14 000000018013300c\n 0000000180161048:\t0000000180005c20 0000000180005c44 0000000180133014\n 0000000180161054:\t0000000180005c50 0000000180005c74 000000018013301c\n 0000000180161060:\t0000000180005c80 0000000180005ca4 0000000180133024\n 000000018016106c:\t0000000180005cb0 0000000180005cd4 000000018013302c\n 0000000180161078:\t0000000180005ce0 0000000180005d04 0000000180133034\n 0000000180161084:\t0000000180005d10 0000000180005d34 000000018013303c\n 0000000180161090:\t0000000180005d40 0000000180005d64 0000000180133044\n 000000018016109c:\t0000000180005d70 0000000180005d94 000000018013304c\n 00000001801610a8:\t0000000180005da0 0000000180005dc4 0000000180133054\n 00000001801610b4:\t0000000180005dd0 0000000180005df4 000000018013305c\n 00000001801610c0:\t0000000180005e00 0000000180005e24 0000000180133064\n 00000001801610cc:\t0000000180005e30 0000000180005e54 000000018013306c\n 00000001801610d8:\t0000000180005e60 0000000180005e84 0000000180133074\n 00000001801610e4:\t0000000180005e90 0000000180005eb4 000000018013307c\n 00000001801610f0:\t0000000180005ec0 0000000180005ee4 0000000180133084\n 00000001801610fc:\t0000000180005ef0 0000000180005f14 000000018013308c\n 0000000180161108:\t0000000180005f20 0000000180005f44 0000000180133094\n 0000000180161114:\t0000000180005f50 0000000180005f74 000000018013309c\n 0000000180161120:\t0000000180005f80 0000000180005fa4 00000001801330a4\n 000000018016112c:\t0000000180005fb0 0000000180005fd4 00000001801330ac\n 0000000180161138:\t0000000180005fe0 0000000180006004 00000001801330b4\n 0000000180161144:\t0000000180006010 0000000180006034 00000001801330bc\n 0000000180161150:\t0000000180006040 0000000180006064 00000001801330c4\n 000000018016115c:\t0000000180006070 0000000180006094 00000001801330cc\n 0000000180161168:\t00000001800060a0 00000001800060c4 00000001801330d4\n 0000000180161174:\t00000001800060d0 00000001800060f4 00000001801330dc\n 0000000180161180:\t0000000180006100 0000000180006124 00000001801330e4\n 000000018016118c:\t0000000180006130 0000000180006154 00000001801330ec\n 0000000180161198:\t0000000180006160 0000000180006184 00000001801330f4\n 00000001801611a4:\t0000000180006190 00000001800061b4 00000001801330fc\n 00000001801611b0:\t00000001800061c0 00000001800061e4 0000000180133104\n 00000001801611bc:\t00000001800061f0 0000000180006214 000000018013310c\n 00000001801611c8:\t0000000180006220 0000000180006244 0000000180133114\n 00000001801611d4:\t0000000180006250 0000000180006274 000000018013311c\n 00000001801611e0:\t0000000180006280 00000001800062a4 0000000180133124\n 00000001801611ec:\t00000001800062b0 00000001800062d4 000000018013312c\n 00000001801611f8:\t00000001800062e0 0000000180006304 0000000180133134\n 0000000180161204:\t0000000180006310 0000000180006334 000000018013313c\n 0000000180161210:\t0000000180006340 0000000180006364 0000000180133144\n 000000018016121c:\t0000000180006370 0000000180006394 000000018013314c\n 0000000180161228:\t00000001800063a0 00000001800063c4 0000000180133154\n 0000000180161234:\t00000001800063d0 00000001800063f4 000000018013315c\n 0000000180161240:\t0000000180006400 0000000180006424 0000000180133164\n 000000018016124c:\t0000000180006430 0000000180006454 000000018013316c\n 0000000180161258:\t0000000180006460 0000000180006484 0000000180133174\n 0000000180161264:\t0000000180006490 00000001800064b4 000000018013317c\n 0000000180161270:\t00000001800064c0 00000001800064e4 0000000180133184\n 000000018016127c:\t00000001800064f0 0000000180006514 000000018013318c\n 0000000180161288:\t0000000180006520 0000000180006544 0000000180133194\n 0000000180161294:\t0000000180006550 00000001800065e8 000000018013319c\n 00000001801612a0:\t00000001800065f0 0000000180006614 00000001801331a4\n 00000001801612ac:\t0000000180006620 0000000180006644 00000001801331ac\n 00000001801612b8:\t0000000180006650 0000000180006674 00000001801331b4\n 00000001801612c4:\t0000000180006680 00000001800066a4 00000001801331bc\n 00000001801612d0:\t00000001800066b0 00000001800066d4 00000001801331c4\n 00000001801612dc:\t00000001800066e0 0000000180006704 00000001801331cc\n 00000001801612e8:\t0000000180006710 0000000180006734 00000001801331d4\n 00000001801612f4:\t0000000180006740 0000000180006764 00000001801331dc\n 0000000180161300:\t0000000180006770 0000000180006794 00000001801331e4\n 000000018016130c:\t00000001800067a0 00000001800067c4 00000001801331ec\n 0000000180161318:\t00000001800067d0 00000001800067f4 00000001801331f4\n 0000000180161324:\t0000000180006800 0000000180006824 00000001801331fc\n 0000000180161330:\t0000000180006830 0000000180006854 0000000180133204\n 000000018016133c:\t0000000180006860 0000000180006884 000000018013320c\n 0000000180161348:\t0000000180006890 00000001800068b4 0000000180133214\n 0000000180161354:\t00000001800068c0 00000001800068e4 000000018013321c\n 0000000180161360:\t00000001800068f0 0000000180006914 0000000180133224\n 000000018016136c:\t0000000180006920 0000000180006944 000000018013322c\n 0000000180161378:\t0000000180006950 0000000180006974 0000000180133234\n 0000000180161384:\t0000000180006980 00000001800069a4 000000018013323c\n 0000000180161390:\t00000001800069b0 00000001800069d4 0000000180133244\n 000000018016139c:\t00000001800069e0 0000000180006a04 000000018013324c\n 00000001801613a8:\t0000000180006a10 0000000",
+          "timed_out": false,
+          "tool": "objdump",
+          "truncated": true
+        }
+      }
+    },
+    "native-module/target/release/deps/ctor-b155e639d99efde1.dll.exp": {
+      "current_bytes": 1352,
+      "current_sha256": "f201e27235c5953667ea6413821c8494080de7314d2351cccc2709e519c9e53b",
+      "expected_bytes": 1352,
+      "expected_sha256": "f201e27235c5953667ea6413821c8494080de7314d2351cccc2709e519c9e53b",
+      "header_hex": "64860200ffffffff1c0400000c000000000000002e6564617461000000000000",
+      "inspected_at": "2026-12-16T21:16:18.315970+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/deps/ctor-b155e639d99efde1.dll.exp",
+      "sample_entropy_bits_per_byte": 5.08,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 17,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1352
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "x86-64 COFF object file, not stripped, 2 sections, symbol offset=0x41c, 12 symbols, 1st section name \".edata\", 2nd section name \".debug$S\"\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/deps/ctor-b155e639d99efde1.dll.lib": {
+      "current_bytes": 2272,
+      "current_sha256": "3375262e958f10101c9b40fccc2469421e915caed439a85dde62f83db4dc2372",
+      "expected_bytes": 2272,
+      "expected_sha256": "3375262e958f10101c9b40fccc2469421e915caed439a85dde62f83db4dc2372",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020202d31202020202020",
+      "inspected_at": "2026-12-16T21:16:18.319420+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/deps/ctor-b155e639d99efde1.dll.lib",
+      "sample_entropy_bits_per_byte": 4.706,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 50,
+        "raw_strings_saved": false,
+        "sampled_bytes": 2272
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "ctor-b155e639d99efde1.dll\nctor-b155e639d99efde1.dll\nctor-b155e639d99efde1.dll\nctor-b155e639d99efde1.dll\nctor-b155e639d99efde1.dll\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/deps/ctor-b155e639d99efde1.pdb": {
+      "current_bytes": 2396160,
+      "current_sha256": "ffe2a764ff2645c0d9500b7b932c8e078f1fb31206d9739311a3094ec76766ea",
+      "expected_bytes": 2396160,
+      "expected_sha256": "ffe2a764ff2645c0d9500b7b932c8e078f1fb31206d9739311a3094ec76766ea",
+      "header_hex": "4d6963726f736f667420432f432b2b204d534620372e30300d0a1a4453000000",
+      "inspected_at": "2026-12-16T21:16:18.323025+00:00",
+      "notes": [
+        "Opaque model/compiler/native artifact; metadata only, no execution or loading.",
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/deps/ctor-b155e639d99efde1.pdb",
+      "sample_entropy_bits_per_byte": 4.989,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 2629,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1048576
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "MSVC program database ver 7.00, 4096*585 bytes\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/deps/ctor_proc_macro-59e2e4053f55d219.dll": {
+      "current_bytes": 211968,
+      "current_sha256": "ba17d437f3fc357c8bfae3967ff7c7081817a373f277a1452bffc17f0370b98c",
+      "expected_bytes": 211968,
+      "expected_sha256": "ba17d437f3fc357c8bfae3967ff7c7081817a373f277a1452bffc17f0370b98c",
+      "header_hex": "4d5a90000300000004000000ffff0000b8000000000000004000000000000000",
+      "inspected_at": "2026-12-16T21:16:18.365479+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/deps/ctor_proc_macro-59e2e4053f55d219.dll",
+      "sample_entropy_bits_per_byte": 6.289,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 538,
+        "raw_strings_saved": false,
+        "sampled_bytes": 211968
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "PE32+ executable for MS Windows 6.00 (DLL), x86-64, 6 sections\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        },
+        "objdump_pe_headers": {
+          "available": true,
+          "exit_code": 0,
+          "output": "\n/home/runner/work/Natively-audit-automation/Natively-audit-automation/source/natively-source/Natively Source Code/native-module/target/release/deps/ctor_proc_macro-59e2e4053f55d219.dll:     file format pei-x86-64\n\nCharacteristics 0x2022\n\texecutable\n\tlarge address aware\n\tDLL\n\nTime/Date\t\tMon Jun 22 13:55:45 2026\nMagic\t\t\t020b\t(PE32+)\nMajorLinkerVersion\t14\nMinorLinkerVersion\t51\nSizeOfCode\t\t0000000000024600\nSizeOfInitializedData\t000000000000f400\nSizeOfUninitializedData\t0000000000000000\nAddressOfEntryPoint\t0000000000022b10\nBaseOfCode\t\t0000000000001000\nImageBase\t\t0000000180000000\nSectionAlignment\t00001000\nFileAlignment\t\t00000200\nMajorOSystemVersion\t6\nMinorOSystemVersion\t0\nMajorImageVersion\t0\nMinorImageVersion\t0\nMajorSubsystemVersion\t6\nMinorSubsystemVersion\t0\nWin32Version\t\t00000000\nSizeOfImage\t\t00038000\nSizeOfHeaders\t\t00000400\nCheckSum\t\t00000000\nSubsystem\t\t00000002\t(Windows GUI)\nDllCharacteristics\t00000160\n\t\t\t\t\tHIGH_ENTROPY_VA\n\t\t\t\t\tDYNAMIC_BASE\n\t\t\t\t\tNX_COMPAT\nSizeOfStackReserve\t0000000000100000\nSizeOfStackCommit\t0000000000001000\nSizeOfHeapReserve\t0000000000100000\nSizeOfHeapCommit\t0000000000001000\nLoaderFlags\t\t00000000\nNumberOfRvaAndSizes\t00000010\n\nThe Data Directory\nEntry 0 0000000000031540 000000bc Export Directory [.edata (or where ever we found it)]\nEntry 1 00000000000315fc 0000008c Import Directory [parts of .idata]\nEntry 2 0000000000000000 00000000 Resource Directory [.rsrc]\nEntry 3 0000000000033000 00002178 Exception Directory [.pdata]\nEntry 4 0000000000000000 00000000 Security Directory\nEntry 5 0000000000037000 000002b4 Base Relocation Directory [.reloc]\nEntry 6 000000000002bb10 00000054 Debug Directory\nEntry 7 0000000000000000 00000000 Description Directory\nEntry 8 0000000000000000 00000000 Special Directory\nEntry 9 000000000002bb80 00000028 Thread Storage Directory [.tls]\nEntry a 000000000002b9d0 00000140 Load Configuration Directory\nEntry b 0000000000000000 00000000 Bound Import Directory\nEntry c 0000000000026000 000001f0 Import Address Table Directory\nEntry d 0000000000000000 00000000 Delay Import Directory\nEntry e 0000000000000000 00000000 CLR Runtime Header\nEntry f 0000000000000000 00000000 Reserved\n\nThere is an import table in .rdata at 0x1800315fc\n\nThe Import Tables (interpreted .rdata section contents)\n vma:            Hint    Time      Forward  DLL       First\n                 Table   Stamp     Chain    Name      Thunk\n 000315fc\t00031810 00000000 00000000 000318da 00026160\n\n\tDLL Name: api-ms-win-core-synch-l1-2-0.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00026160  <none>  0000  WakeByAddressAll\n\t00026168  <none>  0000  WaitOnAddress\n\t00026170  <none>  0000  WakeByAddressSingle\n\n 00031610\t000316b0 00000000 00000000 00031b46 00026000\n\n\tDLL Name: KERNEL32.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00026000  <none>  065f  WriteConsoleW\n\t00026008  <none>  039a  InitializeSListHead\n\t00026010  <none>  0142  DisableThreadLibraryCalls\n\t00026018  <none>  031a  GetSystemTimeAsFileTime\n\t00026020  <none>  028d  GetLastError\n\t00026028  <none>  0625  WaitForSingleObject\n\t00026030  <none>  009d  CloseHandle\n\t00026038  <none>  0578  SetLastError\n\t00026040  <none>  0246  GetCurrentThreadId\n\t00026048  <none>  02e4  GetProcessHeap\n\t00026050  <none>  0380  HeapFree\n\t00026058  <none>  0383  HeapReAlloc\n\t00026060  <none>  0481  QueryPerformanceCounter\n\t00026068  <none>  0242  GetCurrentProcessId\n\t00026070  <none>  0241  GetCurrentProcess\n\t00026078  <none>  0509  RtlCaptureContext\n\t00026080  <none>  0511  RtlLookupFunctionEntry\n\t00026088  <none>  0518  RtlVirtualUnwind\n\t00026090  <none>  0303  GetStdHandle\n\t00026098  <none>  023a  GetCurrentDirectoryW\n\t000260a0  <none>  0264  GetEnvironmentVariableW\n\t000260a8  <none>  068e  lstrlenW\n\t000260b0  <none>  02dd  GetProcAddress\n\t000260b8  <none>  064c  WideCharToMultiByte\n\t000260c0  <none>  0626  WaitForSingleObjectEx\n\t000260c8  <none>  03f4  LoadLibraryA\n\t000260d0  <none>  00f3  CreateMutexA\n\t000260d8  <none>  04e6  ReleaseMutex\n\t000260e0  <none>  037c  HeapAlloc\n\t000260e8  <none>  0423  MultiByteToWideChar\n\t000260f0  <none>  0225  GetConsoleMode\n\t000260f8  <none>  0229  GetConsoleOutputCP\n\t00026100  <none>  02a5  GetModuleHandleW\n\t00026108  <none>  01d0  FormatMessageW\n\n 00031624\t00031888 00000000 00000000 00031b7a 000261d8\n\n\tDLL Name: ntdll.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t000261d8  <none>  02a7  NtWriteFile\n\t000261e0  <none>  052c  RtlNtStatusToDosError\n\n 00031638\t000317c8 00000000 00000000 00031c10 00026118\n\n\tDLL Name: VCRUNTIME140.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00026118  <none>  003c  memcpy\n\t00026120  <none>  003d  memmove\n\t00026128  <none>  0025  __std_type_info_destroy_list\n\t00026130  <none>  0008  __C_specific_handler\n\t00026138  <none>  003b  memcmp\n\t00026140  <none>  0001  _CxxThrowException\n\t00026148  <none>  003e  memset\n\t00026150  <none>  000e  __CxxFrameHandler3\n\n 0003164c\t00031840 00000000 00000000 00031cd0 00026190\n\n\tDLL Name: api-ms-win-crt-runtime-l1-1-0.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00026190  <none>  0022  _execute_onexit_table\n\t00026198  <none>  0016  _cexit\n\t000261a0  <none>  0036  _initterm\n\t000261a8  <none>  0037  _initterm_e\n\t000261b0  <none>  003f  _seh_filter_dll\n\t000261b8  <none>  0018  _configure_narrow_argv\n\t000261c0  <none>  0033  _initialize_narrow_environment\n\t000261c8  <none>  0034  _initialize_onexit_table\n\n 00031660\t00031830 00000000 00000000 00031cf2 00026180\n\n\tDLL Name: api-ms-win-crt-heap-l1-1-0.dll\n\tvma:     Ordinal  Hint  Member-Name  Bound-To\n\t00026180  <none>  0018  free\n\n 00031674\t00000000 00000000 00000000 00000000 00000000\n\nThere is an export table in .rdata at 0x180031540\n\nThe Export Tables (interpreted .rdata section contents)\n\nExport Flags \t\t\t0\nTime/Date stamp \t\tffffffff\nMajor/Minor \t\t\t0/0\nName \t\t\t\t000000000003157c ctor_proc_macro-59e2e4053f55d219.dll\nOrdinal Base \t\t\t1\nNumber in:\n\tExport Address Table \t\t00000002\n\t[Name Pointer/Ordinal] Table\t00000002\nTable Addresses\n\tExport Address Table \t\t0000000000031568\n\tName Pointer Table \t\t0000000000031570\n\tOrdinal Table \t\t\t0000000000031578\n\nExport Address Table -- Ordinal Base 1\n\t          Ordinal  Address  Type\n\t[   0] +base[   1] 00026908 Export RVA\n\t[   1] +base[   2] 00036000 Export RVA\n\n[Ordinal/Name Pointer] Table -- Ordinal Base 1\n\t          Ordinal   Hint Name\n\t[   0] +base[   1]  0000 __rustc_proc_macro_decls_ee0472f7eb5bb8ff__\n\t[   1] +base[   2]  0001 rust_metadata_ctor_proc_macro_ee0472f7eb5bb8ff\n\nThe Function Table (interpreted .pdata section contents)\nvma:\t\t\tBeginAddress\t EndAddress\t  UnwindData\n 0000000180033000:\t0000000180001000 0000000180001020 000000018002c0e8\n 000000018003300c:\t0000000180001020 0000000180001040 000000018002c0f0\n 0000000180033018:\t0000000180001040 0000000180001060 000000018002c0f8\n 0000000180033024:\t0000000180001060 0000000180001080 000000018002c100\n 0000000180033030:\t0000000180001080 000000018000108f 000000018002c108\n 000000018003303c:\t0000000180001090 00000001800010b4 000000018002c110\n 0000000180033048:\t00000001800010c0 0000000180001161 000000018002c118\n 0000000180033054:\t0000000180001170 000000018000119a 000000018002c12c\n 0000000180033060:\t00000001800011a0 00000001800011cf 000000018002c134\n 000000018003306c:\t00000001800011d0 00000001800012a6 000000018002c194\n 0000000180033078:\t00000001800012b0 00000001800012dd 000000018002c1a8\n 0000000180033084:\t00000001800012e0 0000000180001315 000000018002c1b0\n 0000000180033090:\t0000000180001320 00000001800013bf 000000018002c218\n 000000018003309c:\t00000001800013c0 00000001800013ea 000000018002c22c\n 00000001800330a8:\t00000001800013f0 000000018000141f 000000018002c234\n 00000001800330b4:\t0000000180001420 00000001800014e1 000000018002c294\n 00000001800330c0:\t00000001800014f0 000000018000151d 000000018002c2a8\n 00000001800330cc:\t0000000180001520 0000000180001552 000000018002c2b0\n 00000001800330d8:\t0000000180001560 0000000180001572 000000018002c310\n 00000001800330e4:\t0000000180001580 0000000180001592 000000018002c318\n 00000001800330f0:\t00000001800015a0 00000001800015b2 000000018002c320\n 00000001800330fc:\t00000001800015c0 00000001800015d2 000000018002c328\n 0000000180033108:\t0000000180001600 0000000180001698 000000018002c330\n 0000000180033114:\t00000001800016a0 00000001800016c9 000000018002c344\n 0000000180033120:\t00000001800016d0 00000001800018e0 000000018002c394\n 000000018003312c:\t00000001800018e0 0000000180001901 000000018002c3a8\n 0000000180033138:\t0000000180001910 0000000180001bac 000000018002c3f8\n 0000000180033144:\t0000000180001bb0 0000000180001bd4 000000018002c40c\n 0000000180033150:\t0000000180001be0 0000000180001c12 000000018002c414\n 000000018003315c:\t0000000180001c20 0000000180001c5f 000000018002c41c\n 0000000180033168:\t0000000180001c60 0000000180001c95 000000018002c424\n 0000000180033174:\t0000000180001ca0 0000000180001cbc 000000018002c4a4\n 0000000180033180:\t0000000180001cc0 0000000180001ce8 000000018002c4ac\n 000000018003318c:\t0000000180001cf0 0000000180001cff 000000018002c4b4\n 0000000180033198:\t0000000180001d00 0000000180001dab 000000018002c4bc\n 00000001800331a4:\t0000000180001db0 0000000180001dda 000000018002c4d0\n 00000001800331b0:\t0000000180001de0 0000000180001e0f 000000018002c4d8\n 00000001800331bc:\t0000000180001e10 0000000180001ee1 000000018002c538\n 00000001800331c8:\t0000000180001ef0 0000000180001f1d 000000018002c54c\n 00000001800331d4:\t0000000180001f20 0000000180001f51 000000018002c554\n 00000001800331e0:\t0000000180001f60 0000000180002022 000000018002c5b4\n 00000001800331ec:\t0000000180002030 000000018000205d 000000018002c5c8\n 00000001800331f8:\t0000000180002060 0000000180002092 000000018002c5d0\n 0000000180033204:\t00000001800020a0 00000001800020b2 000000018002c630\n 0000000180033210:\t00000001800020c0 00000001800020d2 000000018002c638\n 000000018003321c:\t00000001800020e0 00000001800020f2 000000018002c640\n 0000000180033228:\t0000000180002100 000000018000221c 000000018002c648\n 0000000180033234:\t0000000180002220 000000018000223e 000000018002c65c\n 0000000180033240:\t0000000180002240 000000018000252c 000000018002c6ac\n 000000018003324c:\t0000000180002530 0000000180002564 000000018002c6b4\n 0000000180033258:\t0000000180002570 000000018000260c 000000018002c6bc\n 0000000180033264:\t0000000180002610 000000018000262e 000000018002c6d0\n 0000000180033270:\t0000000180002640 0000000180002667 000000018002c720\n 000000018003327c:\t0000000180002670 00000001800026ba 000000018002c728\n 0000000180033288:\t00000001800026c0 00000001800026d4 000000018002c73c\n 0000000180033294:\t00000001800026e0 00000001800026fb 000000018002c7cc\n 00000001800332a0:\t0000000180002700 00000001800027da 000000018002c7d4\n 00000001800332ac:\t00000001800027e0 0000000180002801 000000018002c7e8\n 00000001800332b8:\t0000000180002810 000000018000283c 000000018002c838\n 00000001800332c4:\t0000000180002840 0000000180002849 000000018002c840\n 00000001800332d0:\t0000000180002850 000000018000287c 000000018002c848\n 00000001800332dc:\t0000000180002880 00000001800028ac 000000018002c850\n 00000001800332e8:\t00000001800028b0 00000001800028dc 000000018002c858\n 00000001800332f4:\t00000001800028e0 000000018000290c 000000018002c860\n 0000000180033300:\t0000000180002910 000000018000293c 000000018002c868\n 000000018003330c:\t0000000180002940 000000018000295c 000000018002c870\n 0000000180033318:\t0000000180002960 00000001800029d8 000000018002c878\n 0000000180033324:\t00000001800029e0 0000000180002a58 000000018002c880\n 0000000180033330:\t0000000180002a60 0000000180002ad8 000000018002c888\n 000000018003333c:\t0000000180002ae0 0000000180002b58 000000018002c890\n 0000000180033348:\t0000000180002b60 0000000180002bd8 000000018002c898\n 0000000180033354:\t0000000180002be0 0000000180002c89 000000018002c8a0\n 0000000180033360:\t0000000180002c90 0000000180002d37 000000018002c8a8\n 000000018003336c:\t0000000180002d40 0000000180002de4 000000018002c8b0\n 0000000180033378:\t0000000180002df0 0000000180002ea0 000000018002c8b8\n 0000000180033384:\t0000000180002ea0 0000000180002f36 000000018002c8c0\n 0000000180033390:\t0000000180002f40 0000000180002f65 000000018002c8c8\n 000000018003339c:\t0000000180002f70 00000001800031f4 000000018002c8d0\n 000000018",
+          "timed_out": false,
+          "tool": "objdump",
+          "truncated": true
+        }
+      }
+    },
+    "native-module/target/release/deps/ctor_proc_macro-59e2e4053f55d219.dll.exp": {
+      "current_bytes": 1417,
+      "current_sha256": "9b78e50516d762eb876b3af5317024c1c16e10660799155ca3212224a27a9d41",
+      "expected_bytes": 1417,
+      "expected_sha256": "9b78e50516d762eb876b3af5317024c1c16e10660799155ca3212224a27a9d41",
+      "header_hex": "64860200ffffffff520400000c000000000000002e6564617461000000000000",
+      "inspected_at": "2026-12-16T21:16:18.379013+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/deps/ctor_proc_macro-59e2e4053f55d219.dll.exp",
+      "sample_entropy_bits_per_byte": 5.085,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 17,
+        "raw_strings_saved": false,
+        "sampled_bytes": 1417
+      },
+      "tools": {
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "x86-64 COFF object file, not stripped, 2 sections, symbol offset=0x452, 12 symbols, 1st section name \".edata\", 2nd section name \".debug$S\"\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    },
+    "native-module/target/release/deps/ctor_proc_macro-59e2e4053f55d219.dll.lib": {
+      "current_bytes": 2464,
+      "current_sha256": "96af6c787092ba5512ff45bc09d4c1a112208bff861fe3af14dbb937135d4e52",
+      "expected_bytes": 2464,
+      "expected_sha256": "96af6c787092ba5512ff45bc09d4c1a112208bff861fe3af14dbb937135d4e52",
+      "header_hex": "213c617263683e0a2f2020202020202020202020202020202d31202020202020",
+      "inspected_at": "2026-12-16T21:16:18.381002+00:00",
+      "notes": [
+        "Static metadata only. No binary was executed, loaded, extracted, or declared safe."
+      ],
+      "path": "native-module/target/release/deps/ctor_proc_macro-59e2e4053f55d219.dll.lib",
+      "sample_entropy_bits_per_byte": 4.828,
+      "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+      "status": "DEEP_STATIC_METADATA_CAPTURED",
+      "strings_scan": {
+        "credential_keyword_indicators_in_sample": 0,
+        "full_file_strings_extracted": false,
+        "printable_run_count_in_sample": 50,
+        "raw_strings_saved": false,
+        "sampled_bytes": 2464
+      },
+      "tools": {
+        "archive_members": {
+          "available": true,
+          "exit_code": 0,
+          "output": "ctor_proc_macro-59e2e4053f55d219.dll\nctor_proc_macro-59e2e4053f55d219.dll\nctor_proc_macro-59e2e4053f55d219.dll\nctor_proc_macro-59e2e4053f55d219.dll\nctor_proc_macro-59e2e4053f55d219.dll\n",
+          "timed_out": false,
+          "tool": "ar",
+          "truncated": false
+        },
+        "file": {
+          "available": true,
+          "exit_code": 0,
+          "output": "current ar archive\n",
+          "timed_out": false,
+          "tool": "file",
+          "truncated": false
+        }
+      }
+    }
+  },
+  "generated_at_utc": "2026-12-16T21:16:18.385859+00:00",
+  "inspected_count": 100,
+  "limitations": [
+    "This is non-executing static metadata inspection, not a security verdict.",
+    "Opaque model/native/compiler artifacts may require format-specific parsers and expert review.",
+    "Extracted strings are never written to reports to avoid leaking possible secrets.",
+    "No source files are modified."
+  ],
+  "pending_count": 805,
+  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+  "status_counts": {
+    "DEEP_STATIC_METADATA_CAPTURED": 100
+  },
+  "total_eligible": 905
+}
