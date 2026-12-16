@@ -81,14 +81,14 @@ def gemini_api(prompt):
             msg=e.read().decode(errors="replace")[:1000]
             temporary=e.code in (408,409,425,429,500,502,503,504)
             if temporary and attempt<MAX_RETRIES-1:
-                delay=min(900,RETRY_BASE*(2**attempt))
+                delay=min(120,30*(2**attempt))
                 retry_match=re.search(r"retryDelay[^0-9]*([0-9]+)s",msg)
                 if retry_match: delay=max(delay,int(retry_match.group(1)))
                 time.sleep(delay); continue
             raise RuntimeError(f"Gemini HTTP {e.code}: {msg}") from e
         except (urllib.error.URLError,TimeoutError,ConnectionError) as e:
             if attempt<MAX_RETRIES-1:
-                time.sleep(min(900,RETRY_BASE*(2**attempt))); continue
+                time.sleep(min(120,30*(2**attempt))); continue
             raise RuntimeError(f"Gemini transport failure: {e}") from e
         except json.JSONDecodeError as e:
             if attempt<MAX_RETRIES-1:
