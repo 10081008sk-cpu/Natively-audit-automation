@@ -182,7 +182,7 @@ def main():
             path=fs[f]
             try: results.append(f.result())
             except Exception as e:
-                msg=str(e); temporary=any(t in msg.lower() for t in ("http 408","http 409","http 425","http 429","http 500","http 502","http 503","http 504","transport failure","timed out","temporarily unavailable","connection reset"))
+                msg=str(e); temporary=any(t in msg.lower() for t in ("http 408","http 409","http 425","http 429","http 500","http 502","http 503","http 504","transport failure","timed out","temporarily unavailable","connection reset","invalid json"))
                 results.append({"path":path,"status":"FAILED_RETRYABLE" if temporary else "FAILED_PERMANENT","reason":msg})
     success_times=state.setdefault("success_timestamps",[])
     for result in results:
@@ -213,7 +213,7 @@ def main():
     cutoff=(now()-timedelta(hours=1)).isoformat()
     recent=[x for x in success_times if x>=cutoff]
     elapsed=max(1.0,(now()-datetime.fromisoformat(min(success_times))).total_seconds()/3600) if success_times else 0.0
-    metrics={"updated_at":stamp(),"source_commit":COMMIT,"provider":"Gemini","model":MODEL,"successful_reviews_last_60_minutes":len(recent),"successful_reviews_per_hour_rolling_60m":len(recent),"successful_reviews_total":len(completed),"average_successful_reviews_per_hour_since_first_success":round(len(completed)/elapsed,2) if elapsed else 0,"attempted_this_run":len(results),"successful_this_run":sum(x["status"]=="COMPLETE" for x in results),"retryable_failures":sum(x["status"]=="FAILED_RETRYABLE" for x in results),"permanent_failures":sum(x["status"] in ("FAILED_PERMANENT","NEEDS_CONTEXT") for x in results),"elapsed_seconds":round(time.monotonic()-started,2)}
+    metrics={"updated_at":stamp(),"source_commit":COMMIT,"provider":"Gemini","model":MODEL,"successful_reviews_last_60_minutes":len(recent),"successful_reviews_per_hour_rolling_60m":len(recent),"gemini_successful_reviews_total":len(success_times),"all_provider_completed_reviews_preserved":len(completed),"average_gemini_successful_reviews_per_hour_since_first_success":round(len(success_times)/elapsed,2) if elapsed else 0,"attempted_this_run":len(results),"successful_this_run":sum(x["status"]=="COMPLETE" for x in results),"retryable_failures":sum(x["status"]=="FAILED_RETRYABLE" for x in results),"permanent_failures":sum(x["status"] in ("FAILED_PERMANENT","NEEDS_CONTEXT") for x in results),"elapsed_seconds":round(time.monotonic()-started,2)}
     save(STATE,{"schema":2,"source_commit":COMMIT,"completed":sorted(completed),"files":records,"success_timestamps":success_times,"last_run_at":stamp(),"last_batch":results})
     save(METRICS,metrics)
     print("Gemini semantic batch:",json.dumps(metrics,sort_keys=True))
