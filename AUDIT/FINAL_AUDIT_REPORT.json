@@ -1,10 +1,10 @@
 {
-  "ai_reported_finding_count": 96,
+  "ai_reported_finding_count": 101,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 2,
     "INFO": 2,
-    "LOW": 73,
+    "LOW": 78,
     "MEDIUM": 18
   },
   "ai_reported_findings": [
@@ -1159,6 +1159,66 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____RetentionAndHybridRag.test.mjs.md",
       "severity": "LOW",
       "title": "Static Source-Grep Test Limitations"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/__tests__/RetentionUiReachability.test.mjs:12",
+      "id": "RETENTION-GREP-01",
+      "impact": "Tests rely entirely on string/regex matching against source files. They do not execute the underlying functions or verify runtime correctness, leaving room for integration or behavioral regressions if text matches but semantics change.",
+      "path": "electron/services/__tests__/RetentionUiReachability.test.mjs",
+      "recommendation": "Supplement static source-grep checks with runtime unit or integration tests that import and invoke the actual managers, IPC channels, and component renders.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____RetentionUiReachability.test.mjs.md",
+      "severity": "LOW",
+      "title": "Static source-grep tests do not validate runtime behavior"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/__tests__/SsrfProtection.test.mjs:32",
+      "id": "SSRF-TEST-01",
+      "impact": "Static source-grep tests verify that specific helper names or patterns appear in source text, but they do not execute the validator functions with live inputs, leaving edge cases in runtime URL parsing unverified by these unit tests.",
+      "path": "electron/services/__tests__/SsrfProtection.test.mjs",
+      "recommendation": "Supplement static source pattern assertions with direct behavioural unit tests that invoke the URL validation and SSRF protection functions with actual payload variations.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SsrfProtection.test.mjs.md",
+      "severity": "LOW",
+      "title": "Source-Grep Test Pattern Relies on Static String Matching Rather Than Behavioral Execution"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/__tests__/TrialIpcRedaction.test.mjs:15",
+      "id": "TRIAL-TEST-01",
+      "impact": "The test verifies the presence of specific patterns via source code regex rather than executing live IPC calls. Refactorings in variable names or code formatting could break the regex assertions without compromising actual runtime security.",
+      "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+      "recommendation": "Supplement the static source-grep test with an integration test that exercises the compiled IPC handler with mocked event payloads and asserts the returned object shape explicitly.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TrialIpcRedaction.test.mjs.md",
+      "severity": "LOW",
+      "title": "Static string inspection test instead of runtime behavioral verification"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/CalendarManager.ts:16",
+      "id": "CM-01",
+      "impact": "If port 11111 is already in use by another application or instance, startAuthFlow will fail on server.listen with an EADDRINUSE error, blocking the auth flow.",
+      "path": "electron/services/CalendarManager.ts",
+      "recommendation": "Allow dynamic port binding or handle EADDRINUSE gracefully by trying alternative ports or informing the user.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__CalendarManager.ts.md",
+      "severity": "LOW",
+      "title": "Hardcoded Loopback Port May Fail on Conflict"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/services/CalendarManager.ts:160",
+      "id": "CM-02",
+      "impact": "If the error response body from the proxy is not valid JSON, .json().catch(() => ({} as any)) handles it, but type assertions might hide parsing anomalies. However, fallback is safe.",
+      "path": "electron/services/CalendarManager.ts",
+      "recommendation": "Ensure response parsing explicitly handles non-JSON content safely without broad type assertions.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__CalendarManager.ts.md",
+      "severity": "LOW",
+      "title": "Insecure Error Handling in Token Exchange JSON Parsing"
     }
   ],
   "architecture_evidence": {
@@ -1172,19 +1232,19 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 174,
-    "PENDING": 2748
+    "AI_REVIEWED": 183,
+    "PENDING": 2739
   },
-  "blocker_count": 5508,
+  "blocker_count": 5490,
   "deep_format_inspection": {
     "eligible": 905,
-    "inspected": 200,
-    "pending": 705,
+    "inspected": 300,
+    "pending": 605,
     "status_counts": {
-      "DEEP_STATIC_METADATA_CAPTURED": 200
+      "DEEP_STATIC_METADATA_CAPTURED": 300
     }
   },
-  "evidence_backed_ai_file_reviews": 174,
+  "evidence_backed_ai_file_reviews": 183,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1195,8 +1255,16 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 172,
-  "generated_at_utc": "2026-12-16T21:26:15.130619+00:00",
+  "gemini_successful_reviews": 181,
+  "generated_at_utc": "2026-12-16T21:34:28.572413+00:00",
+  "historical_review_reconciliation": {
+    "hash_matches_current_source": 10,
+    "hash_mismatches_stale": 1,
+    "natively_import_report_status": "NOT_FOUND_ON_HISTORICAL_MAIN",
+    "paths_not_in_current_manifest": 0,
+    "reports_available": 7,
+    "reports_expected": 7
+  },
   "inventory_paths": 2922,
   "limitations": [
     "A green GitHub Actions run means the bounded automation batch completed; it does not mean the source audit passed.",
@@ -1212,7 +1280,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 172,
+  "parsed_ai_review_documents": 181,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1220,45 +1288,45 @@
     "per_area": {
       "audio_stt_models_native_binaries": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 41,
-        "ai_pending_file_count": 39,
+        "ai_evidence_backed_file_count": 42,
+        "ai_pending_file_count": 38,
         "candidate_files": 80,
-        "coverage_percent": 51.25,
-        "evidence_backed_files": 41,
-        "pending_files": 39,
+        "coverage_percent": 52.5,
+        "evidence_backed_files": 42,
+        "pending_files": 38,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "authentication_licensing_entitlements": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 1,
-        "ai_pending_file_count": 8,
+        "ai_evidence_backed_file_count": 2,
+        "ai_pending_file_count": 7,
         "candidate_files": 9,
-        "coverage_percent": 11.11,
-        "evidence_backed_files": 1,
-        "pending_files": 8,
+        "coverage_percent": 22.22,
+        "evidence_backed_files": 2,
+        "pending_files": 7,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "build_test_packaging_release": {
         "ai_area_assessment_complete": false,
         "ai_evidence_backed_file_count": 0,
-        "ai_pending_file_count": 2256,
-        "candidate_files": 2256,
+        "ai_pending_file_count": 111,
+        "candidate_files": 111,
         "coverage_percent": 0.0,
         "evidence_backed_files": 0,
-        "pending_files": 2256,
+        "pending_files": 111,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 173,
-        "ai_pending_file_count": 225,
+        "ai_evidence_backed_file_count": 182,
+        "ai_pending_file_count": 216,
         "candidate_files": 398,
-        "coverage_percent": 43.47,
-        "evidence_backed_files": 173,
-        "pending_files": 225,
+        "coverage_percent": 45.73,
+        "evidence_backed_files": 182,
+        "pending_files": 216,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1275,78 +1343,78 @@
       },
       "electron_main_preload_browserwindow": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 21,
-        "ai_pending_file_count": 17,
+        "ai_evidence_backed_file_count": 22,
+        "ai_pending_file_count": 16,
         "candidate_files": 38,
-        "coverage_percent": 55.26,
-        "evidence_backed_files": 21,
-        "pending_files": 17,
+        "coverage_percent": 57.89,
+        "evidence_backed_files": 22,
+        "pending_files": 16,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 71,
-        "ai_pending_file_count": 92,
-        "candidate_files": 163,
-        "coverage_percent": 43.56,
-        "evidence_backed_files": 71,
-        "pending_files": 92,
+        "ai_evidence_backed_file_count": 80,
+        "ai_pending_file_count": 79,
+        "candidate_files": 159,
+        "coverage_percent": 50.31,
+        "evidence_backed_files": 80,
+        "pending_files": 79,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "ipc_authorization_validation": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 16,
-        "ai_pending_file_count": 4,
+        "ai_evidence_backed_file_count": 17,
+        "ai_pending_file_count": 3,
         "candidate_files": 20,
-        "coverage_percent": 80.0,
-        "evidence_backed_files": 16,
-        "pending_files": 4,
+        "coverage_percent": 85.0,
+        "evidence_backed_files": 17,
+        "pending_files": 3,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "network_provider_ssrf_tls_secrets": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 58,
-        "ai_pending_file_count": 77,
-        "candidate_files": 135,
-        "coverage_percent": 42.96,
-        "evidence_backed_files": 58,
-        "pending_files": 77,
+        "ai_evidence_backed_file_count": 60,
+        "ai_pending_file_count": 34,
+        "candidate_files": 94,
+        "coverage_percent": 63.83,
+        "evidence_backed_files": 60,
+        "pending_files": 34,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "privacy_data_retention_logging": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 6,
-        "ai_pending_file_count": 17,
-        "candidate_files": 23,
-        "coverage_percent": 26.09,
-        "evidence_backed_files": 6,
-        "pending_files": 17,
+        "ai_evidence_backed_file_count": 8,
+        "ai_pending_file_count": 9,
+        "candidate_files": 17,
+        "coverage_percent": 47.06,
+        "evidence_backed_files": 8,
+        "pending_files": 9,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "process_execution_command_injection": {
         "ai_area_assessment_complete": false,
         "ai_evidence_backed_file_count": 14,
-        "ai_pending_file_count": 21,
-        "candidate_files": 35,
-        "coverage_percent": 40.0,
+        "ai_pending_file_count": 19,
+        "candidate_files": 33,
+        "coverage_percent": 42.42,
         "evidence_backed_files": 14,
-        "pending_files": 21,
+        "pending_files": 19,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "regression_validation": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 51,
-        "ai_pending_file_count": 115,
+        "ai_evidence_backed_file_count": 59,
+        "ai_pending_file_count": 107,
         "candidate_files": 166,
-        "coverage_percent": 30.72,
-        "evidence_backed_files": 51,
-        "pending_files": 115,
+        "coverage_percent": 35.54,
+        "evidence_backed_files": 59,
+        "pending_files": 107,
         "ready_for_area_assessment": false,
         "signed_off": false
       }

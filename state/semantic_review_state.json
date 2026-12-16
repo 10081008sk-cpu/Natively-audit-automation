@@ -130,6 +130,7 @@
     "electron/rag/providers/OllamaEmbeddingProvider.ts",
     "electron/rag/providers/OpenAIEmbeddingProvider.ts",
     "electron/rag/vectorSearchWorker.ts",
+    "electron/services/CalendarManager.ts",
     "electron/services/__tests__/CodexCliService.test.mjs",
     "electron/services/__tests__/CredentialStorage.test.mjs",
     "electron/services/__tests__/CustomModes.test.mjs",
@@ -173,7 +174,15 @@
     "electron/services/__tests__/ProviderGatewayPolicy.test.mjs",
     "electron/services/__tests__/ProviderRouting.test.mjs",
     "electron/services/__tests__/RetentionAndHybridRag.test.mjs",
-    "electron/services/__tests__/ScreenContextService.test.mjs"
+    "electron/services/__tests__/RetentionUiReachability.test.mjs",
+    "electron/services/__tests__/ScreenContextService.test.mjs",
+    "electron/services/__tests__/ScreenUnderstandingMode.test.mjs",
+    "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
+    "electron/services/__tests__/SsrfProtection.test.mjs",
+    "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
+    "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
+    "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+    "electron/services/__tests__/VisionProviderFallbackChain.test.mjs"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -1572,18 +1581,99 @@
       "completed_at": "2026-12-16T21:26:10.480693+00:00"
     },
     "electron/services/__tests__/ScreenUnderstandingMode.test.mjs": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-16T21:26:13.006338+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-16T21:29:13.006343+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T21:34:26.307987+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T21:29:13.006343+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenUnderstandingMode.test.mjs.md",
+      "completed_at": "2026-12-16T21:30:46.875181+00:00"
     },
     "electron/services/__tests__/RetentionUiReachability.test.mjs": {
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T21:34:26.308031+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T21:29:13.006358+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____RetentionUiReachability.test.mjs.md",
+      "completed_at": "2026-12-16T21:30:47.650464+00:00"
+    },
+    "electron/services/__tests__/TelemetryService.test.mjs": {
       "attempts": 1,
-      "last_attempt_at": "2026-12-16T21:26:13.006355+00:00",
+      "last_attempt_at": "2026-12-16T21:34:26.307939+00:00",
+      "status": "FAILED_PERMANENT",
+      "reason": "SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini",
+      "retry_at": null
+    },
+    "electron/services/__tests__/SsrfProtection.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:34:26.308013+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SsrfProtection.test.mjs.md",
+      "completed_at": "2026-12-16T21:30:47.147783+00:00"
+    },
+    "electron/services/__tests__/SensitiveLogRedaction.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:34:26.308047+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SensitiveLogRedaction.test.mjs.md",
+      "completed_at": "2026-12-16T21:30:48.432696+00:00"
+    },
+    "electron/services/__tests__/TelemetryEmissionSites.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:34:26.308061+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TelemetryEmissionSites.test.mjs.md",
+      "completed_at": "2026-12-16T21:30:48.764537+00:00"
+    },
+    "electron/services/__tests__/VisionProviderFallbackChain.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:34:26.308077+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____VisionProviderFallbackChain.test.mjs.md",
+      "completed_at": "2026-12-16T21:30:53.276443+00:00"
+    },
+    "electron/services/__tests__/ScreenUnderstandingService.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:34:26.308095+00:00",
       "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-16T21:29:13.006358+00:00"
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h25m42.800396883s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio",
+      "retry_at": "2026-12-16T21:37:26.308125+00:00"
+    },
+    "electron/services/__tests__/TestDiscovery.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:34:26.308153+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h25m41.583136864s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio",
+      "retry_at": "2026-12-16T21:37:26.308160+00:00"
+    },
+    "electron/services/__tests__/SttApiKeyRedaction.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:34:26.308186+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SttApiKeyRedaction.test.mjs.md",
+      "completed_at": "2026-12-16T21:34:19.666745+00:00"
+    },
+    "electron/services/__tests__/TrialIpcRedaction.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:34:26.308209+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TrialIpcRedaction.test.mjs.md",
+      "completed_at": "2026-12-16T21:34:22.155578+00:00"
+    },
+    "electron/services/CalendarManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:34:26.308231+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__CalendarManager.ts.md",
+      "completed_at": "2026-12-16T21:34:26.306948+00:00"
     }
   },
   "success_timestamps": [
@@ -1758,253 +1848,265 @@
     "2026-12-16T21:24:08.394916+00:00",
     "2026-12-16T21:24:09.152460+00:00",
     "2026-12-16T21:24:11.284747+00:00",
-    "2026-12-16T21:26:10.480693+00:00"
+    "2026-12-16T21:26:10.480693+00:00",
+    "2026-12-16T21:30:46.875181+00:00",
+    "2026-12-16T21:30:47.147783+00:00",
+    "2026-12-16T21:30:47.650464+00:00",
+    "2026-12-16T21:30:48.432696+00:00",
+    "2026-12-16T21:30:48.764537+00:00",
+    "2026-12-16T21:30:53.276443+00:00",
+    "2026-12-16T21:34:19.666745+00:00",
+    "2026-12-16T21:34:22.155578+00:00",
+    "2026-12-16T21:34:26.306948+00:00"
   ],
-  "last_run_at": "2026-12-16T21:26:13.035700+00:00",
+  "last_run_at": "2026-12-16T21:34:26.345848+00:00",
   "last_batch": [
     {
-      "path": "electron/services/__tests__/RedactForLog.test.mjs",
+      "path": "electron/services/__tests__/TelemetryService.test.mjs",
       "status": "FAILED_PERMANENT",
       "reason": "SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini",
       "secret_hits": [
         {
-          "path": "electron/services/__tests__/RedactForLog.test.mjs",
+          "path": "electron/services/__tests__/TelemetryService.test.mjs",
           "matches": [
             {
               "type": "OPENAI_KEY",
-              "line": 22
+              "line": 47
             },
             {
               "type": "OPENAI_KEY",
-              "line": 24
+              "line": 56
             },
             {
               "type": "OPENAI_KEY",
-              "line": 35
+              "line": 116
             },
             {
               "type": "OPENAI_KEY",
-              "line": 37
+              "line": 128
             },
             {
-              "type": "OPENAI_KEY",
-              "line": 72
-            },
-            {
-              "type": "OPENAI_KEY",
-              "line": 75
+              "type": "GENERIC_SECRET_ASSIGNMENT",
+              "line": 47
             }
           ]
         }
       ]
     },
     {
-      "path": "electron/services/__tests__/PostCallWorkflow.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "e212e2fa8a84622768e180060335aeae21b3387b684356a75e023079e1e05efe",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____PostCallWorkflow.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:22:35.877275+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 22801,
-          "candidatesTokenCount": 607,
-          "totalTokenCount": 23408,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 22801
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/PostCallSummarySafety.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "663b3b2fa14b1e64fb109f023217de231d28d0d9b3f72f81bf75d12d9701bf9c",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____PostCallSummarySafety.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:22:35.981643+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 17882,
-          "candidatesTokenCount": 562,
-          "totalTokenCount": 18444,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 17882
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "a3033b347327c32ca514c51f956196d8edf6479973e7ac865354ec569c64c644",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ProfileIntelligenceGate.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:22:36.529599+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 24687,
-          "candidatesTokenCount": 757,
-          "totalTokenCount": 25444,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 24687
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/ProviderGatewayPolicy.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "f2c2636e2a899c806b8814ef7780ae721e4a02d0556398fdcc4be886f6a4ce6b",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ProviderGatewayPolicy.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:22:36.659154+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 20700,
-          "candidatesTokenCount": 830,
-          "totalTokenCount": 21530,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 20700
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/ScreenContextService.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "4ac0d37272029ae015ff35fe9d4b82b4410b0f0614aebe2dd4e8c56f6178d2d2",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenContextService.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:22:43.858580+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 34632,
-          "candidatesTokenCount": 731,
-          "totalTokenCount": 35363,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 34632
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/PromptAssembler.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "b2241fb2e079481de28f68af89f513da8d4a6a0367d1fc4c5a79eb3e492e8fe0",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____PromptAssembler.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:24:08.394916+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 27376,
-          "candidatesTokenCount": 589,
-          "totalTokenCount": 27965,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 27376
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/RetentionAndHybridRag.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "f12ee08fe66709b8df13453c0b6db3de484056889f5565c5cd52b6ac50a7b258",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____RetentionAndHybridRag.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:24:09.152460+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 17987,
-          "candidatesTokenCount": 808,
-          "totalTokenCount": 18795,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 17987
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/OcrRealFixtures.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "7e4ea8d4742fa0477c5e51d4230e0688339b20efd2c528f3c098186200b38287",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____OcrRealFixtures.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:24:11.284747+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 34278,
-          "candidatesTokenCount": 818,
-          "totalTokenCount": 35096,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 34278
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/ProviderRouting.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "b3d968a8293388c3654790e0347ba84b7f2d2b4d1126b64b62745c8679920dc7",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ProviderRouting.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:26:10.480693+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 22014,
-          "candidatesTokenCount": 717,
-          "totalTokenCount": 22731,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 22014
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
       "path": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "status": "COMPLETE",
+      "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenUnderstandingMode.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:30:46.875181+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 35572,
+          "candidatesTokenCount": 778,
+          "totalTokenCount": 36350,
+          "cachedContentTokenCount": 32672,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 35572
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 32672
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/__tests__/SsrfProtection.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "d602dfc799f654509b2fd8c1f2b2f2e572fca58a9a88cf608fdb1aac8c443960",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SsrfProtection.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:30:47.147783+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 18294,
+          "candidatesTokenCount": 926,
+          "totalTokenCount": 19220,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 18294
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
     },
     {
       "path": "electron/services/__tests__/RetentionUiReachability.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "56ee085ec76ec9919bd4b388d85488f63fb991eb9546381369cbfe2e7e58b5fe",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____RetentionUiReachability.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:30:47.650464+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 17382,
+          "candidatesTokenCount": 707,
+          "totalTokenCount": 18089,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 17382
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "0dc9da83dd0846933db5ff72c511aa6ce78b1c24291f3ac392c8f6e4e0d6c57f",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SensitiveLogRedaction.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:30:48.432696+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 18066,
+          "candidatesTokenCount": 598,
+          "totalTokenCount": 18664,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 18066
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "e4f97ee4cb57f64c8f5a925c82607cdf2c0fd85cfdcf950d71cf35a7601ea6b5",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TelemetryEmissionSites.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:30:48.764537+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 18258,
+          "candidatesTokenCount": 706,
+          "totalTokenCount": 18964,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 18258
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____VisionProviderFallbackChain.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:30:53.276443+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 31786,
+          "candidatesTokenCount": 760,
+          "totalTokenCount": 32546,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 31786
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
       "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h25m42.800396883s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio"
+    },
+    {
+      "path": "electron/services/__tests__/TestDiscovery.test.mjs",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h25m41.583136864s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio"
+    },
+    {
+      "path": "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "3ffc8d1eec23f6c2bf65e2c5ee04d1fc58d844d19b2035a91a4944fb73dad334",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SttApiKeyRedaction.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:34:19.666745+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 18717,
+          "candidatesTokenCount": 853,
+          "totalTokenCount": 19570,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 18717
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+      "status": "COMPLETE",
+      "sha256": "59e0078c8bfed77ff2d12aaf86e5419d12785e97fb601e448f9a650ad26e00a8",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TrialIpcRedaction.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:34:22.155578+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 17262,
+          "candidatesTokenCount": 669,
+          "totalTokenCount": 17931,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 17262
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/CalendarManager.ts",
+      "status": "COMPLETE",
+      "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__CalendarManager.ts.md",
+      "reviewed_at": "2026-12-16T21:34:26.306948+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 31070,
+          "candidatesTokenCount": 1021,
+          "totalTokenCount": 32091,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 31070
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
     }
   ]
 }

@@ -7,17 +7,17 @@
 - Hash-verified inventory coverage: 2922 / 2922
 - Last full inventory pass completed (UTC): 2026-12-16T20:59:46.704764+00:00
 - Current inventory pass type: REVALIDATION
-- Current pass cursor: 2000 / 2922 (68.4%)
+- Current pass cursor: 2400 / 2922 (82.1%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 1600–2000
-- Last run (UTC): 2026-12-16T21:22:26.027462+00:00
+- Last batch: 2000–2400
+- Last run (UTC): 2026-12-16T21:30:40.408408+00:00
 - Current inventory pass complete: False
 - Heuristic indicators: 0
-- Evidence-backed file dispositions: 174
-- AI-reviewed files: 174
+- Evidence-backed file dispositions: 183
+- AI-reviewed files: 183
 - Human-reviewed files: 0
 - Format-reviewed files: 0
 
@@ -35,6 +35,15 @@ PENDING_REVALIDATION records are excluded from reviewed totals until their curre
 No file is automatically promoted to AI_REVIEWED, HUMAN_VERIFIED, or AUDITED.
 Binary and oversized files are hash-verified but need format-aware review.
 A completed inventory cycle does not mean the full source-code audit is complete.
+
+## Historical review evidence reconciliation
+
+- Historical reports available: 7/7
+- Hash-matched historical file evidence: 10
+- Hash-mismatched/stale historical evidence: 1
+- NATIVELY_IMPORT_REPORT.md: NOT_FOUND_ON_HISTORICAL_MAIN
+- Historical evidence is not automatically promoted to current review dispositions.
+
 
 
 ## Format-aware inspection
@@ -54,10 +63,10 @@ A completed inventory cycle does not mean the full source-code audit is complete
 ## Deep format inspection
 
 - Eligible binary/oversized/unresolved files: 905
-- Inspected: 200 / 905
-- Pending: 705
+- Inspected: 300 / 905
+- Pending: 605
 - Inspection complete: False
-- Status counts: {'DEEP_STATIC_METADATA_CAPTURED': 200}
+- Status counts: {'DEEP_STATIC_METADATA_CAPTURED': 300}
 - Static metadata only; no file is marked AUDITED or declared safe.
 
 
@@ -68,7 +77,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T21:22:30.244987+00:00
+- Last run (UTC): 2026-12-16T21:30:43.403611+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -82,7 +91,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 0
-- Last run (UTC): 2026-12-16T21:22:30.412359+00:00
+- Last run (UTC): 2026-12-16T21:30:43.589993+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
 
 
@@ -102,14 +111,14 @@ A completed inventory cycle does not mean the full source-code audit is complete
 
 ## Reconciled file-review counts
 
-- Evidence-backed file reviews: 174
-- AI-reviewed files with valid evidence: 174
-- Gemini semantic reviews: 172
+- Evidence-backed file reviews: 183
+- AI-reviewed files with valid evidence: 183
+- Gemini semantic reviews: 181
 - Preserved historical non-Gemini AI reviews: 2
 - Invalid evidence records: 0
-- Semantic checkpoint completed count: 172
+- Semantic checkpoint completed count: 181
 - Gemini review completion is not human sign-off, runtime validation, or full audit-area certification.
-- Reconciliation timestamp (UTC): 2026-12-16T21:26:13.126488+00:00
+- Reconciliation timestamp (UTC): 2026-12-16T21:34:26.440990+00:00
 
 ## Review-area evidence coverage
 

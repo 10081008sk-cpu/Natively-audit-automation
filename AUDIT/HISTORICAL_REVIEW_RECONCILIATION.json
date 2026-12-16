@@ -1,0 +1,180 @@
+{
+  "current_source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+  "file_hash_evidence": [
+    {
+      "current_sha256": "c3464d94f08ddb733a19d178ba47cb91600896055c94e00ade1c28dc28d99de8",
+      "historical_report": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "historical_sha256": "c3464d94f08ddb733a19d178ba47cb91600896055c94e00ade1c28dc28d99de8",
+      "path": "electron/main.ts",
+      "report_line": 45,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    },
+    {
+      "current_sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+      "historical_report": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "historical_sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+      "path": "electron/WindowHelper.ts",
+      "report_line": 46,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    },
+    {
+      "current_sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+      "historical_report": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "historical_sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b",
+      "path": "electron/services/KeybindManager.ts",
+      "report_line": 47,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    },
+    {
+      "current_sha256": "e77b2422daa87ece21c825ba5f98d7fe0e7f2f88988e9076900fb14d20fd7d3a",
+      "historical_report": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "historical_sha256": "e77b2422daa87ece21c825ba5f98d7fe0e7f2f88988e9076900fb14d20fd7d3a",
+      "path": "electron/preload.ts",
+      "report_line": 48,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    },
+    {
+      "current_sha256": "260cb234a9747d2f53d09827c11c87b67fb0f60df0b1fbb9042e64f478cdec17",
+      "historical_report": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "historical_sha256": "260cb234a9747d2f53d09827c11c87b67fb0f60df0b1fbb9042e64f478cdec17",
+      "path": "electron/ipcHandlers.ts",
+      "report_line": 49,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    },
+    {
+      "current_sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+      "historical_report": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "historical_sha256": "1147a75578762a672a0d2e655f020d51fd92b156227fd0acd158cd37b87db3df",
+      "path": "src/App.tsx",
+      "report_line": 50,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    },
+    {
+      "current_sha256": "50cf2c6a766901c0719f8390a455ce4058a84693d8fb60149841369384d15147",
+      "historical_report": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "historical_sha256": "50cf2c6a766901c0719f8390a455ce4058a84693d8fb60149841369384d15147",
+      "path": "src/components/Launcher.tsx",
+      "report_line": 51,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    },
+    {
+      "current_sha256": "24387f4d47f462ee5c319f72371a7f9e39b4d478728f8f5ea11e35c2608f3643",
+      "historical_report": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "historical_sha256": "6284922a9d2ecb9d2dfd7c11cf8994b28129f343434528098ea5e375e4d8450c",
+      "path": "src/components/NativelyInterface.tsx",
+      "report_line": 52,
+      "status": "HASH_MISMATCH_STALE_EVIDENCE"
+    },
+    {
+      "current_sha256": "aba3efbe5a6d85f762b6e781dd99bbe5f64918387cf923b4c7ab49ad32a99ea5",
+      "historical_report": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "historical_sha256": "aba3efbe5a6d85f762b6e781dd99bbe5f64918387cf923b4c7ab49ad32a99ea5",
+      "path": "src/components/ui/TopPill.tsx",
+      "report_line": 53,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    },
+    {
+      "current_sha256": "0a9291052507d6c3e3321b907582d3a9bc6854131d1ec1763f8dfd27942081b7",
+      "historical_report": "MODULE_04B_LAZY_OVERLAY_LIFECYCLE_IMPACT.md",
+      "historical_sha256": "0a9291052507d6c3e3321b907582d3a9bc6854131d1ec1763f8dfd27942081b7",
+      "path": "renderer/package-lock.json",
+      "report_line": 52,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    },
+    {
+      "current_sha256": "fe475de1e181f686f42d2f8217213e156847ab6faec91f26e2196c29b08f5c11",
+      "historical_report": "MODULE_04B_LAZY_OVERLAY_LIFECYCLE_IMPACT.md",
+      "historical_sha256": "fe475de1e181f686f42d2f8217213e156847ab6faec91f26e2196c29b08f5c11",
+      "path": "native-module/package-lock.json",
+      "report_line": 53,
+      "status": "HASH_MATCH_CURRENT_SOURCE"
+    }
+  ],
+  "file_hash_evidence_counts": {
+    "HASH_MATCH_CURRENT_SOURCE": 10,
+    "HASH_MISMATCH_STALE_EVIDENCE": 1
+  },
+  "generated_at_utc": "2026-12-16T21:30:40.815045+00:00",
+  "historical_branch": "main",
+  "historical_repository": "10081008sk-cpu/natively-private-work",
+  "natively_import_report_status": "NOT_FOUND_ON_HISTORICAL_MAIN",
+  "reports": [
+    {
+      "file_hash_evidence_count": 0,
+      "hash_matches": 0,
+      "hash_mismatches": 0,
+      "historical_report_sha256": "defccc49d5ab11161d14248fd5e3d6dc7f33df1200301a36b569efc3d2f9e14a",
+      "name": "MODULE_02A_ACTIVE_STT_PROVIDER_VERIFICATION.md",
+      "not_in_current_manifest": 0,
+      "source_commit_claim": "NOT_STATED",
+      "status": "AVAILABLE_HISTORICAL_ONLY"
+    },
+    {
+      "file_hash_evidence_count": 0,
+      "hash_matches": 0,
+      "hash_mismatches": 0,
+      "historical_report_sha256": "2643886f6c7b13554a4c7bf2540873ec1f57342865d6e3aea69f42e6efd0086f",
+      "name": "MODULE_03_SETTINGS_AND_FEATURE_WIRING_AUDIT.md",
+      "not_in_current_manifest": 0,
+      "source_commit_claim": "NOT_STATED",
+      "status": "AVAILABLE_HISTORICAL_ONLY"
+    },
+    {
+      "file_hash_evidence_count": 0,
+      "hash_matches": 0,
+      "hash_mismatches": 0,
+      "historical_report_sha256": "bc737d2c36515e325db4098e10aa8f16635a921532f6d2d6311abd180c5b291a",
+      "name": "MODULE_03A_FINAL_REQUIREMENTS_VALIDATION_AND_INTEGRATION_AUDIT.md",
+      "not_in_current_manifest": 0,
+      "source_commit_claim": "NOT_STATED",
+      "status": "AVAILABLE_HISTORICAL_ONLY"
+    },
+    {
+      "file_hash_evidence_count": 0,
+      "hash_matches": 0,
+      "hash_mismatches": 0,
+      "historical_report_sha256": "610a2a6f72621f5016969ff49cf9ea3ed480cdf87b06034a192e2817ec80af05",
+      "name": "MODULE_04_WINDOW_SHORTCUT_SESSION_AUDIT.md",
+      "not_in_current_manifest": 0,
+      "source_commit_claim": "NOT_STATED",
+      "status": "AVAILABLE_HISTORICAL_ONLY"
+    },
+    {
+      "file_hash_evidence_count": 9,
+      "hash_matches": 8,
+      "hash_mismatches": 1,
+      "historical_report_sha256": "f7deb1907371ebe01c1cf7968afcfa16e6acccfd90607c98557af29fcdb2b583",
+      "name": "MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "not_in_current_manifest": 0,
+      "source_commit_claim": "NOT_STATED",
+      "status": "AVAILABLE_HISTORICAL_ONLY"
+    },
+    {
+      "file_hash_evidence_count": 2,
+      "hash_matches": 2,
+      "hash_mismatches": 0,
+      "historical_report_sha256": "db514eef287aa4252f479adeab1118a03e15a4814a46f446008acc9ae551a137",
+      "name": "MODULE_04B_LAZY_OVERLAY_LIFECYCLE_IMPACT.md",
+      "not_in_current_manifest": 0,
+      "source_commit_claim": "NOT_STATED",
+      "status": "AVAILABLE_HISTORICAL_ONLY"
+    },
+    {
+      "file_hash_evidence_count": 0,
+      "hash_matches": 0,
+      "hash_mismatches": 0,
+      "historical_report_sha256": "8a8fea1d1a763770d54f07735840af374cbce6b1d9bdf62eefcd779a75600126",
+      "name": "MODULE_04C_INDEPENDENT_REQUIREMENTS_RECONCILIATION_AND_REPAIR_READINESS.md",
+      "not_in_current_manifest": 0,
+      "source_commit_claim": "NOT_STATED",
+      "status": "AVAILABLE_HISTORICAL_ONLY"
+    }
+  ],
+  "rules": [
+    "Historical reports are preserved as historical context, not silently promoted to current AI_REVIEWED or HUMAN_REVIEWED dispositions.",
+    "Only exact per-file SHA-256 matches are identified as matching the current approved source snapshot.",
+    "Reports without per-file hashes remain historical context and do not certify current source.",
+    "NATIVELY_IMPORT_REPORT.md was not present in the historical repository main tree at this run."
+  ],
+  "schema_version": 1
+}
