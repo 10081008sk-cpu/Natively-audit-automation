@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       batch_size:
-        description: "Inventory files to process in this run (1-400)"
+        description: "Legacy input retained for Apps Script compatibility; each run now processes exactly 400 files."
         required: false
         default: "400"
   schedule:
@@ -136,7 +136,7 @@ jobs:
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-          BATCH_SIZE: ${{ github.event.inputs.batch_size || '400' }}
+          BATCH_SIZE: "400"
         run: python scripts/audit_batch.py
 
       - name: Run format-aware inspection of blocked files
@@ -171,7 +171,7 @@ jobs:
         env:
           SOURCE_DIR: source/natively-source/Natively Source Code
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-          BATCH_SIZE: ${{ github.event.inputs.batch_size || '400' }}
+          BATCH_SIZE: "400"
           FORMAT_BATCH_SIZE: "100"
           DEEP_BATCH_SIZE: "200"
           ARCHITECTURE_BATCH_SIZE: "150"
