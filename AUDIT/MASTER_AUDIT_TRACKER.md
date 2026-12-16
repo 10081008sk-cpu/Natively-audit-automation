@@ -51,6 +51,11 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - FORMAT_IDENTIFIED_METADATA_ONLY: 210
 - FORMAT_UNRESOLVED: 305
 
+
+- Additional legacy findings register: 32 historical finding/observation/update entries; 7 baseline-backed VERIFIED* entries retained as historical evidence, 3 remain open, and 22 require revalidation. Details and line anchors: `AUDIT/LEGACY_FINDINGS_RECONCILIATION.md`.
+- The four historical source baselines (7411883, d0d77a, 92fe937, 411840ec) compare to approved `e28476ffbeb21698f44a8eaa726e90ba803cc84d` with only audit-document changes; no application source paths changed.
+- Premium submodule remains a blocking scope gap: `.gitmodules` declares it, but no root gitlink is in the approved tree and the remote is not accessible through the connected GitHub account.
+
 ## Incremental rule-based review
 
 - Eligible text files: 869
