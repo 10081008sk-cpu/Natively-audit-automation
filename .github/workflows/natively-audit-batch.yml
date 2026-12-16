@@ -104,15 +104,25 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: 10081008sk-cpu/Natively-source-code-
-          ref: source-audit-NativelyTrial-1
+          ref: e28476ffbeb21698f44a8eaa726e90ba803cc84d
           path: source
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Record source revision
+      - name: Verify immutable approved source baseline
         id: source
         shell: bash
-        run: echo "sha=$(git -C source rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+        env:
+          EXPECTED_SOURCE_COMMIT: e28476ffbeb21698f44a8eaa726e90ba803cc84d
+        run: |
+          set -euo pipefail
+          actual="$(git -C source rev-parse HEAD)"
+          if [ "$actual" != "$EXPECTED_SOURCE_COMMIT" ]; then
+            echo "Refusing audit: checked-out source $actual does not match approved baseline $EXPECTED_SOURCE_COMMIT" >&2
+            exit 1
+          fi
+          echo "sha=$actual" >> "$GITHUB_OUTPUT"
+          echo "Approved immutable source baseline verified: $actual"
 
       - name: Set up Python
         uses: actions/setup-python@v5
