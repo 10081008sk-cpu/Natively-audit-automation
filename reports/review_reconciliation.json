@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 183,
-  "evidence_backed_file_reviews": 183,
-  "gemini_semantic_reviews": 181,
-  "generated_at_utc": "2026-12-16T21:34:26.440990+00:00",
+  "ai_file_reviews": 193,
+  "evidence_backed_file_reviews": 193,
+  "gemini_semantic_reviews": 191,
+  "generated_at_utc": "2026-12-16T21:45:12.464181+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1066,6 +1066,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -1090,6 +1096,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/services/__tests__/TestDiscovery.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -1105,9 +1117,57 @@
       "path": "electron/services/CalendarManager.ts",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/context/ContextPacket.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/context/PromptAssembler.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/context/TrustLevels.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/CredentialsManager.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/dynamic-actions/DynamicAction.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/dynamic-actions/DynamicActionDetector.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/dynamic-actions/DynamicActionEngine.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/dynamic-actions/DynamicActionStore.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 181,
+  "semantic_state_completed": 191,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

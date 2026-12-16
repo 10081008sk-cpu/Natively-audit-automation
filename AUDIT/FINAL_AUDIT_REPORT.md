@@ -2,23 +2,23 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-16T21:34:28.572413+00:00
+- Generated (UTC): 2026-12-16T21:45:14.686624+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5490
+- Remaining gate blockers: 5470
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 181
-- Evidence-backed AI file reviews: 183
+- Gemini successful semantic reviews: 191
+- Evidence-backed AI file reviews: 193
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 181
-- AI-reported findings (unverified): 101
+- Parsed AI review documents: 191
+- AI-reported findings (unverified): 106
 - Static heuristic indicators (unverified): 4491
 
 ### Manifest inventory status
@@ -29,14 +29,14 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 183
-- PENDING: 2739
+- AI_REVIEWED: 193
+- PENDING: 2729
 
 ## Binary and oversized-file inspection
 
 - Format-aware inspected: 1115/1115
-- Deep-format inspected: 300/905
-- Deep-format pending: 605
+- Deep-format inspected: 400/905
+- Deep-format pending: 505
 
 ## Architecture evidence
 
@@ -59,15 +59,15 @@
 | audio_stt_models_native_binaries | 80 | 42 | 38 | 52.5% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
 | build_test_packaging_release | 111 | 0 | 111 | 0.0% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 182 | 216 | 45.73% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 192 | 206 | 48.24% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
 | electron_main_preload_browserwindow | 38 | 22 | 16 | 57.89% | PENDING | NOT SIGNED |
-| filesystem_path_symlink_deletion | 159 | 80 | 79 | 50.31% | PENDING | NOT SIGNED |
+| filesystem_path_symlink_deletion | 159 | 83 | 76 | 52.2% | PENDING | NOT SIGNED |
 | ipc_authorization_validation | 20 | 17 | 3 | 85.0% | PENDING | NOT SIGNED |
 | network_provider_ssrf_tls_secrets | 94 | 60 | 34 | 63.83% | PENDING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 9 | 47.06% | PENDING | NOT SIGNED |
 | process_execution_command_injection | 33 | 14 | 19 | 42.42% | PENDING | NOT SIGNED |
-| regression_validation | 166 | 59 | 107 | 35.54% | PENDING | NOT SIGNED |
+| regression_validation | 166 | 61 | 105 | 36.75% | PENDING | NOT SIGNED |
 
 ## AI-reported findings requiring validation
 
@@ -162,6 +162,8 @@
 - **LOW** electron/rag/RAGManager.ts — Silent catch blocks suppress critical diagnostic errors (electron/rag/RAGManager.ts:60).
 - **LOW** electron/services/CalendarManager.ts — Hardcoded Loopback Port May Fail on Conflict (electron/services/CalendarManager.ts:16).
 - **LOW** electron/services/CalendarManager.ts — Insecure Error Handling in Token Exchange JSON Parsing (electron/services/CalendarManager.ts:160).
+- **LOW** electron/services/CredentialsManager.ts — Silent Fallback on Decryption Failure / Corrupted Store (electron/services/CredentialsManager.ts:553).
+- **LOW** electron/services/CredentialsManager.ts — Use of Atomic Replacement via .tmp File Leaves Unencrypted Temp Files on Interrupted Writes (electron/services/CredentialsManager.ts:529).
 - **LOW** electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs — Source-Grep Test Masking Functional Behavior (electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs:1-39).
 - **LOW** electron/services/__tests__/E2EParityEvidence.test.mjs — Source-Grep Test Class Limitations (electron/services/__tests__/E2EParityEvidence.test.mjs:10).
 - **LOW** electron/services/__tests__/ImagePathValidation.test.mjs — Tests are static source-grep checks rather than behavioural runtime executions (electron/services/__tests__/ImagePathValidation.test.mjs:29).
@@ -169,8 +171,6 @@
 - **LOW** electron/services/__tests__/RetentionAndHybridRag.test.mjs — Static Source-Grep Test Limitations (electron/services/__tests__/RetentionAndHybridRag.test.mjs:14).
 - **LOW** electron/services/__tests__/RetentionUiReachability.test.mjs — Static source-grep tests do not validate runtime behavior (electron/services/__tests__/RetentionUiReachability.test.mjs:12).
 - **LOW** electron/services/__tests__/SsrfProtection.test.mjs — Source-Grep Test Pattern Relies on Static String Matching Rather Than Behavioral Execution (electron/services/__tests__/SsrfProtection.test.mjs:32).
-- **LOW** electron/services/__tests__/TrialIpcRedaction.test.mjs — Static string inspection test instead of runtime behavioral verification (electron/services/__tests__/TrialIpcRedaction.test.mjs:15).
-- **INFO** electron/llm/TemporalContextBuilder.ts — Unsanitized Transcript Text Injection into LLM Context Prompts (electron/llm/TemporalContextBuilder.ts:161).
 
 ## Final-gate blockers
 
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5440 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5420 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

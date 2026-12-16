@@ -1862,8 +1862,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 182,
-      "ai_pending_file_count": 216,
+      "ai_evidence_backed_file_count": 192,
+      "ai_pending_file_count": 206,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -3451,12 +3451,12 @@
           "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenUnderstandingService.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f"
         },
         {
@@ -3505,12 +3505,12 @@
           "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TestDiscovery.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/TestDiscovery.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0"
         },
         {
@@ -3550,75 +3550,75 @@
           "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__ContextPacket.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/context/ContextPacket.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "d9020e172d6b94ea8a1ff06f9efa5807cd3fc9dbfe8fd71295bb5ec137344b26"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__PromptAssembler.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/context/PromptAssembler.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "403dc2e7ddc15f4a5f8187f0102ee7400246d9e52f1e5347b95ee0e0aa11c44a"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__TrustLevels.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/context/TrustLevels.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "93e8957907dd33e808dabee6f4bb97bb1b765d304635842ba125ccfa78d3500f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/CredentialsManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicAction.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/dynamic-actions/DynamicAction.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "a0c6fd172bf4ba596f2a5bcf54a60e2a64f1f4c2578022d7a10e2707482d88af"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionDetector.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/dynamic-actions/DynamicActionDetector.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "235927b2be96afefd540a600b71b91d999cb6af765a186b25c59aaa9a9a3446f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionEngine.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/dynamic-actions/DynamicActionEngine.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "702e9d30f6105301b2c2099d5e83b938da3252e40428189a26a0b0d4ed7f4b32"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionStore.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/dynamic-actions/DynamicActionStore.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "092004f0b6a83467950fc702b38931ed0c949b15f60c74f558af0dd8a3c420ef"
         },
         {
@@ -5449,14 +5449,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 45.73,
+      "coverage_percent": 48.24,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 182,
-        "PENDING": 216
+        "AI_REVIEWED": 192,
+        "PENDING": 206
       },
-      "evidence_backed_file_count": 182,
-      "pending_file_count": 216,
+      "evidence_backed_file_count": 192,
+      "pending_file_count": 206,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -6034,8 +6034,8 @@
     "filesystem_path_symlink_deletion": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 80,
-      "ai_pending_file_count": 79,
+      "ai_evidence_backed_file_count": 83,
+      "ai_pending_file_count": 76,
       "candidate_file_count": 159,
       "candidate_files": [
         {
@@ -6804,12 +6804,12 @@
           "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenUnderstandingService.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f"
         },
         {
@@ -6858,12 +6858,12 @@
           "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TestDiscovery.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/TestDiscovery.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0"
         },
         {
@@ -6903,12 +6903,12 @@
           "sha256": "539c270479f19e2554828cbc6ae481adfe5063b0d542ce80486feb7d3a33e949"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/CredentialsManager.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c"
         },
         {
@@ -7470,14 +7470,14 @@
           "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c"
         }
       ],
-      "coverage_percent": 50.31,
+      "coverage_percent": 52.2,
       "description": "Filesystem boundaries, path traversal, symlinks, deletion, screenshot and archive handling",
       "disposition_counts": {
-        "AI_REVIEWED": 80,
-        "PENDING": 79
+        "AI_REVIEWED": 83,
+        "PENDING": 76
       },
-      "evidence_backed_file_count": 80,
-      "pending_file_count": 79,
+      "evidence_backed_file_count": 83,
+      "pending_file_count": 76,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -9041,8 +9041,8 @@
     "regression_validation": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 59,
-      "ai_pending_file_count": 107,
+      "ai_evidence_backed_file_count": 61,
+      "ai_pending_file_count": 105,
       "candidate_file_count": 166,
       "candidate_files": [
         {
@@ -9541,12 +9541,12 @@
           "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenUnderstandingService.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f"
         },
         {
@@ -9595,12 +9595,12 @@
           "sha256": "eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TestDiscovery.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/TestDiscovery.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0"
         },
         {
@@ -10540,14 +10540,14 @@
           "sha256": "808d8bb3c427e49f26f3c83333d6dbd030f2c8d779745f45493e71c672a761a7"
         }
       ],
-      "coverage_percent": 35.54,
+      "coverage_percent": 36.75,
       "description": "Unit/integration/e2e tests, regression fixtures, CI checks and validation evidence",
       "disposition_counts": {
-        "AI_REVIEWED": 59,
-        "PENDING": 107
+        "AI_REVIEWED": 61,
+        "PENDING": 105
       },
-      "evidence_backed_file_count": 59,
-      "pending_file_count": 107,
+      "evidence_backed_file_count": 61,
+      "pending_file_count": 105,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10556,7 +10556,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 0,
-  "generated_at_utc": "2026-12-16T21:34:26.927418+00:00",
+  "generated_at_utc": "2026-12-16T21:45:12.997439+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",

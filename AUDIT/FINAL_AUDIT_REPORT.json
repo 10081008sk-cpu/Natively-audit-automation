@@ -1,10 +1,10 @@
 {
-  "ai_reported_finding_count": 101,
+  "ai_reported_finding_count": 106,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 2,
     "INFO": 2,
-    "LOW": 78,
+    "LOW": 83,
     "MEDIUM": 18
   },
   "ai_reported_findings": [
@@ -1219,6 +1219,66 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__CalendarManager.ts.md",
       "severity": "LOW",
       "title": "Insecure Error Handling in Token Exchange JSON Parsing"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/context/PromptAssembler.ts:51",
+      "id": "PA-01",
+      "impact": "Using `text.length / 4` as a token estimation proxy can lead to inaccurate budget calculations, particularly with non-ASCII characters, code blocks, or heavily escaped XML entities, potentially causing unexpected context truncation or token limit overflows on downstream LLM providers.",
+      "path": "electron/services/context/PromptAssembler.ts",
+      "recommendation": "Use a robust tokenizer library (such as tiktoken or model-specific token counters) if precise budget alignment is required, or maintain a conservative safety buffer (which the implementation partially attempts via 85% safety factors).",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__context__PromptAssembler.ts.md",
+      "severity": "LOW",
+      "title": "Primitive Token Estimation Heuristic"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/services/context/PromptAssembler.ts:251",
+      "id": "PA-02",
+      "impact": "Fixed maximum character limits (e.g., `maxLength = 2000` for screen context, `MAX_FILE_CHARS = 12_000`) are applied independently of the overall token budget, which may discard useful content when ample budget remains or include too much text when budgets are tight.",
+      "path": "electron/services/context/PromptAssembler.ts",
+      "recommendation": "Dynamically scale per-block character limits relative to the remaining overall token budget rather than relying solely on static cutoffs.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__context__PromptAssembler.ts.md",
+      "severity": "LOW",
+      "title": "Hardcoded Truncation Limit Constants"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/context/TrustLevels.ts:74",
+      "id": "TRL-01",
+      "impact": "Simple obfuscations (such as inserting spaces, zero-width characters, or alternate casing not matched by flags) can bypass the basic regex checks in DANGEROUS_PATTERNS.",
+      "path": "electron/services/context/TrustLevels.ts",
+      "recommendation": "Treat DANGEROUS_PATTERNS as a defense-in-depth heuristic rather than a robust security boundary. Rely primarily on strict prompt structuring, structural XML delimiters, and clear separation of trust levels (as implemented via TRUST_LEVEL_ORDER).",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__context__TrustLevels.ts.md",
+      "severity": "LOW",
+      "title": "Fragile and easily bypassable prompt injection regex patterns"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/CredentialsManager.ts:553",
+      "id": "CM-01",
+      "impact": "If credentials.enc becomes corrupted or cannot be parsed, catch block silently resets this.credentials = {} without alerting the user or backup mechanisms, leading to loss of configured keys.",
+      "path": "electron/services/CredentialsManager.ts",
+      "recommendation": "Log a structured security/error telemetry event or surface a notification to the user indicating credential reset due to corruption.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.md",
+      "severity": "LOW",
+      "title": "Silent Fallback on Decryption Failure / Corrupted Store"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/services/CredentialsManager.ts:529",
+      "id": "CM-02",
+      "impact": "Writing to CREDENTIALS_PATH + '.tmp' before renameSync writes unencrypted JSON to disk temporarily; if the application crashes between writeFileSync and renameSync, sensitive plaintext credentials remain in the temporary file.",
+      "path": "electron/services/CredentialsManager.ts",
+      "recommendation": "Encrypt data prior to writing the temporary file, or ensure proper file permission restrictions on the userData directory.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.md",
+      "severity": "LOW",
+      "title": "Use of Atomic Replacement via .tmp File Leaves Unencrypted Temp Files on Interrupted Writes"
     }
   ],
   "architecture_evidence": {
@@ -1232,19 +1292,19 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 183,
-    "PENDING": 2739
+    "AI_REVIEWED": 193,
+    "PENDING": 2729
   },
-  "blocker_count": 5490,
+  "blocker_count": 5470,
   "deep_format_inspection": {
     "eligible": 905,
-    "inspected": 300,
-    "pending": 605,
+    "inspected": 400,
+    "pending": 505,
     "status_counts": {
-      "DEEP_STATIC_METADATA_CAPTURED": 300
+      "DEEP_STATIC_METADATA_CAPTURED": 400
     }
   },
-  "evidence_backed_ai_file_reviews": 183,
+  "evidence_backed_ai_file_reviews": 193,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1255,8 +1315,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 181,
-  "generated_at_utc": "2026-12-16T21:34:28.572413+00:00",
+  "gemini_successful_reviews": 191,
+  "generated_at_utc": "2026-12-16T21:45:14.686624+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1280,7 +1340,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 181,
+  "parsed_ai_review_documents": 191,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1321,12 +1381,12 @@
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 182,
-        "ai_pending_file_count": 216,
+        "ai_evidence_backed_file_count": 192,
+        "ai_pending_file_count": 206,
         "candidate_files": 398,
-        "coverage_percent": 45.73,
-        "evidence_backed_files": 182,
-        "pending_files": 216,
+        "coverage_percent": 48.24,
+        "evidence_backed_files": 192,
+        "pending_files": 206,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1354,12 +1414,12 @@
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 80,
-        "ai_pending_file_count": 79,
+        "ai_evidence_backed_file_count": 83,
+        "ai_pending_file_count": 76,
         "candidate_files": 159,
-        "coverage_percent": 50.31,
-        "evidence_backed_files": 80,
-        "pending_files": 79,
+        "coverage_percent": 52.2,
+        "evidence_backed_files": 83,
+        "pending_files": 76,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1409,12 +1469,12 @@
       },
       "regression_validation": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 59,
-        "ai_pending_file_count": 107,
+        "ai_evidence_backed_file_count": 61,
+        "ai_pending_file_count": 105,
         "candidate_files": 166,
-        "coverage_percent": 35.54,
-        "evidence_backed_files": 59,
-        "pending_files": 107,
+        "coverage_percent": 36.75,
+        "evidence_backed_files": 61,
+        "pending_files": 105,
         "ready_for_area_assessment": false,
         "signed_off": false
       }

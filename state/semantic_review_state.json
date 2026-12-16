@@ -131,6 +131,7 @@
     "electron/rag/providers/OpenAIEmbeddingProvider.ts",
     "electron/rag/vectorSearchWorker.ts",
     "electron/services/CalendarManager.ts",
+    "electron/services/CredentialsManager.ts",
     "electron/services/__tests__/CodexCliService.test.mjs",
     "electron/services/__tests__/CredentialStorage.test.mjs",
     "electron/services/__tests__/CustomModes.test.mjs",
@@ -177,12 +178,21 @@
     "electron/services/__tests__/RetentionUiReachability.test.mjs",
     "electron/services/__tests__/ScreenContextService.test.mjs",
     "electron/services/__tests__/ScreenUnderstandingMode.test.mjs",
+    "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
     "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
     "electron/services/__tests__/SsrfProtection.test.mjs",
     "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
     "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
+    "electron/services/__tests__/TestDiscovery.test.mjs",
     "electron/services/__tests__/TrialIpcRedaction.test.mjs",
-    "electron/services/__tests__/VisionProviderFallbackChain.test.mjs"
+    "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
+    "electron/services/context/ContextPacket.ts",
+    "electron/services/context/PromptAssembler.ts",
+    "electron/services/context/TrustLevels.ts",
+    "electron/services/dynamic-actions/DynamicAction.ts",
+    "electron/services/dynamic-actions/DynamicActionDetector.ts",
+    "electron/services/dynamic-actions/DynamicActionEngine.ts",
+    "electron/services/dynamic-actions/DynamicActionStore.ts"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -1638,18 +1648,22 @@
       "completed_at": "2026-12-16T21:30:53.276443+00:00"
     },
     "electron/services/__tests__/ScreenUnderstandingService.test.mjs": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-16T21:34:26.308095+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h25m42.800396883s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio",
-      "retry_at": "2026-12-16T21:37:26.308125+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T21:45:12.316270+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T21:37:26.308125+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenUnderstandingService.test.mjs.md",
+      "completed_at": "2026-12-16T21:41:39.134670+00:00"
     },
     "electron/services/__tests__/TestDiscovery.test.mjs": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-16T21:34:26.308153+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h25m41.583136864s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio",
-      "retry_at": "2026-12-16T21:37:26.308160+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T21:45:12.316375+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-16T21:37:26.308160+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TestDiscovery.test.mjs.md",
+      "completed_at": "2026-12-16T21:43:04.958325+00:00"
     },
     "electron/services/__tests__/SttApiKeyRedaction.test.mjs": {
       "attempts": 1,
@@ -1674,6 +1688,84 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/electron__services__CalendarManager.ts.md",
       "completed_at": "2026-12-16T21:34:26.306948+00:00"
+    },
+    "electron/services/dynamic-actions/DynamicAction.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316113+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicAction.ts.md",
+      "completed_at": "2026-12-16T21:41:33.412080+00:00"
+    },
+    "electron/services/CodexCliService.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316184+00:00",
+      "status": "FAILED_PERMANENT",
+      "reason": "'bool' object is not iterable",
+      "retry_at": null
+    },
+    "electron/services/context/ContextPacket.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316209+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__ContextPacket.ts.md",
+      "completed_at": "2026-12-16T21:41:36.500828+00:00"
+    },
+    "electron/services/CredentialsManager.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316239+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.md",
+      "completed_at": "2026-12-16T21:41:38.504881+00:00"
+    },
+    "electron/services/dynamic-actions/DynamicActionDetector.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316300+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionDetector.ts.md",
+      "completed_at": "2026-12-16T21:41:41.894749+00:00"
+    },
+    "electron/services/ErrorNotificationService.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316332+00:00",
+      "status": "FAILED_PERMANENT",
+      "reason": "'bool' object is not iterable",
+      "retry_at": null
+    },
+    "electron/services/dynamic-actions/DynamicActionEngine.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316357+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionEngine.ts.md",
+      "completed_at": "2026-12-16T21:41:45.206904+00:00"
+    },
+    "electron/services/context/PromptAssembler.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316389+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__PromptAssembler.ts.md",
+      "completed_at": "2026-12-16T21:43:06.639029+00:00"
+    },
+    "electron/services/context/TrustLevels.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316401+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__TrustLevels.ts.md",
+      "completed_at": "2026-12-16T21:43:12.681678+00:00"
+    },
+    "electron/services/dynamic-actions/DynamicActionStore.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T21:45:12.316412+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionStore.ts.md",
+      "completed_at": "2026-12-16T21:45:12.315327+00:00"
     }
   },
   "success_timestamps": [
@@ -1857,64 +1949,62 @@
     "2026-12-16T21:30:53.276443+00:00",
     "2026-12-16T21:34:19.666745+00:00",
     "2026-12-16T21:34:22.155578+00:00",
-    "2026-12-16T21:34:26.306948+00:00"
+    "2026-12-16T21:34:26.306948+00:00",
+    "2026-12-16T21:41:33.412080+00:00",
+    "2026-12-16T21:41:36.500828+00:00",
+    "2026-12-16T21:41:38.504881+00:00",
+    "2026-12-16T21:41:39.134670+00:00",
+    "2026-12-16T21:41:41.894749+00:00",
+    "2026-12-16T21:41:45.206904+00:00",
+    "2026-12-16T21:43:04.958325+00:00",
+    "2026-12-16T21:43:06.639029+00:00",
+    "2026-12-16T21:43:12.681678+00:00",
+    "2026-12-16T21:45:12.315327+00:00"
   ],
-  "last_run_at": "2026-12-16T21:34:26.345848+00:00",
+  "last_run_at": "2026-12-16T21:45:12.354124+00:00",
   "last_batch": [
     {
-      "path": "electron/services/__tests__/TelemetryService.test.mjs",
+      "path": "electron/services/dynamic-actions/DynamicAction.ts",
+      "status": "COMPLETE",
+      "sha256": "a0c6fd172bf4ba596f2a5bcf54a60e2a64f1f4c2578022d7a10e2707482d88af",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicAction.ts.md",
+      "reviewed_at": "2026-12-16T21:41:33.412080+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 593,
+          "candidatesTokenCount": 348,
+          "totalTokenCount": 941,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 593
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/CodexCliService.ts",
       "status": "FAILED_PERMANENT",
-      "reason": "SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini",
-      "secret_hits": [
-        {
-          "path": "electron/services/__tests__/TelemetryService.test.mjs",
-          "matches": [
-            {
-              "type": "OPENAI_KEY",
-              "line": 47
-            },
-            {
-              "type": "OPENAI_KEY",
-              "line": 56
-            },
-            {
-              "type": "OPENAI_KEY",
-              "line": 116
-            },
-            {
-              "type": "OPENAI_KEY",
-              "line": 128
-            },
-            {
-              "type": "GENERIC_SECRET_ASSIGNMENT",
-              "line": 47
-            }
-          ]
-        }
-      ]
+      "reason": "'bool' object is not iterable"
     },
     {
-      "path": "electron/services/__tests__/ScreenUnderstandingMode.test.mjs",
+      "path": "electron/services/context/ContextPacket.ts",
       "status": "COMPLETE",
-      "sha256": "1ba4c8de3d100526c99c2bb40e26234074461268a3dd980af2d52ebf91c803c5",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenUnderstandingMode.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:30:46.875181+00:00",
+      "sha256": "d9020e172d6b94ea8a1ff06f9efa5807cd3fc9dbfe8fd71295bb5ec137344b26",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__ContextPacket.ts.md",
+      "reviewed_at": "2026-12-16T21:41:36.500828+00:00",
       "usage": [
         {
-          "promptTokenCount": 35572,
-          "candidatesTokenCount": 778,
-          "totalTokenCount": 36350,
-          "cachedContentTokenCount": 32672,
+          "promptTokenCount": 1372,
+          "candidatesTokenCount": 429,
+          "totalTokenCount": 1801,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 35572
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 32672
+              "tokenCount": 1372
             }
           ],
           "serviceTier": "standard"
@@ -1923,108 +2013,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/SsrfProtection.test.mjs",
+      "path": "electron/services/CredentialsManager.ts",
       "status": "COMPLETE",
-      "sha256": "d602dfc799f654509b2fd8c1f2b2f2e572fca58a9a88cf608fdb1aac8c443960",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SsrfProtection.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:30:47.147783+00:00",
+      "sha256": "e1be9099ab66f368819410b359f67af0edb7fa21b8393915e71994d59d34c60c",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.md",
+      "reviewed_at": "2026-12-16T21:41:38.504881+00:00",
       "usage": [
         {
-          "promptTokenCount": 18294,
-          "candidatesTokenCount": 926,
-          "totalTokenCount": 19220,
+          "promptTokenCount": 36652,
+          "candidatesTokenCount": 944,
+          "totalTokenCount": 37596,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 18294
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/RetentionUiReachability.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "56ee085ec76ec9919bd4b388d85488f63fb991eb9546381369cbfe2e7e58b5fe",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____RetentionUiReachability.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:30:47.650464+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 17382,
-          "candidatesTokenCount": 707,
-          "totalTokenCount": 18089,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 17382
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/SensitiveLogRedaction.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "0dc9da83dd0846933db5ff72c511aa6ce78b1c24291f3ac392c8f6e4e0d6c57f",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SensitiveLogRedaction.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:30:48.432696+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 18066,
-          "candidatesTokenCount": 598,
-          "totalTokenCount": 18664,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 18066
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/TelemetryEmissionSites.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "e4f97ee4cb57f64c8f5a925c82607cdf2c0fd85cfdcf950d71cf35a7601ea6b5",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TelemetryEmissionSites.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:30:48.764537+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 18258,
-          "candidatesTokenCount": 706,
-          "totalTokenCount": 18964,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 18258
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/services/__tests__/VisionProviderFallbackChain.test.mjs",
-      "status": "COMPLETE",
-      "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____VisionProviderFallbackChain.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:30:53.276443+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 31786,
-          "candidatesTokenCount": 760,
-          "totalTokenCount": 32546,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 31786
+              "tokenCount": 36652
             }
           ],
           "serviceTier": "standard"
@@ -2034,29 +2036,90 @@
     },
     {
       "path": "electron/services/__tests__/ScreenUnderstandingService.test.mjs",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h25m42.800396883s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio"
+      "status": "COMPLETE",
+      "sha256": "0a3fe9ea5668ff05c08662f60f1ff75486e9183792da24f3257653e87cad0b6f",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ScreenUnderstandingService.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:41:39.134670+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 34117,
+          "candidatesTokenCount": 480,
+          "totalTokenCount": 34597,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 34117
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/dynamic-actions/DynamicActionDetector.ts",
+      "status": "COMPLETE",
+      "sha256": "235927b2be96afefd540a600b71b91d999cb6af765a186b25c59aaa9a9a3446f",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionDetector.ts.md",
+      "reviewed_at": "2026-12-16T21:41:41.894749+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 14096,
+          "candidatesTokenCount": 669,
+          "totalTokenCount": 14765,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 14096
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/ErrorNotificationService.ts",
+      "status": "FAILED_PERMANENT",
+      "reason": "'bool' object is not iterable"
+    },
+    {
+      "path": "electron/services/dynamic-actions/DynamicActionEngine.ts",
+      "status": "COMPLETE",
+      "sha256": "702e9d30f6105301b2c2099d5e83b938da3252e40428189a26a0b0d4ed7f4b32",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionEngine.ts.md",
+      "reviewed_at": "2026-12-16T21:41:45.206904+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 27066,
+          "candidatesTokenCount": 720,
+          "totalTokenCount": 27786,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 27066
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
     },
     {
       "path": "electron/services/__tests__/TestDiscovery.test.mjs",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 10h25m41.583136864s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio"
-    },
-    {
-      "path": "electron/services/__tests__/SttApiKeyRedaction.test.mjs",
       "status": "COMPLETE",
-      "sha256": "3ffc8d1eec23f6c2bf65e2c5ee04d1fc58d844d19b2035a91a4944fb73dad334",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____SttApiKeyRedaction.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:34:19.666745+00:00",
+      "sha256": "0250f030dc2fc4c0003820b9c8e4795fbe59239f4d5515fdb1e7640f9189d6c0",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TestDiscovery.test.mjs.md",
+      "reviewed_at": "2026-12-16T21:43:04.958325+00:00",
       "usage": [
         {
-          "promptTokenCount": 18717,
-          "candidatesTokenCount": 853,
-          "totalTokenCount": 19570,
+          "promptTokenCount": 22866,
+          "candidatesTokenCount": 643,
+          "totalTokenCount": 23509,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 18717
+              "tokenCount": 22866
             }
           ],
           "serviceTier": "standard"
@@ -2065,20 +2128,20 @@
       "reason": ""
     },
     {
-      "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+      "path": "electron/services/context/PromptAssembler.ts",
       "status": "COMPLETE",
-      "sha256": "59e0078c8bfed77ff2d12aaf86e5419d12785e97fb601e448f9a650ad26e00a8",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TrialIpcRedaction.test.mjs.md",
-      "reviewed_at": "2026-12-16T21:34:22.155578+00:00",
+      "sha256": "403dc2e7ddc15f4a5f8187f0102ee7400246d9e52f1e5347b95ee0e0aa11c44a",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__PromptAssembler.ts.md",
+      "reviewed_at": "2026-12-16T21:43:06.639029+00:00",
       "usage": [
         {
-          "promptTokenCount": 17262,
-          "candidatesTokenCount": 669,
-          "totalTokenCount": 17931,
+          "promptTokenCount": 35864,
+          "candidatesTokenCount": 1095,
+          "totalTokenCount": 36959,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 17262
+              "tokenCount": 35864
             }
           ],
           "serviceTier": "standard"
@@ -2087,20 +2150,42 @@
       "reason": ""
     },
     {
-      "path": "electron/services/CalendarManager.ts",
+      "path": "electron/services/context/TrustLevels.ts",
       "status": "COMPLETE",
-      "sha256": "341c2617744b68c106c0979560d040358561729a084e1c07654753e074d29fb9",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__CalendarManager.ts.md",
-      "reviewed_at": "2026-12-16T21:34:26.306948+00:00",
+      "sha256": "93e8957907dd33e808dabee6f4bb97bb1b765d304635842ba125ccfa78d3500f",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__context__TrustLevels.ts.md",
+      "reviewed_at": "2026-12-16T21:43:12.681678+00:00",
       "usage": [
         {
-          "promptTokenCount": 31070,
-          "candidatesTokenCount": 1021,
-          "totalTokenCount": 32091,
+          "promptTokenCount": 23178,
+          "candidatesTokenCount": 666,
+          "totalTokenCount": 23844,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 31070
+              "tokenCount": 23178
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/services/dynamic-actions/DynamicActionStore.ts",
+      "status": "COMPLETE",
+      "sha256": "092004f0b6a83467950fc702b38931ed0c949b15f60c74f558af0dd8a3c420ef",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__dynamic-actions__DynamicActionStore.ts.md",
+      "reviewed_at": "2026-12-16T21:45:12.315327+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 14262,
+          "candidatesTokenCount": 723,
+          "totalTokenCount": 14985,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 14262
             }
           ],
           "serviceTier": "standard"
