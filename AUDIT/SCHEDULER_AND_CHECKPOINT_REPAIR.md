@@ -16,7 +16,7 @@ Approved source commit: `e28476ffbeb21698f44a8eaa726e90ba803cc84d`
 - The preflight guard only throttles backup `workflow_dispatch` events when another run is active or a successful batch completed in the preceding nine minutes. Scheduled and push events are not suppressed.
 - Workflow concurrency remains serialized with `cancel-in-progress: false`. Checkpoint-save recovery still reloads the newest `main` checkpoint and retries the bounded work up to three times.
 
-## Checkpoint and report preservation
+## Latest verified inventory checkpoint\n\n- The initial full hash/inventory pass completed for all 2,922 paths at 2026-12-16 12:43:23 UTC. The following runs began a new incremental hash-revalidation pass from index 0; a cursor such as 800/2,922 is revalidation progress, not a loss of the earlier completed pass.\n- The durable `state/inventory_history.json` record preserves that completed-pass timestamp and cycle count so the master tracker can distinguish full inventory coverage from the current revalidation cursor.\n- Current semantic review status remains 1 evidence-backed AI-reviewed file and 2,921 pending review dispositions. Hash verification and static scans are not semantic file reviews.\n\n## Checkpoint and report preservation
 
 - `state/audit_state.json` and the historical checkpoint under `state/history/` remain the authoritative resumable inventory state.
 - `scripts/audit_batch.py` retains file-level audit dispositions only when both the approved source commit and SHA-256 match; changed source files lose stale review status and return to revalidation.
