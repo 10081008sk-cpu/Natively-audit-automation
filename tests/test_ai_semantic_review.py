@@ -1,5 +1,5 @@
 import unittest
-from scripts.ai_semantic_review import secret_scan, split_review_chunks
+from scripts.ai_semantic_review import is_recoverable_legacy_failure, secret_scan, split_review_chunks
 
 class SecretScreenTests(unittest.TestCase):
     def test_blocks_private_key(self):
@@ -22,6 +22,12 @@ class SecretScreenTests(unittest.TestCase):
 
     def test_allows_placeholder(self):
         self.assertEqual(secret_scan("x.py", b'api_key = "YOUR_API_KEY_HERE"'), [])
+
+    def test_retries_legacy_oversized_file_failure_when_chunking_is_supported(self):
+        self.assertTrue(is_recoverable_legacy_failure("file exceeds 90k characters; chunked review required"))
+
+    def test_does_not_retry_unrelated_permanent_failure(self):
+        self.assertFalse(is_recoverable_legacy_failure("SECRET_SCAN_BLOCKED"))
 
 if __name__ == "__main__":
     unittest.main()
