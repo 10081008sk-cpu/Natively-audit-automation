@@ -13,7 +13,7 @@ on:
       - "scripts/audit_completion_gate.py"
       - "scripts/build_review_queue.py"
       - "tests/test_review_queue.py"
-      - "tests/test_deep_format_review.py tests/test_historical_reconciliation.py"
+      - "tests/test_ai_semantic_review.py"
       - "tests/test_historical_reconciliation.py"
       - "scripts/architecture_evidence.py"
       - "scripts/ai_semantic_review.py"
@@ -32,7 +32,7 @@ on:
         default: "400"
   schedule:
     # GitHub cron is best-effort; Apps Script dispatch remains the backup trigger.
-    - cron: "*/5 * * * *"
+    - cron: "2-59/5 * * * *"
 
 permissions:
   actions: read
