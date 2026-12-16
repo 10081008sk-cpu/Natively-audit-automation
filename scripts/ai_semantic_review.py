@@ -16,6 +16,7 @@ MANIFEST=ROOT/"AUDIT/FILE_AUDIT_MANIFEST.csv"
 QUEUE=ROOT/"AUDIT/REVIEW_QUEUE.csv"
 REPORTS=ROOT/"AUDIT/FILE_REVIEWS"
 STATE=ROOT/"state/semantic_review_state.json"
+ARCH=ROOT/"reports/architecture_evidence.json"
 IMPORT=re.compile(r"""(?:\bimport\s+(?:[^'"]+?\s+from\s+)?|\bexport\s+[^'"]+?\s+from\s+)['"]([^'"]+)['"]|\brequire\s*\(\s*['"]([^'"]+)['"]\s*\)""")
 SYSTEM="""Act as a senior secure-code reviewer. Review the complete supplied target file and available direct dependency context. Return JSON only with keys review_status (COMPLETE or NEEDS_CONTEXT), summary, responsibilities, execution_flows, dependencies_and_callers, findings, positive_controls, unresolved_questions, validation_not_run, reviewed_line_ranges, limitations. Findings must contain id,severity,title,evidence (exact path:line),impact,recommendation,confidence. Never invent evidence or claim tests ran. Distinguish inferred edges from verified ones. COMPLETE means full target text was examined, not runtime validation or app-wide sign-off."""
 
