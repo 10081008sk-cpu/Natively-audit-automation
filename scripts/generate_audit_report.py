@@ -142,6 +142,7 @@ def main() -> None:
         },
         "review_area_coverage": {
             "areas_with_complete_candidate_file_evidence": areas.get("areas_with_complete_file_evidence", 0),
+            "areas_with_ai_assessments": areas.get("areas_with_ai_assessments", 0),
             "areas_signed_off": areas.get("areas_signed_off", gate.get("signed_review_areas", 0)),
             "required_areas": areas.get("required_area_count", gate.get("required_review_areas", 12)),
             "per_area": {
@@ -151,6 +152,9 @@ def main() -> None:
                     "pending_files": item.get("pending_file_count", 0),
                     "coverage_percent": item.get("coverage_percent", 0),
                     "ready_for_area_assessment": item.get("ready_for_area_assessment", False),
+                    "ai_area_assessment_complete": item.get("ai_area_assessment_complete", False),
+                    "ai_evidence_backed_file_count": item.get("ai_evidence_backed_file_count", 0),
+                    "ai_pending_file_count": item.get("ai_pending_file_count", 0),
                     "signed_off": item.get("signed_off", False),
                 }
                 for name, item in area_items.items()
@@ -220,7 +224,7 @@ def main() -> None:
         "|---|---:|---:|---:|---:|---|",
     ]
     for name, item in area_items.items():
-        lines.append("| " + name + " | " + str(item.get("candidate_file_count", 0)) + " | " + str(item.get("evidence_backed_file_count", 0)) + " | " + str(item.get("pending_file_count", 0)) + " | " + str(item.get("coverage_percent", 0)) + "% | " + ("VERIFIED" if item.get("signed_off") else "NOT SIGNED") + " |")
+        lines.append("| " + name + " | " + str(item.get("candidate_file_count", 0)) + " | " + str(item.get("evidence_backed_file_count", 0)) + " | " + str(item.get("pending_file_count", 0)) + " | " + str(item.get("coverage_percent", 0)) + "% | " + ("COMPLETE" if item.get("ai_area_assessment_complete") else "PENDING") + " | " + ("VERIFIED" if item.get("signed_off") else "NOT SIGNED") + " |")
     lines += ["", "## AI-reported findings requiring validation", ""]
     if findings:
         for item in sorted(findings, key=lambda x: ({"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3}.get(x["severity"], 4), x["path"]))[:100]:
