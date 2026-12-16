@@ -51,6 +51,17 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - FORMAT_IDENTIFIED_METADATA_ONLY: 210
 - FORMAT_UNRESOLVED: 305
 
+## Legacy report reconciliation — 2026-12-16
+
+- Historical reports reconciled: 6 (Module 02A, 03, 04, 04A, 04B, 04C); originals remain unchanged in `natively-private-work`.
+- Historical path references: 78; current source-manifest matches: 67; dependency/generated/backup references outside the manifest: 11.
+- `HISTORICAL_REVIEW_VERIFIED`: 17 paths (exact SHA-256 match).
+- `NEEDS_REVALIDATION`: 61 references, including 1 known SHA-256 mismatch and 9 references outside the current source manifest.
+- Additional unresolved reference: `preload/index.js` (two possible targets; excluded from the 78 until resolved).
+- Reconciliation details: `AUDIT/LEGACY_REPORT_RECONCILIATION.md`; path ledger: `AUDIT/LEGACY_PATH_RECONCILIATION.csv`.
+- Original findings and line references remain preserved in the linked reports; no old report was overwritten.
+- Source remains read-only. Approved baseline: `e28476ffbeb21698f44a8eaa726e90ba803cc84d`.
+
 ## Incremental rule-based review
 
 - Eligible text files: 869
