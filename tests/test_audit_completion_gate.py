@@ -1,6 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from scripts.audit_completion_gate import REQUIRED_AREAS, evaluate
 
@@ -44,9 +45,22 @@ class CompletionGateTests(unittest.TestCase):
         self.assertEqual(result["blocker_count"], 0)
 
     def test_ai_reviewed_files_are_counted_separately(self):
-        row = dict(self.row, audit_disposition="AI_REVIEWED", audit_reviewer="ChatGPT GPT-6")
-        result = evaluate([row], self.baseline, self.attestations, self.source, "abc123", self.architecture)
-        self.assertEqual(result["status"], "PASS")
+        # AI_REVIEWED must point to a real report proving the exact source
+        # commit, path, SHA-256, and complete-review status.
+        report = self.source / "review.md"
+        report.write_text(
+            f"Source commit: abc123\nPath: a.txt\nSHA-256: {self.digest}\nStatus: COMPLETE\n",
+            encoding="utf-8",
+        )
+        row = dict(
+            self.row,
+            audit_disposition="AI_REVIEWED",
+            audit_reviewer="Gemini",
+            audit_evidence="review.md#L1-L4",
+        )
+        with patch("scripts.audit_completion_gate.ROOT", self.source):
+            result = evaluate([row], self.baseline, self.attestations, self.source, "abc123", self.architecture)
+        self.assertEqual(result["status"], "PASS", result["blockers"])
         self.assertEqual(result["ai_reviewed_files"], 1)
         self.assertEqual(result["human_reviewed_files"], 0)
         self.assertEqual(result["file_dispositions_complete"], 1)

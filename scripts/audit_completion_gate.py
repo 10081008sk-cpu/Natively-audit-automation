@@ -118,6 +118,19 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
             blockers.append(f"Missing acceptable audit disposition: {rel}")
         if not evidence:
             blockers.append(f"Missing review evidence reference: {rel}")
+        elif disposition == "AI_REVIEWED":
+            evidence_path = (ROOT / evidence.split("#", 1)[0]).resolve()
+            if not evidence_path.is_relative_to(ROOT) or not evidence_path.is_file():
+                blockers.append(f"AI review evidence file is missing or unsafe: {rel}")
+            else:
+                evidence_text = evidence_path.read_text(encoding="utf-8", errors="replace")
+                if (base.get("sha256", "") not in evidence_text
+                        or source_commit not in evidence_text
+                        or rel not in evidence_text
+                        or not ("Status: COMPLETE" in evidence_text
+                                or "Disposition:** `AI_REVIEWED`" in evidence_text
+                                or "Disposition: `AI_REVIEWED`" in evidence_text)):
+                    blockers.append(f"AI review evidence does not prove complete review of current file hash: {rel}")
         if disposition in ALLOWED_DISPOSITIONS:
             if audit_commit != source_commit:
                 blockers.append(f"Audit evidence source commit is stale or missing: {rel}")
