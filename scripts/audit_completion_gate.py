@@ -119,7 +119,7 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
         if not evidence:
             blockers.append(f"Missing review evidence reference: {rel}")
         elif disposition == "AI_REVIEWED":
-            evidence_path = (ROOT / evidence).resolve()
+            evidence_path = (ROOT / evidence.split("#", 1)[0]).resolve()
             if not evidence_path.is_relative_to(ROOT) or not evidence_path.is_file():
                 blockers.append(f"AI review evidence file is missing or unsafe: {rel}")
             else:
