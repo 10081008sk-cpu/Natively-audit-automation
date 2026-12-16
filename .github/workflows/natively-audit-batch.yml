@@ -22,6 +22,7 @@ on:
       - "scripts/review_area_matrix.py"
       - "scripts/generate_audit_report.py"
       - "scripts/ai_review_areas.py"
+      - "scripts/reconcile_historical_reviews.py"
   workflow_dispatch:
     inputs:
       batch_size:
@@ -136,6 +137,24 @@ jobs:
           echo "sha=$actual" >> "$GITHUB_OUTPUT"
           echo "Approved immutable source baseline verified: $actual"
 
+      - name: Checkout historical audit reports read-only
+        uses: actions/checkout@v4
+        with:
+          repository: 10081008sk-cpu/natively-private-work
+          ref: main
+          path: historical-reports
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            MODULE_02A_ACTIVE_STT_PROVIDER_VERIFICATION.md
+            MODULE_03_SETTINGS_AND_FEATURE_WIRING_AUDIT.md
+            MODULE_03A_FINAL_REQUIREMENTS_VALIDATION_AND_INTEGRATION_AUDIT.md
+            MODULE_04_WINDOW_SHORTCUT_SESSION_AUDIT.md
+            MODULE_04A_INDEPENDENT_EVIDENCE_VERIFICATION.md
+            MODULE_04B_LAZY_OVERLAY_LIFECYCLE_IMPACT.md
+            MODULE_04C_INDEPENDENT_REQUIREMENTS_RECONCILIATION_AND_REPAIR_READINESS.md
+          sparse-checkout-cone-mode: false
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -143,7 +162,7 @@ jobs:
 
       - name: Validate audit scripts compile and queue tests
         run: |
-          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/deep_format_review.py scripts/review_area_matrix.py scripts/generate_audit_report.py scripts/ai_review_areas.py tests/test_review_queue.py tests/test_ai_semantic_review.py tests/test_deep_format_review.py
+          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/deep_format_review.py scripts/review_area_matrix.py scripts/generate_audit_report.py scripts/ai_review_areas.py scripts/reconcile_historical_reviews.py tests/test_review_queue.py tests/test_ai_semantic_review.py tests/test_deep_format_review.py
           node --check scripts/ast_architecture.cjs
           python -m unittest discover -s tests
 
@@ -155,6 +174,11 @@ jobs:
         run: |
           python scripts/audit_batch.py
           python scripts/build_review_queue.py
+
+      - name: Reconcile historical module evidence against approved source hashes
+        env:
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
+        run: python scripts/reconcile_historical_reviews.py
 
       - name: Run format-aware inspection of blocked files
         env:
@@ -280,6 +304,7 @@ jobs:
               git reset --hard origin/main
               python scripts/audit_batch.py
               python scripts/build_review_queue.py
+              python scripts/reconcile_historical_reviews.py
               python scripts/format_aware_inventory.py
               python scripts/deep_format_review.py
               python scripts/deep_static_review.py
