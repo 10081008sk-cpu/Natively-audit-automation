@@ -88,3 +88,11 @@ The complete per-path mapping, source commit, current SHA-256, historical SHA-25
 3. Re-read and revalidate the remaining 61 references before using their old line numbers or findings as current-source facts.
 4. Prioritize the existing P0/P1 queue: Electron main/preload/BrowserWindow and IPC first, then audio/STT/Sherpa, filesystem/process, database/storage, and network/providers/credentials.
 5. Continue storing checkpoints and reconciliation artifacts only in this automation repository. Do not modify the Natively source repository during audit.
+
+## Additional legacy findings register
+
+- Original source artifact: `AUDIT/SECURITY_AND_BUG_FINDINGS.md` in `10081008sk-cpu/Natively-source-code-` (blob `67913d94f2b28e9ab5d6e671133c423121eea2c3`); 32 finding/observation/update entries, preserved unchanged.
+- Source-baseline comparisons for 7411883, d0d77a, 92fe937 and 411840ec to approved `e28476ffbeb21698f44a8eaa726e90ba803cc84d` show only five audit documents changed; no application source paths changed.
+- Disposition: 7 baseline-backed VERIFIED* entries are `HISTORICAL_REVIEW_VERIFIED`; 3 remain `OPEN_REVIEW`; 22 are `NEEDS_REVALIDATION` because status or baseline is missing.
+- Detailed line anchors and entry-by-entry mapping: `AUDIT/LEGACY_FINDINGS_RECONCILIATION.md`.
+- The `premium` submodule is declared but no root gitlink is present in the approved source tree; the declared repository is inaccessible to the connected GitHub account. Premium KnowledgeOrchestrator review remains blocked.
