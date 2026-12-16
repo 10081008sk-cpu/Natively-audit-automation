@@ -217,6 +217,9 @@ def main():
     for item in q:
         path=item.get("path","")
         if path not in by or item.get("audit_disposition")=="AI_REVIEWED" or path in completed: continue
+        # Gemini semantic review is limited to hash-verified UTF-8 text files.
+        # Binary/non-UTF8/oversized items are handled by the format-review pipeline.
+        if item.get("static_status") != "STATIC_REVIEWED": continue
         rec=records.get(path,{})
         status=rec.get("status","PENDING")
         retry_at=rec.get("retry_at")
