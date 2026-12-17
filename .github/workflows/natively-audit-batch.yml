@@ -19,7 +19,8 @@ on:
       - "tests/test_ai_review_areas.py"
       - "scripts/architecture_evidence.py"
       - "scripts/ai_semantic_review.py"
-      - "scripts/reconcile_review_evidence.py"\n      - "scripts/reconcile_file_completion.py"
+      - "scripts/reconcile_review_evidence.py"
+      - "scripts/reconcile_file_completion.py"
       - "scripts/deep_format_review.py"
       - "scripts/ast_architecture.cjs"
       - "scripts/review_area_matrix.py"
@@ -252,7 +253,9 @@ jobs:
       - name: Reconcile file-review evidence and refresh canonical counts
         env:
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-        run: python scripts/reconcile_review_evidence.py
+        run: |
+          python scripts/reconcile_review_evidence.py
+          python scripts/reconcile_file_completion.py
 
       - name: Reconcile file evidence across all twelve review areas
         run: python scripts/review_area_matrix.py
@@ -315,6 +318,7 @@ jobs:
               node scripts/ast_architecture.cjs
               python scripts/ai_semantic_review.py
               python scripts/reconcile_review_evidence.py
+              python scripts/reconcile_file_completion.py
               python scripts/review_area_matrix.py
               python scripts/ai_review_areas.py
               python scripts/review_area_matrix.py
