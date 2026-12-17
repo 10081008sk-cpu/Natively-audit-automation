@@ -1,10 +1,10 @@
 {
-  "ai_reported_finding_count": 126,
+  "ai_reported_finding_count": 130,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 3,
     "INFO": 3,
-    "LOW": 99,
+    "LOW": 103,
     "MEDIUM": 20
   },
   "ai_reported_findings": [
@@ -1475,6 +1475,54 @@
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
       "confidence": "HIGH",
+      "evidence": "electron/test/input-fuzzing.test.ts:109",
+      "id": "FUZZ-01",
+      "impact": "The fuzz test reimplements simulated handler logic rather than invoking actual production IPC handlers from ipcHandlers.ts. Changes to real IPC validation logic could diverge from the simulator.",
+      "path": "electron/test/input-fuzzing.test.ts",
+      "recommendation": "Import and test the actual IPC handler registration or validation helper functions directly if feasible, or ensure the simulation logic stays synchronized with production handler code.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__test__input-fuzzing.test.ts.md",
+      "severity": "LOW",
+      "title": "Simulation Functions Mock IPC Validation Rather Than Testing Live Handlers"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/test/modes-live-response-eval.ts:6",
+      "id": "MODES_EVAL_01",
+      "impact": "Monkey-patching `Module._load globally affects all subsequent require/import calls within the process. While acceptable in a test script harness, it can cause unpredictable side effects if modules are loaded asynchronously or reused.",
+      "path": "electron/test/modes-live-response-eval.ts",
+      "recommendation": "Encapsulate module mocking using standard test framework mocking utilities (e.g., Jest/Vitest `vi.mock`) if the test runner migrates away from direct tsx execution.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__test__modes-live-response-eval.ts.md",
+      "severity": "LOW",
+      "title": "Module Load Monkey-Patching of Node's `Module._load`"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/test/modes-live-response-eval.ts:5",
+      "id": "MODES_EVAL_02",
+      "impact": "Reduces TypeScript type safety guarantees when loading internal modules dynamically.",
+      "path": "electron/test/modes-live-response-eval.ts",
+      "recommendation": "Define precise TypeScript interfaces or type guards for dynamically imported modules.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__test__modes-live-response-eval.ts.md",
+      "severity": "LOW",
+      "title": "Use of `any` Type Casts for Module and Helper Constructors"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/update/ReleaseNotesManager.ts:63",
+      "id": "RNM-01",
+      "impact": "If the `version` parameter comes from an untrusted source or user input without validation, path traversal or unexpected API requests could be made, though standard updater flows typically control this input.",
+      "path": "electron/update/ReleaseNotesManager.ts",
+      "recommendation": "Validate the `version` parameter using a strict regex pattern (e.g., matching semantic versioning or 'latest') before constructing the GitHub API URL.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__update__ReleaseNotesManager.ts.md",
+      "severity": "LOW",
+      "title": "Unvalidated or Arbitrary Version String Used in URL Construction"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
       "evidence": "electron/utils/curlUtils.ts:272",
       "id": "CURL-01",
       "impact": "On macOS, user directories typically start with /Users/. The path normalization and denylist checks for /etc/, /home/, /Users/, /var/, /tmp/ occur before checking allowed root prefixes, causing legitimate paths inside the application's userData directory to be incorrectly rejected.",
@@ -1532,10 +1580,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 269,
-    "PENDING": 2653
+    "AI_REVIEWED": 280,
+    "PENDING": 2642
   },
-  "blocker_count": 5318,
+  "blocker_count": 5296,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1544,7 +1592,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 269,
+  "evidence_backed_ai_file_reviews": 280,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1555,8 +1603,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 267,
-  "generated_at_utc": "2026-12-17T08:23:21.727617+00:00",
+  "gemini_successful_reviews": 278,
+  "generated_at_utc": "2026-12-17T08:35:25.359660+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1580,7 +1628,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 267,
+  "parsed_ai_review_documents": 278,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1610,23 +1658,23 @@
       },
       "build_test_packaging_release": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 6,
-        "ai_pending_file_count": 105,
+        "ai_evidence_backed_file_count": 9,
+        "ai_pending_file_count": 102,
         "candidate_files": 111,
-        "coverage_percent": 5.41,
-        "evidence_backed_files": 6,
-        "pending_files": 105,
+        "coverage_percent": 8.11,
+        "evidence_backed_files": 9,
+        "pending_files": 102,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 229,
-        "ai_pending_file_count": 169,
+        "ai_evidence_backed_file_count": 234,
+        "ai_pending_file_count": 164,
         "candidate_files": 398,
-        "coverage_percent": 57.54,
-        "evidence_backed_files": 229,
-        "pending_files": 169,
+        "coverage_percent": 58.79,
+        "evidence_backed_files": 234,
+        "pending_files": 164,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1643,45 +1691,45 @@
       },
       "electron_main_preload_browserwindow": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 27,
-        "ai_pending_file_count": 11,
+        "ai_evidence_backed_file_count": 28,
+        "ai_pending_file_count": 10,
         "candidate_files": 38,
-        "coverage_percent": 71.05,
-        "evidence_backed_files": 27,
-        "pending_files": 11,
+        "coverage_percent": 73.68,
+        "evidence_backed_files": 28,
+        "pending_files": 10,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 101,
-        "ai_pending_file_count": 58,
+        "ai_evidence_backed_file_count": 105,
+        "ai_pending_file_count": 54,
         "candidate_files": 159,
-        "coverage_percent": 63.52,
-        "evidence_backed_files": 101,
-        "pending_files": 58,
+        "coverage_percent": 66.04,
+        "evidence_backed_files": 105,
+        "pending_files": 54,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "ipc_authorization_validation": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 18,
-        "ai_pending_file_count": 2,
+        "ai_evidence_backed_file_count": 19,
+        "ai_pending_file_count": 1,
         "candidate_files": 20,
-        "coverage_percent": 90.0,
-        "evidence_backed_files": 18,
-        "pending_files": 2,
+        "coverage_percent": 95.0,
+        "evidence_backed_files": 19,
+        "pending_files": 1,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "network_provider_ssrf_tls_secrets": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 67,
-        "ai_pending_file_count": 27,
+        "ai_evidence_backed_file_count": 68,
+        "ai_pending_file_count": 26,
         "candidate_files": 94,
-        "coverage_percent": 71.28,
-        "evidence_backed_files": 67,
-        "pending_files": 27,
+        "coverage_percent": 72.34,
+        "evidence_backed_files": 68,
+        "pending_files": 26,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1709,12 +1757,12 @@
       },
       "regression_validation": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 67,
-        "ai_pending_file_count": 99,
+        "ai_evidence_backed_file_count": 70,
+        "ai_pending_file_count": 96,
         "candidate_files": 166,
-        "coverage_percent": 40.36,
-        "evidence_backed_files": 67,
-        "pending_files": 99,
+        "coverage_percent": 42.17,
+        "evidence_backed_files": 70,
+        "pending_files": 96,
         "ready_for_area_assessment": false,
         "signed_off": false
       }

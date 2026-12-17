@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 269,
-  "evidence_backed_file_reviews": 269,
-  "gemini_semantic_reviews": 267,
-  "generated_at_utc": "2026-12-17T08:23:19.501211+00:00",
+  "ai_file_reviews": 280,
+  "evidence_backed_file_reviews": 280,
+  "gemini_semantic_reviews": 278,
+  "generated_at_utc": "2026-12-17T08:35:23.097728+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1366,13 +1366,43 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/test/input-fuzzing.test.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/test/memory-leak-long-session.test.ts",
       "reason": "evidence and source identity verified",
       "valid": true
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/test/modes-live-response-eval.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/test/preload.cjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/ThemeManager.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/tsconfig.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/update/ReleaseNotesManager.ts",
       "reason": "evidence and source identity verified",
       "valid": true
     },
@@ -1621,9 +1651,45 @@
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/lib-windows_core.json",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 267,
+  "semantic_state_completed": 278,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

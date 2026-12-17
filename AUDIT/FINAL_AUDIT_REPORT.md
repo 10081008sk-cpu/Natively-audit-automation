@@ -2,23 +2,23 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T08:23:21.727617+00:00
+- Generated (UTC): 2026-12-17T08:35:25.359660+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5318
+- Remaining gate blockers: 5296
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 267
-- Evidence-backed AI file reviews: 269
+- Gemini successful semantic reviews: 278
+- Evidence-backed AI file reviews: 280
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 267
-- AI-reported findings (unverified): 126
+- Parsed AI review documents: 278
+- AI-reported findings (unverified): 130
 - Static heuristic indicators (unverified): 4491
 
 ### Manifest inventory status
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 269
-- PENDING: 2653
+- AI_REVIEWED: 280
+- PENDING: 2642
 
 ## Binary and oversized-file inspection
 
@@ -58,16 +58,16 @@
 |---|---:|---:|---:|---:|---|
 | audio_stt_models_native_binaries | 80 | 44 | 36 | 55.0% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
-| build_test_packaging_release | 111 | 6 | 105 | 5.41% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 229 | 169 | 57.54% | PENDING | NOT SIGNED |
+| build_test_packaging_release | 111 | 9 | 102 | 8.11% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 234 | 164 | 58.79% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
-| electron_main_preload_browserwindow | 38 | 27 | 11 | 71.05% | PENDING | NOT SIGNED |
-| filesystem_path_symlink_deletion | 159 | 101 | 58 | 63.52% | PENDING | NOT SIGNED |
-| ipc_authorization_validation | 20 | 18 | 2 | 90.0% | PENDING | NOT SIGNED |
-| network_provider_ssrf_tls_secrets | 94 | 67 | 27 | 71.28% | PENDING | NOT SIGNED |
+| electron_main_preload_browserwindow | 38 | 28 | 10 | 73.68% | PENDING | NOT SIGNED |
+| filesystem_path_symlink_deletion | 159 | 105 | 54 | 66.04% | PENDING | NOT SIGNED |
+| ipc_authorization_validation | 20 | 19 | 1 | 95.0% | PENDING | NOT SIGNED |
+| network_provider_ssrf_tls_secrets | 94 | 68 | 26 | 72.34% | PENDING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 9 | 47.06% | PENDING | NOT SIGNED |
 | process_execution_command_injection | 33 | 18 | 15 | 54.55% | PENDING | NOT SIGNED |
-| regression_validation | 166 | 67 | 99 | 40.36% | PENDING | NOT SIGNED |
+| regression_validation | 166 | 70 | 96 | 42.17% | PENDING | NOT SIGNED |
 
 ## AI-reported findings requiring validation
 
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5268 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5246 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

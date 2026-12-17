@@ -20,6 +20,7 @@
     "electron/SettingsWindowHelper.ts",
     "electron/SilenceDetector.ts",
     "electron/SpeakerDiarization.ts",
+    "electron/ThemeManager.ts",
     "electron/WindowHelper.ts.bak",
     "electron/ai-engine.ts",
     "electron/audio/AudioDevices.ts",
@@ -227,8 +228,12 @@
     "electron/test/erp-3hour-stress.test.ts",
     "electron/test/erp-mode-stress.test.ts",
     "electron/test/erp-mode-stress.ts",
+    "electron/test/input-fuzzing.test.ts",
     "electron/test/memory-leak-long-session.test.ts",
+    "electron/test/modes-live-response-eval.ts",
+    "electron/test/preload.cjs",
     "electron/tsconfig.json",
+    "electron/update/ReleaseNotesManager.ts",
     "electron/utils/__tests__/validateImagePath.test.mjs",
     "electron/utils/curlUtils.ts",
     "native-module/src/speaker/windows.rs",
@@ -268,7 +273,13 @@
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-9a858fc67946e536/lib-windows.json",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/invoked.timestamp",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/lib-windows_core",
-    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/lib-windows_core.json"
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/lib-windows_core.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/invoked.timestamp"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -2181,18 +2192,22 @@
       "retry_at": "2026-12-17T08:46:28.765675+00:00"
     },
     "electron/test/preload.cjs": {
-      "attempts": 11,
-      "last_attempt_at": "2026-12-17T07:39:17.979763+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 24m12.41993597s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violati",
-      "retry_at": "2026-12-17T08:27:17.979772+00:00"
+      "attempts": 12,
+      "last_attempt_at": "2026-12-17T08:35:22.928216+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:27:17.979772+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__preload.cjs.md",
+      "completed_at": "2026-12-17T08:32:25.073729+00:00"
     },
     "electron/test/input-fuzzing.test.ts": {
-      "attempts": 11,
-      "last_attempt_at": "2026-12-17T07:39:17.979883+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 24m12.303866251s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violat",
-      "retry_at": "2026-12-17T08:27:17.979886+00:00"
+      "attempts": 12,
+      "last_attempt_at": "2026-12-17T08:35:22.928136+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:27:17.979886+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__input-fuzzing.test.ts.md",
+      "completed_at": "2026-12-17T08:31:59.008556+00:00"
     },
     "electron/test/memory-leak-long-session.test.ts": {
       "attempts": 3,
@@ -2204,11 +2219,13 @@
       "completed_at": "2026-12-17T00:21:44.888105+00:00"
     },
     "electron/test/modes-live-response-eval.ts": {
-      "attempts": 11,
-      "last_attempt_at": "2026-12-17T07:39:17.979867+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 24m12.352869353s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violat",
-      "retry_at": "2026-12-17T08:27:17.979869+00:00"
+      "attempts": 12,
+      "last_attempt_at": "2026-12-17T08:35:22.928157+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:27:17.979869+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__modes-live-response-eval.ts.md",
+      "completed_at": "2026-12-17T08:32:00.701123+00:00"
     },
     "electron/test/tcc-edge-cases.test.ts": {
       "attempts": 11,
@@ -2234,11 +2251,13 @@
       "completed_at": "2026-12-17T07:33:54.417138+00:00"
     },
     "electron/ThemeManager.ts": {
-      "attempts": 10,
-      "last_attempt_at": "2026-12-17T07:39:17.979830+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 24m12.415246705s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violat",
-      "retry_at": "2026-12-17T08:27:17.979834+00:00"
+      "attempts": 11,
+      "last_attempt_at": "2026-12-17T08:35:22.928110+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:27:17.979834+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ThemeManager.ts.md",
+      "completed_at": "2026-12-17T08:31:54.708622+00:00"
     },
     "electron/utils/emailUtils.ts": {
       "attempts": 10,
@@ -2257,11 +2276,13 @@
       "completed_at": "2026-12-17T07:34:04.719160+00:00"
     },
     "electron/update/ReleaseNotesManager.ts": {
-      "attempts": 10,
-      "last_attempt_at": "2026-12-17T07:39:17.979849+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 24m12.354998369s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violat",
-      "retry_at": "2026-12-17T08:27:17.979852+00:00"
+      "attempts": 11,
+      "last_attempt_at": "2026-12-17T08:35:22.928044+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:27:17.979852+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__update__ReleaseNotesManager.ts.md",
+      "completed_at": "2026-12-17T08:31:52.539705+00:00"
     },
     "electron/utils/redactForLog.ts": {
       "attempts": 1,
@@ -2635,6 +2656,61 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-3890f1c703043a1b__invoked.timestamp.md",
       "completed_at": "2026-12-17T08:23:19.360875+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:35:22.928177+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-b147394ec879abe4__lib-windows_core.md",
+      "completed_at": "2026-12-17T08:32:02.667825+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/invoked.timestamp": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:35:22.928197+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-d2c6c91877e12ce0__invoked.timestamp.md",
+      "completed_at": "2026-12-17T08:32:05.421853+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/invoked.timestamp": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:35:22.928234+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-b147394ec879abe4__invoked.timestamp.md",
+      "completed_at": "2026-12-17T08:32:25.214313+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/invoked.timestamp": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:35:22.928253+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-80789c2fd6a7b876__invoked.timestamp.md",
+      "completed_at": "2026-12-17T08:32:28.740117+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:35:22.928271+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-80789c2fd6a7b876__lib-windows_core.json.md",
+      "completed_at": "2026-12-17T08:33:27.307482+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:35:22.928288+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-b147394ec879abe4__lib-windows_core.json.md",
+      "completed_at": "2026-12-17T08:33:32.046305+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:35:22.928304+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-17T08:38:22.928310+00:00"
     }
   },
   "success_timestamps": [
@@ -2904,21 +2980,142 @@
     "2026-12-17T08:21:48.390521+00:00",
     "2026-12-17T08:21:48.391118+00:00",
     "2026-12-17T08:21:48.494240+00:00",
-    "2026-12-17T08:23:19.360875+00:00"
+    "2026-12-17T08:23:19.360875+00:00",
+    "2026-12-17T08:31:52.539705+00:00",
+    "2026-12-17T08:31:54.708622+00:00",
+    "2026-12-17T08:31:59.008556+00:00",
+    "2026-12-17T08:32:00.701123+00:00",
+    "2026-12-17T08:32:02.667825+00:00",
+    "2026-12-17T08:32:05.421853+00:00",
+    "2026-12-17T08:32:25.073729+00:00",
+    "2026-12-17T08:32:25.214313+00:00",
+    "2026-12-17T08:32:28.740117+00:00",
+    "2026-12-17T08:33:27.307482+00:00",
+    "2026-12-17T08:33:32.046305+00:00"
   ],
-  "last_run_at": "2026-12-17T08:23:19.399401+00:00",
+  "last_run_at": "2026-12-17T08:35:22.966716+00:00",
   "last_batch": [
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-9a858fc67946e536/invoked.timestamp",
+      "path": "electron/update/ReleaseNotesManager.ts",
+      "status": "COMPLETE",
+      "sha256": "9ce379b980ae964fbe95209cc0542e9d793578a0b104f1af46c3b9753ff87c30",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__update__ReleaseNotesManager.ts.md",
+      "reviewed_at": "2026-12-17T08:31:52.539705+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 16963,
+          "candidatesTokenCount": 767,
+          "totalTokenCount": 17730,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 16963
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/ThemeManager.ts",
+      "status": "COMPLETE",
+      "sha256": "1dc2d4e8f47065e264e3a651ee9afe6697e565f0d98ccae9c174de8950949eef",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ThemeManager.ts.md",
+      "reviewed_at": "2026-12-17T08:31:54.708622+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 8929,
+          "candidatesTokenCount": 593,
+          "totalTokenCount": 9522,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8929
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/test/input-fuzzing.test.ts",
+      "status": "COMPLETE",
+      "sha256": "e8c90c1a97c30056cdb05a20de98dd79c5b6f1c4026048057ff51be8c978edc7",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__input-fuzzing.test.ts.md",
+      "reviewed_at": "2026-12-17T08:31:59.008556+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 31053,
+          "candidatesTokenCount": 943,
+          "totalTokenCount": 31996,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 31053
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "electron/test/modes-live-response-eval.ts",
+      "status": "COMPLETE",
+      "sha256": "9a8cf934f19b64aabbbd7b593ed8e1f8d37169ec8d383634c05becc564acf368",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__modes-live-response-eval.ts.md",
+      "reviewed_at": "2026-12-17T08:32:00.701123+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 42017,
+          "candidatesTokenCount": 1537,
+          "totalTokenCount": 43554,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 42017
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core",
+      "status": "COMPLETE",
+      "sha256": "6a7c56830df3eaf5a488e947c3a75504860700f75b912db970f5ef7caa8d1c2d",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-b147394ec879abe4__lib-windows_core.md",
+      "reviewed_at": "2026-12-17T08:32:02.667825+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 370,
+          "candidatesTokenCount": 299,
+          "totalTokenCount": 669,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 370
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/invoked.timestamp",
       "status": "COMPLETE",
       "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-9a858fc67946e536__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:21:46.953593+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-d2c6c91877e12ce0__invoked.timestamp.md",
+      "reviewed_at": "2026-12-17T08:32:05.421853+00:00",
       "usage": [
         {
           "promptTokenCount": 373,
-          "candidatesTokenCount": 399,
-          "totalTokenCount": 772,
+          "candidatesTokenCount": 359,
+          "totalTokenCount": 732,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
@@ -2931,16 +3128,38 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-6dfd7082528f516d/invoked.timestamp",
+      "path": "electron/test/preload.cjs",
+      "status": "COMPLETE",
+      "sha256": "36664459c2f310f71db7e8255ea9d1353a5a0333b8c5a2e7e4f33cd852241b93",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__preload.cjs.md",
+      "reviewed_at": "2026-12-17T08:32:25.073729+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 7958,
+          "candidatesTokenCount": 450,
+          "totalTokenCount": 8408,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 7958
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/invoked.timestamp",
       "status": "COMPLETE",
       "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-6dfd7082528f516d__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:21:46.971577+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-b147394ec879abe4__invoked.timestamp.md",
+      "reviewed_at": "2026-12-17T08:32:25.214313+00:00",
       "usage": [
         {
           "promptTokenCount": 373,
-          "candidatesTokenCount": 307,
-          "totalTokenCount": 680,
+          "candidatesTokenCount": 395,
+          "totalTokenCount": 768,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
@@ -2953,42 +3172,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-6dfd7082528f516d/lib-windows",
-      "status": "COMPLETE",
-      "sha256": "91d18b47f2d09bae491ed40da46776b1103cace81becfc815168adda3602c14d",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-6dfd7082528f516d__lib-windows.md",
-      "reviewed_at": "2026-12-17T08:21:46.991267+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 364,
-          "candidatesTokenCount": 396,
-          "totalTokenCount": 760,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 364
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-133fa8d7ad61f4f2/invoked.timestamp",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/invoked.timestamp",
       "status": "COMPLETE",
       "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-133fa8d7ad61f4f2__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:21:47.088059+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-80789c2fd6a7b876__invoked.timestamp.md",
+      "reviewed_at": "2026-12-17T08:32:28.740117+00:00",
       "usage": [
         {
-          "promptTokenCount": 372,
-          "candidatesTokenCount": 454,
-          "totalTokenCount": 826,
+          "promptTokenCount": 375,
+          "candidatesTokenCount": 456,
+          "totalTokenCount": 831,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 372
+              "tokenCount": 375
             }
           ],
           "serviceTier": "standard"
@@ -2997,20 +3194,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-133fa8d7ad61f4f2/lib-windows.json",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core.json",
       "status": "COMPLETE",
-      "sha256": "2e00baa6da230d9176c838e9b7cda64fdeb200b2081e1271a3df6551b4d6ee40",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-133fa8d7ad61f4f2__lib-windows.json.md",
-      "reviewed_at": "2026-12-17T08:21:47.256592+00:00",
+      "sha256": "25b2207cadf02da4d7d02b07a04bf8e5d7b3e39051fb65cf3328876a4fefd0e1",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-80789c2fd6a7b876__lib-windows_core.json.md",
+      "reviewed_at": "2026-12-17T08:33:27.307482+00:00",
       "usage": [
         {
-          "promptTokenCount": 6481,
-          "candidatesTokenCount": 300,
-          "totalTokenCount": 6781,
+          "promptTokenCount": 635,
+          "candidatesTokenCount": 365,
+          "totalTokenCount": 1000,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 6481
+              "tokenCount": 635
             }
           ],
           "serviceTier": "standard"
@@ -3019,20 +3216,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-9a858fc67946e536/lib-windows",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core.json",
       "status": "COMPLETE",
-      "sha256": "bafa68d9a79b05835ed4bc9a4a2e395bf883da8af39cc8c4a87984b8afbcccca",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-9a858fc67946e536__lib-windows.md",
-      "reviewed_at": "2026-12-17T08:21:47.355123+00:00",
+      "sha256": "982dd230b2ec52d7e31e7f54338a6acd98c56b274646179d95e2959e19317f78",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-b147394ec879abe4__lib-windows_core.json.md",
+      "reviewed_at": "2026-12-17T08:33:32.046305+00:00",
       "usage": [
         {
-          "promptTokenCount": 360,
-          "candidatesTokenCount": 393,
-          "totalTokenCount": 753,
+          "promptTokenCount": 631,
+          "candidatesTokenCount": 474,
+          "totalTokenCount": 1105,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 360
+              "tokenCount": 631
             }
           ],
           "serviceTier": "standard"
@@ -3041,136 +3238,9 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-133fa8d7ad61f4f2/lib-windows",
-      "status": "COMPLETE",
-      "sha256": "dd48b84aec0ee89afafb8ff49fd237470a2f9720c08a0d5eeb4bcab5defb3bb8",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-133fa8d7ad61f4f2__lib-windows.md",
-      "reviewed_at": "2026-12-17T08:21:47.538119+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 360,
-          "candidatesTokenCount": 566,
-          "totalTokenCount": 926,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 360
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/lib-windows_core",
-      "status": "COMPLETE",
-      "sha256": "485842ca8739fd82740bb1f654df856113e5d58d25ac5ace9da22401ea71fc6a",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-3890f1c703043a1b__lib-windows_core.md",
-      "reviewed_at": "2026-12-17T08:21:48.295831+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 371,
-          "candidatesTokenCount": 286,
-          "totalTokenCount": 657,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 371
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/lib-windows_core.json",
-      "status": "COMPLETE",
-      "sha256": "251bc1b1259e76e774506ded8a622c127c1b41aaf70f6c531b1eedfb9a326a99",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-3890f1c703043a1b__lib-windows_core.json.md",
-      "reviewed_at": "2026-12-17T08:21:48.390521+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 681,
-          "candidatesTokenCount": 283,
-          "totalTokenCount": 964,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 681
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-9a858fc67946e536/lib-windows.json",
-      "status": "COMPLETE",
-      "sha256": "ba785e5b5d48dedb668e20e5b2c1e4ca91813d59ab458aea36ff06af2207166e",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-9a858fc67946e536__lib-windows.json.md",
-      "reviewed_at": "2026-12-17T08:21:48.391118+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 6661,
-          "candidatesTokenCount": 391,
-          "totalTokenCount": 7052,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 6661
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-6dfd7082528f516d/lib-windows.json",
-      "status": "COMPLETE",
-      "sha256": "5f590c7f3d9e92aa90ea2bc3bdbaa22bc10e57b97c94ccd3f2ec7a93790a5984",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-6dfd7082528f516d__lib-windows.json.md",
-      "reviewed_at": "2026-12-17T08:21:48.494240+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 6674,
-          "candidatesTokenCount": 639,
-          "totalTokenCount": 7313,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 6674
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/invoked.timestamp",
-      "status": "COMPLETE",
-      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-3890f1c703043a1b__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:23:19.360875+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 376,
-          "candidatesTokenCount": 322,
-          "totalTokenCount": 698,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 376
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     }
   ]
 }
