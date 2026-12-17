@@ -249,6 +249,8 @@ jobs:
           GEMINI_MODEL: gemini-3.5-flash-lite
           SEMANTIC_BATCH_SIZE: "12"
           SEMANTIC_WORKERS: "8"
+          TARGETED_COMPLETION_BATCH_SIZE: "20"
+          TARGETED_COMPLETION_WORKERS: "4"
           SEMANTIC_MAX_RETRIES: "4"
           SEMANTIC_RETRY_BASE_SECONDS: "180"
         run: python scripts/ai_semantic_review.py
@@ -259,7 +261,8 @@ jobs:
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
-          TARGETED_COMPLETION_BATCH_SIZE: "12"
+          TARGETED_COMPLETION_BATCH_SIZE: "20"
+          TARGETED_COMPLETION_WORKERS: "4"
           SEMANTIC_MAX_RETRIES: "4"
         run: python scripts/targeted_review_completion.py
 
