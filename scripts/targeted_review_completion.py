@@ -71,6 +71,9 @@ def validate_segment(part, rel, start, end):
     return {"source_lines": f"{start}-{end}", "segment_summary": str(part["summary"])[:1000]}
 
 def main():
+    run_started = time.monotonic()
+    run_day = datetime.now(timezone.utc).date().isoformat()
+    usage_totals = {}
     if not ai.KEY: raise SystemExit("GEMINI_API_KEY missing; targeted completion fails closed.")
     if not COMMIT: raise SystemExit("SOURCE_COMMIT missing.")
     with MANIFEST.open(newline="", encoding="utf-8") as f:
@@ -137,6 +140,11 @@ def main():
                     f"Architecture edge candidates (verify, do not assume):\n{json.dumps(edges, ensure_ascii=False)}"
                 )
                 part, usage = ai.gemini_api(prompt, system=SYSTEM)
+                if isinstance(usage, dict):
+                    with checkpoint_lock:
+                        for key, value in usage.items():
+                            if isinstance(value, (int, float)):
+                                usage_totals[key] = usage_totals.get(key, 0) + value
                 coverage.append(validate_segment(part, rel, start, end))
                 combined["summary"].append(part["summary"])
                 for key in ("responsibilities", "execution_flows", "findings", "positive_controls", "unresolved_questions", "validation_not_run", "limitations"):
@@ -196,13 +204,40 @@ def main():
     with MANIFEST.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(rows)
     save_json(STATE, {"source_commit":COMMIT,"files":records,"last_run_at":stamp(),"last_batch":results})
+    elapsed = max(0.001, time.monotonic() - run_started)
+    success_count = sum(x["status"]=="COMPLETE" for x in results)
+    retry_count = sum(x["status"]=="FAILED_RETRYABLE" for x in results)
+    permanent_count = sum(x["status"]=="FAILED_PERMANENT" for x in results)
     metrics = {"updated_at":stamp(),"source_commit":COMMIT,"model":MODEL,"targeted_candidates_before_batch":len(targets),
-               "attempted_this_run":len(results),"workers":WORKERS,"successful_this_run":sum(x["status"]=="COMPLETE" for x in results),
-               "retryable_failures":sum(x["status"]=="FAILED_RETRYABLE" for x in results),
-               "permanent_failures":sum(x["status"]=="FAILED_PERMANENT" for x in results),
+               "attempted_this_run":len(results),"workers":WORKERS,"successful_this_run":success_count,
+               "retryable_failures":retry_count,"permanent_failures":permanent_count,
+               "elapsed_seconds":round(elapsed,2),"files_per_hour":round(success_count*3600/elapsed,2),
+               "gemini_usage":usage_totals,
                "remaining_candidates_estimate":max(0,len(targets)-len(results))}
     save_json(METRICS, metrics)
+    daily_path = ROOT / "reports/daily_audit_metrics.json"
+    daily = load_json(daily_path, {"date_utc":run_day,"source_commit":COMMIT,"runs":0,"attempted":0,
+                                   "new_semantic_reviews":0,"file_reviews_completed":0,
+                                   "retryable_failures":0,"permanent_failures":0,
+                                   "elapsed_seconds":0.0,"gemini_usage":{}})
+    if daily.get("date_utc") != run_day or daily.get("source_commit") != COMMIT:
+        daily = {"date_utc":run_day,"source_commit":COMMIT,"runs":0,"attempted":0,
+                 "new_semantic_reviews":0,"file_reviews_completed":0,
+                 "retryable_failures":0,"permanent_failures":0,"elapsed_seconds":0.0,"gemini_usage":{}}
+    daily["runs"] += 1
+    daily["attempted"] += len(results)
+    daily["new_semantic_reviews"] += success_count
+    daily["file_reviews_completed"] += success_count
+    daily["retryable_failures"] += retry_count
+    daily["permanent_failures"] += permanent_count
+    daily["elapsed_seconds"] += elapsed
+    for key, value in usage_totals.items():
+        daily["gemini_usage"][key] = daily["gemini_usage"].get(key, 0) + value
+    daily["actual_files_per_hour"] = round(daily["file_reviews_completed"]*3600/max(0.001,daily["elapsed_seconds"]),2)
+    daily["updated_at"] = stamp()
+    save_json(daily_path,daily)
     print("TARGETED_COMPLETION " + json.dumps(metrics, sort_keys=True))
+    print("DAILY_AUDIT_METRICS " + json.dumps(daily, sort_keys=True))
 
 if __name__ == "__main__":
     main()
