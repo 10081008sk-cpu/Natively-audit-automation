@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 229,
-  "evidence_backed_file_reviews": 229,
-  "gemini_semantic_reviews": 227,
-  "generated_at_utc": "2026-12-17T06:58:33.648409+00:00",
+  "ai_file_reviews": 231,
+  "evidence_backed_file_reviews": 231,
+  "gemini_semantic_reviews": 229,
+  "generated_at_utc": "2026-12-17T07:18:34.515952+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1378,12 +1378,24 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/lib-windows_interface",
       "reason": "evidence and source identity verified",
       "valid": true
     }
   ],
-  "semantic_state_completed": 227,
+  "semantic_state_completed": 229,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

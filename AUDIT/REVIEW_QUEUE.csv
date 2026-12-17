@@ -227,6 +227,8 @@ DONE,electron/test/erp-mode-stress.test.ts,e28476ffbeb21698f44a8eaa726e90ba803cc
 DONE,electron/test/erp-mode-stress.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,7c27953c6a3accafcfb27eb114daadfa01e31ddbc736d1ac8c986aaeb07520f9,22972,397,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__test__erp-mode-stress.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/test/memory-leak-long-session.test.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,05e28b1b24c216c3478026aa7cd6761517d25a9d38af4f12496de6df9facbd51,9483,192,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__test__memory-leak-long-session.test.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/utils/__tests__/validateImagePath.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,3a8d0cd9aea8308dd5b2c1fd93311c1de7398f8486ef5ad4853ef2e0a958c4f9,3359,79,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/invoked.timestamp,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3,48,1,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/native-module__target__release__.fingerprint__windows-implement-2f6cb460e1c4f0f1__invoked.timestamp.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/invoked.timestamp,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3,48,1,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/native-module__target__release__.fingerprint__windows-interface-5b27014a107728d3__invoked.timestamp.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/lib-windows_interface,e28476ffbeb21698f44a8eaa726e90ba803cc84d,0d2d86493b3a13080694768be97dc3310c259ef7ad73b7d2244aa62aa77a47f5,16,1,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/native-module__target__release__.fingerprint__windows-interface-eee02392a1aa05d5__lib-windows_interface.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 P0,electron/services/__tests__/RedactForLog.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,1cd3632fb3da20b9c1b511f64ec3cf31630fc9933d28e197bfe2afff749ea9f0,4449,107,STATIC_REVIEWED,,,FAILED_PERMANENT,SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini
 P0,electron/services/__tests__/TelemetryService.test.mjs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,eff291cebe4e6330531c65e0155e87538c00006a284372f75bbdb86e595e6a5f,6278,164,STATIC_REVIEWED,,,FAILED_PERMANENT,SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini
@@ -562,7 +564,7 @@ P0,electron/WindowHelper.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,c115c236940
 P0,electron/WindowHelper.ts.bak,e28476ffbeb21698f44a8eaa726e90ba803cc84d,8bc512edc7253fc54a3b56ba3824f5fd9f2280308069ffc641c0db14bd9514a2,37567,920,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h44m18.371264762s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 44m55.952342189s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -576,7 +578,7 @@ P0,electron/WindowHelper.ts.bak,e28476ffbeb21698f44a8eaa726e90ba803cc84d,8bc512e
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T07:07:11.906794+00:00"
+        ""violat; retry_after=2026-12-17T08:06:34.418520+00:00"
 P0,electron/WindowManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f94bffeabbe27a208eb1ee14d9e5fc95d34bcedfd0dac1a4f761cdd870ad84b1,13578,477,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
@@ -598,7 +600,7 @@ P0,electron/WindowManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f94bffeabb
 P0,native-module/src/speaker/windows.rs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,2c785125bce42672b63898bb19752f244fd3e82cc4dbd5f1ad74a1cd079e5de3,11455,301,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h44m18.336302002s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 44m55.896376426s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -612,11 +614,11 @@ P0,native-module/src/speaker/windows.rs,e28476ffbeb21698f44a8eaa726e90ba803cc84d
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T07:07:11.906805+00:00"
+        ""violat; retry_after=2026-12-17T08:06:34.418530+00:00"
 P0,native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/invoked.timestamp,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3,48,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h44m18.405469308s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 44m56.036278485s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -630,11 +632,11 @@ P0,native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T07:07:11.906746+00:00"
+        ""violat; retry_after=2026-12-17T08:06:34.418510+00:00"
 P0,native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/lib-windows_implement,e28476ffbeb21698f44a8eaa726e90ba803cc84d,6716628a0f72470bfa7fc4569eb163de62567630d71edde1e070d2e749fbf0cc,16,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h44m18.41044568s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 44m56.040516415s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -648,11 +650,11 @@ P0,native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viola; retry_after=2026-12-17T07:07:11.906729+00:00"
+        ""violat; retry_after=2026-12-17T08:06:34.418499+00:00"
 P0,native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/lib-windows_implement.json,e28476ffbeb21698f44a8eaa726e90ba803cc84d,807e895db4bb8fa3c58da099a1cc6797bc053e4ca1020d35d454bbef5e5b3865,548,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h44m18.400514388s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 44m56.059099328s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -666,29 +668,11 @@ P0,native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T07:07:11.906773+00:00"
-P0,native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/invoked.timestamp,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3,48,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
-  ""error"": {
-    ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h44m18.421257439s."",
-    ""status"": ""RESOURCE_EXHAUSTED"",
-    ""details"": [
-      {
-        ""@type"": ""type.googleapis.com/google.rpc.Help"",
-        ""links"": [
-          {
-            ""description"": ""Learn more about Gemini API quotas"",
-            ""url"": ""https://aistudio.google.com/docs/rate-limits""
-          }
-        ]
-      },
-      {
-        ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T07:07:11.906661+00:00"
+        ""violat; retry_after=2026-12-17T08:06:34.418487+00:00"
 P0,native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/lib-windows_implement,e28476ffbeb21698f44a8eaa726e90ba803cc84d,c88d4825a4945a9360223543a186a8297c58d63a536e9c2d97b05de6797fceb8,16,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h44m18.376182432s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 44m56.069524487s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -702,11 +686,11 @@ P0,native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T07:07:11.906784+00:00"
+        ""violat; retry_after=2026-12-17T08:06:34.418467+00:00"
 P0,native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/lib-windows_implement.json,e28476ffbeb21698f44a8eaa726e90ba803cc84d,b0b6996cfd8446a99fe6babdf79afd197e17653f8b7f76a445b7dc9d9c83f3d5,543,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h44m18.40201821s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 44m56.07393845s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -720,29 +704,11 @@ P0,native-module/target/release/.fingerprint/windows-implement-2f6cb460e1c4f0f1/
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viola; retry_after=2026-12-17T07:07:11.906761+00:00"
-P0,native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/invoked.timestamp,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3,48,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
-  ""error"": {
-    ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h40m48.099367098s."",
-    ""status"": ""RESOURCE_EXHAUSTED"",
-    ""details"": [
-      {
-        ""@type"": ""type.googleapis.com/google.rpc.Help"",
-        ""links"": [
-          {
-            ""description"": ""Learn more about Gemini API quotas"",
-            ""url"": ""https://aistudio.google.com/docs/rate-limits""
-          }
-        ]
-      },
-      {
-        ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T07:07:11.906847+00:00"
+        ""violati; retry_after=2026-12-17T08:06:34.418434+00:00"
 P0,native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/lib-windows_interface,e28476ffbeb21698f44a8eaa726e90ba803cc84d,1d1f3cb029e21ac679df0fef2c10284b0e5ff255f0b72b2edb2ae156f775ee55,16,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h40m48.100540371s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 41m25.593639771s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -756,11 +722,11 @@ P0,native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T07:07:11.906857+00:00"
+        ""violat; retry_after=2026-12-17T08:06:34.418571+00:00"
 P0,native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/lib-windows_interface.json,e28476ffbeb21698f44a8eaa726e90ba803cc84d,9644e160e53998846643083e18b11daa4120641bf71b2e531264e1cce3710ab1,547,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h40m48.135532242s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 41m25.604539738s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -774,11 +740,11 @@ P0,native-module/target/release/.fingerprint/windows-interface-5b27014a107728d3/
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T07:07:11.906815+00:00"
+        ""violat; retry_after=2026-12-17T08:06:34.418551+00:00"
 P0,native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/invoked.timestamp,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3,48,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
-    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h40m48.129067521s."",
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 41m25.596767882s."",
     ""status"": ""RESOURCE_EXHAUSTED"",
     ""details"": [
       {
@@ -792,7 +758,7 @@ P0,native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/
       },
       {
         ""@type"": ""type.googleapis.com/google.rpc.QuotaFailure"",
-        ""viol; retry_after=2026-12-17T06:43:11.906833+00:00"
+        ""violat; retry_after=2026-12-17T08:06:34.418561+00:00"
 P0,native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/lib-windows_interface.json,e28476ffbeb21698f44a8eaa726e90ba803cc84d,516f8bf3badeec72757206aaab8bbae75f5135e2324e5c3478d591a599096881,542,1,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 429: {
   ""error"": {
     ""code"": 429,
