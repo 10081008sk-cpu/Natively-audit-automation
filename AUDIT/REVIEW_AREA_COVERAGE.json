@@ -81,11 +81,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/LocalWhisperSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "d4f260bc63965bbb332dc75f8fdf0d3863fa5e7c1a3e32afc60cc15facb3c261"
         },
         {
@@ -108,38 +108,38 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/NativelyProSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "82b7903c8b64831fb62b52567ecf22c437121b157af11fc67caa5f10e7aa1b8d"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/nativeModuleLoader.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "9d44f1804a70ec1ce57acfd536c30139812addbf0c6a2e570469a63ca6350d3e"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/NodeWhisperSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "6a21c13ef298c57eef2b7a202da9594f895d78e938cc560a6576890cdb9a5d31"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/noiseSuppressor.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "51ca2236f1d1c19528fdd314d697bb99cfb8c6b49451df30b9ae5a468640b430"
         },
         {
@@ -162,11 +162,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/SherpaSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "dee032a1fc157ceca45bc945cb9e87b80f459737bbca900e53c726b8c4f635a7"
         },
         {
@@ -180,29 +180,29 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/SystemAudioCapture.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "46d1adc5678e2ed313e25abcd4e4d1ff290e6dce424b51da30949f34dc80874c"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/WebSpeechSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "56366ddc7058500189df9d3c53676bef2116ce2caf53348201782c6341777f6e"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/whisper/audioResampler.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "7084a529c5bd0ea67070fb53be66c551c9f21d72ec5409ad8df45b7d75b022fe"
         },
         {
@@ -1941,11 +1941,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/LocalWhisperSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "d4f260bc63965bbb332dc75f8fdf0d3863fa5e7c1a3e32afc60cc15facb3c261"
         },
         {
@@ -1968,38 +1968,38 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/NativelyProSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "82b7903c8b64831fb62b52567ecf22c437121b157af11fc67caa5f10e7aa1b8d"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/nativeModuleLoader.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "9d44f1804a70ec1ce57acfd536c30139812addbf0c6a2e570469a63ca6350d3e"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/NodeWhisperSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "6a21c13ef298c57eef2b7a202da9594f895d78e938cc560a6576890cdb9a5d31"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/noiseSuppressor.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "51ca2236f1d1c19528fdd314d697bb99cfb8c6b49451df30b9ae5a468640b430"
         },
         {
@@ -2022,11 +2022,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/SherpaSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "dee032a1fc157ceca45bc945cb9e87b80f459737bbca900e53c726b8c4f635a7"
         },
         {
@@ -2040,29 +2040,29 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/SystemAudioCapture.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "46d1adc5678e2ed313e25abcd4e4d1ff290e6dce424b51da30949f34dc80874c"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/WebSpeechSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "56366ddc7058500189df9d3c53676bef2116ce2caf53348201782c6341777f6e"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/whisper/audioResampler.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "7084a529c5bd0ea67070fb53be66c551c9f21d72ec5409ad8df45b7d75b022fe"
         },
         {
@@ -5724,20 +5724,20 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/nativeModuleLoader.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "9d44f1804a70ec1ce57acfd536c30139812addbf0c6a2e570469a63ca6350d3e"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/WebSpeechSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "56366ddc7058500189df9d3c53676bef2116ce2caf53348201782c6341777f6e"
         },
         {
@@ -6167,38 +6167,38 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/LocalWhisperSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "d4f260bc63965bbb332dc75f8fdf0d3863fa5e7c1a3e32afc60cc15facb3c261"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/nativeModuleLoader.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "9d44f1804a70ec1ce57acfd536c30139812addbf0c6a2e570469a63ca6350d3e"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/NodeWhisperSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "6a21c13ef298c57eef2b7a202da9594f895d78e938cc560a6576890cdb9a5d31"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/WebSpeechSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "56366ddc7058500189df9d3c53676bef2116ce2caf53348201782c6341777f6e"
         },
         {
@@ -7501,11 +7501,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/WebSpeechSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "56366ddc7058500189df9d3c53676bef2116ce2caf53348201782c6341777f6e"
         },
         {
@@ -7754,20 +7754,20 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/NativelyProSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "82b7903c8b64831fb62b52567ecf22c437121b157af11fc67caa5f10e7aa1b8d"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/NodeWhisperSTT.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "6a21c13ef298c57eef2b7a202da9594f895d78e938cc560a6576890cdb9a5d31"
         },
         {
@@ -8739,11 +8739,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/nativeModuleLoader.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "9d44f1804a70ec1ce57acfd536c30139812addbf0c6a2e570469a63ca6350d3e"
         },
         {
@@ -10556,7 +10556,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 1,
-  "generated_at_utc": "2026-12-17T11:24:47.879251+00:00",
+  "generated_at_utc": "2026-12-17T11:39:51.503193+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",

@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 403,
-  "evidence_backed_file_reviews": 403,
-  "gemini_semantic_reviews": 401,
-  "generated_at_utc": "2026-12-17T11:24:47.414396+00:00",
+  "ai_file_reviews": 414,
+  "evidence_backed_file_reviews": 414,
+  "gemini_semantic_reviews": 412,
+  "generated_at_utc": "2026-12-17T11:39:11.786900+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1882,6 +1882,66 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/lib-httparse.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/lib-icu_provider",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/lib-icu_provider.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/lib-icu_provider",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/lib-icu_provider.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/lib-natively_audio",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/lib-natively_audio.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-133fa8d7ad61f4f2/invoked.timestamp",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -2296,6 +2356,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/futures_executor-3a9bc9880259df89.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows-133fa8d7ad61f4f2.d",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -2427,7 +2493,7 @@
       "valid": true
     }
   ],
-  "semantic_state_completed": 401,
+  "semantic_state_completed": 412,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

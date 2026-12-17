@@ -2,23 +2,23 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T11:24:49.118908+00:00
+- Generated (UTC): 2026-12-17T11:39:52.919860+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5050
+- Remaining gate blockers: 5028
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 401
-- Evidence-backed AI file reviews: 403
+- Gemini successful semantic reviews: 412
+- Evidence-backed AI file reviews: 414
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 401
-- AI-reported findings (unverified): 143
+- Parsed AI review documents: 412
+- AI-reported findings (unverified): 142
 - Static heuristic indicators (unverified): 4491
 
 ### Manifest inventory status
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 403
-- PENDING: 2519
+- AI_REVIEWED: 414
+- PENDING: 2508
 
 ## Binary and oversized-file inspection
 
@@ -84,7 +84,6 @@
 - **MEDIUM** electron/WindowHelper.ts.bak — Duplicated Property and Configuration Blocks in Overlay BrowserWindow Constructor Options (electron/WindowHelper.ts.bak:261-344).
 - **MEDIUM** electron/audio/LocalWhisperSTT - backup2.ts — Command Injection Risk via Unescaped Process ID in Taskkill (electron/audio/LocalWhisperSTT - backup2.ts:80).
 - **MEDIUM** electron/audio/LocalWhisperSTT.ts — Unhandled SettingsManager Require Failure (electron/audio/LocalWhisperSTT.ts:133).
-- **MEDIUM** electron/audio/SherpaSTT.ts — Upstream VAD Buffer Incompatibility Risks Silent Failure (src/main/services/SherpaAutoService.ts:268).
 - **MEDIUM** electron/audio/whisper/whisperWorker -  backup3.ts — Use of `new Function` for Dynamic Import (electron/audio/whisper/whisperWorker -  backup3.ts:13).
 - **MEDIUM** electron/audio/whisper/whisperWorker - Backup.ts — Arbitrary Code Execution Pattern via `new Function` for Dynamic Import (electron/audio/whisper/whisperWorker - Backup.ts:133).
 - **MEDIUM** electron/audio/whisper/whisperWorker - Backup2.ts — Arbitrary Code Execution Risk via Dynamic Function Construction (electron/audio/whisper/whisperWorker - Backup2.ts:51).
@@ -126,7 +125,7 @@
 - **LOW** electron/audio/SherpaSTT.ts — Unhandled Error Swallowing / Exception Masking in Error Reporter (electron/audio/SherpaSTT.ts:114).
 - **LOW** electron/audio/SonioxStreamingSTT.ts — Uncaught Exception in WebSocket ping() Keepalive (electron/audio/SonioxStreamingSTT.ts:365).
 - **LOW** electron/audio/WebSpeechSTT.ts — Use of Data URLs with dynamic string interpolation for HTML/JS content in BrowserWindow (electron/audio/WebSpeechSTT.ts:114).
-- **LOW** electron/audio/nativeModuleLoader.ts — Use of dynamic `require` with unverified string paths (electron/audio/nativeModuleLoader.ts:200).
+- **LOW** electron/audio/nativeModuleLoader.ts — Use of dynamic require with unverified string paths (electron/audio/nativeModuleLoader.ts:200).
 - **LOW** electron/audio/whisper/audioResampler.ts — Potential Buffer Over-read or Out-of-Bounds on Unaligned/Truncated Buffers (electron/audio/whisper/audioResampler.ts:13).
 - **LOW** electron/audio/whisper/audioResampler.ts — Lack of Validation on inputSampleRate (electron/audio/whisper/audioResampler.ts:6).
 - **LOW** electron/audio/whisper/faster_transcriber.py — Unvalidated Input Path Processing (electron/audio/whisper/faster_transcriber.py:53).
@@ -171,6 +170,7 @@
 - **LOW** electron/rag/RAGManager.ts — Silent catch blocks suppress critical diagnostic errors (electron/rag/RAGManager.ts:60).
 - **LOW** electron/services/CalendarManager.ts — Hardcoded Loopback Port May Fail on Conflict (electron/services/CalendarManager.ts:16).
 - **LOW** electron/services/CalendarManager.ts — Insecure Error Handling in Token Exchange JSON Parsing (electron/services/CalendarManager.ts:160).
+- **LOW** electron/services/CredentialsManager.ts — Silent Fallback on Decryption Failure / Corrupted Store (electron/services/CredentialsManager.ts:553).
 
 ## Final-gate blockers
 
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5000 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 4978 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

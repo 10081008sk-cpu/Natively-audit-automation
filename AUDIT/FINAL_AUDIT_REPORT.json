@@ -1,11 +1,11 @@
 {
-  "ai_reported_finding_count": 143,
+  "ai_reported_finding_count": 142,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 6,
     "INFO": 3,
     "LOW": 107,
-    "MEDIUM": 21,
+    "MEDIUM": 20,
     "P0": 2,
     "P1": 3
   },
@@ -210,7 +210,7 @@
       "impact": "Dynamic evaluation via new Function can trigger strict Content Security Policy (CSP) violations if evaluated strings are tainted, though here it loads a static module string.",
       "path": "electron/audio/LocalWhisperSTT.ts",
       "recommendation": "Use standard static imports or dynamic import() expressions directly if supported by the bundler/runtime configuration.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.completion.md",
       "severity": "LOW",
       "title": "Use of new Function for Dynamic Import"
     },
@@ -222,7 +222,7 @@
       "impact": "Requires '../services/SettingsManager' inline without a try/catch block. If the module path resolves incorrectly or throws during initialization, it could crash the constructor.",
       "path": "electron/audio/LocalWhisperSTT.ts",
       "recommendation": "Wrap the SettingsManager require block in a try/catch to safely fall back to default language settings.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.completion.md",
       "severity": "MEDIUM",
       "title": "Unhandled SettingsManager Require Failure"
     },
@@ -231,12 +231,12 @@
       "confidence": "HIGH",
       "evidence": "electron/audio/nativeModuleLoader.ts:200",
       "id": "NML-01",
-      "impact": "Dynamic `require(filePath)` loads binary modules from local directories. Since the candidate paths are derived from `app.getAppPath()` and `process.resourcesPath`, directory integrity relies on proper packaging protection, standard for Electron apps.",
+      "impact": "Dynamic require(filePath) loads binary modules from local directories. Directory integrity relies on proper packaging protection standard for Electron apps.",
       "path": "electron/audio/nativeModuleLoader.ts",
       "recommendation": "Ensure release builds protect against file tampering within resource paths.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.completion.md",
       "severity": "LOW",
-      "title": "Use of dynamic `require` with unverified string paths"
+      "title": "Use of dynamic require with unverified string paths"
     },
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
@@ -282,21 +282,9 @@
       "impact": "If underlying audio processing throws unexpected non-Error values or exceptions that bypass validation, error reporting is rate-limited to once every 5 seconds and may omit deeper diagnostic contexts if listeners are not attached.",
       "path": "electron/audio/SherpaSTT.ts",
       "recommendation": "Ensure error types are explicitly wrapped with stack traces preserved and check listener counts before suppressing errors.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.completion.md",
       "severity": "LOW",
       "title": "Unhandled Error Swallowing / Exception Masking in Error Reporter"
-    },
-    {
-      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
-      "confidence": "95%",
-      "evidence": "src/main/services/SherpaAutoService.ts:268",
-      "id": "SHERPA-STT-02",
-      "impact": "As documented in investigation reports, calling vad.front() with default external buffers throws 'External buffers are not allowed' on specific bindings, which causes upstream queue draining to break and suppresses all transcript outputs.",
-      "path": "electron/audio/SherpaSTT.ts",
-      "recommendation": "Ensure upstream service uses vad.front(false) to acquire owned/copied buffers and prevent unhandled native exceptions.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.md",
-      "severity": "MEDIUM",
-      "title": "Upstream VAD Buffer Incompatibility Risks Silent Failure"
     },
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
@@ -318,7 +306,7 @@
       "impact": "Embedding unescaped variables (e.g., `this.languageCode`) directly into dynamically generated script tags inside data URLs can present injection risks if variables are untrusted.",
       "path": "electron/audio/WebSpeechSTT.ts",
       "recommendation": "Ensure `this.languageCode` or any future dynamic settings passed into the template literal are strictly validated against an allowed whitelist of language codes.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.completion.md",
       "severity": "LOW",
       "title": "Use of Data URLs with dynamic string interpolation for HTML/JS content in BrowserWindow"
     },
@@ -330,7 +318,7 @@
       "impact": "If a Buffer passed in has an odd byteLength, `chunk.byteLength / 2` results in a fraction, or reading via `readInt16LE(i * 2)` when `i * 2 + 2 > chunk.byteLength` can throw a RangeError.",
       "path": "electron/audio/whisper/audioResampler.ts",
       "recommendation": "Validate that `chunk.byteLength` is even and handle any odd remainder bytes explicitly before calculating sample counts.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.completion.md",
       "severity": "LOW",
       "title": "Potential Buffer Over-read or Out-of-Bounds on Unaligned/Truncated Buffers"
     },
@@ -342,7 +330,7 @@
       "impact": "If `inputSampleRate` is zero, negative, or NaN, division by zero or negative ratios can result in NaN, Infinity, or negative output lengths, causing runtime errors when creating or populating the Float32Array.",
       "path": "electron/audio/whisper/audioResampler.ts",
       "recommendation": "Add a guard clause to check that `inputSampleRate` is a positive finite number.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.completion.md",
       "severity": "LOW",
       "title": "Lack of Validation on inputSampleRate"
     },
@@ -1738,10 +1726,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 403,
-    "PENDING": 2519
+    "AI_REVIEWED": 414,
+    "PENDING": 2508
   },
-  "blocker_count": 5050,
+  "blocker_count": 5028,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1750,7 +1738,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 403,
+  "evidence_backed_ai_file_reviews": 414,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1761,8 +1749,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 401,
-  "generated_at_utc": "2026-12-17T11:24:49.118908+00:00",
+  "gemini_successful_reviews": 412,
+  "generated_at_utc": "2026-12-17T11:39:52.919860+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1786,7 +1774,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 401,
+  "parsed_ai_review_documents": 412,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,

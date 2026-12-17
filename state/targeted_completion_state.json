@@ -145,11 +145,14 @@
       "status": "COMPLETE"
     },
     "electron/audio/LocalWhisperSTT.ts": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-17T11:20:37.053387+00:00",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-17T11:25:37.053408+00:00",
-      "status": "FAILED_RETRYABLE"
+      "attempts": 2,
+      "completed_at": "2026-12-17T11:36:22.976695+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:36:22.976700+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
     },
     "electron/audio/MicrophoneCapture -Backup.ts": {
       "attempts": 1,
@@ -171,11 +174,109 @@
       "retry_at": null,
       "status": "COMPLETE"
     },
+    "electron/audio/NativelyProSTT.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:36:27.320492+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:36:27.320496+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/NodeWhisperSTT.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:36:32.508672+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:36:32.508676+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/OpenAIStreamingSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:37:13.117991+00:00",
+      "reason": "Dependency/caller edge missing symbol_or_channel",
+      "status": "FAILED_PERMANENT"
+    },
+    "electron/audio/RestSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:37:49.574386+00:00",
+      "reason": "'bool' object is not iterable",
+      "status": "FAILED_PERMANENT"
+    },
+    "electron/audio/SherpaSTT.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:38:25.589508+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:38:25.589513+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/SonioxStreamingSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:38:29.666180+00:00",
+      "reason": "dependencies_and_callers must be structured object",
+      "status": "FAILED_PERMANENT"
+    },
+    "electron/audio/SystemAudioCapture.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:38:34.933061+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:38:34.933065+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/WebSpeechSTT.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:39:09.271136+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:39:09.271140+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
     "electron/audio/dnsHelpers.ts": {
       "attempts": 1,
       "last_attempt_at": "2026-12-17T11:13:41.952062+00:00",
       "reason": "Dependency/caller edge missing verification_status",
       "status": "FAILED_PERMANENT"
+    },
+    "electron/audio/nativeModuleLoader.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:36:30.153404+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:36:30.153408+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/noiseSuppressor.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:37:09.751947+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:37:09.751951+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/audioResampler.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:39:11.671315+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:39:11.671342+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
     },
     "electron/audio/whisper/vadProcessor.ts": {
       "attempts": 1,
@@ -293,66 +394,66 @@
   },
   "last_batch": [
     {
-      "path": "electron/ipcHandlers.ts",
-      "reason": "Dependency/caller edge missing verification_status",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.completion.md",
+      "path": "electron/audio/LocalWhisperSTT.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.completion.md",
+      "path": "electron/audio/NativelyProSTT.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.completion.md",
+      "path": "electron/audio/nativeModuleLoader.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.completion.md",
+      "path": "electron/audio/NodeWhisperSTT.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.completion.md",
+      "path": "electron/audio/noiseSuppressor.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "electron/audio/OpenAIStreamingSTT.ts",
+      "reason": "Dependency/caller edge missing symbol_or_channel",
       "status": "FAILED_PERMANENT"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md.completion.md",
-      "path": "docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
-      "status": "COMPLETE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.completion.md",
-      "path": "electron/utils/__tests__/validateImagePath.test.mjs",
-      "status": "COMPLETE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.completion.md",
-      "path": "electron/audio/DeepgramStreamingSTT.ts",
-      "status": "COMPLETE"
-    },
-    {
-      "path": "electron/audio/dnsHelpers.ts",
-      "reason": "Dependency/caller edge missing verification_status",
-      "status": "FAILED_PERMANENT"
-    },
-    {
-      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
+      "path": "electron/audio/RestSTT.ts",
       "reason": "'bool' object is not iterable",
       "status": "FAILED_PERMANENT"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__GoogleSTT.ts.completion.md",
-      "path": "electron/audio/GoogleSTT.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.completion.md",
+      "path": "electron/audio/SherpaSTT.ts",
       "status": "COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.completion.md",
-      "path": "electron/audio/LocalWhisperSTT - Backup.ts",
+      "path": "electron/audio/SonioxStreamingSTT.ts",
+      "reason": "dependencies_and_callers must be structured object",
+      "status": "FAILED_PERMANENT"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.completion.md",
+      "path": "electron/audio/SystemAudioCapture.ts",
       "status": "COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.completion.md",
-      "path": "electron/audio/LocalWhisperSTT - backup2.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.completion.md",
+      "path": "electron/audio/WebSpeechSTT.ts",
       "status": "COMPLETE"
     },
     {
-      "path": "electron/audio/LocalWhisperSTT.ts",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "status": "FAILED_RETRYABLE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture_-Backup.ts.completion.md",
-      "path": "electron/audio/MicrophoneCapture -Backup.ts",
-      "status": "COMPLETE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture.ts.completion.md",
-      "path": "electron/audio/MicrophoneCapture.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.completion.md",
+      "path": "electron/audio/whisper/audioResampler.ts",
       "status": "COMPLETE"
     }
   ],
-  "last_run_at": "2026-12-17T11:24:47.322969+00:00",
+  "last_run_at": "2026-12-17T11:39:11.698053+00:00",
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

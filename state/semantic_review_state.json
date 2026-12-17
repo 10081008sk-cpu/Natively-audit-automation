@@ -312,6 +312,16 @@
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-025a77b84acd5347/run-build-script-build-script-build.json",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/invoked.timestamp",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/lib-httparse",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/lib-httparse.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/lib-icu_provider",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/lib-icu_provider.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/lib-icu_provider",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/lib-icu_provider.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/lib-natively_audio",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/lib-natively_audio.json",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-133fa8d7ad61f4f2/invoked.timestamp",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-133fa8d7ad61f4f2/lib-windows",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-133fa8d7ad61f4f2/lib-windows.json",
@@ -381,6 +391,7 @@
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows_x86_64_msvc-b301fef813e9eaec/run-build-script-build-script-build.json",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows_x86_64_msvc-bacc7f4a8009231c/run-build-script-build-script-build",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows_x86_64_msvc-bacc7f4a8009231c/run-build-script-build-script-build.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/futures_executor-3a9bc9880259df89.d",
     "native-module/target/x86_64-pc-windows-msvc/release/deps/windows-133fa8d7ad61f4f2.d",
     "native-module/target/x86_64-pc-windows-msvc/release/deps/windows-6dfd7082528f516d.d",
     "native-module/target/x86_64-pc-windows-msvc/release/deps/windows-9a858fc67946e536.d",
@@ -3757,6 +3768,101 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-d41595844b303e05__lib-httparse.md",
       "completed_at": "2026-12-17T11:06:18.381754+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/invoked.timestamp": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766522+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-191b2329be7bca0e__invoked.timestamp.md",
+      "completed_at": "2026-12-17T11:32:04.678235+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/lib-httparse.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766618+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-d41595844b303e05__lib-httparse.json.md",
+      "completed_at": "2026-12-17T11:32:04.691314+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/invoked.timestamp": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766644+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-2bc988142c0a95ea__invoked.timestamp.md",
+      "completed_at": "2026-12-17T11:32:04.695746+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/lib-natively_audio": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766666+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__natively-audio-9a5bfc2bd26b908c__lib-natively_audio.md",
+      "completed_at": "2026-12-17T11:32:05.963511+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/futures_executor-3a9bc9880259df89.d": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766687+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__futures_executor-3a9bc9880259df89.d.md",
+      "completed_at": "2026-12-17T11:32:06.422172+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/lib-natively_audio.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766701+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__natively-audio-9a5bfc2bd26b908c__lib-natively_audio.json.md",
+      "completed_at": "2026-12-17T11:32:06.624890+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/lib-icu_provider": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766714+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-191b2329be7bca0e__lib-icu_provider.md",
+      "completed_at": "2026-12-17T11:32:13.567290+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/lib-icu_provider.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766727+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-191b2329be7bca0e__lib-icu_provider.json.md",
+      "completed_at": "2026-12-17T11:32:35.828238+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/lib-icu_provider.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766740+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-2bc988142c0a95ea__lib-icu_provider.json.md",
+      "completed_at": "2026-12-17T11:32:40.803411+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/lib-icu_provider": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766754+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-2bc988142c0a95ea__lib-icu_provider.md",
+      "completed_at": "2026-12-17T11:33:40.728913+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/invoked.timestamp": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766767+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__natively-audio-9a5bfc2bd26b908c__invoked.timestamp.md",
+      "completed_at": "2026-12-17T11:35:37.034043+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/deps/http-4c02da32813d2f04.d": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:35:40.766780+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-17T11:38:40.766786+00:00"
     }
   },
   "success_timestamps": [
@@ -4160,25 +4266,36 @@
     "2026-12-17T11:03:46.402961+00:00",
     "2026-12-17T11:03:47.502560+00:00",
     "2026-12-17T11:03:50.161175+00:00",
-    "2026-12-17T11:06:18.381754+00:00"
+    "2026-12-17T11:06:18.381754+00:00",
+    "2026-12-17T11:32:04.678235+00:00",
+    "2026-12-17T11:32:04.691314+00:00",
+    "2026-12-17T11:32:04.695746+00:00",
+    "2026-12-17T11:32:05.963511+00:00",
+    "2026-12-17T11:32:06.422172+00:00",
+    "2026-12-17T11:32:06.624890+00:00",
+    "2026-12-17T11:32:13.567290+00:00",
+    "2026-12-17T11:32:35.828238+00:00",
+    "2026-12-17T11:32:40.803411+00:00",
+    "2026-12-17T11:33:40.728913+00:00",
+    "2026-12-17T11:35:37.034043+00:00"
   ],
-  "last_run_at": "2026-12-17T11:06:18.406193+00:00",
+  "last_run_at": "2026-12-17T11:35:40.793197+00:00",
   "last_batch": [
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-351f4200294c1dad/invoked.timestamp",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/invoked.timestamp",
       "status": "COMPLETE",
       "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-351f4200294c1dad__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T11:02:13.651830+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-191b2329be7bca0e__invoked.timestamp.md",
+      "reviewed_at": "2026-12-17T11:32:04.678235+00:00",
       "usage": [
         {
-          "promptTokenCount": 376,
-          "candidatesTokenCount": 338,
-          "totalTokenCount": 714,
+          "promptTokenCount": 374,
+          "candidatesTokenCount": 409,
+          "totalTokenCount": 783,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 376
+              "tokenCount": 374
             }
           ],
           "serviceTier": "standard"
@@ -4187,20 +4304,42 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-3d878ffc9d6732a1/invoked.timestamp",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/lib-httparse.json",
+      "status": "COMPLETE",
+      "sha256": "15e7fb890b73d3e05ff45135bf0843ce2c5df6839eea2e0fc8186f3a60d16cbc",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-d41595844b303e05__lib-httparse.json.md",
+      "reviewed_at": "2026-12-17T11:32:04.691314+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 631,
+          "candidatesTokenCount": 433,
+          "totalTokenCount": 1064,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 631
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/invoked.timestamp",
       "status": "COMPLETE",
       "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-3d878ffc9d6732a1__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T11:02:43.699867+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-2bc988142c0a95ea__invoked.timestamp.md",
+      "reviewed_at": "2026-12-17T11:32:04.695746+00:00",
       "usage": [
         {
-          "promptTokenCount": 377,
-          "candidatesTokenCount": 359,
-          "totalTokenCount": 736,
+          "promptTokenCount": 374,
+          "candidatesTokenCount": 433,
+          "totalTokenCount": 807,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 377
+              "tokenCount": 374
             }
           ],
           "serviceTier": "standard"
@@ -4209,20 +4348,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-db8ddde5304a3faf/lib-http_body",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/lib-natively_audio",
       "status": "COMPLETE",
-      "sha256": "85e0b5aa925383cbbbd866c5181edf1d580d8ae7762343657fe635d72b3563c2",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-db8ddde5304a3faf__lib-http_body.md",
-      "reviewed_at": "2026-12-17T11:02:44.654318+00:00",
+      "sha256": "c808dab019e7db2239c976bd3a8304e57eee0d5d0ade1c0da32256440625fbf1",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__natively-audio-9a5bfc2bd26b908c__lib-natively_audio.md",
+      "reviewed_at": "2026-12-17T11:32:05.963511+00:00",
       "usage": [
         {
-          "promptTokenCount": 368,
-          "candidatesTokenCount": 332,
-          "totalTokenCount": 700,
+          "promptTokenCount": 370,
+          "candidatesTokenCount": 269,
+          "totalTokenCount": 639,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 368
+              "tokenCount": 370
             }
           ],
           "serviceTier": "standard"
@@ -4231,20 +4370,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-351f4200294c1dad/lib-http_body_util",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/futures_executor-3a9bc9880259df89.d",
       "status": "COMPLETE",
-      "sha256": "c30cf8df15c9bd767f666e706d8c702623d6935c5016a683595b58fd1a0149cb",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-351f4200294c1dad__lib-http_body_util.md",
-      "reviewed_at": "2026-12-17T11:02:45.193120+00:00",
+      "sha256": "cdcbd6c9861108654e6686f4c7b18234be02231723740edab318ce174a081e0f",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__futures_executor-3a9bc9880259df89.d.md",
+      "reviewed_at": "2026-12-17T11:32:06.422172+00:00",
       "usage": [
         {
-          "promptTokenCount": 375,
-          "candidatesTokenCount": 423,
-          "totalTokenCount": 798,
+          "promptTokenCount": 1239,
+          "candidatesTokenCount": 516,
+          "totalTokenCount": 1755,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 375
+              "tokenCount": 1239
             }
           ],
           "serviceTier": "standard"
@@ -4253,20 +4392,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-025a77b84acd5347/run-build-script-build-script-build",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/lib-natively_audio.json",
       "status": "COMPLETE",
-      "sha256": "10f220bf00c94d81497072a383b892c09d23e1f239fc6949a25266d12d392dde",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-025a77b84acd5347__run-build-script-build-script-build.md",
-      "reviewed_at": "2026-12-17T11:02:45.930400+00:00",
+      "sha256": "07665275e78142e2ad16a0f3b4db37d0781f7c47257032fb349ec602d0fd89db",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__natively-audio-9a5bfc2bd26b908c__lib-natively_audio.json.md",
+      "reviewed_at": "2026-12-17T11:32:06.624890+00:00",
       "usage": [
         {
-          "promptTokenCount": 379,
-          "candidatesTokenCount": 456,
-          "totalTokenCount": 835,
+          "promptTokenCount": 1365,
+          "candidatesTokenCount": 457,
+          "totalTokenCount": 1822,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 379
+              "tokenCount": 1365
             }
           ],
           "serviceTier": "standard"
@@ -4275,20 +4414,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-025a77b84acd5347/run-build-script-build-script-build.json",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/lib-icu_provider",
       "status": "COMPLETE",
-      "sha256": "738a853e712edd5235458979ebf2153cd22508a302241d8e925a10292bd4d8eb",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-025a77b84acd5347__run-build-script-build-script-build.json.md",
-      "reviewed_at": "2026-12-17T11:02:49.871178+00:00",
+      "sha256": "b63e4e80eb178e9ae7aeb6a5f8219d072bc5d2e3a0bf281752c786c0ae890277",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-191b2329be7bca0e__lib-icu_provider.md",
+      "reviewed_at": "2026-12-17T11:32:13.567290+00:00",
       "usage": [
         {
-          "promptTokenCount": 487,
-          "candidatesTokenCount": 432,
-          "totalTokenCount": 919,
+          "promptTokenCount": 373,
+          "candidatesTokenCount": 429,
+          "totalTokenCount": 802,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 487
+              "tokenCount": 373
             }
           ],
           "serviceTier": "standard"
@@ -4297,20 +4436,20 @@
       "reason": ""
     },
     {
-      "path": "docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-191b2329be7bca0e/lib-icu_provider.json",
       "status": "COMPLETE",
-      "sha256": "5b3a75c994411a67d823f7644e73e449e30ec38068fc21c67aac650ddb1e31d3",
-      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md.md",
-      "reviewed_at": "2026-12-17T11:03:01.113296+00:00",
+      "sha256": "0c875481ca35419e2f830016be61003875082d3b3d1cfc35012350366368181a",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-191b2329be7bca0e__lib-icu_provider.json.md",
+      "reviewed_at": "2026-12-17T11:32:35.828238+00:00",
       "usage": [
         {
-          "promptTokenCount": 29500,
-          "candidatesTokenCount": 784,
-          "totalTokenCount": 30284,
+          "promptTokenCount": 954,
+          "candidatesTokenCount": 541,
+          "totalTokenCount": 1495,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 29500
+              "tokenCount": 954
             }
           ],
           "serviceTier": "standard"
@@ -4319,20 +4458,64 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/invoked.timestamp",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/lib-icu_provider.json",
+      "status": "COMPLETE",
+      "sha256": "962437187bb109fecd54cc587ff22f1a06ae7df91801f7d2d7f8206d34bedc6f",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-2bc988142c0a95ea__lib-icu_provider.json.md",
+      "reviewed_at": "2026-12-17T11:32:40.803411+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 948,
+          "candidatesTokenCount": 394,
+          "totalTokenCount": 1342,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 948
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/icu_provider-2bc988142c0a95ea/lib-icu_provider",
+      "status": "COMPLETE",
+      "sha256": "38e123949367f8fac6d203307ce600b69ae04d71acdf7d5ca37fc7a44cafd11c",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__icu_provider-2bc988142c0a95ea__lib-icu_provider.md",
+      "reviewed_at": "2026-12-17T11:33:40.728913+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 369,
+          "candidatesTokenCount": 404,
+          "totalTokenCount": 773,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 369
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/natively-audio-9a5bfc2bd26b908c/invoked.timestamp",
       "status": "COMPLETE",
       "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-d41595844b303e05__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T11:03:16.355818+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__natively-audio-9a5bfc2bd26b908c__invoked.timestamp.md",
+      "reviewed_at": "2026-12-17T11:35:37.034043+00:00",
       "usage": [
         {
-          "promptTokenCount": 375,
-          "candidatesTokenCount": 280,
-          "totalTokenCount": 655,
+          "promptTokenCount": 374,
+          "candidatesTokenCount": 364,
+          "totalTokenCount": 738,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 375
+              "tokenCount": 374
             }
           ],
           "serviceTier": "standard"
@@ -4341,92 +4524,9 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-351f4200294c1dad/lib-http_body_util.json",
-      "status": "COMPLETE",
-      "sha256": "1dc83172ffb91e2e35d450a9bf388160c136f84346c72aee7d2d92adebce0676",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-351f4200294c1dad__lib-http_body_util.json.md",
-      "reviewed_at": "2026-12-17T11:03:46.402961+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 822,
-          "candidatesTokenCount": 352,
-          "totalTokenCount": 1174,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 822
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-3d878ffc9d6732a1/lib-http_body_util.json",
-      "status": "COMPLETE",
-      "sha256": "4eee2484e75220008d26fc4f0f32d66b692204ebd83b06891ca656277ee89c00",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-3d878ffc9d6732a1__lib-http_body_util.json.md",
-      "reviewed_at": "2026-12-17T11:03:47.502560+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 825,
-          "candidatesTokenCount": 347,
-          "totalTokenCount": 1172,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 825
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-3d878ffc9d6732a1/lib-http_body_util",
-      "status": "COMPLETE",
-      "sha256": "7e84c5d4a4a186e4abed5c5d91062c10628ebc9429db2a80f6bdd6680162e6dc",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-3d878ffc9d6732a1__lib-http_body_util.md",
-      "reviewed_at": "2026-12-17T11:03:50.161175+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 377,
-          "candidatesTokenCount": 431,
-          "totalTokenCount": 808,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 377
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/lib-httparse",
-      "status": "COMPLETE",
-      "sha256": "a6e9a483176399a14b83d48e868afebef82cdc1724279b7de2cdc6dd628e2af0",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-d41595844b303e05__lib-httparse.md",
-      "reviewed_at": "2026-12-17T11:06:18.381754+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 366,
-          "candidatesTokenCount": 453,
-          "totalTokenCount": 819,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 366
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http-4c02da32813d2f04.d",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     }
   ]
 }
