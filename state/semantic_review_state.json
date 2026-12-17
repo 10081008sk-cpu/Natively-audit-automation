@@ -21,6 +21,7 @@
     "electron/SilenceDetector.ts",
     "electron/SpeakerDiarization.ts",
     "electron/ThemeManager.ts",
+    "electron/WindowHelper.ts",
     "electron/WindowHelper.ts.bak",
     "electron/ai-engine.ts",
     "electron/audio/AudioDevices.ts",
@@ -141,6 +142,7 @@
     "electron/services/ImeDetector.ts",
     "electron/services/InstallPingManager.ts",
     "electron/services/KeybindManager.ts",
+    "electron/services/KnowledgeBaseService.ts",
     "electron/services/LastPromptOutputWriter.ts",
     "electron/services/ModeContextRetriever.ts",
     "electron/services/ModelVersionManager.ts",
@@ -213,6 +215,7 @@
     "electron/services/modes/ModeHybridRetriever.ts",
     "electron/services/phoneMirrorClient.ts",
     "electron/services/post-call/PostCallWorkflow.ts",
+    "electron/services/screen/ImageHashService.ts",
     "electron/services/screen/ImageOptimizer.ts",
     "electron/services/screen/OcrProvider.ts",
     "electron/services/screen/OcrProviderManager.ts",
@@ -224,7 +227,10 @@
     "electron/sidecar/OrchestrationSidecarWorker.ts",
     "electron/sidecar/audioRingBuffer.ts",
     "electron/sidecar/sidecarIntegration.ts",
+    "electron/sidecar/sttSidecarWorker.ts",
+    "electron/speechPreload.ts",
     "electron/test/__tests__/evalHarnessPatterns.test.mjs",
+    "electron/test/erp-1hour-real.test.ts",
     "electron/test/erp-3hour-stress.test.ts",
     "electron/test/erp-mode-stress.test.ts",
     "electron/test/erp-mode-stress.ts",
@@ -232,10 +238,15 @@
     "electron/test/memory-leak-long-session.test.ts",
     "electron/test/modes-live-response-eval.ts",
     "electron/test/preload.cjs",
+    "electron/test/tcc-edge-cases.test.ts",
+    "electron/test/what-to-answer-latency.test.ts",
     "electron/tsconfig.json",
     "electron/update/ReleaseNotesManager.ts",
     "electron/utils/__tests__/validateImagePath.test.mjs",
     "electron/utils/curlUtils.ts",
+    "electron/utils/emailUtils.ts",
+    "electron/utils/modelFetcher.ts",
+    "electron/verboseLog.ts",
     "native-module/src/speaker/windows.rs",
     "native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/invoked.timestamp",
     "native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/lib-windows_implement",
@@ -1940,11 +1951,13 @@
       "completed_at": "2026-12-16T22:02:15.970032+00:00"
     },
     "electron/services/KnowledgeBaseService.ts": {
-      "attempts": 13,
-      "last_attempt_at": "2026-12-17T07:58:28.765626+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5m1.935042856s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violatio",
-      "retry_at": "2026-12-17T08:46:28.765630+00:00"
+      "attempts": 14,
+      "last_attempt_at": "2026-12-17T08:55:19.624165+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765630+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__KnowledgeBaseService.ts.md",
+      "completed_at": "2026-12-17T08:53:14.598799+00:00"
     },
     "electron/services/OllamaManager.ts": {
       "attempts": 3,
@@ -1974,11 +1987,13 @@
       "completed_at": "2026-12-17T01:51:39.523336+00:00"
     },
     "electron/services/screen/ImageHashService.ts": {
-      "attempts": 13,
-      "last_attempt_at": "2026-12-17T07:58:28.765640+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5m1.93566038s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violation",
-      "retry_at": "2026-12-17T08:46:28.765642+00:00"
+      "attempts": 14,
+      "last_attempt_at": "2026-12-17T08:55:19.624085+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765642+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__ImageHashService.ts.md",
+      "completed_at": "2026-12-17T08:51:43.877839+00:00"
     },
     "electron/services/RateLimiter.ts": {
       "attempts": 2,
@@ -2138,18 +2153,22 @@
       "completed_at": "2026-12-16T23:13:11.270466+00:00"
     },
     "electron/sidecar/sttSidecarWorker.ts": {
-      "attempts": 12,
-      "last_attempt_at": "2026-12-17T07:58:28.765663+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5m1.861671431s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violatio",
-      "retry_at": "2026-12-17T08:46:28.765665+00:00"
+      "attempts": 13,
+      "last_attempt_at": "2026-12-17T08:55:19.624200+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765665+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__sidecar__sttSidecarWorker.ts.md",
+      "completed_at": "2026-12-17T08:55:17.862769+00:00"
     },
     "electron/speechPreload.ts": {
-      "attempts": 12,
-      "last_attempt_at": "2026-12-17T07:58:28.765551+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5m1.990735557s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violatio",
-      "retry_at": "2026-12-17T08:46:28.765581+00:00"
+      "attempts": 13,
+      "last_attempt_at": "2026-12-17T08:55:19.624006+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765581+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__speechPreload.ts.md",
+      "completed_at": "2026-12-17T08:51:42.775739+00:00"
     },
     "electron/SpeakerDiarization.ts": {
       "attempts": 4,
@@ -2197,11 +2216,13 @@
       "completed_at": "2026-12-17T00:04:03.099365+00:00"
     },
     "electron/test/erp-1hour-real.test.ts": {
-      "attempts": 12,
-      "last_attempt_at": "2026-12-17T07:58:28.765673+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5m1.848189692s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violatio",
-      "retry_at": "2026-12-17T08:46:28.765675+00:00"
+      "attempts": 13,
+      "last_attempt_at": "2026-12-17T08:55:19.624102+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765675+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__erp-1hour-real.test.ts.md",
+      "completed_at": "2026-12-17T08:51:43.991322+00:00"
     },
     "electron/test/preload.cjs": {
       "attempts": 12,
@@ -2240,18 +2261,22 @@
       "completed_at": "2026-12-17T08:32:00.701123+00:00"
     },
     "electron/test/tcc-edge-cases.test.ts": {
-      "attempts": 11,
-      "last_attempt_at": "2026-12-17T07:58:28.765693+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5m1.774047565s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violatio",
-      "retry_at": "2026-12-17T08:46:28.765694+00:00"
+      "attempts": 12,
+      "last_attempt_at": "2026-12-17T08:55:19.624177+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765694+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__tcc-edge-cases.test.ts.md",
+      "completed_at": "2026-12-17T08:53:16.002804+00:00"
     },
     "electron/test/what-to-answer-latency.test.ts": {
-      "attempts": 11,
-      "last_attempt_at": "2026-12-17T07:58:28.765682+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5m1.853726027s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violatio",
-      "retry_at": "2026-12-17T08:46:28.765684+00:00"
+      "attempts": 12,
+      "last_attempt_at": "2026-12-17T08:55:19.624142+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765684+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__what-to-answer-latency.test.ts.md",
+      "completed_at": "2026-12-17T08:51:45.945598+00:00"
     },
     "electron/tsconfig.json": {
       "attempts": 10,
@@ -2272,11 +2297,13 @@
       "completed_at": "2026-12-17T08:31:54.708622+00:00"
     },
     "electron/utils/emailUtils.ts": {
-      "attempts": 10,
-      "last_attempt_at": "2026-12-17T07:58:28.765651+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5m1.870832772s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violatio",
-      "retry_at": "2026-12-17T08:46:28.765653+00:00"
+      "attempts": 11,
+      "last_attempt_at": "2026-12-17T08:55:19.624188+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765653+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__utils__emailUtils.ts.md",
+      "completed_at": "2026-12-17T08:53:28.045526+00:00"
     },
     "electron/utils/curlUtils.ts": {
       "attempts": 10,
@@ -2313,25 +2340,31 @@
       "completed_at": "2026-12-17T01:12:17.877996+00:00"
     },
     "electron/utils/modelFetcher.ts": {
-      "attempts": 10,
-      "last_attempt_at": "2026-12-17T07:58:28.765713+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 1m31.421337337s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violati",
-      "retry_at": "2026-12-17T08:46:28.765714+00:00"
+      "attempts": 11,
+      "last_attempt_at": "2026-12-17T08:55:19.624115+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765714+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__utils__modelFetcher.ts.md",
+      "completed_at": "2026-12-17T08:51:45.151314+00:00"
     },
     "electron/verboseLog.ts": {
-      "attempts": 10,
-      "last_attempt_at": "2026-12-17T07:58:28.765702+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 1m31.469927425s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violati",
-      "retry_at": "2026-12-17T08:46:28.765705+00:00"
+      "attempts": 11,
+      "last_attempt_at": "2026-12-17T08:55:19.624129+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765705+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__verboseLog.ts.md",
+      "completed_at": "2026-12-17T08:51:45.436901+00:00"
     },
     "electron/WindowHelper.ts": {
-      "attempts": 10,
-      "last_attempt_at": "2026-12-17T07:58:28.765721+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 1m31.261898159s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violati",
-      "retry_at": "2026-12-17T08:46:28.765723+00:00"
+      "attempts": 11,
+      "last_attempt_at": "2026-12-17T08:55:19.624153+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:46:28.765723+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__WindowHelper.ts.md",
+      "completed_at": "2026-12-17T08:51:47.357736+00:00"
     },
     "electron/WindowHelper.ts.bak": {
       "attempts": 10,
@@ -2352,11 +2385,11 @@
       "completed_at": "2026-12-17T08:11:43.811045+00:00"
     },
     "electron/WindowManager.ts": {
-      "attempts": 9,
-      "last_attempt_at": "2026-12-17T07:58:28.765730+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 1m31.250140769s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violati",
-      "retry_at": "2026-12-17T08:46:28.765732+00:00"
+      "attempts": 10,
+      "last_attempt_at": "2026-12-17T08:55:19.624212+00:00",
+      "status": "FAILED_PERMANENT",
+      "reason": "'bool' object is not iterable",
+      "retry_at": null
     },
     "native-module/src/speaker/windows.rs": {
       "attempts": 9,
@@ -3105,25 +3138,36 @@
     "2026-12-17T08:41:38.877304+00:00",
     "2026-12-17T08:42:03.708556+00:00",
     "2026-12-17T08:42:06.426044+00:00",
-    "2026-12-17T08:43:05.600377+00:00"
+    "2026-12-17T08:43:05.600377+00:00",
+    "2026-12-17T08:51:42.775739+00:00",
+    "2026-12-17T08:51:43.877839+00:00",
+    "2026-12-17T08:51:43.991322+00:00",
+    "2026-12-17T08:51:45.151314+00:00",
+    "2026-12-17T08:51:45.436901+00:00",
+    "2026-12-17T08:51:45.945598+00:00",
+    "2026-12-17T08:51:47.357736+00:00",
+    "2026-12-17T08:53:14.598799+00:00",
+    "2026-12-17T08:53:16.002804+00:00",
+    "2026-12-17T08:53:28.045526+00:00",
+    "2026-12-17T08:55:17.862769+00:00"
   ],
-  "last_run_at": "2026-12-17T08:43:05.630708+00:00",
+  "last_run_at": "2026-12-17T08:55:19.650269+00:00",
   "last_batch": [
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows",
+      "path": "electron/speechPreload.ts",
       "status": "COMPLETE",
-      "sha256": "92550f4e3d3bb342a8924fc8667d44ad3672ba093b8f153f7e50234077c541e1",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-d2c6c91877e12ce0__lib-windows.md",
-      "reviewed_at": "2026-12-17T08:41:32.108239+00:00",
+      "sha256": "149e6e1c4e974603b83d8eaf5988f37289232d13b829a63e10ae323ce7e00516",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__speechPreload.ts.md",
+      "reviewed_at": "2026-12-17T08:51:42.775739+00:00",
       "usage": [
         {
-          "promptTokenCount": 368,
-          "candidatesTokenCount": 265,
-          "totalTokenCount": 633,
+          "promptTokenCount": 431,
+          "candidatesTokenCount": 773,
+          "totalTokenCount": 1204,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 368
+              "tokenCount": 431
             }
           ],
           "serviceTier": "standard"
@@ -3132,20 +3176,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core",
+      "path": "electron/services/screen/ImageHashService.ts",
       "status": "COMPLETE",
-      "sha256": "e38aba86376d70d85d73d3ff3050f42d803b9c2832a88b5a95dfc2fda136b59b",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-80789c2fd6a7b876__lib-windows_core.md",
-      "reviewed_at": "2026-12-17T08:41:32.282600+00:00",
+      "sha256": "a4734a7404d6ea6ee1715ba4c07f97a89288271b3e6db95bffebde53d216bf91",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__ImageHashService.ts.md",
+      "reviewed_at": "2026-12-17T08:51:43.877839+00:00",
       "usage": [
         {
-          "promptTokenCount": 373,
-          "candidatesTokenCount": 392,
-          "totalTokenCount": 765,
+          "promptTokenCount": 11191,
+          "candidatesTokenCount": 879,
+          "totalTokenCount": 12070,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 373
+              "tokenCount": 11191
             }
           ],
           "serviceTier": "standard"
@@ -3154,20 +3198,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/invoked.timestamp",
+      "path": "electron/test/erp-1hour-real.test.ts",
       "status": "COMPLETE",
-      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-link-5d0a612312c5f9a6__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:41:32.850745+00:00",
+      "sha256": "44e128324a545cd06e181ccc40d04466f82ad07b7ac6f0c03cc4ee84284f1d3f",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__erp-1hour-real.test.ts.md",
+      "reviewed_at": "2026-12-17T08:51:43.991322+00:00",
       "usage": [
         {
-          "promptTokenCount": 376,
-          "candidatesTokenCount": 391,
-          "totalTokenCount": 767,
+          "promptTokenCount": 49755,
+          "candidatesTokenCount": 938,
+          "totalTokenCount": 50693,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 376
+              "tokenCount": 49755
             }
           ],
           "serviceTier": "standard"
@@ -3176,20 +3220,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link.json",
+      "path": "electron/utils/modelFetcher.ts",
       "status": "COMPLETE",
-      "sha256": "e90155e1d8eeb8d1a7e619e02801443d13c07d23cf7ee030f2564f11228e8c0a",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-link-5d0a612312c5f9a6__lib-windows_link.json.md",
-      "reviewed_at": "2026-12-17T08:41:33.816170+00:00",
+      "sha256": "60cab6124e0668b5dd7111994519e249a3cfbaa04e9f96d1711755e7de1c5408",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__utils__modelFetcher.ts.md",
+      "reviewed_at": "2026-12-17T08:51:45.151314+00:00",
       "usage": [
         {
-          "promptTokenCount": 580,
-          "candidatesTokenCount": 268,
-          "totalTokenCount": 848,
+          "promptTokenCount": 21279,
+          "candidatesTokenCount": 717,
+          "totalTokenCount": 21996,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 580
+              "tokenCount": 21279
             }
           ],
           "serviceTier": "standard"
@@ -3198,20 +3242,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/invoked.timestamp",
+      "path": "electron/verboseLog.ts",
       "status": "COMPLETE",
-      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-e68ff69e96a5bf37__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:41:33.856271+00:00",
+      "sha256": "ec03e64a16e1acfb59583f2d6735be7ace1dc8e4f86a84bf9e53e523d89af8d2",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__verboseLog.ts.md",
+      "reviewed_at": "2026-12-17T08:51:45.436901+00:00",
       "usage": [
         {
-          "promptTokenCount": 372,
-          "candidatesTokenCount": 456,
-          "totalTokenCount": 828,
+          "promptTokenCount": 421,
+          "candidatesTokenCount": 450,
+          "totalTokenCount": 871,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 372
+              "tokenCount": 421
             }
           ],
           "serviceTier": "standard"
@@ -3220,20 +3264,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows",
+      "path": "electron/test/what-to-answer-latency.test.ts",
       "status": "COMPLETE",
-      "sha256": "5d01d5687bd89df4a2f5dd1345b29181be82318f42ac5570f06dbd3e0164f7ee",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-e68ff69e96a5bf37__lib-windows.md",
-      "reviewed_at": "2026-12-17T08:41:36.742098+00:00",
+      "sha256": "e87f7261be89baef055b04351ff0708615968e1a953ad268a4ad48328613d259",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__what-to-answer-latency.test.ts.md",
+      "reviewed_at": "2026-12-17T08:51:45.945598+00:00",
       "usage": [
         {
-          "promptTokenCount": 367,
-          "candidatesTokenCount": 351,
-          "totalTokenCount": 718,
+          "promptTokenCount": 39642,
+          "candidatesTokenCount": 944,
+          "totalTokenCount": 40586,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 367
+              "tokenCount": 39642
             }
           ],
           "serviceTier": "standard"
@@ -3242,20 +3286,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows.json",
+      "path": "electron/WindowHelper.ts",
       "status": "COMPLETE",
-      "sha256": "c50b05e412d7abcf80f58c29cdb80799f534d10f32c2b9ab92764dc7bfc67b51",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-d2c6c91877e12ce0__lib-windows.json.md",
-      "reviewed_at": "2026-12-17T08:41:37.342781+00:00",
+      "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__WindowHelper.ts.md",
+      "reviewed_at": "2026-12-17T08:51:47.357736+00:00",
       "usage": [
         {
-          "promptTokenCount": 6519,
-          "candidatesTokenCount": 517,
-          "totalTokenCount": 7036,
+          "promptTokenCount": 48515,
+          "candidatesTokenCount": 845,
+          "totalTokenCount": 49360,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 6519
+              "tokenCount": 48515
             }
           ],
           "serviceTier": "standard"
@@ -3264,20 +3308,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link",
+      "path": "electron/services/KnowledgeBaseService.ts",
       "status": "COMPLETE",
-      "sha256": "3428cd3d2047605d8d6764e8ea46c6eb5b23d4ad32c4b1eeb694b7b0748712a0",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-link-5d0a612312c5f9a6__lib-windows_link.md",
-      "reviewed_at": "2026-12-17T08:41:38.147231+00:00",
+      "sha256": "035cf6dd97181bf382d13a6ca973fe7d630ac167f96bcca3c9387f461e835adc",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__KnowledgeBaseService.ts.md",
+      "reviewed_at": "2026-12-17T08:53:14.598799+00:00",
       "usage": [
         {
-          "promptTokenCount": 374,
-          "candidatesTokenCount": 350,
-          "totalTokenCount": 724,
+          "promptTokenCount": 18523,
+          "candidatesTokenCount": 801,
+          "totalTokenCount": 19324,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 374
+              "tokenCount": 18523
             }
           ],
           "serviceTier": "standard"
@@ -3286,20 +3330,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry",
+      "path": "electron/test/tcc-edge-cases.test.ts",
       "status": "COMPLETE",
-      "sha256": "bb1a9149b7767bf8114f4e37c1353058d1af276795c2b537033c0dc38ef1cffc",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-registry-dbeaf5a78dec2052__lib-windows_registry.md",
-      "reviewed_at": "2026-12-17T08:41:38.877304+00:00",
+      "sha256": "516afb1b796acb1b087d78654c3022e539ed774b9381f9467a9fbd804a990b23",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__tcc-edge-cases.test.ts.md",
+      "reviewed_at": "2026-12-17T08:53:16.002804+00:00",
       "usage": [
         {
-          "promptTokenCount": 368,
-          "candidatesTokenCount": 320,
-          "totalTokenCount": 688,
+          "promptTokenCount": 29451,
+          "candidatesTokenCount": 806,
+          "totalTokenCount": 30257,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 368
+              "tokenCount": 29451
             }
           ],
           "serviceTier": "standard"
@@ -3308,27 +3352,27 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows.json",
+      "path": "electron/utils/emailUtils.ts",
       "status": "COMPLETE",
-      "sha256": "d26bd20eddd74990d177b478ef6302a8c996f6d466e42df0ff9ba2e365433b08",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-e68ff69e96a5bf37__lib-windows.json.md",
-      "reviewed_at": "2026-12-17T08:42:03.708556+00:00",
+      "sha256": "28af9ec9750db616fe77346b54db0d329ca2fa9aab27fef8e9f002d3e0f9131e",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__utils__emailUtils.ts.md",
+      "reviewed_at": "2026-12-17T08:53:28.045526+00:00",
       "usage": [
         {
-          "promptTokenCount": 6326,
-          "candidatesTokenCount": 322,
-          "totalTokenCount": 6648,
-          "cachedContentTokenCount": 4029,
+          "promptTokenCount": 14466,
+          "candidatesTokenCount": 659,
+          "totalTokenCount": 15125,
+          "cachedContentTokenCount": 12200,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 6326
+              "tokenCount": 14466
             }
           ],
           "cacheTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 4029
+              "tokenCount": 12200
             }
           ],
           "serviceTier": "standard"
@@ -3337,20 +3381,27 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry.json",
+      "path": "electron/sidecar/sttSidecarWorker.ts",
       "status": "COMPLETE",
-      "sha256": "8d917ed0b88c0066a95ee0377fbde82b0c0c327badb3ef7e053b74ad15f709b4",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-registry-dbeaf5a78dec2052__lib-windows_registry.json.md",
-      "reviewed_at": "2026-12-17T08:42:06.426044+00:00",
+      "sha256": "2eb42dc7780602a37fde1cd7f480dd337424bec8fe53498c2fd77410a09c70ea",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__sidecar__sttSidecarWorker.ts.md",
+      "reviewed_at": "2026-12-17T08:55:17.862769+00:00",
       "usage": [
         {
-          "promptTokenCount": 722,
-          "candidatesTokenCount": 373,
-          "totalTokenCount": 1095,
+          "promptTokenCount": 32833,
+          "candidatesTokenCount": 942,
+          "totalTokenCount": 33775,
+          "cachedContentTokenCount": 30623,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 722
+              "tokenCount": 32833
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 30623
             }
           ],
           "serviceTier": "standard"
@@ -3359,26 +3410,9 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/invoked.timestamp",
-      "status": "COMPLETE",
-      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-registry-dbeaf5a78dec2052__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:43:05.600377+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 372,
-          "candidatesTokenCount": 362,
-          "totalTokenCount": 734,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 372
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "electron/WindowManager.ts",
+      "status": "FAILED_PERMANENT",
+      "reason": "'bool' object is not iterable"
     }
   ]
 }

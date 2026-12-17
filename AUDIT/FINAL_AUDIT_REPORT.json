@@ -1,10 +1,10 @@
 {
-  "ai_reported_finding_count": 130,
+  "ai_reported_finding_count": 133,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 3,
     "INFO": 3,
-    "LOW": 103,
+    "LOW": 106,
     "MEDIUM": 20
   },
   "ai_reported_findings": [
@@ -1282,6 +1282,18 @@
     },
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/KnowledgeBaseService.ts:245",
+      "id": "KB-01",
+      "impact": "Uncaught errors or unexpected behavior if pdf-parse is missing or incompatible versions are installed, though wrapped in try/catch.",
+      "path": "electron/services/KnowledgeBaseService.ts",
+      "recommendation": "Ensure graceful fallback or explicit check when PDF uploads are attempted without the dependency installed.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__KnowledgeBaseService.ts.md",
+      "severity": "LOW",
+      "title": "Dynamic require of optional dependency pdf-parse"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
       "confidence": "MEDIUM",
       "evidence": "electron/services/ModelVersionManager.ts:873",
       "id": "MVM-01",
@@ -1303,6 +1315,18 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__modes__ModeHybridRetriever.ts.md",
       "severity": "LOW",
       "title": "Use of `any` type assertions in database row processing"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/services/screen/ImageHashService.ts:60",
+      "id": "IHASH-01",
+      "impact": "MD5 is cryptographically broken and vulnerable to collision attacks. However, since it is solely used for quick file deduplication checks rather than integrity or security proofs, the risk is minimal.",
+      "path": "electron/services/screen/ImageHashService.ts",
+      "recommendation": "Acknowledge that MD5 is used strictly for non-cryptographic quick deduplication, or switch to xxhash / sha256 truncated if collision resistance is desired.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__screen__ImageHashService.ts.md",
+      "severity": "LOW",
+      "title": "Use of MD5 for Quick Hash"
     },
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
@@ -1558,6 +1582,18 @@
     },
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/WindowHelper.ts:383",
+      "id": "WH-01",
+      "impact": "Dynamic require of optional native modules relies on file system structure at runtime, which can cause unhandled exceptions if asset resolution paths change.",
+      "path": "electron/WindowHelper.ts",
+      "recommendation": "Wrap dynamic require statements in try-catch blocks (already partially handled) and ensure fallback behaviors are robust.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__WindowHelper.ts.md",
+      "severity": "LOW",
+      "title": "Use of explicit require() for native integration inside renderer lifecycle code"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
       "confidence": 0.99,
       "evidence": "electron/WindowHelper.ts.bak:261-344",
       "id": "WIN-01",
@@ -1580,10 +1616,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 292,
-    "PENDING": 2630
+    "AI_REVIEWED": 303,
+    "PENDING": 2619
   },
-  "blocker_count": 5272,
+  "blocker_count": 5250,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1592,7 +1628,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 292,
+  "evidence_backed_ai_file_reviews": 303,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1603,8 +1639,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 290,
-  "generated_at_utc": "2026-12-17T08:43:07.650392+00:00",
+  "gemini_successful_reviews": 301,
+  "generated_at_utc": "2026-12-17T08:55:57.479091+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1628,20 +1664,20 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 290,
+  "parsed_ai_review_documents": 301,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
-    "areas_with_complete_candidate_file_evidence": 0,
+    "areas_with_complete_candidate_file_evidence": 1,
     "per_area": {
       "audio_stt_models_native_binaries": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 44,
-        "ai_pending_file_count": 36,
+        "ai_evidence_backed_file_count": 46,
+        "ai_pending_file_count": 34,
         "candidate_files": 80,
-        "coverage_percent": 55.0,
-        "evidence_backed_files": 44,
-        "pending_files": 36,
+        "coverage_percent": 57.5,
+        "evidence_backed_files": 46,
+        "pending_files": 34,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1658,23 +1694,23 @@
       },
       "build_test_packaging_release": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 9,
-        "ai_pending_file_count": 102,
+        "ai_evidence_backed_file_count": 12,
+        "ai_pending_file_count": 99,
         "candidate_files": 111,
-        "coverage_percent": 8.11,
-        "evidence_backed_files": 9,
-        "pending_files": 102,
+        "coverage_percent": 10.81,
+        "evidence_backed_files": 12,
+        "pending_files": 99,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 234,
-        "ai_pending_file_count": 164,
+        "ai_evidence_backed_file_count": 245,
+        "ai_pending_file_count": 153,
         "candidate_files": 398,
-        "coverage_percent": 58.79,
-        "evidence_backed_files": 234,
-        "pending_files": 164,
+        "coverage_percent": 61.56,
+        "evidence_backed_files": 245,
+        "pending_files": 153,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1691,45 +1727,45 @@
       },
       "electron_main_preload_browserwindow": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 28,
-        "ai_pending_file_count": 10,
+        "ai_evidence_backed_file_count": 30,
+        "ai_pending_file_count": 8,
         "candidate_files": 38,
-        "coverage_percent": 73.68,
-        "evidence_backed_files": 28,
-        "pending_files": 10,
+        "coverage_percent": 78.95,
+        "evidence_backed_files": 30,
+        "pending_files": 8,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 105,
-        "ai_pending_file_count": 54,
+        "ai_evidence_backed_file_count": 112,
+        "ai_pending_file_count": 47,
         "candidate_files": 159,
-        "coverage_percent": 66.04,
-        "evidence_backed_files": 105,
-        "pending_files": 54,
+        "coverage_percent": 70.44,
+        "evidence_backed_files": 112,
+        "pending_files": 47,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "ipc_authorization_validation": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 19,
-        "ai_pending_file_count": 1,
+        "ai_evidence_backed_file_count": 20,
+        "ai_pending_file_count": 0,
         "candidate_files": 20,
-        "coverage_percent": 95.0,
-        "evidence_backed_files": 19,
-        "pending_files": 1,
-        "ready_for_area_assessment": false,
+        "coverage_percent": 100.0,
+        "evidence_backed_files": 20,
+        "pending_files": 0,
+        "ready_for_area_assessment": true,
         "signed_off": false
       },
       "network_provider_ssrf_tls_secrets": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 68,
-        "ai_pending_file_count": 26,
+        "ai_evidence_backed_file_count": 69,
+        "ai_pending_file_count": 25,
         "candidate_files": 94,
-        "coverage_percent": 72.34,
-        "evidence_backed_files": 68,
-        "pending_files": 26,
+        "coverage_percent": 73.4,
+        "evidence_backed_files": 69,
+        "pending_files": 25,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1757,12 +1793,12 @@
       },
       "regression_validation": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 70,
-        "ai_pending_file_count": 96,
+        "ai_evidence_backed_file_count": 73,
+        "ai_pending_file_count": 93,
         "candidate_files": 166,
-        "coverage_percent": 42.17,
-        "evidence_backed_files": 70,
-        "pending_files": 96,
+        "coverage_percent": 43.98,
+        "evidence_backed_files": 73,
+        "pending_files": 93,
         "ready_for_area_assessment": false,
         "signed_off": false
       }

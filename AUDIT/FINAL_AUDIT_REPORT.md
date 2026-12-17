@@ -2,23 +2,23 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T08:43:07.650392+00:00
+- Generated (UTC): 2026-12-17T08:55:57.479091+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5272
+- Remaining gate blockers: 5250
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 290
-- Evidence-backed AI file reviews: 292
+- Gemini successful semantic reviews: 301
+- Evidence-backed AI file reviews: 303
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 290
-- AI-reported findings (unverified): 130
+- Parsed AI review documents: 301
+- AI-reported findings (unverified): 133
 - Static heuristic indicators (unverified): 4491
 
 ### Manifest inventory status
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 292
-- PENDING: 2630
+- AI_REVIEWED: 303
+- PENDING: 2619
 
 ## Binary and oversized-file inspection
 
@@ -56,18 +56,18 @@
 
 | Area | Candidate files | Evidence-backed | Pending | Coverage | Sign-off |
 |---|---:|---:|---:|---:|---|
-| audio_stt_models_native_binaries | 80 | 44 | 36 | 55.0% | PENDING | NOT SIGNED |
+| audio_stt_models_native_binaries | 80 | 46 | 34 | 57.5% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
-| build_test_packaging_release | 111 | 9 | 102 | 8.11% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 234 | 164 | 58.79% | PENDING | NOT SIGNED |
+| build_test_packaging_release | 111 | 12 | 99 | 10.81% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 245 | 153 | 61.56% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
-| electron_main_preload_browserwindow | 38 | 28 | 10 | 73.68% | PENDING | NOT SIGNED |
-| filesystem_path_symlink_deletion | 159 | 105 | 54 | 66.04% | PENDING | NOT SIGNED |
-| ipc_authorization_validation | 20 | 19 | 1 | 95.0% | PENDING | NOT SIGNED |
-| network_provider_ssrf_tls_secrets | 94 | 68 | 26 | 72.34% | PENDING | NOT SIGNED |
+| electron_main_preload_browserwindow | 38 | 30 | 8 | 78.95% | PENDING | NOT SIGNED |
+| filesystem_path_symlink_deletion | 159 | 112 | 47 | 70.44% | PENDING | NOT SIGNED |
+| ipc_authorization_validation | 20 | 20 | 0 | 100.0% | PENDING | NOT SIGNED |
+| network_provider_ssrf_tls_secrets | 94 | 69 | 25 | 73.4% | PENDING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 9 | 47.06% | PENDING | NOT SIGNED |
 | process_execution_command_injection | 33 | 18 | 15 | 54.55% | PENDING | NOT SIGNED |
-| regression_validation | 166 | 70 | 96 | 42.17% | PENDING | NOT SIGNED |
+| regression_validation | 166 | 73 | 93 | 43.98% | PENDING | NOT SIGNED |
 
 ## AI-reported findings requiring validation
 
@@ -108,6 +108,7 @@
 - **LOW** electron/MeetingPersistence.ts — Uncaught Promise rejection handling in background workers (electron/MeetingPersistence.ts:133).
 - **LOW** electron/ProcessingHelper.ts — Silent Catch Blocks Suppress Error Feedback during RAG & Settings Loading (electron/ProcessingHelper.ts:109).
 - **LOW** electron/ScreenshotHelper.ts — Synchronous File System Operations in Constructor (electron/ScreenshotHelper.ts:373).
+- **LOW** electron/WindowHelper.ts — Use of explicit require() for native integration inside renderer lifecycle code (electron/WindowHelper.ts:383).
 - **LOW** electron/ai-engine.ts — Broad Exception Catch and Generic Error Logging (electron/ai-engine.ts:50).
 - **LOW** electron/audio/ElevenLabsStreamingSTT.ts — Unbounded Reconnect Counter Reset Vulnerability on Flapping Connections (electron/audio/ElevenLabsStreamingSTT.ts:109).
 - **LOW** electron/audio/LocalWhisperSTT - Backup.ts — Use of 'any' type cast on audioBuffer property (electron/audio/LocalWhisperSTT - Backup.ts:182).
@@ -167,10 +168,9 @@
 - **LOW** electron/services/CalendarManager.ts — Insecure Error Handling in Token Exchange JSON Parsing (electron/services/CalendarManager.ts:160).
 - **LOW** electron/services/CredentialsManager.ts — Silent Fallback on Decryption Failure / Corrupted Store (electron/services/CredentialsManager.ts:553).
 - **LOW** electron/services/CredentialsManager.ts — Use of Atomic Replacement via .tmp File Leaves Unencrypted Temp Files on Interrupted Writes (electron/services/CredentialsManager.ts:529).
+- **LOW** electron/services/KnowledgeBaseService.ts — Dynamic require of optional dependency pdf-parse (electron/services/KnowledgeBaseService.ts:245).
 - **LOW** electron/services/ModelVersionManager.ts — Uncaught Exception Handling in JSON Parsing / File Operations (electron/services/ModelVersionManager.ts:873).
 - **LOW** electron/services/SettingsManager.ts — Insecure File Permissions on Settings Storage (electron/services/SettingsManager.ts:180).
-- **LOW** electron/services/SettingsManager.ts — Broad Type Assignment on JSON Parse (electron/services/SettingsManager.ts:133).
-- **LOW** electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs — Source-Grep Test Masking Functional Behavior (electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs:1-39).
 
 ## Final-gate blockers
 
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5222 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5200 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

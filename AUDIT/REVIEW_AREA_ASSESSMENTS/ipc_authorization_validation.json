@@ -1,0 +1,229 @@
+{
+  "area": "ipc_authorization_validation",
+  "assessment": {
+    "area": "ipc_authorization_validation",
+    "assessment_status": "NEEDS_CONTEXT",
+    "controls_confirmed": [
+      {
+        "control": "Context Isolation and Node Integration",
+        "effectiveness": "STRONG",
+        "evidence": "Inspected window helper constructors and main.ts confirm `contextIsolation: true` and `nodeIntegration: false` are configured for all browser windows."
+      },
+      {
+        "control": "Path Traversal Prevention",
+        "effectiveness": "STRONG",
+        "evidence": "electron/ipcHandlers.ts lines verifying `path.resolve(filePath)` starts with `app.getPath('userData') + path.sep` for image analysis and file deletions."
+      },
+      {
+        "control": "Monotonic Stream ID Token Guards",
+        "effectiveness": "STRONG",
+        "evidence": "electron/ipcHandlers.ts implementing monotonic counters (`_chatStreamId`) to prevent concurrent overlapping or interleaved streaming tokens."
+      }
+    ],
+    "cross_file_flows": [
+      {
+        "boundary_status": "SECURE",
+        "flow_name": "Renderer to Main IPC Invocation and Handler Routing",
+        "notes": "Preload scripts bridge renderer API calls via `ipcRenderer.invoke` and `ipcRenderer.send` without exposing raw `ipcRenderer`. The main process handles channels via `safeHandle` wrappers in `electron/ipcHandlers.ts`.",
+        "path_sequence": [
+          "electron/preload.ts",
+          "electron/ipcHandlers.ts",
+          "electron/main.ts"
+        ]
+      },
+      {
+        "boundary_status": "SECURE",
+        "flow_name": "Image Analysis and File Path Validation",
+        "notes": "Incoming file paths from the renderer are strictly checked against `app.getPath('userData')` using path resolution to prevent path traversal attacks before processing through Sharp or vision helpers.",
+        "path_sequence": [
+          "electron/preload.ts",
+          "electron/ipcHandlers.ts",
+          "electron/EnterpriseArchitecture.ts"
+        ]
+      }
+    ],
+    "evidence_limitations": [
+      "Static source code review performed without live runtime execution, process instrumentation, or dynamic penetration testing."
+    ],
+    "findings": [
+      {
+        "confidence": 0.95,
+        "evidence": "electron/EnterpriseArchitecture.ts:245-560",
+        "impact": "Redundant registrations of IPC handlers occur multiple times inside wireIntegration(), potentially leading to conflicting IPC listeners, unnecessary memory consumption, and maintenance overhead.",
+        "recommendation": "Refactor wireIntegration() to define each IPC handler precisely once, extracting distinct routing domains into separate modular registration functions.",
+        "severity": "MEDIUM",
+        "title": "Massive Code Duplication in IPC Handlers (wireIntegration)"
+      },
+      {
+        "confidence": "HIGH",
+        "evidence": "electron/ipcHandlers.ts:4573",
+        "impact": "If the whisper download script path is compromised or manipulated, executing shell scripts or command files can lead to arbitrary code execution within the privileges of the Electron main process.",
+        "recommendation": "Ensure integrity checks or strict path normalization are enforced on candidate directories and script paths before invoking execFile.",
+        "severity": "MEDIUM",
+        "title": "Execution of external shell script via child_process.execFile"
+      },
+      {
+        "confidence": "HIGH",
+        "evidence": "electron/preload/index.ts:348",
+        "impact": "Exposing `process.env` (even selectively containing `NODE_ENV`) to the renderer process can inadvertently leak environment variables or configuration flags if `process.env` objects are mutated or extended elsewhere in the main process before preload initialization.",
+        "recommendation": "Avoid exposing raw process environment objects to the renderer. Explicitly define and return only necessary scalar configuration flags rather than passing `process.env`.",
+        "severity": "MEDIUM",
+        "title": "Exposure of sensitive `process.env` properties via `contextBridge`"
+      },
+      {
+        "confidence": "HIGH",
+        "evidence": "electron/preload.ts:77-85 vs electron/ipcHandlers.ts:1588-1635",
+        "impact": "The TypeScript bridge contract is stale relative to the main-process payload. Renderer code relying on these optional Speechmatics fields can receive `undefined`.",
+        "recommendation": "Synchronize TypeScript interface definitions in preload.ts with the actual payload returned by credential IPC handlers.",
+        "severity": "LOW",
+        "title": "Stale Speechmatics credential response type"
+      }
+    ],
+    "reviewed_file_count": 20,
+    "summary": "Reviewed 20 files related to IPC channel registration, sender authorization, payload validation, and bridge exposure under commit e28476ffbeb21698f44a8eaa726e90ba803cc84d. The application implements structured IPC architecture via custom handlers (`safeHandle` in `electron/ipcHandlers.ts` and `SafeIPC` in `electron/main/SafeIPC.ts`), contextBridge preload scripts (`electron/preload.ts`, `electron/preload/index.ts`, `electron/speechPreload.ts`), and path traversal guards. Positive controls include `contextIsolation: true`, `nodeIntegration: false`, and robust path validation against `userData`. However, cross-file gaps exist in duplicate IPC handler registrations, loose typing ('any'), and potential execution risks from sidecar child process invocation.",
+    "tests_not_run": [
+      "Dynamic fuzzing of IPC message channels and payloads.",
+      "Runtime integration execution against live Groq, Gemini, and Speech-to-Text API endpoints."
+    ],
+    "unresolved_gaps": [
+      "Are all input arguments across all 250+ IPC invoke channels strictly validated using Zod or explicit type guards on the Main process side before execution?",
+      "Are duplicate IPC handler registrations overwritten cleanly by Electron's ipcMain, or do they emit warnings under high concurrency?",
+      "The model did not verify every candidate file or one or more review evidence documents could not be parsed."
+    ]
+  },
+  "assessment_status": "NEEDS_CONTEXT",
+  "candidate_file_count": 20,
+  "evidence_backed_file_count": 20,
+  "evidence_files": [
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ai-engine.ts.md",
+      "path": "electron/ai-engine.ts",
+      "sha256": "a09fa3a9a9f879c3b0a3d08daf71789a3c5766259137c1226e2115597422ba58"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.md",
+      "path": "electron/audio/WebSpeechSTT.ts",
+      "sha256": "56366ddc7058500189df9d3c53676bef2116ce2caf53348201782c6341777f6e"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelPreloader.ts.md",
+      "path": "electron/audio/whisper/modelPreloader.ts",
+      "sha256": "7b09b43b12ad25178f6d3ce830ca28c3456ff20f984afaddfbf6608273c1c11f"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__CropperWindowHelper.ts.md",
+      "path": "electron/CropperWindowHelper.ts",
+      "sha256": "c17016e0afc344e8389ddcce8b31cf126808d7c07a99b476c56a713586217461"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__EnterpriseArchitecture.ts.md",
+      "path": "electron/EnterpriseArchitecture.ts",
+      "sha256": "7dd3350c178d94dba46a40573dd9b3620996e95ad87ccd461a332931e3dc5bb2"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__ipcHandlers.ts.md",
+      "path": "electron/ipcHandlers.ts",
+      "sha256": "260cb234a9747d2f53d09827c11c87b67fb0f60df0b1fbb9042e64f478cdec17"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron_main_ts.md",
+      "path": "electron/main.ts",
+      "sha256": "c3464d94f08ddb733a19d178ba47cb91600896055c94e00ade1c28dc28d99de8"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__AnalyticsService.ts.md",
+      "path": "electron/main/AnalyticsService.ts",
+      "sha256": "a4ca3f0226694f07a901536efa9ebe5e8d15788eec865d45ab18cb92b2ff137d"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__GlobalErrorHandler.ts.md",
+      "path": "electron/main/GlobalErrorHandler.ts",
+      "sha256": "69fdf381292068c756452977e5c78e315570230a165d0052dd17324d62ca0416"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__SafeIPC.ts.md",
+      "path": "electron/main/SafeIPC.ts",
+      "sha256": "a782cb57ec861c8814ab5e9d19e3a8c959188554f302cde5a71b437b717d71c5"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__SidecarManager.ts.md",
+      "path": "electron/main/SidecarManager.ts",
+      "sha256": "a21ad4926a423e009b80547f17bd662ff5f63a1b4667876ad9f1aeca0a7b99b3"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__main__STTErrorHandler.ts.md",
+      "path": "electron/main/STTErrorHandler.ts",
+      "sha256": "e19fd117fce22528243e88b96b62c24bbc74144e6c269d5858397859f9dd81e0"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron_preload_ts.md",
+      "path": "electron/preload.ts",
+      "sha256": "e77b2422daa87ece21c825ba5f98d7fe0e7f2f88988e9076900fb14d20fd7d3a"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__preload__index.ts.md",
+      "path": "electron/preload/index.ts",
+      "sha256": "afc7588adfd1551501bab45ffb0adca4bc52c357eba35b2b77829661d78ba5e1"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.md",
+      "path": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
+      "sha256": "bf107dfb04a0d01f9b65229d4bbcc6feebd43c9db247561b6a90eaf5b80a9c70"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____MainTeardown.test.mjs.md",
+      "path": "electron/services/__tests__/MainTeardown.test.mjs",
+      "sha256": "ec545006b5fc8a2eb16548800886b78a48171e30f4ceaa4f2ac9f5242bbe169e"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____TrialIpcRedaction.test.mjs.md",
+      "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+      "sha256": "59e0078c8bfed77ff2d12aaf86e5419d12785e97fb601e448f9a650ad26e00a8"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services__KeybindManager.ts.md",
+      "path": "electron/services/KeybindManager.ts",
+      "sha256": "f193ff2a7f254145c99171130ec25179a09467a21e32ab2f4208ebcb2297be5b"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__speechPreload.ts.md",
+      "path": "electron/speechPreload.ts",
+      "sha256": "149e6e1c4e974603b83d8eaf5988f37289232d13b829a63e10ae323ce7e00516"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__test__preload.cjs.md",
+      "path": "electron/test/preload.cjs",
+      "sha256": "36664459c2f310f71db7e8255ea9d1353a5a0333b8c5a2e7e4f33cd852241b93"
+    }
+  ],
+  "generated_at_utc": "2026-12-17T08:55:55.960386+00:00",
+  "limitations": [
+    "Automated area-level synthesis of existing file-review evidence; it does not replace a human sign-off.",
+    "The assessment inherits all limitations of its underlying file reviews and static/format evidence.",
+    "No source code is modified and no binary is executed."
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "provider": "Gemini",
+  "reviewed_file_count": 20,
+  "schema_version": 1,
+  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
+  "usage_metadata": {
+    "cacheTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 12205
+      }
+    ],
+    "cachedContentTokenCount": 12205,
+    "candidatesTokenCount": 1372,
+    "promptTokenCount": 15355,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 15355
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 16727
+  }
+}
