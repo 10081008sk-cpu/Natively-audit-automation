@@ -22,6 +22,8 @@ on:
       - "scripts/ai_semantic_review.py"
       - "scripts/reconcile_review_evidence.py"
       - "scripts/reconcile_file_completion.py"
+      - "scripts/targeted_review_completion.py"
+      - "tests/test_targeted_review_completion.py"
       - "scripts/deep_format_review.py"
       - "scripts/ast_architecture.cjs"
       - "scripts/review_area_matrix.py"
@@ -328,6 +330,7 @@ jobs:
               python scripts/architecture_evidence.py
               node scripts/ast_architecture.cjs
               python scripts/ai_semantic_review.py
+              python scripts/targeted_review_completion.py
               python scripts/reconcile_review_evidence.py
               python scripts/reconcile_file_completion.py
               python scripts/review_area_matrix.py
