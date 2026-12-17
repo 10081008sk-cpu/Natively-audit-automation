@@ -1,4 +1,11 @@
 priority,path,source_commit,sha256,bytes,lines,static_status,audit_disposition,audit_evidence,review_status,review_reason
+DONE,docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f0837e75f3e2cc7093b49501f46dc7d8d5a4b96002df21e0adce1c4386d5401b,14072,273,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,811fa8298309b069fcacd14e411cbd01190b147666b0864eeb4f38749762c0a8,5200,115,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,a614831ed9c24d13488e8f4c68ea1d2438698d612b66448c7c2a6e1a19cd85f8,16313,337,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ee1c81e9c19fb02e577df165e48f8deb9394688af5c745ef6b314f37b198601b,8047,130,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,b13f8ad9034e65f3329a1000c0731bc64aa1f28d542a1eea5ca55ab8337b5d6c,7697,158,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,docs/sherpa-stt-reconnect-investigation-report.txt,e28476ffbeb21698f44a8eaa726e90ba803cc84d,1f0a36cd81b4d577d938fb718ec06628004329de5ddb3e759e1706e063f8fa99,19134,410,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5bf52d853a2a20a2ba5c4309ef5c1dbdad0129aa9b3137136c8bf74baba6942d,22895,198,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/ai-engine.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,a09fa3a9a9f879c3b0a3d08daf71789a3c5766259137c1226e2115597422ba58,3065,105,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__ai-engine.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/audio/AudioDevices.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,8ea06e3c4ca3eb906fde9c3be3a48b97b13972788178f3915825954718176d27,1226,40,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__audio__AudioDevices.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/audio/DeepgramStreamingSTT.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,c88c95ec48597c9b185bd31c8b0348d141779b4877bf353ca2eec45b916a657e,9574,269,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
@@ -246,6 +253,7 @@ DONE,electron/utils/modelFetcher.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,60c
 DONE,electron/verboseLog.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ec03e64a16e1acfb59583f2d6735be7ace1dc8e4f86a84bf9e53e523d89af8d2,450,15,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__verboseLog.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/WindowHelper.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356,34487,888,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__WindowHelper.ts.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,electron/WindowHelper.ts.bak,e28476ffbeb21698f44a8eaa726e90ba803cc84d,8bc512edc7253fc54a3b56ba3824f5fd9f2280308069ffc641c0db14bd9514a2,37567,920,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/electron__WindowHelper.ts.bak.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
+DONE,native-module/src/audio_config.rs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ea4dcb29d439f8a134eca8a637e286e20f8184dce5c57923e92ae578f03bede1,1996,50,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/native-module__src__audio_config.rs.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,native-module/src/speaker/windows.rs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,2c785125bce42672b63898bb19752f244fd3e82cc4dbd5f1ad74a1cd079e5de3,11455,301,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/native-module__src__speaker__windows.rs.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/invoked.timestamp,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3,48,1,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/native-module__target__release__.fingerprint__windows-implement-11b070de8f21396c__invoked.timestamp.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
 DONE,native-module/target/release/.fingerprint/windows-implement-11b070de8f21396c/lib-windows_implement,e28476ffbeb21698f44a8eaa726e90ba803cc84d,6716628a0f72470bfa7fc4569eb163de62567630d71edde1e070d2e749fbf0cc,16,1,STATIC_REVIEWED,AI_REVIEWED,AUDIT/FILE_REVIEWS/native-module__target__release__.fingerprint__windows-implement-11b070de8f21396c__lib-windows_implement.md,AI_REVIEWED,Evidence-backed disposition matches current source commit and SHA-256
@@ -370,18 +378,31 @@ P0,electron/services/PhoneMirrorService.ts,e28476ffbeb21698f44a8eaa726e90ba803cc
 P0,electron/services/telemetry/TelemetryService.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ccc082ff00f4340179fe47284b13567114c89bab3c1d2c5fa106be09fada831a,7651,220,STATIC_REVIEWED,,,FAILED_PERMANENT,SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini
 P0,electron/utils/redactForLog.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,d07df80bf7d781619cac78c437c6f7160124381cdb958962a47cd6ce83f86b7c,6060,143,STATIC_REVIEWED,,,FAILED_PERMANENT,SECRET_SCAN_BLOCKED: possible credential material detected; no source content sent to Gemini
 P0,electron/WindowManager.ts,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f94bffeabbe27a208eb1ee14d9e5fc95d34bcedfd0dac1a4f761cdd870ad84b1,13578,477,STATIC_REVIEWED,,,FAILED_PERMANENT,'bool' object is not iterable
-P0,src/components/WindowControls.tsx,e28476ffbeb21698f44a8eaa726e90ba803cc84d,b12d16d5ae3e12db4b891edc99b1d003796c7b7003f5c55e53c60b8d1b8663ce,3008,78,STATIC_REVIEWED,,,PENDING,Electron main/preload/IPC/BrowserWindow trust boundary
-P1,docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f0837e75f3e2cc7093b49501f46dc7d8d5a4b96002df21e0adce1c4386d5401b,14072,273,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,811fa8298309b069fcacd14e411cbd01190b147666b0864eeb4f38749762c0a8,5200,115,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,a614831ed9c24d13488e8f4c68ea1d2438698d612b66448c7c2a6e1a19cd85f8,16313,337,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ee1c81e9c19fb02e577df165e48f8deb9394688af5c745ef6b314f37b198601b,8047,130,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5b3a75c994411a67d823f7644e73e449e30ec38068fc21c67aac650ddb1e31d3,12303,263,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,b13f8ad9034e65f3329a1000c0731bc64aa1f28d542a1eea5ca55ab8337b5d6c,7697,158,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,docs/sherpa-stt-reconnect-investigation-report.txt,e28476ffbeb21698f44a8eaa726e90ba803cc84d,1f0a36cd81b4d577d938fb718ec06628004329de5ddb3e759e1706e063f8fa99,19134,410,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5bf52d853a2a20a2ba5c4309ef5c1dbdad0129aa9b3137136c8bf74baba6942d,22895,198,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,native-module/src/audio_config.rs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ea4dcb29d439f8a134eca8a637e286e20f8184dce5c57923e92ae578f03bede1,1996,50,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,native-module/src/microphone.rs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,a6e3da06af0656bf83e4669288378dd8294f9aa0d8468483a93487b94d901837,16915,475,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
-P1,native-module/src/speaker/core_audio.rs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ccaf376699535172e7ffc74232fbcf14e94771a38863645aabe0b909923792f4,9653,264,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
+P0,src/components/WindowControls.tsx,e28476ffbeb21698f44a8eaa726e90ba803cc84d,b12d16d5ae3e12db4b891edc99b1d003796c7b7003f5c55e53c60b8d1b8663ce,3008,78,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 503: {
+  ""error"": {
+    ""code"": 503,
+    ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",
+    ""status"": ""UNAVAILABLE""
+  }
+}
+; retry_after=2026-12-17T09:58:25.856462+00:00"
+P1,docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md,e28476ffbeb21698f44a8eaa726e90ba803cc84d,5b3a75c994411a67d823f7644e73e449e30ec38068fc21c67aac650ddb1e31d3,12303,263,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 503: {
+  ""error"": {
+    ""code"": 503,
+    ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",
+    ""status"": ""UNAVAILABLE""
+  }
+}
+; retry_after=2026-12-17T09:58:25.856485+00:00"
+P1,native-module/src/microphone.rs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,a6e3da06af0656bf83e4669288378dd8294f9aa0d8468483a93487b94d901837,16915,475,STATIC_REVIEWED,,,FAILED_RETRYABLE,"Gemini HTTP 503: {
+  ""error"": {
+    ""code"": 503,
+    ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",
+    ""status"": ""UNAVAILABLE""
+  }
+}
+; retry_after=2026-12-17T09:58:25.856518+00:00"
+P1,native-module/src/speaker/core_audio.rs,e28476ffbeb21698f44a8eaa726e90ba803cc84d,ccaf376699535172e7ffc74232fbcf14e94771a38863645aabe0b909923792f4,9653,264,STATIC_REVIEWED,,,FAILED_PERMANENT,'bool' object is not iterable
 P1,native-module/target/napi-rs/natively-audio-e8be29cf/natively-audio,e28476ffbeb21698f44a8eaa726e90ba803cc84d,f12aaf1450312c7160eed69a1b073362b24fc158787eae464de41946dcbaa7a8,4286,14,STATIC_REVIEWED,,,PENDING,Audio/STT/capture/screenshot lifecycle and privacy
 P1,native-module/target/release/.fingerprint/httparse-76b456a51729cf66/build-script-build-script-build,e28476ffbeb21698f44a8eaa726e90ba803cc84d,923a4abfed1f673ba4f7ed5567978133fddc2c11ad9b2b280e13f487760c3102,16,1,STATIC_REVIEWED,,,PENDING,Network/provider/SSRF/TLS/credential boundaries
 P1,native-module/target/release/.fingerprint/httparse-76b456a51729cf66/build-script-build-script-build.json,e28476ffbeb21698f44a8eaa726e90ba803cc84d,3013fbfce854bc0247a39ba1b31653266d4d94cdb466c42299fe9e0e12c6196a,415,1,STATIC_REVIEWED,,,PENDING,Network/provider/SSRF/TLS/credential boundaries

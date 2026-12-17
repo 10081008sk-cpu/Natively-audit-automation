@@ -1,11 +1,11 @@
 {
   "counts": {
-    "AI_REVIEWED": 363,
+    "AI_REVIEWED": 371,
     "AUDITED": 0,
     "FILE_REVIEW_COMPLETE": 131,
     "HUMAN_VERIFIED": 0,
     "INVALID_EVIDENCE": 0,
-    "PENDING_OR_BLOCKED": 2559,
+    "PENDING_OR_BLOCKED": 2551,
     "STATIC_REVIEWED": 1807
   },
   "files": [
@@ -362,36 +362,36 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.md",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "f0837e75f3e2cc7093b49501f46dc7d8d5a4b96002df21e0adce1c4386d5401b",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md.md",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "811fa8298309b069fcacd14e411cbd01190b147666b0864eeb4f38749762c0a8",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md.md",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "a614831ed9c24d13488e8f4c68ea1d2438698d612b66448c7c2a6e1a19cd85f8",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.md",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "ee1c81e9c19fb02e577df165e48f8deb9394688af5c745ef6b314f37b198601b",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -402,12 +402,12 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "b13f8ad9034e65f3329a1000c0731bc64aa1f28d542a1eea5ca55ab8337b5d6c",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -426,12 +426,12 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.md",
       "path": "docs/sherpa-stt-reconnect-investigation-report.txt",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "1f0a36cd81b4d577d938fb718ec06628004329de5ddb3e759e1706e063f8fa99",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -522,12 +522,12 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.md",
       "path": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "5bf52d853a2a20a2ba5c4309ef5c1dbdad0129aa9b3137136c8bf74baba6942d",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -2666,12 +2666,12 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__src__audio_config.rs.md",
       "path": "native-module/src/audio_config.rs",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "ea4dcb29d439f8a134eca8a637e286e20f8184dce5c57923e92ae578f03bede1",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -23386,7 +23386,7 @@
       "status": "PENDING"
     }
   ],
-  "generated_at_utc": "2026-12-17T09:39:05.899835+00:00",
+  "generated_at_utc": "2026-12-17T09:55:26.247712+00:00",
   "rules": [
     "AI_REVIEWED means a complete hash-bound automated semantic review exists.",
     "FILE_REVIEW_COMPLETE additionally requires structured dependencies and callers plus contiguous reviewed line coverage.",

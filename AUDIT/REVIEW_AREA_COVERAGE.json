@@ -3,17 +3,17 @@
     "audio_stt_models_native_binaries": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 46,
-      "ai_pending_file_count": 34,
+      "ai_evidence_backed_file_count": 48,
+      "ai_pending_file_count": 32,
       "candidate_file_count": 80,
       "candidate_files": [
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/sherpa-stt-reconnect-investigation-report.txt",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "1f0a36cd81b4d577d938fb718ec06628004329de5ddb3e759e1706e063f8fa99"
         },
         {
@@ -431,12 +431,12 @@
           "sha256": "2419ff40198c5861ddc4e539744498271367e62841d3c2dbdb2a7c0522cd7569"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/native-module__src__audio_config.rs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "native-module/src/audio_config.rs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "ea4dcb29d439f8a134eca8a637e286e20f8184dce5c57923e92ae578f03bede1"
         },
         {
@@ -728,14 +728,14 @@
           "sha256": "a710eafd385265116fcc95e7f16cb913a6b980438720ca0e18e2f57e91d466f3"
         }
       ],
-      "coverage_percent": 57.5,
+      "coverage_percent": 60.0,
       "description": "Audio capture, STT providers, local models, native modules, Rust and binary loading",
       "disposition_counts": {
-        "AI_REVIEWED": 46,
-        "PENDING": 34
+        "AI_REVIEWED": 48,
+        "PENDING": 32
       },
-      "evidence_backed_file_count": 46,
-      "pending_file_count": 34,
+      "evidence_backed_file_count": 48,
+      "pending_file_count": 32,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -1863,8 +1863,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 245,
-      "ai_pending_file_count": 153,
+      "ai_evidence_backed_file_count": 246,
+      "ai_pending_file_count": 152,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -4154,12 +4154,12 @@
           "sha256": "66c594c6d2fded2fbfac0c190f0aa33bb1c3a32c44eb70ebe3f6feb47621013f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/native-module__src__audio_config.rs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "native-module/src/audio_config.rs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "ea4dcb29d439f8a134eca8a637e286e20f8184dce5c57923e92ae578f03bede1"
         },
         {
@@ -5450,14 +5450,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 61.56,
+      "coverage_percent": 61.81,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 245,
-        "PENDING": 153
+        "AI_REVIEWED": 246,
+        "PENDING": 152
       },
-      "evidence_backed_file_count": 245,
-      "pending_file_count": 153,
+      "evidence_backed_file_count": 246,
+      "pending_file_count": 152,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -5673,8 +5673,8 @@
     "electron_main_preload_browserwindow": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 30,
-      "ai_pending_file_count": 8,
+      "ai_evidence_backed_file_count": 32,
+      "ai_pending_file_count": 6,
       "candidate_file_count": 38,
       "candidate_files": [
         {
@@ -5687,21 +5687,21 @@
           "sha256": "4ee7c7d614033ab97e80e2ff18b3d287e680a6a2e9f475c1b5855feb78d2b892"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f0837e75f3e2cc7093b49501f46dc7d8d5a4b96002df21e0adce1c4386d5401b"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "a614831ed9c24d13488e8f4c68ea1d2438698d612b66448c7c2a6e1a19cd85f8"
         },
         {
@@ -6020,14 +6020,14 @@
           "sha256": "ee7a60f19908686610223b2667e97d6e1df61ffc06ca82c03d1e3c36b8253cc6"
         }
       ],
-      "coverage_percent": 78.95,
+      "coverage_percent": 84.21,
       "description": "Electron main/preload, BrowserWindow, webContents, navigation and isolation boundaries",
       "disposition_counts": {
-        "AI_REVIEWED": 30,
-        "PENDING": 8
+        "AI_REVIEWED": 32,
+        "PENDING": 6
       },
-      "evidence_backed_file_count": 30,
-      "pending_file_count": 8,
+      "evidence_backed_file_count": 32,
+      "pending_file_count": 6,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -6035,8 +6035,8 @@
     "filesystem_path_symlink_deletion": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 112,
-      "ai_pending_file_count": 47,
+      "ai_evidence_backed_file_count": 118,
+      "ai_pending_file_count": 41,
       "candidate_file_count": 159,
       "candidate_files": [
         {
@@ -6067,39 +6067,39 @@
           "sha256": "739d41f25d3116053635481fa5a0608eaeccbdfbb7a6c30bac1cda3ca29bb876"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f0837e75f3e2cc7093b49501f46dc7d8d5a4b96002df21e0adce1c4386d5401b"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "811fa8298309b069fcacd14e411cbd01190b147666b0864eeb4f38749762c0a8"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "a614831ed9c24d13488e8f4c68ea1d2438698d612b66448c7c2a6e1a19cd85f8"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "ee1c81e9c19fb02e577df165e48f8deb9394688af5c745ef6b314f37b198601b"
         },
         {
@@ -6112,12 +6112,12 @@
           "sha256": "5b3a75c994411a67d823f7644e73e449e30ec38068fc21c67aac650ddb1e31d3"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "b13f8ad9034e65f3329a1000c0731bc64aa1f28d542a1eea5ca55ab8337b5d6c"
         },
         {
@@ -6130,12 +6130,12 @@
           "sha256": "91d42fd7858769f6b5002ff5233e768a3bb2d61e424c2c87cac117df40ab901d"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "5bf52d853a2a20a2ba5c4309ef5c1dbdad0129aa9b3137136c8bf74baba6942d"
         },
         {
@@ -7471,14 +7471,14 @@
           "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c"
         }
       ],
-      "coverage_percent": 70.44,
+      "coverage_percent": 74.21,
       "description": "Filesystem boundaries, path traversal, symlinks, deletion, screenshot and archive handling",
       "disposition_counts": {
-        "AI_REVIEWED": 112,
-        "PENDING": 47
+        "AI_REVIEWED": 118,
+        "PENDING": 41
       },
-      "evidence_backed_file_count": 112,
-      "pending_file_count": 47,
+      "evidence_backed_file_count": 118,
+      "pending_file_count": 41,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -7685,8 +7685,8 @@
     "network_provider_ssrf_tls_secrets": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 69,
-      "ai_pending_file_count": 25,
+      "ai_evidence_backed_file_count": 70,
+      "ai_pending_file_count": 24,
       "candidate_file_count": 94,
       "candidate_files": [
         {
@@ -7699,12 +7699,12 @@
           "sha256": "4ee7c7d614033ab97e80e2ff18b3d287e680a6a2e9f475c1b5855feb78d2b892"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "a614831ed9c24d13488e8f4c68ea1d2438698d612b66448c7c2a6e1a19cd85f8"
         },
         {
@@ -8536,14 +8536,14 @@
           "sha256": "2be1db2db0ab3a5c144d27ce87d2935e681d16b8cbd725897779500a06c6e7e4"
         }
       ],
-      "coverage_percent": 73.4,
+      "coverage_percent": 74.47,
       "description": "Provider networking, URL validation, SSRF, TLS, redirects, credentials and secret handling",
       "disposition_counts": {
-        "AI_REVIEWED": 69,
-        "PENDING": 25
+        "AI_REVIEWED": 70,
+        "PENDING": 24
       },
-      "evidence_backed_file_count": 69,
-      "pending_file_count": 25,
+      "evidence_backed_file_count": 70,
+      "pending_file_count": 24,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10556,7 +10556,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 1,
-  "generated_at_utc": "2026-12-17T09:39:06.243817+00:00",
+  "generated_at_utc": "2026-12-17T09:55:26.745957+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",

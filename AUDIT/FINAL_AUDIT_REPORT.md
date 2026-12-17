@@ -2,23 +2,23 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T09:39:07.785316+00:00
+- Generated (UTC): 2026-12-17T09:55:28.519981+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5130
+- Remaining gate blockers: 5114
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 361
-- Evidence-backed AI file reviews: 363
+- Gemini successful semantic reviews: 369
+- Evidence-backed AI file reviews: 371
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 361
-- AI-reported findings (unverified): 133
+- Parsed AI review documents: 369
+- AI-reported findings (unverified): 141
 - Static heuristic indicators (unverified): 4491
 
 ### Manifest inventory status
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 363
-- PENDING: 2559
+- AI_REVIEWED: 371
+- PENDING: 2551
 
 ## Binary and oversized-file inspection
 
@@ -56,15 +56,15 @@
 
 | Area | Candidate files | Evidence-backed | Pending | Coverage | Sign-off |
 |---|---:|---:|---:|---:|---|
-| audio_stt_models_native_binaries | 80 | 46 | 34 | 57.5% | PENDING | NOT SIGNED |
+| audio_stt_models_native_binaries | 80 | 48 | 32 | 60.0% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
 | build_test_packaging_release | 111 | 12 | 99 | 10.81% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 245 | 153 | 61.56% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 246 | 152 | 61.81% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
-| electron_main_preload_browserwindow | 38 | 30 | 8 | 78.95% | PENDING | NOT SIGNED |
-| filesystem_path_symlink_deletion | 159 | 112 | 47 | 70.44% | PENDING | NOT SIGNED |
+| electron_main_preload_browserwindow | 38 | 32 | 6 | 84.21% | PENDING | NOT SIGNED |
+| filesystem_path_symlink_deletion | 159 | 118 | 41 | 74.21% | PENDING | NOT SIGNED |
 | ipc_authorization_validation | 20 | 20 | 0 | 100.0% | PENDING | NOT SIGNED |
-| network_provider_ssrf_tls_secrets | 94 | 69 | 25 | 73.4% | PENDING | NOT SIGNED |
+| network_provider_ssrf_tls_secrets | 94 | 70 | 24 | 74.47% | PENDING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 9 | 47.06% | PENDING | NOT SIGNED |
 | process_execution_command_injection | 33 | 18 | 15 | 54.55% | PENDING | NOT SIGNED |
 | regression_validation | 166 | 73 | 93 | 43.98% | PENDING | NOT SIGNED |
@@ -72,9 +72,13 @@
 ## AI-reported findings requiring validation
 
 - **CRITICAL** electron/live-interview/CodeExecutor.ts — Remote Code Execution via Insecure Local Python Fallback Sandbox (electron/live-interview/CodeExecutor.ts:161).
+- **HIGH** docs/sherpa-stt-reconnect-investigation-report.txt — VAD Queue Drain Failure Due to External Buffer Error (docs/sherpa-stt-reconnect-investigation-report.txt:268).
+- **HIGH** docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md — Source-Grep Test Masking Functional Path Validation (docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md:32).
+- **HIGH** docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md — Dynamic Action 'Answer from screen' Missing Image Path Binding (docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md:104).
 - **HIGH** electron/live-interview/CodeExecutor.ts — Insecure Sandbox Escape via Node.js vm Module (electron/live-interview/CodeExecutor.ts:145).
 - **HIGH** electron/live-interview/index.ts — Arbitrary Code Execution via Node.js vm Sandbox Fallback (electron/live-interview/CodeExecutor.ts:221).
 - **HIGH** electron/utils/curlUtils.ts — Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths (electron/utils/curlUtils.ts:272).
+- **MEDIUM** docs/sherpa-stt-reconnect-investigation-report.txt — Swallowed Service Errors Masking STT Failures (electron/audio/SherpaSTT.ts:60).
 - **MEDIUM** electron/EnterpriseArchitecture.ts — Massive Code Duplication in IPC Handlers (wireIntegration) (electron/EnterpriseArchitecture.ts:245-560).
 - **MEDIUM** electron/ScreenshotHelper.ts — Potential Shell Injection Vector in Linux Screenshot Fallbacks via Unsanitized Shell Operators (electron/ScreenshotHelper.ts:499).
 - **MEDIUM** electron/WindowHelper.ts.bak — Duplicated Property and Configuration Blocks in Overlay BrowserWindow Constructor Options (electron/WindowHelper.ts.bak:261-344).
@@ -95,6 +99,7 @@
 - **MEDIUM** electron/rag/OllamaBootstrap.ts — Unsanitized Base URL Configuration (electron/rag/OllamaBootstrap.ts:10).
 - **MEDIUM** electron/services/__tests__/LiveInterview.test.mjs — Code Executor VM and Child Process Fallback Execution Risk (electron/live-interview/CodeExecutor.ts:182).
 - **MEDIUM** electron/utils/curlUtils.ts — Incomplete Path Fallback Logic Relies on Substring Matches (electron/utils/curlUtils.ts:290).
+- **LOW** docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md — Potential Security Gap in Custom cURL Multimodal Mode (docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md:92).
 - **LOW** electron/DonationManager.ts — Hardcoded Encryption Key in electron-store (electron/DonationManager.ts:24).
 - **LOW** electron/EnterpriseArchitecture.ts — Loose Type Definitions ('any') (electron/EnterpriseArchitecture.ts:33-50).
 - **LOW** electron/IntentClassifier.ts — Unhandled Promise Rejection or Missing Error Boundary in Async Initialization (electron/IntentClassifier.ts:72).
@@ -166,11 +171,6 @@
 - **LOW** electron/rag/RAGManager.ts — Silent catch blocks suppress critical diagnostic errors (electron/rag/RAGManager.ts:60).
 - **LOW** electron/services/CalendarManager.ts — Hardcoded Loopback Port May Fail on Conflict (electron/services/CalendarManager.ts:16).
 - **LOW** electron/services/CalendarManager.ts — Insecure Error Handling in Token Exchange JSON Parsing (electron/services/CalendarManager.ts:160).
-- **LOW** electron/services/CredentialsManager.ts — Silent Fallback on Decryption Failure / Corrupted Store (electron/services/CredentialsManager.ts:553).
-- **LOW** electron/services/CredentialsManager.ts — Use of Atomic Replacement via .tmp File Leaves Unencrypted Temp Files on Interrupted Writes (electron/services/CredentialsManager.ts:529).
-- **LOW** electron/services/KnowledgeBaseService.ts — Dynamic require of optional dependency pdf-parse (electron/services/KnowledgeBaseService.ts:245).
-- **LOW** electron/services/ModelVersionManager.ts — Uncaught Exception Handling in JSON Parsing / File Operations (electron/services/ModelVersionManager.ts:873).
-- **LOW** electron/services/SettingsManager.ts — Insecure File Permissions on Settings Storage (electron/services/SettingsManager.ts:180).
 
 ## Final-gate blockers
 
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5080 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5064 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

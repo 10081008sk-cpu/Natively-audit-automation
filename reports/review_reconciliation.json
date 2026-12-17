@@ -1,13 +1,55 @@
 {
-  "ai_file_reviews": 363,
-  "evidence_backed_file_reviews": 363,
-  "gemini_semantic_reviews": 361,
-  "generated_at_utc": "2026-12-17T09:39:05.711822+00:00",
+  "ai_file_reviews": 371,
+  "evidence_backed_file_reviews": 371,
+  "gemini_semantic_reviews": 369,
+  "generated_at_utc": "2026-12-17T09:55:26.028494+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
   "manifest_paths": 2922,
   "records": [
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "docs/sherpa-stt-reconnect-investigation-report.txt",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
     {
       "disposition": "AI_REVIEWED",
       "path": "electron/ai-engine.ts",
@@ -1492,6 +1534,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "native-module/src/audio_config.rs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "native-module/src/speaker/windows.rs",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -2187,7 +2235,7 @@
       "valid": true
     }
   ],
-  "semantic_state_completed": 361,
+  "semantic_state_completed": 369,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

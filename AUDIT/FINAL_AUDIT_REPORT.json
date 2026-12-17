@@ -1,13 +1,111 @@
 {
-  "ai_reported_finding_count": 133,
+  "ai_reported_finding_count": 141,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
-    "HIGH": 3,
+    "HIGH": 6,
     "INFO": 3,
-    "LOW": 106,
-    "MEDIUM": 20
+    "LOW": 107,
+    "MEDIUM": 21,
+    "P0": 1,
+    "P1": 2
   },
   "ai_reported_findings": [
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "high",
+      "evidence": "docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md:92",
+      "id": "DOC-01",
+      "impact": "Custom cURL configuration bypasses standard data-scope assertions, potentially exfiltrating screenshots when the user disables screenshots for standard providers.",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md",
+      "recommendation": "Ensure data-scope verification and restrictions apply consistently to custom cURL and user-defined endpoints.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.md",
+      "severity": "LOW",
+      "title": "Potential Security Gap in Custom cURL Multimodal Mode"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md:104",
+      "id": "UX-GAP-01",
+      "impact": "User accepts 'Answer from screen' expecting visual context, but the prompt executes with empty attachments leading to model hallucination.",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
+      "recommendation": "When the dynamic action chip is accepted, invoke `take-screenshot` first and pass the resulting path into `generateWhatToSay`.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
+      "severity": "P0",
+      "title": "Dynamic Action 'Answer from screen' Fails to Capture Screen"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md:79",
+      "id": "UX-GAP-05",
+      "impact": "Users attach screenshots while using text-only models (e.g. Ollama text models) unaware that image data is silently stripped, leading to unexpected incorrect answers.",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
+      "recommendation": "Disable or dim the screenshot attach button and display a warning toast when a vision-incapable provider is active.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
+      "severity": "P1",
+      "title": "Vision-Incapable Providers Silently Drop Attached Screenshots"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md:65",
+      "id": "UX-GAP-06",
+      "impact": "Screen recording permission errors can trigger mismatched warning banners or fail to surface dedicated remediation UI.",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
+      "recommendation": "Wire `assertScreenRecordingPermission` errors to a dedicated `screen-permission-denied` IPC event with its own dedicated banner.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
+      "severity": "P1",
+      "title": "Screen-Permission Denied Banner Wired to Audio Warning State"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": 0.95,
+      "evidence": "docs/sherpa-stt-reconnect-investigation-report.txt:268",
+      "id": "FIND-01",
+      "impact": "Calling vad.front() with default enableExternalBuffer=true throws an exception, breaking out of the draining loop before vad.pop() is called, permanently stalling the VAD queue and blocking all speech recognition transcripts.",
+      "path": "docs/sherpa-stt-reconnect-investigation-report.txt",
+      "recommendation": "Modify drainSegments() to call vad.front(false) and ensure vad.pop() is called in a finally block so the queue advances even when read errors occur.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.md",
+      "severity": "HIGH",
+      "title": "VAD Queue Drain Failure Due to External Buffer Error"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": 0.85,
+      "evidence": "electron/audio/SherpaSTT.ts:60",
+      "id": "FIND-02",
+      "impact": "SherpaAutoService catches internal errors and returns empty strings instead of bubbling up typed failures, preventing SherpaSTT from emitting proper error events and leaving the UI stuck in a reconnecting state.",
+      "path": "docs/sherpa-stt-reconnect-investigation-report.txt",
+      "recommendation": "Propagate critical VAD and decode errors upward so adapters can report error status accurately.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.md",
+      "severity": "MEDIUM",
+      "title": "Swallowed Service Errors Masking STT Failures"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": 0.95,
+      "evidence": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md:32",
+      "id": "REV-DOC-01",
+      "impact": "Tests in ImagePathValidation.test.mjs use fs.readFileSync and regex matching rather than calling validateImagePath directly, creating false confidence and missing path ordering bugs.",
+      "path": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
+      "recommendation": "Replace source-grep assertions with direct functional unit tests importing and executing validateImagePath.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.md",
+      "severity": "HIGH",
+      "title": "Source-Grep Test Masking Functional Path Validation"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": 0.95,
+      "evidence": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md:104",
+      "id": "REV-DOC-02",
+      "impact": "Frontend component NativelyInterface.tsx invokes handleWhatToSay with promptInstruction only, omitting imagePaths and resulting in missing screen context during action execution.",
+      "path": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
+      "recommendation": "Update dynamic action acceptance handling to include captured screen image paths in the intelligence engine request.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.md",
+      "severity": "HIGH",
+      "title": "Dynamic Action 'Answer from screen' Missing Image Path Binding"
+    },
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
       "confidence": "HIGH",
@@ -1616,10 +1714,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 363,
-    "PENDING": 2559
+    "AI_REVIEWED": 371,
+    "PENDING": 2551
   },
-  "blocker_count": 5130,
+  "blocker_count": 5114,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1628,7 +1726,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 363,
+  "evidence_backed_ai_file_reviews": 371,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1639,8 +1737,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 361,
-  "generated_at_utc": "2026-12-17T09:39:07.785316+00:00",
+  "gemini_successful_reviews": 369,
+  "generated_at_utc": "2026-12-17T09:55:28.519981+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1664,7 +1762,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 361,
+  "parsed_ai_review_documents": 369,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1672,12 +1770,12 @@
     "per_area": {
       "audio_stt_models_native_binaries": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 46,
-        "ai_pending_file_count": 34,
+        "ai_evidence_backed_file_count": 48,
+        "ai_pending_file_count": 32,
         "candidate_files": 80,
-        "coverage_percent": 57.5,
-        "evidence_backed_files": 46,
-        "pending_files": 34,
+        "coverage_percent": 60.0,
+        "evidence_backed_files": 48,
+        "pending_files": 32,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1705,12 +1803,12 @@
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 245,
-        "ai_pending_file_count": 153,
+        "ai_evidence_backed_file_count": 246,
+        "ai_pending_file_count": 152,
         "candidate_files": 398,
-        "coverage_percent": 61.56,
-        "evidence_backed_files": 245,
-        "pending_files": 153,
+        "coverage_percent": 61.81,
+        "evidence_backed_files": 246,
+        "pending_files": 152,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1727,23 +1825,23 @@
       },
       "electron_main_preload_browserwindow": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 30,
-        "ai_pending_file_count": 8,
+        "ai_evidence_backed_file_count": 32,
+        "ai_pending_file_count": 6,
         "candidate_files": 38,
-        "coverage_percent": 78.95,
-        "evidence_backed_files": 30,
-        "pending_files": 8,
+        "coverage_percent": 84.21,
+        "evidence_backed_files": 32,
+        "pending_files": 6,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 112,
-        "ai_pending_file_count": 47,
+        "ai_evidence_backed_file_count": 118,
+        "ai_pending_file_count": 41,
         "candidate_files": 159,
-        "coverage_percent": 70.44,
-        "evidence_backed_files": 112,
-        "pending_files": 47,
+        "coverage_percent": 74.21,
+        "evidence_backed_files": 118,
+        "pending_files": 41,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1760,12 +1858,12 @@
       },
       "network_provider_ssrf_tls_secrets": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 69,
-        "ai_pending_file_count": 25,
+        "ai_evidence_backed_file_count": 70,
+        "ai_pending_file_count": 24,
         "candidate_files": 94,
-        "coverage_percent": 73.4,
-        "evidence_backed_files": 69,
-        "pending_files": 25,
+        "coverage_percent": 74.47,
+        "evidence_backed_files": 70,
+        "pending_files": 24,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1900,18 +1998,18 @@
     "Missing review evidence reference: docs/engineering/NATIVELY_CLUELY_PARITY_FIX_LOG.md",
     "Missing acceptable audit disposition: docs/engineering/NATIVELY_CLUELY_PARITY_ROADMAP.md",
     "Missing review evidence reference: docs/engineering/NATIVELY_CLUELY_PARITY_ROADMAP.md",
-    "Missing acceptable audit disposition: docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
-    "Missing review evidence reference: docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
-    "Missing acceptable audit disposition: docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md",
-    "Missing review evidence reference: docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md",
-    "Missing acceptable audit disposition: docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md",
-    "Missing review evidence reference: docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md",
-    "Missing acceptable audit disposition: docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md",
-    "Missing review evidence reference: docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md",
     "Missing acceptable audit disposition: docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
     "Missing review evidence reference: docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
-    "Missing acceptable audit disposition: docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
-    "Missing review evidence reference: docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md"
+    "Missing acceptable audit disposition: docs/engineering/SCREEN_UNDERSTANDING_IMPLEMENTATION_REPORT.md",
+    "Missing review evidence reference: docs/engineering/SCREEN_UNDERSTANDING_IMPLEMENTATION_REPORT.md",
+    "Missing acceptable audit disposition: docs/engineering/VISION_FIRST_PIVOT_REPORT.md",
+    "Missing review evidence reference: docs/engineering/VISION_FIRST_PIVOT_REPORT.md",
+    "Missing acceptable audit disposition: docs/natively-analysis.md",
+    "Missing review evidence reference: docs/natively-analysis.md",
+    "Missing acceptable audit disposition: docs/testing/CLUEly_PARITY_E2E_RESULTS.md",
+    "Missing review evidence reference: docs/testing/CLUEly_PARITY_E2E_RESULTS.md",
+    "Missing acceptable audit disposition: docs/testing/CUSTOM_MODES_E2E_RESULTS.md",
+    "Missing review evidence reference: docs/testing/CUSTOM_MODES_E2E_RESULTS.md"
   ],
   "unparsed_or_missing_ai_review_documents": 2,
   "unverified_static_heuristic_indicators": 4491
