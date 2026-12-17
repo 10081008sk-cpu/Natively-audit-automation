@@ -275,11 +275,23 @@
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/lib-windows_core",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-3890f1c703043a1b/lib-windows_core.json",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core.json",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/invoked.timestamp",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core",
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core.json",
-    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/invoked.timestamp"
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link.json",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/invoked.timestamp",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry",
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry.json"
   ],
   "files": {
     "electron/ai-engine.ts": {
@@ -2706,11 +2718,101 @@
       "completed_at": "2026-12-17T08:33:32.046305+00:00"
     },
     "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core": {
+      "attempts": 2,
+      "last_attempt_at": "2026-12-17T08:43:05.601106+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "retry_at": "2026-12-17T08:38:22.928310+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-80789c2fd6a7b876__lib-windows_core.md",
+      "completed_at": "2026-12-17T08:41:32.282600+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows": {
       "attempts": 1,
-      "last_attempt_at": "2026-12-17T08:35:22.928304+00:00",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-17T08:38:22.928310+00:00"
+      "last_attempt_at": "2026-12-17T08:43:05.601046+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-d2c6c91877e12ce0__lib-windows.md",
+      "completed_at": "2026-12-17T08:41:32.108239+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/invoked.timestamp": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601125+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-link-5d0a612312c5f9a6__invoked.timestamp.md",
+      "completed_at": "2026-12-17T08:41:32.850745+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601140+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-link-5d0a612312c5f9a6__lib-windows_link.json.md",
+      "completed_at": "2026-12-17T08:41:33.816170+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/invoked.timestamp": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601153+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-e68ff69e96a5bf37__invoked.timestamp.md",
+      "completed_at": "2026-12-17T08:41:33.856271+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601166+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-e68ff69e96a5bf37__lib-windows.md",
+      "completed_at": "2026-12-17T08:41:36.742098+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601179+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-d2c6c91877e12ce0__lib-windows.json.md",
+      "completed_at": "2026-12-17T08:41:37.342781+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601191+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-link-5d0a612312c5f9a6__lib-windows_link.md",
+      "completed_at": "2026-12-17T08:41:38.147231+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601203+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-registry-dbeaf5a78dec2052__lib-windows_registry.md",
+      "completed_at": "2026-12-17T08:41:38.877304+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601216+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-e68ff69e96a5bf37__lib-windows.json.md",
+      "completed_at": "2026-12-17T08:42:03.708556+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601229+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-registry-dbeaf5a78dec2052__lib-windows_registry.json.md",
+      "completed_at": "2026-12-17T08:42:06.426044+00:00"
+    },
+    "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/invoked.timestamp": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T08:43:05.601241+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-registry-dbeaf5a78dec2052__invoked.timestamp.md",
+      "completed_at": "2026-12-17T08:43:05.600377+00:00"
     }
   },
   "success_timestamps": [
@@ -2991,245 +3093,37 @@
     "2026-12-17T08:32:25.214313+00:00",
     "2026-12-17T08:32:28.740117+00:00",
     "2026-12-17T08:33:27.307482+00:00",
-    "2026-12-17T08:33:32.046305+00:00"
+    "2026-12-17T08:33:32.046305+00:00",
+    "2026-12-17T08:41:32.108239+00:00",
+    "2026-12-17T08:41:32.282600+00:00",
+    "2026-12-17T08:41:32.850745+00:00",
+    "2026-12-17T08:41:33.816170+00:00",
+    "2026-12-17T08:41:33.856271+00:00",
+    "2026-12-17T08:41:36.742098+00:00",
+    "2026-12-17T08:41:37.342781+00:00",
+    "2026-12-17T08:41:38.147231+00:00",
+    "2026-12-17T08:41:38.877304+00:00",
+    "2026-12-17T08:42:03.708556+00:00",
+    "2026-12-17T08:42:06.426044+00:00",
+    "2026-12-17T08:43:05.600377+00:00"
   ],
-  "last_run_at": "2026-12-17T08:35:22.966716+00:00",
+  "last_run_at": "2026-12-17T08:43:05.630708+00:00",
   "last_batch": [
     {
-      "path": "electron/update/ReleaseNotesManager.ts",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows",
       "status": "COMPLETE",
-      "sha256": "9ce379b980ae964fbe95209cc0542e9d793578a0b104f1af46c3b9753ff87c30",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__update__ReleaseNotesManager.ts.md",
-      "reviewed_at": "2026-12-17T08:31:52.539705+00:00",
+      "sha256": "92550f4e3d3bb342a8924fc8667d44ad3672ba093b8f153f7e50234077c541e1",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-d2c6c91877e12ce0__lib-windows.md",
+      "reviewed_at": "2026-12-17T08:41:32.108239+00:00",
       "usage": [
         {
-          "promptTokenCount": 16963,
-          "candidatesTokenCount": 767,
-          "totalTokenCount": 17730,
+          "promptTokenCount": 368,
+          "candidatesTokenCount": 265,
+          "totalTokenCount": 633,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 16963
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/ThemeManager.ts",
-      "status": "COMPLETE",
-      "sha256": "1dc2d4e8f47065e264e3a651ee9afe6697e565f0d98ccae9c174de8950949eef",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__ThemeManager.ts.md",
-      "reviewed_at": "2026-12-17T08:31:54.708622+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 8929,
-          "candidatesTokenCount": 593,
-          "totalTokenCount": 9522,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 8929
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/test/input-fuzzing.test.ts",
-      "status": "COMPLETE",
-      "sha256": "e8c90c1a97c30056cdb05a20de98dd79c5b6f1c4026048057ff51be8c978edc7",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__test__input-fuzzing.test.ts.md",
-      "reviewed_at": "2026-12-17T08:31:59.008556+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 31053,
-          "candidatesTokenCount": 943,
-          "totalTokenCount": 31996,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 31053
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/test/modes-live-response-eval.ts",
-      "status": "COMPLETE",
-      "sha256": "9a8cf934f19b64aabbbd7b593ed8e1f8d37169ec8d383634c05becc564acf368",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__test__modes-live-response-eval.ts.md",
-      "reviewed_at": "2026-12-17T08:32:00.701123+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 42017,
-          "candidatesTokenCount": 1537,
-          "totalTokenCount": 43554,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 42017
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core",
-      "status": "COMPLETE",
-      "sha256": "6a7c56830df3eaf5a488e947c3a75504860700f75b912db970f5ef7caa8d1c2d",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-b147394ec879abe4__lib-windows_core.md",
-      "reviewed_at": "2026-12-17T08:32:02.667825+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 370,
-          "candidatesTokenCount": 299,
-          "totalTokenCount": 669,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 370
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/invoked.timestamp",
-      "status": "COMPLETE",
-      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-d2c6c91877e12ce0__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:32:05.421853+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 373,
-          "candidatesTokenCount": 359,
-          "totalTokenCount": 732,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 373
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "electron/test/preload.cjs",
-      "status": "COMPLETE",
-      "sha256": "36664459c2f310f71db7e8255ea9d1353a5a0333b8c5a2e7e4f33cd852241b93",
-      "evidence": "AUDIT/FILE_REVIEWS/electron__test__preload.cjs.md",
-      "reviewed_at": "2026-12-17T08:32:25.073729+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 7958,
-          "candidatesTokenCount": 450,
-          "totalTokenCount": 8408,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 7958
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/invoked.timestamp",
-      "status": "COMPLETE",
-      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-b147394ec879abe4__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:32:25.214313+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 373,
-          "candidatesTokenCount": 395,
-          "totalTokenCount": 768,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 373
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/invoked.timestamp",
-      "status": "COMPLETE",
-      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-80789c2fd6a7b876__invoked.timestamp.md",
-      "reviewed_at": "2026-12-17T08:32:28.740117+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 375,
-          "candidatesTokenCount": 456,
-          "totalTokenCount": 831,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 375
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core.json",
-      "status": "COMPLETE",
-      "sha256": "25b2207cadf02da4d7d02b07a04bf8e5d7b3e39051fb65cf3328876a4fefd0e1",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-80789c2fd6a7b876__lib-windows_core.json.md",
-      "reviewed_at": "2026-12-17T08:33:27.307482+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 635,
-          "candidatesTokenCount": 365,
-          "totalTokenCount": 1000,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 635
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-b147394ec879abe4/lib-windows_core.json",
-      "status": "COMPLETE",
-      "sha256": "982dd230b2ec52d7e31e7f54338a6acd98c56b274646179d95e2959e19317f78",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-b147394ec879abe4__lib-windows_core.json.md",
-      "reviewed_at": "2026-12-17T08:33:32.046305+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 631,
-          "candidatesTokenCount": 474,
-          "totalTokenCount": 1105,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 631
+              "tokenCount": 368
             }
           ],
           "serviceTier": "standard"
@@ -3239,8 +3133,252 @@
     },
     {
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core",
-      "status": "FAILED_RETRYABLE",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "status": "COMPLETE",
+      "sha256": "e38aba86376d70d85d73d3ff3050f42d803b9c2832a88b5a95dfc2fda136b59b",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-core-80789c2fd6a7b876__lib-windows_core.md",
+      "reviewed_at": "2026-12-17T08:41:32.282600+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 373,
+          "candidatesTokenCount": 392,
+          "totalTokenCount": 765,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 373
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/invoked.timestamp",
+      "status": "COMPLETE",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-link-5d0a612312c5f9a6__invoked.timestamp.md",
+      "reviewed_at": "2026-12-17T08:41:32.850745+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 376,
+          "candidatesTokenCount": 391,
+          "totalTokenCount": 767,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 376
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link.json",
+      "status": "COMPLETE",
+      "sha256": "e90155e1d8eeb8d1a7e619e02801443d13c07d23cf7ee030f2564f11228e8c0a",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-link-5d0a612312c5f9a6__lib-windows_link.json.md",
+      "reviewed_at": "2026-12-17T08:41:33.816170+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 580,
+          "candidatesTokenCount": 268,
+          "totalTokenCount": 848,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 580
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/invoked.timestamp",
+      "status": "COMPLETE",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-e68ff69e96a5bf37__invoked.timestamp.md",
+      "reviewed_at": "2026-12-17T08:41:33.856271+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 372,
+          "candidatesTokenCount": 456,
+          "totalTokenCount": 828,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 372
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows",
+      "status": "COMPLETE",
+      "sha256": "5d01d5687bd89df4a2f5dd1345b29181be82318f42ac5570f06dbd3e0164f7ee",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-e68ff69e96a5bf37__lib-windows.md",
+      "reviewed_at": "2026-12-17T08:41:36.742098+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 367,
+          "candidatesTokenCount": 351,
+          "totalTokenCount": 718,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 367
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows.json",
+      "status": "COMPLETE",
+      "sha256": "c50b05e412d7abcf80f58c29cdb80799f534d10f32c2b9ab92764dc7bfc67b51",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-d2c6c91877e12ce0__lib-windows.json.md",
+      "reviewed_at": "2026-12-17T08:41:37.342781+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 6519,
+          "candidatesTokenCount": 517,
+          "totalTokenCount": 7036,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6519
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link",
+      "status": "COMPLETE",
+      "sha256": "3428cd3d2047605d8d6764e8ea46c6eb5b23d4ad32c4b1eeb694b7b0748712a0",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-link-5d0a612312c5f9a6__lib-windows_link.md",
+      "reviewed_at": "2026-12-17T08:41:38.147231+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 374,
+          "candidatesTokenCount": 350,
+          "totalTokenCount": 724,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 374
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry",
+      "status": "COMPLETE",
+      "sha256": "bb1a9149b7767bf8114f4e37c1353058d1af276795c2b537033c0dc38ef1cffc",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-registry-dbeaf5a78dec2052__lib-windows_registry.md",
+      "reviewed_at": "2026-12-17T08:41:38.877304+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 368,
+          "candidatesTokenCount": 320,
+          "totalTokenCount": 688,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 368
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows.json",
+      "status": "COMPLETE",
+      "sha256": "d26bd20eddd74990d177b478ef6302a8c996f6d466e42df0ff9ba2e365433b08",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-e68ff69e96a5bf37__lib-windows.json.md",
+      "reviewed_at": "2026-12-17T08:42:03.708556+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 6326,
+          "candidatesTokenCount": 322,
+          "totalTokenCount": 6648,
+          "cachedContentTokenCount": 4029,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6326
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 4029
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry.json",
+      "status": "COMPLETE",
+      "sha256": "8d917ed0b88c0066a95ee0377fbde82b0c0c327badb3ef7e053b74ad15f709b4",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-registry-dbeaf5a78dec2052__lib-windows_registry.json.md",
+      "reviewed_at": "2026-12-17T08:42:06.426044+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 722,
+          "candidatesTokenCount": 373,
+          "totalTokenCount": 1095,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 722
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/invoked.timestamp",
+      "status": "COMPLETE",
+      "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__windows-registry-dbeaf5a78dec2052__invoked.timestamp.md",
+      "reviewed_at": "2026-12-17T08:43:05.600377+00:00",
+      "usage": [
+        {
+          "promptTokenCount": 372,
+          "candidatesTokenCount": 362,
+          "totalTokenCount": 734,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 372
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      ],
+      "reason": ""
     }
   ]
 }

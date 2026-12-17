@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 280,
-  "evidence_backed_file_reviews": 280,
-  "gemini_semantic_reviews": 278,
-  "generated_at_utc": "2026-12-17T08:35:23.097728+00:00",
+  "ai_file_reviews": 292,
+  "evidence_backed_file_reviews": 292,
+  "gemini_semantic_reviews": 290,
+  "generated_at_utc": "2026-12-17T08:43:05.737277+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1660,6 +1660,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-core-80789c2fd6a7b876/lib-windows_core.json",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -1687,9 +1693,75 @@
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/invoked.timestamp",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-d2c6c91877e12ce0/lib-windows.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-e68ff69e96a5bf37/lib-windows.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-link-5d0a612312c5f9a6/lib-windows_link.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-registry-dbeaf5a78dec2052/lib-windows_registry.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 278,
+  "semantic_state_completed": 290,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }
