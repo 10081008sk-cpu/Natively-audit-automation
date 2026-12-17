@@ -2,22 +2,22 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T01:39:02.169409+00:00
+- Generated (UTC): 2026-12-17T01:58:38.881596+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5402
+- Remaining gate blockers: 5400
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 225
-- Evidence-backed AI file reviews: 227
+- Gemini successful semantic reviews: 226
+- Evidence-backed AI file reviews: 228
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 225
+- Parsed AI review documents: 226
 - AI-reported findings (unverified): 122
 - Static heuristic indicators (unverified): 4491
 
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 227
-- PENDING: 2695
+- AI_REVIEWED: 228
+- PENDING: 2694
 
 ## Binary and oversized-file inspection
 
@@ -59,7 +59,7 @@
 | audio_stt_models_native_binaries | 80 | 43 | 37 | 53.75% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
 | build_test_packaging_release | 111 | 5 | 106 | 4.5% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 226 | 172 | 56.78% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 227 | 171 | 57.04% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
 | electron_main_preload_browserwindow | 38 | 26 | 12 | 68.42% | PENDING | NOT SIGNED |
 | filesystem_path_symlink_deletion | 159 | 100 | 59 | 62.89% | PENDING | NOT SIGNED |
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5352 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5350 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

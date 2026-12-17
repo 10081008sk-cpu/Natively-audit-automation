@@ -1863,8 +1863,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 226,
-      "ai_pending_file_count": 172,
+      "ai_evidence_backed_file_count": 227,
+      "ai_pending_file_count": 171,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -3740,12 +3740,12 @@
           "sha256": "543472852715dbf690577eadeb76e118db853bb1a238c2a9bc2690ec34ab7a09"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services__post-call__PostCallWorkflow.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/post-call/PostCallWorkflow.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "b1df4cb37b150798a1e0ee0c01ee1045659982ed50e203cfd9583b2e9c57795f"
         },
         {
@@ -5450,14 +5450,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 56.78,
+      "coverage_percent": 57.04,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 226,
-        "PENDING": 172
+        "AI_REVIEWED": 227,
+        "PENDING": 171
       },
-      "evidence_backed_file_count": 226,
-      "pending_file_count": 172,
+      "evidence_backed_file_count": 227,
+      "pending_file_count": 171,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10557,7 +10557,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 0,
-  "generated_at_utc": "2026-12-17T01:39:00.797307+00:00",
+  "generated_at_utc": "2026-12-17T01:58:36.980674+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",

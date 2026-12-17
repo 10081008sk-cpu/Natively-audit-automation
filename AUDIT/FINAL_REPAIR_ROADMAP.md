@@ -2,7 +2,7 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Current gate: BLOCKED
-- Blockers: 5402
+- Blockers: 5400
 
 ## Priority 0 — security-critical validation
 
@@ -21,7 +21,7 @@
 - [ ] audio_stt_models_native_binaries: 43/80 candidate files evidence-backed; obtain independent sign-off.
 - [ ] authentication_licensing_entitlements: 2/9 candidate files evidence-backed; obtain independent sign-off.
 - [ ] build_test_packaging_release: 5/111 candidate files evidence-backed; obtain independent sign-off.
-- [ ] cross_file_architecture_call_graph: 226/398 candidate files evidence-backed; obtain independent sign-off.
+- [ ] cross_file_architecture_call_graph: 227/398 candidate files evidence-backed; obtain independent sign-off.
 - [ ] dependencies_supply_chain: 0/21 candidate files evidence-backed; obtain independent sign-off.
 - [ ] electron_main_preload_browserwindow: 26/38 candidate files evidence-backed; obtain independent sign-off.
 - [ ] filesystem_path_symlink_deletion: 100/159 candidate files evidence-backed; obtain independent sign-off.
