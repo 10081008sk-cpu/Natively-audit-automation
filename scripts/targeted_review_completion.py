@@ -52,7 +52,11 @@ def validate_segment(part, rel, start, end):
     for key in ("summary", "responsibilities", "execution_flows", "dependencies_and_callers",
                 "findings", "positive_controls", "unresolved_questions", "validation_not_run", "change_guidance"):
         if key not in part: raise ValueError("Missing required evidence section: " + key)
-    if not isinstance(part["dependencies_and_callers"], dict): raise ValueError("dependencies_and_callers must be structured object")\n    guidance = part["change_guidance"]\n    if not isinstance(guidance, dict): raise ValueError("change_guidance must be a structured object")\n    for key in ("safe_extension_points", "invariants", "removal_checks", "tests_to_update", "side_effects"):\n        if not isinstance(guidance.get(key), list): raise ValueError("change_guidance missing list: " + key)
+    if not isinstance(part["dependencies_and_callers"], dict): raise ValueError("dependencies_and_callers must be structured object")
+    guidance = part["change_guidance"]
+    if not isinstance(guidance, dict): raise ValueError("change_guidance must be a structured object")
+    for key in ("safe_extension_points", "invariants", "removal_checks", "tests_to_update", "side_effects"):
+        if not isinstance(guidance.get(key), list): raise ValueError("change_guidance missing list: " + key)
     for side in ("dependencies", "callers"):
         edges = part["dependencies_and_callers"].get(side)
         if not isinstance(edges, list): raise ValueError("Missing dependency/caller list: " + side)
@@ -149,7 +153,9 @@ def main():
                 combined["summary"].append(part["summary"])
                 for key in ("responsibilities", "execution_flows", "findings", "positive_controls", "unresolved_questions", "validation_not_run", "limitations"):
                     combined[key].extend(part.get(key, []))
-                for key in ("safe_extension_points", "invariants", "removal_checks", "tests_to_update", "side_effects"):\n                    combined["change_guidance"][key].extend(part["change_guidance"][key])\n                for side in ("dependencies", "callers"):
+                for key in ("safe_extension_points", "invariants", "removal_checks", "tests_to_update", "side_effects"):
+                    combined["change_guidance"][key].extend(part["change_guidance"][key])
+                for side in ("dependencies", "callers"):
                     combined["dependencies_and_callers"][side].extend(part["dependencies_and_callers"][side])
             combined["summary"] = "\n".join(combined["summary"])
             line_count = max(1, len(src.splitlines()))
