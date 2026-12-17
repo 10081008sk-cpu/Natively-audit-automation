@@ -129,7 +129,8 @@ def main():
             combined = {"summary": [], "responsibilities": [], "execution_flows": [],
                         "dependencies_and_callers": {"dependencies": [], "callers": []},
                         "findings": [], "positive_controls": [], "unresolved_questions": [],
-                        "validation_not_run": [], "limitations": [],\n                        "change_guidance": {"safe_extension_points": [], "invariants": [], "removal_checks": [], "tests_to_update": [], "side_effects": []}}
+                        "validation_not_run": [], "limitations": [],
+                        "change_guidance": {"safe_extension_points": [], "invariants": [], "removal_checks": [], "tests_to_update": [], "side_effects": []}}
             coverage = []
             for idx, (start, end, chunk) in enumerate(chunks, 1):
                 prompt = (
