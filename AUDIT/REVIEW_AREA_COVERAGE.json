@@ -844,8 +844,8 @@
     "build_test_packaging_release": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 4,
-      "ai_pending_file_count": 107,
+      "ai_evidence_backed_file_count": 5,
+      "ai_pending_file_count": 106,
       "candidate_file_count": 111,
       "candidate_files": [
         {
@@ -858,12 +858,12 @@
           "sha256": "d73d0a3c5480a9bdeaceff388dfdb6cda4341e7488bfeb4c1d902b4f7ecb4b6a"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__test____tests____evalHarnessPatterns.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/test/__tests__/evalHarnessPatterns.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f40107469fee3f5e11955cb8d318d552b6f7a4b26422181fe0ea32b989cdb6b9"
         },
         {
@@ -1848,14 +1848,14 @@
           "sha256": "b6da6d58cb141c1aca2825bbcfabbc28efca802653d1edc37e94a547707fdc9a"
         }
       ],
-      "coverage_percent": 3.6,
+      "coverage_percent": 4.5,
       "description": "Build configuration, packaging, signing, release workflows and distributable integrity",
       "disposition_counts": {
-        "AI_REVIEWED": 4,
-        "PENDING": 107
+        "AI_REVIEWED": 5,
+        "PENDING": 106
       },
-      "evidence_backed_file_count": 4,
-      "pending_file_count": 107,
+      "evidence_backed_file_count": 5,
+      "pending_file_count": 106,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -1863,8 +1863,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 224,
-      "ai_pending_file_count": 174,
+      "ai_evidence_backed_file_count": 225,
+      "ai_pending_file_count": 173,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -3947,12 +3947,12 @@
           "sha256": "149e6e1c4e974603b83d8eaf5988f37289232d13b829a63e10ae323ce7e00516"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__test____tests____evalHarnessPatterns.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/test/__tests__/evalHarnessPatterns.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f40107469fee3f5e11955cb8d318d552b6f7a4b26422181fe0ea32b989cdb6b9"
         },
         {
@@ -5450,14 +5450,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 56.28,
+      "coverage_percent": 56.53,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 224,
-        "PENDING": 174
+        "AI_REVIEWED": 225,
+        "PENDING": 173
       },
-      "evidence_backed_file_count": 224,
-      "pending_file_count": 174,
+      "evidence_backed_file_count": 225,
+      "pending_file_count": 173,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -6035,8 +6035,8 @@
     "filesystem_path_symlink_deletion": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 98,
-      "ai_pending_file_count": 61,
+      "ai_evidence_backed_file_count": 99,
+      "ai_pending_file_count": 60,
       "candidate_file_count": 159,
       "candidate_files": [
         {
@@ -7057,12 +7057,12 @@
           "sha256": "2eb42dc7780602a37fde1cd7f480dd337424bec8fe53498c2fd77410a09c70ea"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__test____tests____evalHarnessPatterns.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/test/__tests__/evalHarnessPatterns.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f40107469fee3f5e11955cb8d318d552b6f7a4b26422181fe0ea32b989cdb6b9"
         },
         {
@@ -7471,14 +7471,14 @@
           "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c"
         }
       ],
-      "coverage_percent": 61.64,
+      "coverage_percent": 62.26,
       "description": "Filesystem boundaries, path traversal, symlinks, deletion, screenshot and archive handling",
       "disposition_counts": {
-        "AI_REVIEWED": 98,
-        "PENDING": 61
+        "AI_REVIEWED": 99,
+        "PENDING": 60
       },
-      "evidence_backed_file_count": 98,
-      "pending_file_count": 61,
+      "evidence_backed_file_count": 99,
+      "pending_file_count": 60,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -9042,8 +9042,8 @@
     "regression_validation": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 65,
-      "ai_pending_file_count": 101,
+      "ai_evidence_backed_file_count": 66,
+      "ai_pending_file_count": 100,
       "candidate_file_count": 166,
       "candidate_files": [
         {
@@ -9623,12 +9623,12 @@
           "sha256": "755b3e1714cf3d9f2f7bfd3dd800ae7178971124c587856676cb39a5c1d367b0"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__test____tests____evalHarnessPatterns.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/test/__tests__/evalHarnessPatterns.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "f40107469fee3f5e11955cb8d318d552b6f7a4b26422181fe0ea32b989cdb6b9"
         },
         {
@@ -10541,14 +10541,14 @@
           "sha256": "808d8bb3c427e49f26f3c83333d6dbd030f2c8d779745f45493e71c672a761a7"
         }
       ],
-      "coverage_percent": 39.16,
+      "coverage_percent": 39.76,
       "description": "Unit/integration/e2e tests, regression fixtures, CI checks and validation evidence",
       "disposition_counts": {
-        "AI_REVIEWED": 65,
-        "PENDING": 101
+        "AI_REVIEWED": 66,
+        "PENDING": 100
       },
-      "evidence_backed_file_count": 65,
-      "pending_file_count": 101,
+      "evidence_backed_file_count": 66,
+      "pending_file_count": 100,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10557,7 +10557,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 0,
-  "generated_at_utc": "2026-12-17T00:38:53.436706+00:00",
+  "generated_at_utc": "2026-12-17T00:58:41.256108+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",
