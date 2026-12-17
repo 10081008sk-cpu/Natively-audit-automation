@@ -17,9 +17,11 @@ on:
       - "tests/test_historical_reconciliation.py"
       - "tests/test_deep_format_review.py"
       - "tests/test_ai_review_areas.py"
+      - "tests/test_file_completion_ledger.py"
       - "scripts/architecture_evidence.py"
       - "scripts/ai_semantic_review.py"
       - "scripts/reconcile_review_evidence.py"
+      - "scripts/reconcile_file_completion.py"
       - "scripts/deep_format_review.py"
       - "scripts/ast_architecture.cjs"
       - "scripts/review_area_matrix.py"
@@ -165,7 +167,7 @@ jobs:
 
       - name: Validate audit scripts compile and queue tests
         run: |
-          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/deep_format_review.py scripts/review_area_matrix.py scripts/generate_audit_report.py scripts/ai_review_areas.py scripts/reconcile_historical_reviews.py tests/test_review_queue.py tests/test_ai_semantic_review.py tests/test_deep_format_review.py tests/test_historical_reconciliation.py tests/test_ai_review_areas.py
+          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/reconcile_file_completion.py scripts/deep_format_review.py scripts/review_area_matrix.py scripts/generate_audit_report.py scripts/ai_review_areas.py scripts/reconcile_historical_reviews.py tests/test_review_queue.py tests/test_ai_semantic_review.py tests/test_deep_format_review.py tests/test_historical_reconciliation.py tests/test_ai_review_areas.py
           node --check scripts/ast_architecture.cjs
           python -m unittest discover -s tests
 
@@ -252,7 +254,9 @@ jobs:
       - name: Reconcile file-review evidence and refresh canonical counts
         env:
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
-        run: python scripts/reconcile_review_evidence.py
+        run: |
+          python scripts/reconcile_review_evidence.py
+          python scripts/reconcile_file_completion.py
 
       - name: Reconcile file evidence across all twelve review areas
         run: python scripts/review_area_matrix.py
@@ -315,6 +319,7 @@ jobs:
               node scripts/ast_architecture.cjs
               python scripts/ai_semantic_review.py
               python scripts/reconcile_review_evidence.py
+              python scripts/reconcile_file_completion.py
               python scripts/review_area_matrix.py
               python scripts/ai_review_areas.py
               python scripts/review_area_matrix.py

@@ -18,7 +18,7 @@ ATTESTATIONS = ROOT / "AUDIT/REVIEW_AREA_ATTESTATIONS.json"
 REPORT = ROOT / "AUDIT/FINAL_AUDIT_GATE.json"
 ARCHITECTURE_REPORT = ROOT / "reports/architecture_evidence.json"
 AREA_COVERAGE_REPORT = ROOT / "AUDIT/REVIEW_AREA_COVERAGE.json"
-ALLOWED_DISPOSITIONS = {"AI_REVIEWED", "HUMAN_REVIEWED", "FORMAT_REVIEWED", "EXCLUDED_WITH_REASON"}
+ALLOWED_DISPOSITIONS = {"AI_REVIEWED", "FILE_REVIEW_COMPLETE", "HUMAN_VERIFIED", "AUDITED", "HUMAN_REVIEWED", "FORMAT_REVIEWED", "EXCLUDED_WITH_REASON"}
 REQUIRED_AREAS = {
     "electron_main_preload_browserwindow", "ipc_authorization_validation",
     "filesystem_path_symlink_deletion", "process_execution_command_injection",
@@ -119,7 +119,7 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
             blockers.append(f"Missing acceptable audit disposition: {rel}")
         if not evidence:
             blockers.append(f"Missing review evidence reference: {rel}")
-        elif disposition == "AI_REVIEWED":
+        elif disposition in {"AI_REVIEWED", "FILE_REVIEW_COMPLETE", "HUMAN_VERIFIED", "AUDITED"}:
             evidence_path = (ROOT / evidence.split("#", 1)[0]).resolve()
             if not evidence_path.is_relative_to(ROOT) or not evidence_path.is_file():
                 blockers.append(f"AI review evidence file is missing or unsafe: {rel}")
@@ -139,6 +139,12 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
                 blockers.append(f"Audit evidence file hash is stale or missing: {rel}")
             if not reviewer or not reviewed_at:
                 blockers.append(f"Audit evidence reviewer/date is missing: {rel}")
+        if disposition == "FILE_REVIEW_COMPLETE" and row.get("file_completion_status") != "FILE_REVIEW_COMPLETE":
+            blockers.append(f"File completion ledger does not verify FILE_REVIEW_COMPLETE: {rel}")
+        if disposition == "HUMAN_VERIFIED" and not row.get("human_verification_evidence", "").strip():
+            blockers.append(f"Human verification evidence is missing: {rel}")
+        if disposition == "AUDITED" and not all(row.get(k, "").strip() for k in ("human_verification_evidence", "audit_validation_evidence", "audit_signoff_evidence")):
+            blockers.append(f"Final audit validation/sign-off evidence is missing: {rel}")
         if disposition == "EXCLUDED_WITH_REASON" and not row.get("audit_reason", "").strip():
             blockers.append(f"Excluded path lacks a reason: {rel}")
 
@@ -180,6 +186,9 @@ def evaluate(manifest_rows: list[dict], baseline: dict, attestations: dict,
             and row.get("audit_reviewed_at", "").strip()
         ),
         "ai_reviewed_files": sum(1 for row in manifest_rows if row.get("audit_disposition") == "AI_REVIEWED"),
+        "file_review_complete_files": sum(1 for row in manifest_rows if row.get("file_completion_status") == "FILE_REVIEW_COMPLETE"),
+        "human_verified_files": sum(1 for row in manifest_rows if row.get("file_completion_status") == "HUMAN_VERIFIED"),
+        "audited_files": sum(1 for row in manifest_rows if row.get("file_completion_status") == "AUDITED"),
         "human_reviewed_files": sum(1 for row in manifest_rows if row.get("audit_disposition") == "HUMAN_REVIEWED"),
         "format_reviewed_files": sum(1 for row in manifest_rows if row.get("audit_disposition") == "FORMAT_REVIEWED"),
         "excluded_files": sum(1 for row in manifest_rows if row.get("audit_disposition") == "EXCLUDED_WITH_REASON"),
