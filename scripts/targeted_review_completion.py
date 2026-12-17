@@ -48,7 +48,16 @@ def validate_segment(part, rel, start, end):
         if key not in part: raise ValueError("Missing required evidence section: " + key)
     if not isinstance(part["dependencies_and_callers"], dict): raise ValueError("dependencies_and_callers must be structured object")
     for side in ("dependencies", "callers"):
-        if not isinstance(part["dependencies_and_callers"].get(side), list): raise ValueError("Missing dependency/caller list: " + side)
+        edges = part["dependencies_and_callers"].get(side)
+        if not isinstance(edges, list): raise ValueError("Missing dependency/caller list: " + side)
+        for edge in edges:
+            if not isinstance(edge, dict): raise ValueError("Dependency/caller edge must be an object")
+            for field in ("path", "symbol_or_channel", "relationship", "evidence", "verification_status"):
+                if not edge.get(field): raise ValueError("Dependency/caller edge missing " + field)
+            if edge["verification_status"] not in ("VERIFIED", "INFERRED"):
+                raise ValueError("Dependency/caller verification_status must be VERIFIED or INFERRED")
+            if not re.search(r":\\d+(?:-\\d+)?", str(edge["evidence"])):
+                raise ValueError("Dependency/caller edge lacks exact path:line evidence")
     for finding in part["findings"]:
         evidence = str(finding.get("evidence", ""))
         if not re.search(r":\d+(?:-\d+)?", evidence): raise ValueError("Finding lacks exact path:line evidence")
