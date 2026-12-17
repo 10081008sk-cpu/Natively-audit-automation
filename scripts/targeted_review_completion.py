@@ -56,7 +56,7 @@ def validate_segment(part, rel, start, end):
                 if not edge.get(field): raise ValueError("Dependency/caller edge missing " + field)
             if edge["verification_status"] not in ("VERIFIED", "INFERRED"):
                 raise ValueError("Dependency/caller verification_status must be VERIFIED or INFERRED")
-            if not re.search(r":\\d+(?:-\\d+)?", str(edge["evidence"])):
+            if not re.search(r":\d+(?:-\d+)?", str(edge["evidence"])):
                 raise ValueError("Dependency/caller edge lacks exact path:line evidence")
     for finding in part["findings"]:
         evidence = str(finding.get("evidence", ""))
