@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 233,
-  "evidence_backed_file_reviews": 233,
-  "gemini_semantic_reviews": 231,
-  "generated_at_utc": "2026-12-17T07:58:28.862715+00:00",
+  "ai_file_reviews": 245,
+  "evidence_backed_file_reviews": 245,
+  "gemini_semantic_reviews": 243,
+  "generated_at_utc": "2026-12-17T08:04:03.240575+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1405,9 +1405,81 @@
       "path": "native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/lib-windows_interface",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/lib-windows_interface.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-17f685874710de12/build-script-build-script-build",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-17f685874710de12/build-script-build-script-build.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-17f685874710de12/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-d2fedce17f031367/build-script-build-script-build",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-d2fedce17f031367/build-script-build-script-build.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-d2fedce17f031367/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-f8446bfacc4f5f49/build-script-build-script-build",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-f8446bfacc4f5f49/build-script-build-script-build.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows_x86_64_msvc-f8446bfacc4f5f49/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/deps/windows_implement-11b070de8f21396c.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/deps/windows_implement-2f6cb460e1c4f0f1.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 231,
+  "semantic_state_completed": 243,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }
