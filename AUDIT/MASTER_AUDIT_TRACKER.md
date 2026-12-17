@@ -7,17 +7,17 @@
 - Hash-verified inventory coverage: 2922 / 2922
 - Last full inventory pass completed (UTC): 2026-12-17T11:31:55.990212+00:00
 - Current inventory pass type: REVALIDATION
-- Current pass cursor: 400 / 2922 (13.7%)
+- Current pass cursor: 800 / 2922 (27.4%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 0–400
-- Last run (UTC): 2026-12-17T11:51:34.117491+00:00
+- Last batch: 400–800
+- Last run (UTC): 2026-12-17T12:11:37.896022+00:00
 - Current inventory pass complete: False
 - Heuristic indicators: 0
-- Evidence-backed file dispositions: 426
-- AI-reviewed files: 426
+- Evidence-backed file dispositions: 434
+- AI-reviewed files: 434
 - Human-reviewed files: 0
 - Format-reviewed files: 0
 
@@ -35,6 +35,26 @@ PENDING_REVALIDATION records are excluded from reviewed totals until their curre
 No file is automatically promoted to AI_REVIEWED, HUMAN_VERIFIED, or AUDITED.
 Binary and oversized files are hash-verified but need format-aware review.
 A completed inventory cycle does not mean the full source-code audit is complete.
+
+
+## Format-specific file queues
+
+- Total inventoried files: 2922
+- Pending format dispositions: 2922
+- Completed format dispositions: 0
+- Queue assignment is not semantic review, safety validation, or audit sign-off.
+
+### Queue counts
+
+- configuration: 383
+- dependency_manifest: 8
+- documents: 67
+- media_asset: 2
+- model_artifact: 9
+- native_binary: 568
+- source_code: 398
+- unclassified: 1279
+- visual_asset: 208
 
 ## Historical review evidence reconciliation
 
@@ -77,7 +97,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-17T11:51:34.919967+00:00
+- Last run (UTC): 2026-12-17T12:11:39.352104+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -91,7 +111,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 0
-- Last run (UTC): 2026-12-17T11:51:35.122002+00:00
+- Last run (UTC): 2026-12-17T12:11:39.820364+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
 
 
@@ -111,25 +131,26 @@ A completed inventory cycle does not mean the full source-code audit is complete
 
 ## Reconciled file-review counts
 
-- Evidence-backed file reviews: 426
-- AI-reviewed files with valid evidence: 426
-- Gemini semantic reviews: 424
+- Evidence-backed file reviews: 434
+- AI-reviewed files with valid evidence: 434
+- Gemini semantic reviews: 432
 - Preserved historical non-Gemini AI reviews: 2
 - Invalid evidence records: 0
-- Semantic checkpoint completed count: 424
+- Semantic checkpoint completed count: 432
 - Gemini review completion is not human sign-off, runtime validation, or full audit-area certification.
-- Reconciliation timestamp (UTC): 2026-12-17T12:02:07.421375+00:00
+- Reconciliation timestamp (UTC): 2026-12-17T12:34:24.954119+00:00
 
 ## Per-file completion ledger
 
 
 - STATIC_REVIEWED: 1807
-- AI_REVIEWED with verified evidence: 426
+- AI_REVIEWED with verified evidence: 434
 - FILE_REVIEW_COMPLETE: 178
+- USER_ACCEPTED: 0
 - HUMAN_VERIFIED: 0
 - AUDITED: 0
 - Invalid evidence records: 0
-- Pending or blocked: 2496
+- Pending or blocked: 2488
 - Per-file ledger: reports/file_completion_ledger.json
 - FILE_REVIEW_COMPLETE is not equivalent to AUDITED; human validation and sign-off remain separate.
 

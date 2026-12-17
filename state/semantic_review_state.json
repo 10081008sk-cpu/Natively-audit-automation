@@ -424,6 +424,14 @@
     "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_x86_64_msvc-278fcf2aa2c07a6f.d",
     "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_x86_64_msvc-a8211802db19347a.d",
     "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.d",
+    "resources/models/Xenova/all-MiniLM-L6-v2/config.json",
+    "resources/models/Xenova/all-MiniLM-L6-v2/tokenizer_config.json",
+    "resources/models/Xenova/mobilebert-uncased-mnli/config.json",
+    "resources/models/Xenova/mobilebert-uncased-mnli/tokenizer_config.json",
+    "resources/models/Xenova/whisper-base/added_tokens.json",
+    "resources/models/Xenova/whisper-base/config.json",
+    "resources/models/Xenova/whisper-base/preprocessor_config.json",
+    "resources/models/Xenova/whisper-base/special_tokens_map.json",
     "resources/models/sherpa-multilingual-auto/base-tokens.txt",
     "src/components/WindowControls.tsx"
   ],
@@ -3965,6 +3973,98 @@
       "reason": "",
       "evidence": "AUDIT/FILE_REVIEWS/resources__models__sherpa-multilingual-auto__base-tokens.txt.md",
       "completed_at": "2026-12-17T11:57:59.801298+00:00"
+    },
+    "resources/models/Xenova/whisper-base/config.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417142+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__config.json.md",
+      "completed_at": "2026-12-17T12:11:48.560518+00:00"
+    },
+    "resources/models/Xenova/all-MiniLM-L6-v2/config.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417219+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__all-MiniLM-L6-v2__config.json.md",
+      "completed_at": "2026-12-17T12:11:48.744632+00:00"
+    },
+    "resources/models/Xenova/mobilebert-uncased-mnli/config.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417240+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__mobilebert-uncased-mnli__config.json.md",
+      "completed_at": "2026-12-17T12:11:48.847600+00:00"
+    },
+    "resources/models/Xenova/mobilebert-uncased-mnli/tokenizer_config.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417267+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__mobilebert-uncased-mnli__tokenizer_config.json.md",
+      "completed_at": "2026-12-17T12:11:49.788590+00:00"
+    },
+    "resources/models/Xenova/whisper-base/added_tokens.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417285+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__added_tokens.json.md",
+      "completed_at": "2026-12-17T12:11:50.005530+00:00"
+    },
+    "resources/models/Xenova/all-MiniLM-L6-v2/tokenizer_config.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417301+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__all-MiniLM-L6-v2__tokenizer_config.json.md",
+      "completed_at": "2026-12-17T12:11:50.275489+00:00"
+    },
+    "resources/models/Xenova/whisper-base/special_tokens_map.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417318+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__special_tokens_map.json.md",
+      "completed_at": "2026-12-17T12:13:20.698225+00:00"
+    },
+    "resources/models/Xenova/all-MiniLM-L6-v2/tokenizer.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417335+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19h44m42.154341577s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio",
+      "retry_at": "2026-12-17T12:19:51.417343+00:00"
+    },
+    "resources/models/Xenova/whisper-base/generation_config.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417366+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19h44m41.115669549s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio",
+      "retry_at": "2026-12-17T12:19:51.417370+00:00"
+    },
+    "resources/models/Xenova/whisper-base/preprocessor_config.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417387+00:00",
+      "status": "COMPLETED",
+      "reason": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__preprocessor_config.json.md",
+      "completed_at": "2026-12-17T12:15:21.382769+00:00"
+    },
+    "resources/models/Xenova/whisper-base/tokenizer_config.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417405+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19h44m37.939846684s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio",
+      "retry_at": "2026-12-17T12:19:51.417407+00:00"
+    },
+    "resources/models/Xenova/mobilebert-uncased-mnli/tokenizer.json": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:16:51.417423+00:00",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19h43m8.591175974s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"viol",
+      "retry_at": "2026-12-17T12:19:51.417425+00:00"
     }
   },
   "success_timestamps": [
@@ -4391,25 +4491,33 @@
     "2026-12-17T11:52:13.451082+00:00",
     "2026-12-17T11:52:16.832771+00:00",
     "2026-12-17T11:55:17.026032+00:00",
-    "2026-12-17T11:57:59.801298+00:00"
+    "2026-12-17T11:57:59.801298+00:00",
+    "2026-12-17T12:11:48.560518+00:00",
+    "2026-12-17T12:11:48.744632+00:00",
+    "2026-12-17T12:11:48.847600+00:00",
+    "2026-12-17T12:11:49.788590+00:00",
+    "2026-12-17T12:11:50.005530+00:00",
+    "2026-12-17T12:11:50.275489+00:00",
+    "2026-12-17T12:13:20.698225+00:00",
+    "2026-12-17T12:15:21.382769+00:00"
   ],
-  "last_run_at": "2026-12-17T11:57:59.842085+00:00",
+  "last_run_at": "2026-12-17T12:16:51.466278+00:00",
   "last_batch": [
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http_body_util-3d878ffc9d6732a1.d",
+      "path": "resources/models/Xenova/whisper-base/config.json",
       "status": "COMPLETE",
-      "sha256": "e9e12ef95e68623bb5c43efcc4aae3d26b1b811e470897814e921d0934a160e2",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http_body_util-3d878ffc9d6732a1.d.md",
-      "reviewed_at": "2026-12-17T11:51:40.769638+00:00",
+      "sha256": "d1d347fdb422e6347c2f843a90d375aa67ea3f4b3e20d2c3075f9a9f6243685b",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__config.json.md",
+      "reviewed_at": "2026-12-17T12:11:48.560518+00:00",
       "usage": [
         {
-          "promptTokenCount": 4041,
-          "candidatesTokenCount": 261,
-          "totalTokenCount": 4302,
+          "promptTokenCount": 1570,
+          "candidatesTokenCount": 269,
+          "totalTokenCount": 1839,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 4041
+              "tokenCount": 1570
             }
           ],
           "serviceTier": "standard"
@@ -4418,20 +4526,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http-4c02da32813d2f04.d",
+      "path": "resources/models/Xenova/all-MiniLM-L6-v2/config.json",
       "status": "COMPLETE",
-      "sha256": "16f9bc742fcaca5dc4d30bb4c3909751393c1e5d7a79b515aea60ddbf9263ef4",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http-4c02da32813d2f04.d.md",
-      "reviewed_at": "2026-12-17T11:51:41.049429+00:00",
+      "sha256": "7135149f7cffa1a573466c6e4d8423ed73b62fd2332c575bf738a0d033f70df7",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__all-MiniLM-L6-v2__config.json.md",
+      "reviewed_at": "2026-12-17T12:11:48.744632+00:00",
       "usage": [
         {
-          "promptTokenCount": 4778,
-          "candidatesTokenCount": 405,
-          "totalTokenCount": 5183,
+          "promptTokenCount": 612,
+          "candidatesTokenCount": 309,
+          "totalTokenCount": 921,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 4778
+              "tokenCount": 612
             }
           ],
           "serviceTier": "standard"
@@ -4440,20 +4548,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/icu_provider-191b2329be7bca0e.d",
+      "path": "resources/models/Xenova/mobilebert-uncased-mnli/config.json",
       "status": "COMPLETE",
-      "sha256": "490f0c96c5eb5696056356bbfe723a64871944d5ac082a2854259e506282b1d2",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__icu_provider-191b2329be7bca0e.d.md",
-      "reviewed_at": "2026-12-17T11:51:41.251020+00:00",
+      "sha256": "93b1698798a8ff921b49c40d3afa7584342b94b06fde7851d342134eadaf61c7",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__mobilebert-uncased-mnli__config.json.md",
+      "reviewed_at": "2026-12-17T12:11:48.847600+00:00",
       "usage": [
         {
-          "promptTokenCount": 3407,
-          "candidatesTokenCount": 542,
-          "totalTokenCount": 3949,
+          "promptTokenCount": 793,
+          "candidatesTokenCount": 295,
+          "totalTokenCount": 1088,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 3407
+              "tokenCount": 793
             }
           ],
           "serviceTier": "standard"
@@ -4462,20 +4570,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/httparse-d41595844b303e05.d",
+      "path": "resources/models/Xenova/mobilebert-uncased-mnli/tokenizer_config.json",
       "status": "COMPLETE",
-      "sha256": "d96d974e3f82fd72b5bb0e9945b73d26c15cd7dcd4c99ccdab38de2f9951c8d7",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__httparse-d41595844b303e05.d.md",
-      "reviewed_at": "2026-12-17T11:51:41.303208+00:00",
+      "sha256": "cbba05b96360d6653cf739f5cd890b10a46cc7ea77a5301abb8273ca1859f3d8",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__mobilebert-uncased-mnli__tokenizer_config.json.md",
+      "reviewed_at": "2026-12-17T12:11:49.788590+00:00",
       "usage": [
         {
-          "promptTokenCount": 2372,
-          "candidatesTokenCount": 476,
-          "totalTokenCount": 2848,
+          "promptTokenCount": 501,
+          "candidatesTokenCount": 235,
+          "totalTokenCount": 736,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 2372
+              "tokenCount": 501
             }
           ],
           "serviceTier": "standard"
@@ -4484,20 +4592,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.d",
+      "path": "resources/models/Xenova/whisper-base/added_tokens.json",
       "status": "COMPLETE",
-      "sha256": "998d6604ac47aa071174d5bdbd70576ee3f7e60255b313076bb4f4f5b6ac2d13",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__natively_audio.d.md",
-      "reviewed_at": "2026-12-17T11:51:42.738009+00:00",
+      "sha256": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__added_tokens.json.md",
+      "reviewed_at": "2026-12-17T12:11:50.005530+00:00",
       "usage": [
         {
-          "promptTokenCount": 607,
-          "candidatesTokenCount": 558,
-          "totalTokenCount": 1165,
+          "promptTokenCount": 28344,
+          "candidatesTokenCount": 305,
+          "totalTokenCount": 28649,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 607
+              "tokenCount": 28344
             }
           ],
           "serviceTier": "standard"
@@ -4506,20 +4614,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http_body-db8ddde5304a3faf.d",
+      "path": "resources/models/Xenova/all-MiniLM-L6-v2/tokenizer_config.json",
       "status": "COMPLETE",
-      "sha256": "bed40a4062704f2154777be559c3a6ba1b3dc43a69a68f621d3f3b8f95e16d6d",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http_body-db8ddde5304a3faf.d.md",
-      "reviewed_at": "2026-12-17T11:51:46.172235+00:00",
+      "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__all-MiniLM-L6-v2__tokenizer_config.json.md",
+      "reviewed_at": "2026-12-17T12:11:50.275489+00:00",
       "usage": [
         {
-          "promptTokenCount": 1216,
-          "candidatesTokenCount": 289,
-          "totalTokenCount": 1505,
+          "promptTokenCount": 479,
+          "candidatesTokenCount": 409,
+          "totalTokenCount": 888,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 1216
+              "tokenCount": 479
             }
           ],
           "serviceTier": "standard"
@@ -4528,20 +4636,20 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http-6c888b2d0ef363d1.d",
+      "path": "resources/models/Xenova/whisper-base/special_tokens_map.json",
       "status": "COMPLETE",
-      "sha256": "033dface5adea3f996fb4ff66d1a4da1cec43a54fed5a3a6e0e36defc885b1eb",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http-6c888b2d0ef363d1.d.md",
-      "reviewed_at": "2026-12-17T11:52:11.306298+00:00",
+      "sha256": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__special_tokens_map.json.md",
+      "reviewed_at": "2026-12-17T12:13:20.698225+00:00",
       "usage": [
         {
-          "promptTokenCount": 4774,
-          "candidatesTokenCount": 245,
-          "totalTokenCount": 5019,
+          "promptTokenCount": 1318,
+          "candidatesTokenCount": 381,
+          "totalTokenCount": 1699,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 4774
+              "tokenCount": 1318
             }
           ],
           "serviceTier": "standard"
@@ -4550,20 +4658,30 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http_body_util-351f4200294c1dad.d",
+      "path": "resources/models/Xenova/all-MiniLM-L6-v2/tokenizer.json",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19h44m42.154341577s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio"
+    },
+    {
+      "path": "resources/models/Xenova/whisper-base/generation_config.json",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19h44m41.115669549s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio"
+    },
+    {
+      "path": "resources/models/Xenova/whisper-base/preprocessor_config.json",
       "status": "COMPLETE",
-      "sha256": "13ffe6d41f9e97bf6a7624dfb48a8732900a1e7af8e0dbd00db75e4b11e85117",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http_body_util-351f4200294c1dad.d.md",
-      "reviewed_at": "2026-12-17T11:52:11.837207+00:00",
+      "sha256": "a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__preprocessor_config.json.md",
+      "reviewed_at": "2026-12-17T12:15:21.382769+00:00",
       "usage": [
         {
-          "promptTokenCount": 4036,
-          "candidatesTokenCount": 383,
-          "totalTokenCount": 4419,
+          "promptTokenCount": 477,
+          "candidatesTokenCount": 426,
+          "totalTokenCount": 903,
           "promptTokensDetails": [
             {
               "modality": "TEXT",
-              "tokenCount": 4036
+              "tokenCount": 477
             }
           ],
           "serviceTier": "standard"
@@ -4572,255 +4690,14 @@
       "reason": ""
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/icu_provider-2bc988142c0a95ea.d",
-      "status": "COMPLETE",
-      "sha256": "3d259ddf8a2755d2c062d23618d59deae6e438d8eed273f4f446ac76ec942f2d",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__icu_provider-2bc988142c0a95ea.d.md",
-      "reviewed_at": "2026-12-17T11:52:13.451082+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 3404,
-          "candidatesTokenCount": 350,
-          "totalTokenCount": 3754,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 3404
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "resources/models/Xenova/whisper-base/tokenizer_config.json",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19h44m37.939846684s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"vio"
     },
     {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http_body-9fbc3893d5a8bfed.d",
-      "status": "COMPLETE",
-      "sha256": "0a1c7a19a4fc17f16b326e978bdee729eaa3538b98fde09f01e179331cd055c7",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http_body-9fbc3893d5a8bfed.d.md",
-      "reviewed_at": "2026-12-17T11:52:16.832771+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 1223,
-          "candidatesTokenCount": 262,
-          "totalTokenCount": 1485,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 1223
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.d",
-      "status": "COMPLETE",
-      "sha256": "0ea7f8bb72835a336cb1db5cba2fff7e0701e33887134a835929a9e5c4be05e3",
-      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__natively_audio.d.md",
-      "reviewed_at": "2026-12-17T11:55:17.026032+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 661,
-          "candidatesTokenCount": 394,
-          "totalTokenCount": 1055,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 661
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
-    },
-    {
-      "path": "resources/models/sherpa-multilingual-auto/base-tokens.txt",
-      "status": "COMPLETE",
-      "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126",
-      "evidence": "AUDIT/FILE_REVIEWS/resources__models__sherpa-multilingual-auto__base-tokens.txt.md",
-      "reviewed_at": "2026-12-17T11:57:59.801298+00:00",
-      "usage": [
-        {
-          "promptTokenCount": 49199,
-          "candidatesTokenCount": 272,
-          "totalTokenCount": 49471,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 49199
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48526,
-          "candidatesTokenCount": 273,
-          "totalTokenCount": 48799,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48526
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48861,
-          "candidatesTokenCount": 354,
-          "totalTokenCount": 49215,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48861
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48749,
-          "candidatesTokenCount": 261,
-          "totalTokenCount": 49010,
-          "cachedContentTokenCount": 44960,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48749
-            }
-          ],
-          "cacheTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 44960
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48719,
-          "candidatesTokenCount": 336,
-          "totalTokenCount": 49055,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48719
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48726,
-          "candidatesTokenCount": 228,
-          "totalTokenCount": 48954,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48726
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48516,
-          "candidatesTokenCount": 271,
-          "totalTokenCount": 48787,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48516
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48555,
-          "candidatesTokenCount": 390,
-          "totalTokenCount": 48945,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48555
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48517,
-          "candidatesTokenCount": 321,
-          "totalTokenCount": 48838,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48517
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48464,
-          "candidatesTokenCount": 366,
-          "totalTokenCount": 48830,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48464
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48403,
-          "candidatesTokenCount": 329,
-          "totalTokenCount": 48732,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48403
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48311,
-          "candidatesTokenCount": 533,
-          "totalTokenCount": 48844,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48311
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 48248,
-          "candidatesTokenCount": 279,
-          "totalTokenCount": 48527,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 48248
-            }
-          ],
-          "serviceTier": "standard"
-        },
-        {
-          "promptTokenCount": 29831,
-          "candidatesTokenCount": 301,
-          "totalTokenCount": 30132,
-          "promptTokensDetails": [
-            {
-              "modality": "TEXT",
-              "tokenCount": 29831
-            }
-          ],
-          "serviceTier": "standard"
-        }
-      ],
-      "reason": ""
+      "path": "resources/models/Xenova/mobilebert-uncased-mnli/tokenizer.json",
+      "status": "FAILED_RETRYABLE",
+      "reason": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19h43m8.591175974s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"viol"
     }
   ]
 }

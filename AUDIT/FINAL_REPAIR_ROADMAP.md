@@ -2,7 +2,7 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Current gate: BLOCKED
-- Blockers: 5004
+- Blockers: 4988
 
 ## Priority 0 — security-critical validation
 
@@ -22,7 +22,7 @@
 
 ## Priority 2 — twelve review-area assessments and sign-offs
 
-- [ ] audio_stt_models_native_binaries: 50/80 candidate files evidence-backed; obtain independent sign-off.
+- [ ] audio_stt_models_native_binaries: 54/80 candidate files evidence-backed; obtain independent sign-off.
 - [ ] authentication_licensing_entitlements: 2/9 candidate files evidence-backed; obtain independent sign-off.
 - [ ] build_test_packaging_release: 12/111 candidate files evidence-backed; obtain independent sign-off.
 - [ ] cross_file_architecture_call_graph: 248/398 candidate files evidence-backed; obtain independent sign-off.

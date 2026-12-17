@@ -1,12 +1,13 @@
 {
   "counts": {
-    "AI_REVIEWED": 426,
+    "AI_REVIEWED": 434,
     "AUDITED": 0,
     "FILE_REVIEW_COMPLETE": 178,
     "HUMAN_VERIFIED": 0,
     "INVALID_EVIDENCE": 0,
-    "PENDING_OR_BLOCKED": 2496,
-    "STATIC_REVIEWED": 1807
+    "PENDING_OR_BLOCKED": 2488,
+    "STATIC_REVIEWED": 1807,
+    "USER_ACCEPTED": 0
   },
   "files": [
     {
@@ -818,7 +819,7 @@
       "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__types.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__types.ts.completion.md",
       "path": "electron/audio/whisper/types.ts",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "7558a8f3659992fa5de153aaab3622184e0f2bcdbd42c06f888e724115d62f01",
@@ -858,7 +859,7 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker.ts.completion.md",
       "path": "electron/audio/whisper/whisperWorker.ts",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "709cfa8655fa2bc4f4bc2290537279258ef82eab6eae0e000388657b5633d11e",
@@ -20178,12 +20179,12 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__all-MiniLM-L6-v2__config.json.md",
       "path": "resources/models/Xenova/all-MiniLM-L6-v2/config.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "7135149f7cffa1a573466c6e4d8423ed73b62fd2332c575bf738a0d033f70df7",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -20210,20 +20211,20 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__all-MiniLM-L6-v2__tokenizer_config.json.md",
       "path": "resources/models/Xenova/all-MiniLM-L6-v2/tokenizer_config.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__mobilebert-uncased-mnli__config.json.md",
       "path": "resources/models/Xenova/mobilebert-uncased-mnli/config.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "93b1698798a8ff921b49c40d3afa7584342b94b06fde7851d342134eadaf61c7",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -20250,28 +20251,28 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__mobilebert-uncased-mnli__tokenizer_config.json.md",
       "path": "resources/models/Xenova/mobilebert-uncased-mnli/tokenizer_config.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "cbba05b96360d6653cf739f5cd890b10a46cc7ea77a5301abb8273ca1859f3d8",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__added_tokens.json.md",
       "path": "resources/models/Xenova/whisper-base/added_tokens.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__config.json.md",
       "path": "resources/models/Xenova/whisper-base/config.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "d1d347fdb422e6347c2f843a90d375aa67ea3f4b3e20d2c3075f9a9f6243685b",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -20298,20 +20299,20 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__preprocessor_config.json.md",
       "path": "resources/models/Xenova/whisper-base/preprocessor_config.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__Xenova__whisper-base__special_tokens_map.json.md",
       "path": "resources/models/Xenova/whisper-base/special_tokens_map.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -23386,10 +23387,11 @@
       "status": "PENDING"
     }
   ],
-  "generated_at_utc": "2026-12-17T12:02:07.700668+00:00",
+  "generated_at_utc": "2026-12-17T12:34:25.198729+00:00",
   "rules": [
     "AI_REVIEWED means a complete hash-bound automated semantic review exists.",
     "FILE_REVIEW_COMPLETE additionally requires structured dependencies and callers plus contiguous reviewed line coverage.",
+    "USER_ACCEPTED records user acceptance of the automated report only; it does not imply independent human verification.",
     "HUMAN_VERIFIED and AUDITED are never assigned automatically.",
     "AUDITED requires explicit human verification, validation and sign-off evidence.",
     "Static scans, metadata inspection and AI review alone do not constitute final audit sign-off."

@@ -471,10 +471,10 @@
       "confidence": "HIGH",
       "evidence": "electron/audio/whisper/whisperWorker.ts:133",
       "id": "WHISPER-WORKER-01",
-      "impact": "Using `new Function('return import(...)')()` bypasses static analysis and code bundlers. While intentional here to load ESM-only packages in a CommonJS compilation target, it is conceptually similar to `eval` and should be documented as an intentional bypass.",
+      "impact": "Bypasses static code bundler analysis to import ESM-only packages in CommonJS output targets.",
       "path": "electron/audio/whisper/whisperWorker.ts",
-      "recommendation": "Maintain comments explaining the build constraints necessitating this pattern; ensure input strings inside the dynamic import function are never derived from untrusted user messages.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker.ts.md",
+      "recommendation": "Document build constraints and ensure dynamic import strings are immutable literals.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker.ts.completion.md",
       "severity": "LOW",
       "title": "Use of new Function for Dynamic ESM Import"
     },
@@ -483,10 +483,10 @@
       "confidence": "MEDIUM",
       "evidence": "electron/audio/whisper/whisperWorker.ts:63",
       "id": "WHISPER-WORKER-02",
-      "impact": "Catching `e: any` and extracting `.message` may occasionally expose undefined values if non-Error objects are thrown.",
+      "impact": "Catching `e: any` may expose undefined values if non-Error objects are thrown.",
       "path": "electron/audio/whisper/whisperWorker.ts",
-      "recommendation": "Safely coerce caught exceptions to Error instances or provide a fallback string representation.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker.ts.md",
+      "recommendation": "Safely coerce caught exceptions to Error instances.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__whisperWorker.ts.completion.md",
       "severity": "LOW",
       "title": "Broad Exception Catch Blocks and Untyped Error Handling"
     },
@@ -1726,10 +1726,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 426,
-    "PENDING": 2496
+    "AI_REVIEWED": 434,
+    "PENDING": 2488
   },
-  "blocker_count": 5004,
+  "blocker_count": 4988,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1738,7 +1738,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 426,
+  "evidence_backed_ai_file_reviews": 434,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1749,8 +1749,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 424,
-  "generated_at_utc": "2026-12-17T12:03:51.158939+00:00",
+  "gemini_successful_reviews": 432,
+  "generated_at_utc": "2026-12-17T12:34:27.457531+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1774,7 +1774,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 424,
+  "parsed_ai_review_documents": 432,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1782,12 +1782,12 @@
     "per_area": {
       "audio_stt_models_native_binaries": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 50,
-        "ai_pending_file_count": 30,
+        "ai_evidence_backed_file_count": 54,
+        "ai_pending_file_count": 26,
         "candidate_files": 80,
-        "coverage_percent": 62.5,
-        "evidence_backed_files": 50,
-        "pending_files": 30,
+        "coverage_percent": 67.5,
+        "evidence_backed_files": 54,
+        "pending_files": 26,
         "ready_for_area_assessment": false,
         "signed_off": false
       },

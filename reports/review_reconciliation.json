@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 426,
-  "evidence_backed_file_reviews": 426,
-  "gemini_semantic_reviews": 424,
-  "generated_at_utc": "2026-12-17T12:02:07.421375+00:00",
+  "ai_file_reviews": 434,
+  "evidence_backed_file_reviews": 434,
+  "gemini_semantic_reviews": 432,
+  "generated_at_utc": "2026-12-17T12:34:24.954119+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -2560,12 +2560,60 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "resources/models/Xenova/all-MiniLM-L6-v2/config.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "resources/models/Xenova/all-MiniLM-L6-v2/tokenizer_config.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "resources/models/Xenova/mobilebert-uncased-mnli/config.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "resources/models/Xenova/mobilebert-uncased-mnli/tokenizer_config.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "resources/models/Xenova/whisper-base/added_tokens.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "resources/models/Xenova/whisper-base/config.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "resources/models/Xenova/whisper-base/preprocessor_config.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "resources/models/Xenova/whisper-base/special_tokens_map.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "src/components/WindowControls.tsx",
       "reason": "evidence and source identity verified",
       "valid": true
     }
   ],
-  "semantic_state_completed": 424,
+  "semantic_state_completed": 432,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }
