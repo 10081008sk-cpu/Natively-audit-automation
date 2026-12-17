@@ -2,7 +2,7 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Current gate: BLOCKED
-- Blockers: 5366
+- Blockers: 5342
 
 ## Priority 0 — security-critical validation
 
@@ -19,17 +19,17 @@
 
 ## Priority 2 — twelve review-area assessments and sign-offs
 
-- [ ] audio_stt_models_native_binaries: 43/80 candidate files evidence-backed; obtain independent sign-off.
+- [ ] audio_stt_models_native_binaries: 44/80 candidate files evidence-backed; obtain independent sign-off.
 - [ ] authentication_licensing_entitlements: 2/9 candidate files evidence-backed; obtain independent sign-off.
 - [ ] build_test_packaging_release: 6/111 candidate files evidence-backed; obtain independent sign-off.
-- [ ] cross_file_architecture_call_graph: 228/398 candidate files evidence-backed; obtain independent sign-off.
+- [ ] cross_file_architecture_call_graph: 229/398 candidate files evidence-backed; obtain independent sign-off.
 - [ ] dependencies_supply_chain: 0/21 candidate files evidence-backed; obtain independent sign-off.
-- [ ] electron_main_preload_browserwindow: 26/38 candidate files evidence-backed; obtain independent sign-off.
+- [ ] electron_main_preload_browserwindow: 27/38 candidate files evidence-backed; obtain independent sign-off.
 - [ ] filesystem_path_symlink_deletion: 101/159 candidate files evidence-backed; obtain independent sign-off.
 - [ ] ipc_authorization_validation: 18/20 candidate files evidence-backed; obtain independent sign-off.
 - [ ] network_provider_ssrf_tls_secrets: 67/94 candidate files evidence-backed; obtain independent sign-off.
 - [ ] privacy_data_retention_logging: 8/17 candidate files evidence-backed; obtain independent sign-off.
-- [ ] process_execution_command_injection: 17/33 candidate files evidence-backed; obtain independent sign-off.
+- [ ] process_execution_command_injection: 18/33 candidate files evidence-backed; obtain independent sign-off.
 - [ ] regression_validation: 67/166 candidate files evidence-backed; obtain independent sign-off.
 
 ## Priority 3 — validation and final report

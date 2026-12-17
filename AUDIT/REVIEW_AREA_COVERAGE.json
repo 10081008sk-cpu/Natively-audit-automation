@@ -3,8 +3,8 @@
     "audio_stt_models_native_binaries": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 43,
-      "ai_pending_file_count": 37,
+      "ai_evidence_backed_file_count": 44,
+      "ai_pending_file_count": 36,
       "candidate_file_count": 80,
       "candidate_files": [
         {
@@ -530,12 +530,12 @@
           "sha256": "93057717de259ec13ad96df097daa8e9b3fa8126ef18700bf57f5ef03fca3498"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/native-module__src__speaker__windows.rs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "native-module/src/speaker/windows.rs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "2c785125bce42672b63898bb19752f244fd3e82cc4dbd5f1ad74a1cd079e5de3"
         },
         {
@@ -728,14 +728,14 @@
           "sha256": "a710eafd385265116fcc95e7f16cb913a6b980438720ca0e18e2f57e91d466f3"
         }
       ],
-      "coverage_percent": 53.75,
+      "coverage_percent": 55.0,
       "description": "Audio capture, STT providers, local models, native modules, Rust and binary loading",
       "disposition_counts": {
-        "AI_REVIEWED": 43,
-        "PENDING": 37
+        "AI_REVIEWED": 44,
+        "PENDING": 36
       },
-      "evidence_backed_file_count": 43,
-      "pending_file_count": 37,
+      "evidence_backed_file_count": 44,
+      "pending_file_count": 36,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -1863,8 +1863,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 228,
-      "ai_pending_file_count": 170,
+      "ai_evidence_backed_file_count": 229,
+      "ai_pending_file_count": 169,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -4253,12 +4253,12 @@
           "sha256": "93057717de259ec13ad96df097daa8e9b3fa8126ef18700bf57f5ef03fca3498"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/native-module__src__speaker__windows.rs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "native-module/src/speaker/windows.rs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "2c785125bce42672b63898bb19752f244fd3e82cc4dbd5f1ad74a1cd079e5de3"
         },
         {
@@ -5450,14 +5450,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 57.29,
+      "coverage_percent": 57.54,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 228,
-        "PENDING": 170
+        "AI_REVIEWED": 229,
+        "PENDING": 169
       },
-      "evidence_backed_file_count": 228,
-      "pending_file_count": 170,
+      "evidence_backed_file_count": 229,
+      "pending_file_count": 169,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -5673,8 +5673,8 @@
     "electron_main_preload_browserwindow": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 26,
-      "ai_pending_file_count": 12,
+      "ai_evidence_backed_file_count": 27,
+      "ai_pending_file_count": 11,
       "candidate_file_count": 38,
       "candidate_files": [
         {
@@ -5984,12 +5984,12 @@
           "sha256": "c115c23694071ef9f0447bba68904b84204e6529d73536df2ff7d5d091ac1356"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__WindowHelper.ts.bak.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/WindowHelper.ts.bak",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "8bc512edc7253fc54a3b56ba3824f5fd9f2280308069ffc641c0db14bd9514a2"
         },
         {
@@ -6020,14 +6020,14 @@
           "sha256": "ee7a60f19908686610223b2667e97d6e1df61ffc06ca82c03d1e3c36b8253cc6"
         }
       ],
-      "coverage_percent": 68.42,
+      "coverage_percent": 71.05,
       "description": "Electron main/preload, BrowserWindow, webContents, navigation and isolation boundaries",
       "disposition_counts": {
-        "AI_REVIEWED": 26,
-        "PENDING": 12
+        "AI_REVIEWED": 27,
+        "PENDING": 11
       },
-      "evidence_backed_file_count": 26,
-      "pending_file_count": 12,
+      "evidence_backed_file_count": 27,
+      "pending_file_count": 11,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -8725,8 +8725,8 @@
     "process_execution_command_injection": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 17,
-      "ai_pending_file_count": 16,
+      "ai_evidence_backed_file_count": 18,
+      "ai_pending_file_count": 15,
       "candidate_file_count": 33,
       "candidate_files": [
         {
@@ -8919,12 +8919,12 @@
           "sha256": "6279eae5e28a367aa3d2b22c45610eef86d80334b72f85694fd1168ef28db2b6"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/native-module__src__speaker__windows.rs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "native-module/src/speaker/windows.rs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "2c785125bce42672b63898bb19752f244fd3e82cc4dbd5f1ad74a1cd079e5de3"
         },
         {
@@ -9027,14 +9027,14 @@
           "sha256": "03771be8674709df0877d231bf128d83a7974a19f397ba2502ee8c9d60200854"
         }
       ],
-      "coverage_percent": 51.52,
+      "coverage_percent": 54.55,
       "description": "Child-process execution, shell commands, argument construction and command injection",
       "disposition_counts": {
-        "AI_REVIEWED": 17,
-        "PENDING": 16
+        "AI_REVIEWED": 18,
+        "PENDING": 15
       },
-      "evidence_backed_file_count": 17,
-      "pending_file_count": 16,
+      "evidence_backed_file_count": 18,
+      "pending_file_count": 15,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10557,7 +10557,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 0,
-  "generated_at_utc": "2026-12-17T08:04:03.605907+00:00",
+  "generated_at_utc": "2026-12-17T08:15:16.461076+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",

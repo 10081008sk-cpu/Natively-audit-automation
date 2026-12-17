@@ -2,23 +2,23 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T08:04:04.976687+00:00
+- Generated (UTC): 2026-12-17T08:15:18.171556+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5366
+- Remaining gate blockers: 5342
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 243
-- Evidence-backed AI file reviews: 245
+- Gemini successful semantic reviews: 255
+- Evidence-backed AI file reviews: 257
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 243
-- AI-reported findings (unverified): 125
+- Parsed AI review documents: 255
+- AI-reported findings (unverified): 126
 - Static heuristic indicators (unverified): 4491
 
 ### Manifest inventory status
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 245
-- PENDING: 2677
+- AI_REVIEWED: 257
+- PENDING: 2665
 
 ## Binary and oversized-file inspection
 
@@ -56,17 +56,17 @@
 
 | Area | Candidate files | Evidence-backed | Pending | Coverage | Sign-off |
 |---|---:|---:|---:|---:|---|
-| audio_stt_models_native_binaries | 80 | 43 | 37 | 53.75% | PENDING | NOT SIGNED |
+| audio_stt_models_native_binaries | 80 | 44 | 36 | 55.0% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
 | build_test_packaging_release | 111 | 6 | 105 | 5.41% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 228 | 170 | 57.29% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 229 | 169 | 57.54% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
-| electron_main_preload_browserwindow | 38 | 26 | 12 | 68.42% | PENDING | NOT SIGNED |
+| electron_main_preload_browserwindow | 38 | 27 | 11 | 71.05% | PENDING | NOT SIGNED |
 | filesystem_path_symlink_deletion | 159 | 101 | 58 | 63.52% | PENDING | NOT SIGNED |
 | ipc_authorization_validation | 20 | 18 | 2 | 90.0% | PENDING | NOT SIGNED |
 | network_provider_ssrf_tls_secrets | 94 | 67 | 27 | 71.28% | PENDING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 9 | 47.06% | PENDING | NOT SIGNED |
-| process_execution_command_injection | 33 | 17 | 16 | 51.52% | PENDING | NOT SIGNED |
+| process_execution_command_injection | 33 | 18 | 15 | 54.55% | PENDING | NOT SIGNED |
 | regression_validation | 166 | 67 | 99 | 40.36% | PENDING | NOT SIGNED |
 
 ## AI-reported findings requiring validation
@@ -77,6 +77,7 @@
 - **HIGH** electron/utils/curlUtils.ts — Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths (electron/utils/curlUtils.ts:272).
 - **MEDIUM** electron/EnterpriseArchitecture.ts — Massive Code Duplication in IPC Handlers (wireIntegration) (electron/EnterpriseArchitecture.ts:245-560).
 - **MEDIUM** electron/ScreenshotHelper.ts — Potential Shell Injection Vector in Linux Screenshot Fallbacks via Unsanitized Shell Operators (electron/ScreenshotHelper.ts:499).
+- **MEDIUM** electron/WindowHelper.ts.bak — Duplicated Property and Configuration Blocks in Overlay BrowserWindow Constructor Options (electron/WindowHelper.ts.bak:261-344).
 - **MEDIUM** electron/audio/LocalWhisperSTT - backup2.ts — Command Injection Risk via Unescaped Process ID in Taskkill (electron/audio/LocalWhisperSTT - backup2.ts:80).
 - **MEDIUM** electron/audio/LocalWhisperSTT.ts — Unhandled SettingsManager Require Failure (electron/audio/LocalWhisperSTT.ts:133).
 - **MEDIUM** electron/audio/SherpaSTT.ts — Upstream VAD Buffer Incompatibility Risks Silent Failure (src/main/services/SherpaAutoService.ts:268).
@@ -170,7 +171,6 @@
 - **LOW** electron/services/SettingsManager.ts — Insecure File Permissions on Settings Storage (electron/services/SettingsManager.ts:180).
 - **LOW** electron/services/SettingsManager.ts — Broad Type Assignment on JSON Parse (electron/services/SettingsManager.ts:133).
 - **LOW** electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs — Source-Grep Test Masking Functional Behavior (electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs:1-39).
-- **LOW** electron/services/__tests__/E2EParityEvidence.test.mjs — Source-Grep Test Class Limitations (electron/services/__tests__/E2EParityEvidence.test.mjs:10).
 
 ## Final-gate blockers
 
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5316 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5292 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

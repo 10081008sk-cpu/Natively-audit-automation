@@ -6,15 +6,15 @@
 
 | Review area | Candidate files | Evidence-backed | AI reviewed | Pending | AI assessment | Sign-off |
 |---|---:|---:|---:|---:|---|---|
-| electron_main_preload_browserwindow | 38 | 26 | 26 | 12 | WAITING | NOT SIGNED |
+| electron_main_preload_browserwindow | 38 | 27 | 27 | 11 | WAITING | NOT SIGNED |
 | ipc_authorization_validation | 20 | 18 | 18 | 2 | WAITING | NOT SIGNED |
 | filesystem_path_symlink_deletion | 159 | 101 | 101 | 58 | WAITING | NOT SIGNED |
-| process_execution_command_injection | 33 | 17 | 17 | 16 | WAITING | NOT SIGNED |
+| process_execution_command_injection | 33 | 18 | 18 | 15 | WAITING | NOT SIGNED |
 | network_provider_ssrf_tls_secrets | 94 | 67 | 67 | 27 | WAITING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 2 | 7 | WAITING | NOT SIGNED |
-| audio_stt_models_native_binaries | 80 | 43 | 43 | 37 | WAITING | NOT SIGNED |
+| audio_stt_models_native_binaries | 80 | 44 | 44 | 36 | WAITING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 0 | 21 | WAITING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 228 | 228 | 170 | WAITING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 229 | 229 | 169 | WAITING | NOT SIGNED |
 | build_test_packaging_release | 111 | 6 | 6 | 105 | WAITING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 8 | 9 | WAITING | NOT SIGNED |
 | regression_validation | 166 | 67 | 67 | 99 | WAITING | NOT SIGNED |

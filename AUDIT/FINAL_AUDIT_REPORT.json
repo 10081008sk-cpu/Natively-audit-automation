@@ -1,11 +1,11 @@
 {
-  "ai_reported_finding_count": 125,
+  "ai_reported_finding_count": 126,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 3,
     "INFO": 3,
     "LOW": 99,
-    "MEDIUM": 19
+    "MEDIUM": 20
   },
   "ai_reported_findings": [
     {
@@ -1507,6 +1507,18 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.md",
       "severity": "LOW",
       "title": "Potentially Unsafe Any Type Usage in JSON and Variable Replacer"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": 0.99,
+      "evidence": "electron/WindowHelper.ts.bak:261-344",
+      "id": "WIN-01",
+      "impact": "Object literal properties (such as width, height, x, y, fullscreen, minWidth, minHeight, webPreferences, show, frame, transparent, backgroundColor, alwaysOnTop, focusable, resizable, movable, skipTaskbar, hasShadow) are repeatedly declared multiple times within the `overlaySettings` constructor object literal due to copy-paste artifacts. While JavaScript/TypeScript allows duplicate keys in object literals (taking the last declared value), this causes massive code clutter, maintenance hazards, and potential confusion regarding actual applied bounds.",
+      "path": "electron/WindowHelper.ts.bak",
+      "recommendation": "Clean up the `overlaySettings` object literal to remove all duplicated property blocks, ensuring a single, concise configuration block is passed to `new BrowserWindow(...)`.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__WindowHelper.ts.bak.md",
+      "severity": "MEDIUM",
+      "title": "Duplicated Property and Configuration Blocks in Overlay BrowserWindow Constructor Options"
     }
   ],
   "architecture_evidence": {
@@ -1520,10 +1532,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 245,
-    "PENDING": 2677
+    "AI_REVIEWED": 257,
+    "PENDING": 2665
   },
-  "blocker_count": 5366,
+  "blocker_count": 5342,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1532,7 +1544,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 245,
+  "evidence_backed_ai_file_reviews": 257,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1543,8 +1555,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 243,
-  "generated_at_utc": "2026-12-17T08:04:04.976687+00:00",
+  "gemini_successful_reviews": 255,
+  "generated_at_utc": "2026-12-17T08:15:18.171556+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1568,7 +1580,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 243,
+  "parsed_ai_review_documents": 255,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1576,12 +1588,12 @@
     "per_area": {
       "audio_stt_models_native_binaries": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 43,
-        "ai_pending_file_count": 37,
+        "ai_evidence_backed_file_count": 44,
+        "ai_pending_file_count": 36,
         "candidate_files": 80,
-        "coverage_percent": 53.75,
-        "evidence_backed_files": 43,
-        "pending_files": 37,
+        "coverage_percent": 55.0,
+        "evidence_backed_files": 44,
+        "pending_files": 36,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1609,12 +1621,12 @@
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 228,
-        "ai_pending_file_count": 170,
+        "ai_evidence_backed_file_count": 229,
+        "ai_pending_file_count": 169,
         "candidate_files": 398,
-        "coverage_percent": 57.29,
-        "evidence_backed_files": 228,
-        "pending_files": 170,
+        "coverage_percent": 57.54,
+        "evidence_backed_files": 229,
+        "pending_files": 169,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1631,12 +1643,12 @@
       },
       "electron_main_preload_browserwindow": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 26,
-        "ai_pending_file_count": 12,
+        "ai_evidence_backed_file_count": 27,
+        "ai_pending_file_count": 11,
         "candidate_files": 38,
-        "coverage_percent": 68.42,
-        "evidence_backed_files": 26,
-        "pending_files": 12,
+        "coverage_percent": 71.05,
+        "evidence_backed_files": 27,
+        "pending_files": 11,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1686,12 +1698,12 @@
       },
       "process_execution_command_injection": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 17,
-        "ai_pending_file_count": 16,
+        "ai_evidence_backed_file_count": 18,
+        "ai_pending_file_count": 15,
         "candidate_files": 33,
-        "coverage_percent": 51.52,
-        "evidence_backed_files": 17,
-        "pending_files": 16,
+        "coverage_percent": 54.55,
+        "evidence_backed_files": 18,
+        "pending_files": 15,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
