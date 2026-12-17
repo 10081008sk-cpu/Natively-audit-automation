@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 228,
-  "evidence_backed_file_reviews": 228,
-  "gemini_semantic_reviews": 226,
-  "generated_at_utc": "2026-12-17T05:18:34.006969+00:00",
+  "ai_file_reviews": 229,
+  "evidence_backed_file_reviews": 229,
+  "gemini_semantic_reviews": 227,
+  "generated_at_utc": "2026-12-17T05:38:51.234887+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1375,9 +1375,15 @@
       "path": "electron/utils/__tests__/validateImagePath.test.mjs",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/windows-interface-eee02392a1aa05d5/lib-windows_interface",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 226,
+  "semantic_state_completed": 227,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

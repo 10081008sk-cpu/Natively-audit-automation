@@ -6,18 +6,18 @@
 - Total inventory paths: 2922
 - Hash-verified inventory coverage: 2922 / 2922
 - Last full inventory pass completed (UTC): 2026-12-17T05:11:30.545736+00:00
-- Current inventory pass type: COMPLETE
-- Current pass cursor: 2922 / 2922 (100.0%)
+- Current inventory pass type: REVALIDATION
+- Current pass cursor: 400 / 2922 (13.7%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 2800–2922
-- Last run (UTC): 2026-12-17T05:11:30.545736+00:00
-- Current inventory pass complete: True
+- Last batch: 0–400
+- Last run (UTC): 2026-12-17T05:31:47.791837+00:00
+- Current inventory pass complete: False
 - Heuristic indicators: 0
-- Evidence-backed file dispositions: 228
-- AI-reviewed files: 228
+- Evidence-backed file dispositions: 229
+- AI-reviewed files: 229
 - Human-reviewed files: 0
 - Format-reviewed files: 0
 
@@ -77,7 +77,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-17T05:11:31.277556+00:00
+- Last run (UTC): 2026-12-17T05:31:48.279218+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -91,7 +91,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 0
-- Last run (UTC): 2026-12-17T05:11:31.456241+00:00
+- Last run (UTC): 2026-12-17T05:31:48.412682+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
 
 
@@ -111,14 +111,14 @@ A completed inventory cycle does not mean the full source-code audit is complete
 
 ## Reconciled file-review counts
 
-- Evidence-backed file reviews: 228
-- AI-reviewed files with valid evidence: 228
-- Gemini semantic reviews: 226
+- Evidence-backed file reviews: 229
+- AI-reviewed files with valid evidence: 229
+- Gemini semantic reviews: 227
 - Preserved historical non-Gemini AI reviews: 2
 - Invalid evidence records: 0
-- Semantic checkpoint completed count: 226
+- Semantic checkpoint completed count: 227
 - Gemini review completion is not human sign-off, runtime validation, or full audit-area certification.
-- Reconciliation timestamp (UTC): 2026-12-17T05:18:34.006969+00:00
+- Reconciliation timestamp (UTC): 2026-12-17T05:38:51.234887+00:00
 
 ## Review-area evidence coverage
 
