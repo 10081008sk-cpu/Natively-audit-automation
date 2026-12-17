@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 315,
-  "evidence_backed_file_reviews": 315,
-  "gemini_semantic_reviews": 313,
-  "generated_at_utc": "2026-12-17T09:02:19.062461+00:00",
+  "ai_file_reviews": 327,
+  "evidence_backed_file_reviews": 327,
+  "gemini_semantic_reviews": 325,
+  "generated_at_utc": "2026-12-17T09:11:31.180620+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1897,9 +1897,81 @@
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-sys-89a31d36ff3944c0/lib-windows_sys.json",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-sys-9e9bb5f7a949d590/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-sys-9e9bb5f7a949d590/lib-windows_sys",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-sys-9e9bb5f7a949d590/lib-windows_sys.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-targets-3d6fc8c48b4d914b/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-targets-3d6fc8c48b4d914b/lib-windows_targets",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-targets-3d6fc8c48b4d914b/lib-windows_targets.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-targets-9fd172774a5e9b4b/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-targets-9fd172774a5e9b4b/lib-windows_targets",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-targets-9fd172774a5e9b4b/lib-windows_targets.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-targets-a90ac5022e3fb176/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-targets-a90ac5022e3fb176/lib-windows_targets",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/windows-targets-a90ac5022e3fb176/lib-windows_targets.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 313,
+  "semantic_state_completed": 325,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }
