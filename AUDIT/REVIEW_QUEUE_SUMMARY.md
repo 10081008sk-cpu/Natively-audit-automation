@@ -2,15 +2,15 @@
 
 - Source baseline: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Manifest records queued: 2922
-- Evidence-backed completed dispositions: 327
-- Pending eligible semantic reviews: 1472
+- Evidence-backed completed dispositions: 339
+- Pending eligible semantic reviews: 1460
 - Routed to format-aware/deep-format review: 1115
 - Requiring manual disposition: 0
-- Total non-DONE dispositions: 2595
+- Total non-DONE dispositions: 2583
 
 ## Priority counts
 
-- P0: 45
+- P0: 33
 - P1: 98
 - P2: 20
 - P3: 1317

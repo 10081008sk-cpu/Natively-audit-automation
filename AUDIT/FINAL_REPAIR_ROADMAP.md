@@ -2,7 +2,7 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Current gate: BLOCKED
-- Blockers: 5202
+- Blockers: 5178
 
 ## Priority 0 — security-critical validation
 
