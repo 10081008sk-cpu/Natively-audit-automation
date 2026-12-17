@@ -4,8 +4,12 @@ from __future__ import annotations
 import csv, hashlib, json, os, re, time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-import ai_semantic_review as ai
-from reconcile_file_completion import ranges_cover_file
+try:
+    from . import ai_semantic_review as ai
+    from .reconcile_file_completion import ranges_cover_file
+except ImportError:  # direct script execution from the workflow
+    import ai_semantic_review as ai
+    from reconcile_file_completion import ranges_cover_file
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ai.SOURCE
