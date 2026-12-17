@@ -2,13 +2,14 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Current gate: BLOCKED
-- Blockers: 5394
+- Blockers: 5390
 
 ## Priority 0 — security-critical validation
 
 - [ ] Validate electron/live-interview/CodeExecutor.ts electron/live-interview/CodeExecutor.ts:161: Remote Code Execution via Insecure Local Python Fallback Sandbox. Avoid using `child_process.execSync` with direct string interpolation for executing user code. If local execution is required, write the source code to a temporary file and spawn the interpreter with arguments, or restrict execution entirely to sandboxed remote engines.
 - [ ] Validate electron/live-interview/CodeExecutor.ts electron/live-interview/CodeExecutor.ts:145: Insecure Sandbox Escape via Node.js vm Module. Do not execute untrusted user code in a local Node.js `vm` sandbox. Use isolated containerized runtimes (like Judge0 or Docker-based executors) for safe execution.
 - [ ] Validate electron/live-interview/index.ts electron/live-interview/CodeExecutor.ts:221: Arbitrary Code Execution via Node.js vm Sandbox Fallback. Avoid using Node.js 'vm' module for executing untrusted user code. Use isolated worker threads with restricted privileges, proper sandboxing, or strictly rely on external sandboxed execution engines like Judge0.
+- [ ] Validate electron/utils/curlUtils.ts electron/utils/curlUtils.ts:272: Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths. Remove brittle root-level denylists (/Users/, /etc/, etc.) or ensure that allowed roots (userDataPath) are strictly evaluated before any general system path denylist is applied.
 
 ## Priority 1 — complete file-level evidence
 
@@ -20,15 +21,15 @@
 
 - [ ] audio_stt_models_native_binaries: 43/80 candidate files evidence-backed; obtain independent sign-off.
 - [ ] authentication_licensing_entitlements: 2/9 candidate files evidence-backed; obtain independent sign-off.
-- [ ] build_test_packaging_release: 5/111 candidate files evidence-backed; obtain independent sign-off.
-- [ ] cross_file_architecture_call_graph: 227/398 candidate files evidence-backed; obtain independent sign-off.
+- [ ] build_test_packaging_release: 6/111 candidate files evidence-backed; obtain independent sign-off.
+- [ ] cross_file_architecture_call_graph: 228/398 candidate files evidence-backed; obtain independent sign-off.
 - [ ] dependencies_supply_chain: 0/21 candidate files evidence-backed; obtain independent sign-off.
 - [ ] electron_main_preload_browserwindow: 26/38 candidate files evidence-backed; obtain independent sign-off.
-- [ ] filesystem_path_symlink_deletion: 100/159 candidate files evidence-backed; obtain independent sign-off.
+- [ ] filesystem_path_symlink_deletion: 101/159 candidate files evidence-backed; obtain independent sign-off.
 - [ ] ipc_authorization_validation: 18/20 candidate files evidence-backed; obtain independent sign-off.
-- [ ] network_provider_ssrf_tls_secrets: 66/94 candidate files evidence-backed; obtain independent sign-off.
+- [ ] network_provider_ssrf_tls_secrets: 67/94 candidate files evidence-backed; obtain independent sign-off.
 - [ ] privacy_data_retention_logging: 8/17 candidate files evidence-backed; obtain independent sign-off.
-- [ ] process_execution_command_injection: 16/33 candidate files evidence-backed; obtain independent sign-off.
+- [ ] process_execution_command_injection: 17/33 candidate files evidence-backed; obtain independent sign-off.
 - [ ] regression_validation: 67/166 candidate files evidence-backed; obtain independent sign-off.
 
 ## Priority 3 — validation and final report

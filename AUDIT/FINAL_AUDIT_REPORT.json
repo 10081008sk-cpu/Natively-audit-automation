@@ -1,11 +1,11 @@
 {
-  "ai_reported_finding_count": 122,
+  "ai_reported_finding_count": 125,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
-    "HIGH": 2,
+    "HIGH": 3,
     "INFO": 3,
-    "LOW": 98,
-    "MEDIUM": 18
+    "LOW": 99,
+    "MEDIUM": 19
   },
   "ai_reported_findings": [
     {
@@ -1471,6 +1471,42 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/electron__test__erp-mode-stress.ts.md",
       "severity": "LOW",
       "title": "Use of CommonJS require() in TypeScript Test File"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/utils/curlUtils.ts:272",
+      "id": "CURL-01",
+      "impact": "On macOS, user directories typically start with /Users/. The path normalization and denylist checks for /etc/, /home/, /Users/, /var/, /tmp/ occur before checking allowed root prefixes, causing legitimate paths inside the application's userData directory to be incorrectly rejected.",
+      "path": "electron/utils/curlUtils.ts",
+      "recommendation": "Remove brittle root-level denylists (/Users/, /etc/, etc.) or ensure that allowed roots (userDataPath) are strictly evaluated before any general system path denylist is applied.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.md",
+      "severity": "HIGH",
+      "title": "Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "MEDIUM",
+      "evidence": "electron/utils/curlUtils.ts:290",
+      "id": "CURL-02",
+      "impact": "Falling back to substring checks on original paths if realpath resolution or strict prefix checking fails can allow attackers to craft directory paths containing allowed substrings to bypass validation.",
+      "path": "electron/utils/curlUtils.ts",
+      "recommendation": "Eliminate fallback heuristics that rely on unverified string inclusions; enforce a strict absolute resolved prefix check against canonicalized allowed roots.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.md",
+      "severity": "MEDIUM",
+      "title": "Incomplete Path Fallback Logic Relies on Substring Matches"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/utils/curlUtils.ts:7",
+      "id": "CURL-03",
+      "impact": "Extensive use of the 'any' type in deepVariableReplacer and message injection structures reduces type safety and can propagate untrusted structures into downstream execution paths.",
+      "path": "electron/utils/curlUtils.ts",
+      "recommendation": "Use more precise TypeScript interfaces or unknown types with type guards instead of 'any'.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.md",
+      "severity": "LOW",
+      "title": "Potentially Unsafe Any Type Usage in JSON and Variable Replacer"
     }
   ],
   "architecture_evidence": {
@@ -1484,10 +1520,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 231,
-    "PENDING": 2691
+    "AI_REVIEWED": 233,
+    "PENDING": 2689
   },
-  "blocker_count": 5394,
+  "blocker_count": 5390,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1496,7 +1532,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 231,
+  "evidence_backed_ai_file_reviews": 233,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1507,8 +1543,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 229,
-  "generated_at_utc": "2026-12-17T07:18:36.191081+00:00",
+  "gemini_successful_reviews": 231,
+  "generated_at_utc": "2026-12-17T07:39:20.396037+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1532,7 +1568,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 229,
+  "parsed_ai_review_documents": 231,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1562,23 +1598,23 @@
       },
       "build_test_packaging_release": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 5,
-        "ai_pending_file_count": 106,
+        "ai_evidence_backed_file_count": 6,
+        "ai_pending_file_count": 105,
         "candidate_files": 111,
-        "coverage_percent": 4.5,
-        "evidence_backed_files": 5,
-        "pending_files": 106,
+        "coverage_percent": 5.41,
+        "evidence_backed_files": 6,
+        "pending_files": 105,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 227,
-        "ai_pending_file_count": 171,
+        "ai_evidence_backed_file_count": 228,
+        "ai_pending_file_count": 170,
         "candidate_files": 398,
-        "coverage_percent": 57.04,
-        "evidence_backed_files": 227,
-        "pending_files": 171,
+        "coverage_percent": 57.29,
+        "evidence_backed_files": 228,
+        "pending_files": 170,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1606,12 +1642,12 @@
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 100,
-        "ai_pending_file_count": 59,
+        "ai_evidence_backed_file_count": 101,
+        "ai_pending_file_count": 58,
         "candidate_files": 159,
-        "coverage_percent": 62.89,
-        "evidence_backed_files": 100,
-        "pending_files": 59,
+        "coverage_percent": 63.52,
+        "evidence_backed_files": 101,
+        "pending_files": 58,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1628,12 +1664,12 @@
       },
       "network_provider_ssrf_tls_secrets": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 66,
-        "ai_pending_file_count": 28,
+        "ai_evidence_backed_file_count": 67,
+        "ai_pending_file_count": 27,
         "candidate_files": 94,
-        "coverage_percent": 70.21,
-        "evidence_backed_files": 66,
-        "pending_files": 28,
+        "coverage_percent": 71.28,
+        "evidence_backed_files": 67,
+        "pending_files": 27,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1650,12 +1686,12 @@
       },
       "process_execution_command_injection": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 16,
-        "ai_pending_file_count": 17,
+        "ai_evidence_backed_file_count": 17,
+        "ai_pending_file_count": 16,
         "candidate_files": 33,
-        "coverage_percent": 48.48,
-        "evidence_backed_files": 16,
-        "pending_files": 17,
+        "coverage_percent": 51.52,
+        "evidence_backed_files": 17,
+        "pending_files": 16,
         "ready_for_area_assessment": false,
         "signed_off": false
       },

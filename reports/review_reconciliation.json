@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 231,
-  "evidence_backed_file_reviews": 231,
-  "gemini_semantic_reviews": 229,
-  "generated_at_utc": "2026-12-17T07:18:34.515952+00:00",
+  "ai_file_reviews": 233,
+  "evidence_backed_file_reviews": 233,
+  "gemini_semantic_reviews": 231,
+  "generated_at_utc": "2026-12-17T07:39:18.144801+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1372,7 +1372,19 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/tsconfig.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/utils/__tests__/validateImagePath.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/utils/curlUtils.ts",
       "reason": "evidence and source identity verified",
       "valid": true
     },
@@ -1395,7 +1407,7 @@
       "valid": true
     }
   ],
-  "semantic_state_completed": 229,
+  "semantic_state_completed": 231,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

@@ -2,23 +2,23 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T07:18:36.191081+00:00
+- Generated (UTC): 2026-12-17T07:39:20.396037+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5394
+- Remaining gate blockers: 5390
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 229
-- Evidence-backed AI file reviews: 231
+- Gemini successful semantic reviews: 231
+- Evidence-backed AI file reviews: 233
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 229
-- AI-reported findings (unverified): 122
+- Parsed AI review documents: 231
+- AI-reported findings (unverified): 125
 - Static heuristic indicators (unverified): 4491
 
 ### Manifest inventory status
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 231
-- PENDING: 2691
+- AI_REVIEWED: 233
+- PENDING: 2689
 
 ## Binary and oversized-file inspection
 
@@ -58,15 +58,15 @@
 |---|---:|---:|---:|---:|---|
 | audio_stt_models_native_binaries | 80 | 43 | 37 | 53.75% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
-| build_test_packaging_release | 111 | 5 | 106 | 4.5% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 227 | 171 | 57.04% | PENDING | NOT SIGNED |
+| build_test_packaging_release | 111 | 6 | 105 | 5.41% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 228 | 170 | 57.29% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
 | electron_main_preload_browserwindow | 38 | 26 | 12 | 68.42% | PENDING | NOT SIGNED |
-| filesystem_path_symlink_deletion | 159 | 100 | 59 | 62.89% | PENDING | NOT SIGNED |
+| filesystem_path_symlink_deletion | 159 | 101 | 58 | 63.52% | PENDING | NOT SIGNED |
 | ipc_authorization_validation | 20 | 18 | 2 | 90.0% | PENDING | NOT SIGNED |
-| network_provider_ssrf_tls_secrets | 94 | 66 | 28 | 70.21% | PENDING | NOT SIGNED |
+| network_provider_ssrf_tls_secrets | 94 | 67 | 27 | 71.28% | PENDING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 9 | 47.06% | PENDING | NOT SIGNED |
-| process_execution_command_injection | 33 | 16 | 17 | 48.48% | PENDING | NOT SIGNED |
+| process_execution_command_injection | 33 | 17 | 16 | 51.52% | PENDING | NOT SIGNED |
 | regression_validation | 166 | 67 | 99 | 40.36% | PENDING | NOT SIGNED |
 
 ## AI-reported findings requiring validation
@@ -74,6 +74,7 @@
 - **CRITICAL** electron/live-interview/CodeExecutor.ts — Remote Code Execution via Insecure Local Python Fallback Sandbox (electron/live-interview/CodeExecutor.ts:161).
 - **HIGH** electron/live-interview/CodeExecutor.ts — Insecure Sandbox Escape via Node.js vm Module (electron/live-interview/CodeExecutor.ts:145).
 - **HIGH** electron/live-interview/index.ts — Arbitrary Code Execution via Node.js vm Sandbox Fallback (electron/live-interview/CodeExecutor.ts:221).
+- **HIGH** electron/utils/curlUtils.ts — Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths (electron/utils/curlUtils.ts:272).
 - **MEDIUM** electron/EnterpriseArchitecture.ts — Massive Code Duplication in IPC Handlers (wireIntegration) (electron/EnterpriseArchitecture.ts:245-560).
 - **MEDIUM** electron/ScreenshotHelper.ts — Potential Shell Injection Vector in Linux Screenshot Fallbacks via Unsanitized Shell Operators (electron/ScreenshotHelper.ts:499).
 - **MEDIUM** electron/audio/LocalWhisperSTT - backup2.ts — Command Injection Risk via Unescaped Process ID in Taskkill (electron/audio/LocalWhisperSTT - backup2.ts:80).
@@ -92,6 +93,7 @@
 - **MEDIUM** electron/preload/index.ts — Exposure of sensitive `process.env` properties via `contextBridge` (electron/preload/index.ts:348).
 - **MEDIUM** electron/rag/OllamaBootstrap.ts — Unsanitized Base URL Configuration (electron/rag/OllamaBootstrap.ts:10).
 - **MEDIUM** electron/services/__tests__/LiveInterview.test.mjs — Code Executor VM and Child Process Fallback Execution Risk (electron/live-interview/CodeExecutor.ts:182).
+- **MEDIUM** electron/utils/curlUtils.ts — Incomplete Path Fallback Logic Relies on Substring Matches (electron/utils/curlUtils.ts:290).
 - **LOW** electron/DonationManager.ts — Hardcoded Encryption Key in electron-store (electron/DonationManager.ts:24).
 - **LOW** electron/EnterpriseArchitecture.ts — Loose Type Definitions ('any') (electron/EnterpriseArchitecture.ts:33-50).
 - **LOW** electron/IntentClassifier.ts — Unhandled Promise Rejection or Missing Error Boundary in Async Initialization (electron/IntentClassifier.ts:72).
@@ -169,8 +171,6 @@
 - **LOW** electron/services/SettingsManager.ts — Broad Type Assignment on JSON Parse (electron/services/SettingsManager.ts:133).
 - **LOW** electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs — Source-Grep Test Masking Functional Behavior (electron/services/__tests__/DynamicActionPromptInstructionWiring.test.mjs:1-39).
 - **LOW** electron/services/__tests__/E2EParityEvidence.test.mjs — Source-Grep Test Class Limitations (electron/services/__tests__/E2EParityEvidence.test.mjs:10).
-- **LOW** electron/services/__tests__/ImagePathValidation.test.mjs — Tests are static source-grep checks rather than behavioural runtime executions (electron/services/__tests__/ImagePathValidation.test.mjs:29).
-- **LOW** electron/services/__tests__/LiveInterview.test.mjs — Use of Synchronous File System Operations in Source-Level Tests (electron/services/__tests__/LiveInterview.test.mjs:424).
 
 ## Final-gate blockers
 
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5344 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5340 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 
