@@ -2,7 +2,7 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Current gate: BLOCKED
-- Blockers: 5094
+- Blockers: 5074
 
 ## Priority 0 — security-critical validation
 
@@ -12,7 +12,7 @@
 - [ ] Validate electron/live-interview/CodeExecutor.ts electron/live-interview/CodeExecutor.ts:161: Remote Code Execution via Insecure Local Python Fallback Sandbox. Avoid using `child_process.execSync` with direct string interpolation for executing user code. If local execution is required, write the source code to a temporary file and spawn the interpreter with arguments, or restrict execution entirely to sandboxed remote engines.
 - [ ] Validate electron/live-interview/CodeExecutor.ts electron/live-interview/CodeExecutor.ts:145: Insecure Sandbox Escape via Node.js vm Module. Do not execute untrusted user code in a local Node.js `vm` sandbox. Use isolated containerized runtimes (like Judge0 or Docker-based executors) for safe execution.
 - [ ] Validate electron/live-interview/index.ts electron/live-interview/CodeExecutor.ts:221: Arbitrary Code Execution via Node.js vm Sandbox Fallback. Avoid using Node.js 'vm' module for executing untrusted user code. Use isolated worker threads with restricted privileges, proper sandboxing, or strictly rely on external sandboxed execution engines like Judge0.
-- [ ] Validate electron/utils/curlUtils.ts electron/utils/curlUtils.ts:272: Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths. Remove brittle root-level denylists (/Users/, /etc/, etc.) or ensure that allowed roots (userDataPath) are strictly evaluated before any general system path denylist is applied.
+- [ ] Validate electron/utils/curlUtils.ts electron/utils/curlUtils.ts:318: Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths. Remove brittle root-level denylists or ensure that allowed roots are strictly evaluated before any general system path denylist is applied.
 
 ## Priority 1 — complete file-level evidence
 
@@ -25,7 +25,7 @@
 - [ ] audio_stt_models_native_binaries: 49/80 candidate files evidence-backed; obtain independent sign-off.
 - [ ] authentication_licensing_entitlements: 2/9 candidate files evidence-backed; obtain independent sign-off.
 - [ ] build_test_packaging_release: 12/111 candidate files evidence-backed; obtain independent sign-off.
-- [ ] cross_file_architecture_call_graph: 247/398 candidate files evidence-backed; obtain independent sign-off.
+- [ ] cross_file_architecture_call_graph: 248/398 candidate files evidence-backed; obtain independent sign-off.
 - [ ] dependencies_supply_chain: 0/21 candidate files evidence-backed; obtain independent sign-off.
 - [ ] electron_main_preload_browserwindow: 32/38 candidate files evidence-backed; obtain independent sign-off.
 - [ ] filesystem_path_symlink_deletion: 118/159 candidate files evidence-backed; obtain independent sign-off.

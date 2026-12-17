@@ -2,22 +2,22 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T10:17:03.545091+00:00
+- Generated (UTC): 2026-12-17T10:54:34.556571+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5094
+- Remaining gate blockers: 5074
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 379
-- Evidence-backed AI file reviews: 381
+- Gemini successful semantic reviews: 389
+- Evidence-backed AI file reviews: 391
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 379
+- Parsed AI review documents: 389
 - AI-reported findings (unverified): 141
 - Static heuristic indicators (unverified): 4491
 
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 381
-- PENDING: 2541
+- AI_REVIEWED: 391
+- PENDING: 2531
 
 ## Binary and oversized-file inspection
 
@@ -59,7 +59,7 @@
 | audio_stt_models_native_binaries | 80 | 49 | 31 | 61.25% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
 | build_test_packaging_release | 111 | 12 | 99 | 10.81% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 247 | 151 | 62.06% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 248 | 150 | 62.31% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
 | electron_main_preload_browserwindow | 38 | 32 | 6 | 84.21% | PENDING | NOT SIGNED |
 | filesystem_path_symlink_deletion | 159 | 118 | 41 | 74.21% | PENDING | NOT SIGNED |
@@ -77,7 +77,7 @@
 - **HIGH** docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md — Dynamic Action 'Answer from screen' Missing Image Path Binding (docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md:104).
 - **HIGH** electron/live-interview/CodeExecutor.ts — Insecure Sandbox Escape via Node.js vm Module (electron/live-interview/CodeExecutor.ts:145).
 - **HIGH** electron/live-interview/index.ts — Arbitrary Code Execution via Node.js vm Sandbox Fallback (electron/live-interview/CodeExecutor.ts:221).
-- **HIGH** electron/utils/curlUtils.ts — Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths (electron/utils/curlUtils.ts:272).
+- **HIGH** electron/utils/curlUtils.ts — Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths (electron/utils/curlUtils.ts:318).
 - **MEDIUM** docs/sherpa-stt-reconnect-investigation-report.txt — Swallowed Service Errors Masking STT Failures (electron/audio/SherpaSTT.ts:60).
 - **MEDIUM** electron/EnterpriseArchitecture.ts — Massive Code Duplication in IPC Handlers (wireIntegration) (electron/EnterpriseArchitecture.ts:245-560).
 - **MEDIUM** electron/ScreenshotHelper.ts — Potential Shell Injection Vector in Linux Screenshot Fallbacks via Unsanitized Shell Operators (electron/ScreenshotHelper.ts:499).
@@ -98,7 +98,7 @@
 - **MEDIUM** electron/preload/index.ts — Exposure of sensitive `process.env` properties via `contextBridge` (electron/preload/index.ts:348).
 - **MEDIUM** electron/rag/OllamaBootstrap.ts — Unsanitized Base URL Configuration (electron/rag/OllamaBootstrap.ts:10).
 - **MEDIUM** electron/services/__tests__/LiveInterview.test.mjs — Code Executor VM and Child Process Fallback Execution Risk (electron/live-interview/CodeExecutor.ts:182).
-- **MEDIUM** electron/utils/curlUtils.ts — Incomplete Path Fallback Logic Relies on Substring Matches (electron/utils/curlUtils.ts:290).
+- **MEDIUM** electron/utils/curlUtils.ts — Incomplete Path Fallback Logic Relies on Substring Matches (electron/utils/curlUtils.ts:303).
 - **LOW** docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md — Potential Security Gap in Custom cURL Multimodal Mode (docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md:92).
 - **LOW** electron/DonationManager.ts — Hardcoded Encryption Key in electron-store (electron/DonationManager.ts:24).
 - **LOW** electron/EnterpriseArchitecture.ts — Loose Type Definitions ('any') (electron/EnterpriseArchitecture.ts:33-50).
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5044 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5024 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

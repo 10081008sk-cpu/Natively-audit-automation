@@ -66,7 +66,7 @@
       "impact": "Calling vad.front() with default enableExternalBuffer=true throws an exception, breaking out of the draining loop before vad.pop() is called, permanently stalling the VAD queue and blocking all speech recognition transcripts.",
       "path": "docs/sherpa-stt-reconnect-investigation-report.txt",
       "recommendation": "Modify drainSegments() to call vad.front(false) and ensure vad.pop() is called in a finally block so the queue advances even when read errors occur.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.completion.md",
       "severity": "HIGH",
       "title": "VAD Queue Drain Failure Due to External Buffer Error"
     },
@@ -78,7 +78,7 @@
       "impact": "SherpaAutoService catches internal errors and returns empty strings instead of bubbling up typed failures, preventing SherpaSTT from emitting proper error events and leaving the UI stuck in a reconnecting state.",
       "path": "docs/sherpa-stt-reconnect-investigation-report.txt",
       "recommendation": "Propagate critical VAD and decode errors upward so adapters can report error status accurately.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.completion.md",
       "severity": "MEDIUM",
       "title": "Swallowed Service Errors Masking STT Failures"
     },
@@ -990,7 +990,7 @@
       "impact": "Reduces strict TypeScript guarantees when handling unknown errors or casting message ports.",
       "path": "electron/main/SafeIPC.ts",
       "recommendation": "Replace 'any' casts with more specific TypeScript types where possible to maintain full type safety.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__main__SafeIPC.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__main__SafeIPC.ts.completion.md",
       "severity": "LOW",
       "title": "Use of 'any' type assertions and catch clauses"
     },
@@ -1359,10 +1359,10 @@
       "confidence": "HIGH",
       "evidence": "electron/services/CredentialsManager.ts:553",
       "id": "CM-01",
-      "impact": "If credentials.enc becomes corrupted or cannot be parsed, catch block silently resets this.credentials = {} without alerting the user or backup mechanisms, leading to loss of configured keys.",
+      "impact": "If credentials.enc becomes corrupted or cannot be parsed, the catch block silently resets this.credentials = {} without alerting the user or backup mechanisms, leading to loss of configured keys.",
       "path": "electron/services/CredentialsManager.ts",
       "recommendation": "Log a structured security/error telemetry event or surface a notification to the user indicating credential reset due to corruption.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.completion.md",
       "severity": "LOW",
       "title": "Silent Fallback on Decryption Failure / Corrupted Store"
     },
@@ -1373,8 +1373,8 @@
       "id": "CM-02",
       "impact": "Writing to CREDENTIALS_PATH + '.tmp' before renameSync writes unencrypted JSON to disk temporarily; if the application crashes between writeFileSync and renameSync, sensitive plaintext credentials remain in the temporary file.",
       "path": "electron/services/CredentialsManager.ts",
-      "recommendation": "Encrypt data prior to writing the temporary file, or ensure proper file permission restrictions on the userData directory.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.md",
+      "recommendation": "Ensure temporary files are written with restrictive file permissions or encrypted prior to writing.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.completion.md",
       "severity": "LOW",
       "title": "Use of Atomic Replacement via .tmp File Leaves Unencrypted Temp Files on Interrupted Writes"
     },
@@ -1645,24 +1645,24 @@
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
       "confidence": "HIGH",
-      "evidence": "electron/utils/curlUtils.ts:272",
+      "evidence": "electron/utils/curlUtils.ts:318",
       "id": "CURL-01",
-      "impact": "On macOS, user directories typically start with /Users/. The path normalization and denylist checks for /etc/, /home/, /Users/, /var/, /tmp/ occur before checking allowed root prefixes, causing legitimate paths inside the application's userData directory to be incorrectly rejected.",
+      "impact": "On macOS, user directories start with /Users/. The explicit denylist checks for /etc/, /home/, /Users/, /var/, and /tmp/ before evaluating allowed root prefixes, causing legitimate user paths inside the application's userData directory to be incorrectly rejected.",
       "path": "electron/utils/curlUtils.ts",
-      "recommendation": "Remove brittle root-level denylists (/Users/, /etc/, etc.) or ensure that allowed roots (userDataPath) are strictly evaluated before any general system path denylist is applied.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.md",
+      "recommendation": "Remove brittle root-level denylists or ensure that allowed roots are strictly evaluated before any general system path denylist is applied.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.completion.md",
       "severity": "HIGH",
       "title": "Premature Denylist Ordering in validateImagePath Blocks Legitimate macOS UserData Paths"
     },
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
       "confidence": "MEDIUM",
-      "evidence": "electron/utils/curlUtils.ts:290",
+      "evidence": "electron/utils/curlUtils.ts:303",
       "id": "CURL-02",
       "impact": "Falling back to substring checks on original paths if realpath resolution or strict prefix checking fails can allow attackers to craft directory paths containing allowed substrings to bypass validation.",
       "path": "electron/utils/curlUtils.ts",
       "recommendation": "Eliminate fallback heuristics that rely on unverified string inclusions; enforce a strict absolute resolved prefix check against canonicalized allowed roots.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.completion.md",
       "severity": "MEDIUM",
       "title": "Incomplete Path Fallback Logic Relies on Substring Matches"
     },
@@ -1674,7 +1674,7 @@
       "impact": "Extensive use of the 'any' type in deepVariableReplacer and message injection structures reduces type safety and can propagate untrusted structures into downstream execution paths.",
       "path": "electron/utils/curlUtils.ts",
       "recommendation": "Use more precise TypeScript interfaces or unknown types with type guards instead of 'any'.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.completion.md",
       "severity": "LOW",
       "title": "Potentially Unsafe Any Type Usage in JSON and Variable Replacer"
     },
@@ -1714,10 +1714,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 381,
-    "PENDING": 2541
+    "AI_REVIEWED": 391,
+    "PENDING": 2531
   },
-  "blocker_count": 5094,
+  "blocker_count": 5074,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1726,7 +1726,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 381,
+  "evidence_backed_ai_file_reviews": 391,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1737,8 +1737,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 379,
-  "generated_at_utc": "2026-12-17T10:17:03.545091+00:00",
+  "gemini_successful_reviews": 389,
+  "generated_at_utc": "2026-12-17T10:54:34.556571+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1762,7 +1762,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 379,
+  "parsed_ai_review_documents": 389,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1803,12 +1803,12 @@
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 247,
-        "ai_pending_file_count": 151,
+        "ai_evidence_backed_file_count": 248,
+        "ai_pending_file_count": 150,
         "candidate_files": 398,
-        "coverage_percent": 62.06,
-        "evidence_backed_files": 247,
-        "pending_files": 151,
+        "coverage_percent": 62.31,
+        "evidence_backed_files": 248,
+        "pending_files": 150,
         "ready_for_area_assessment": false,
         "signed_off": false
       },

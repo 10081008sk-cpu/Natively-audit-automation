@@ -5,92 +5,90 @@
 - Model: Gemini gemini-3.5-flash-lite (automated; not human sign-off)
 - Candidate files: 20
 - Evidence-backed files: 20
-- Generated (UTC): 2026-12-17T10:17:01.617392+00:00
+- Generated (UTC): 2026-12-17T10:54:32.948284+00:00
 
 ## Assessment
 
 {
   "assessment_status": "NEEDS_CONTEXT",
   "area": "ipc_authorization_validation",
-  "summary": "The audit evaluated the IPC channel registration, sender authorization, payload validation, and bridge exposure mechanisms across the Electron main process, preload scripts, and IPC handlers. Positive security controls are consistently present: window creation consistently enforces contextIsolation: true and nodeIntegration: false, preload scripts strictly isolate the renderer using contextBridge and expose controlled API subsets rather than raw ipcRenderer, and high-risk operations (such as local file paths and cropper bounding boxes) employ robust path traversal and structural validation. However, architectural risks include massive duplicate IPC handler registrations in EnterpriseArchitecture.ts, reliance on string-matching regex tests for IPC redaction guarantees rather than integration tests, and broad type definitions (any) across several IPC payloads.",
+  "summary": "The application architecture establishes a centralized IPC bridge through electron/preload.ts, electron/ipcHandlers.ts, and electron/main/SafeIPC.ts. Windows consistently enforce contextIsolation: true and nodeIntegration: false. Key IPC channels implement path traversal protections (e.g., verifying paths are within app.getPath('userData')) and structured input validation (e.g., Zod schemas in SafeIPC and cropper rectangle checks). However, large code duplication and broad IPC handler registrations exist in EnterpriseArchitecture.ts and ipcHandlers.ts, and exposure of broad process objects or stale type definitions across the preload boundary require tightening.",
   "cross_file_flows": [
     {
-      "flow_name": "Cropper Window IPC Validation",
-      "source_file": "electron/CropperWindowHelper.ts",
-      "sink_file": "electron/ipcHandlers.ts",
-      "description": "Renderer bounds selection data is sent via IPC, validated with type guards (isRectangle), and checked against combined screen boundaries before resolving selection promises."
-    },
-    {
-      "flow_name": "Preload to IPC Handler Bridge",
+      "flow_name": "Renderer to Main IPC Invocation",
       "source_file": "electron/preload.ts",
       "sink_file": "electron/ipcHandlers.ts",
-      "description": "Renderer invokes safe channel methods defined on window.electronAPI, which traverse ipcRenderer.invoke and are handled via safeHandle registrations in the main process."
+      "description": "Renderer windows invoke methods exposed via window.electronAPI, which transmit messages over ipcRenderer.invoke to handlers registered in ipcHandlers.ts or SafeIPC.ts."
+    },
+    {
+      "flow_name": "Cropper Bounds Selection",
+      "source_file": "electron/CropperWindowHelper.ts",
+      "sink_file": "electron/ipcHandlers.ts",
+      "description": "Cropper window captures user selection, validates bounding boxes via isRectangle and validateBounds, and communicates results back via safe IPC channels."
     }
   ],
   "controls_confirmed": [
     {
       "control": "Context Isolation and Node Integration Disablement",
-      "evidence_path": "electron/main.ts",
-      "description": "All inspected BrowserWindow initializations enforce contextIsolation: true and nodeIntegration: false."
+      "evidence": "electron/WindowHelper.ts, electron/WindowManager.ts, electron/SettingsWindowHelper.ts, electron/ModelSelectorWindowHelper.ts, electron/CropperWindowHelper.ts",
+      "verification_status": "VERIFIED"
     },
     {
-      "control": "Preload Bridge Isolation",
-      "evidence_path": "electron/preload.ts",
-      "description": "Exposes structured APIs via contextBridge.exposeInMainWorld without exposing raw ipcRenderer instances."
+      "control": "Path Traversal Protection on File Operations",
+      "evidence": "electron/ipcHandlers.ts (validateImagePath checks against app.getPath('userData'))",
+      "verification_status": "VERIFIED"
     },
     {
-      "control": "Path Traversal Defenses on File Operations",
-      "evidence_path": "electron/ipcHandlers.ts",
-      "description": "Incoming file paths for image analysis and reference files are strictly checked against app.getPath('userData') via path.resolve normalization."
+      "control": "Input Schema Validation via Zod",
+      "evidence": "electron/main/SafeIPC.ts",
+      "verification_status": "VERIFIED"
     }
   ],
   "findings": [
     {
-      "severity": "MEDIUM",
-      "title": "Massive Code Duplication in IPC Handlers Wire Integration",
-      "path": "electron/EnterpriseArchitecture.ts:245-560",
-      "impact": "Redundant registrations of IPC handlers occur multiple times inside wireIntegration(), risking conflicting listener behaviors, memory bloat, and maintenance drift.",
-      "recommendation": "Refactor wireIntegration() to define each IPC handler precisely once by extracting distinct routing domains into modular registration functions.",
-      "confidence": 0.95
+      "severity": "medium",
+      "title": "Massive Code Duplication and Redundant IPC Registrations in wireIntegration",
+      "evidence": "electron/EnterpriseArchitecture.ts:245-560",
+      "impact": "Redundant registrations of IPC handlers can lead to conflicting listeners, increased memory overhead, and maintenance blind spots.",
+      "recommendation": "Refactor wireIntegration() to define each IPC handler precisely once, extracting distinct routing domains into separate modular registration functions.",
+      "confidence": "HIGH"
     },
     {
-      "severity": "MEDIUM",
-      "title": "Execution of External Shell Script via child_process.execFile",
-      "path": "electron/ipcHandlers.ts:4573",
-      "impact": "If whisper download script paths are manipulated or compromised, executing shell scripts or command files can lead to arbitrary code execution under main process privileges.",
-      "recommendation": "Enforce strict integrity checks and path normalization on candidate directories and script paths before calling execFile.",
-      "confidence": 0.9
+      "severity": "medium",
+      "title": "Exposure of sensitive process properties via contextBridge",
+      "evidence": "electron/preload/index.ts:348",
+      "impact": "Exposing raw process or process.env properties to the renderer process can inadvertently leak environment variables or configuration flags.",
+      "recommendation": "Avoid exposing raw process environment objects to the renderer. Explicitly define and return only necessary scalar configuration flags.",
+      "confidence": "HIGH"
     },
     {
-      "severity": "LOW",
-      "title": "Exposure of Process Environment Variables via Preload Bridge",
-      "path": "electron/preload/index.ts:348",
-      "impact": "Exposing raw process.env properties (even selectively) to the renderer can leak sensitive configuration flags if environment objects are mutated elsewhere.",
-      "recommendation": "Avoid exposing raw process environment objects; explicitly return only necessary scalar configuration flags.",
-      "confidence": 0.9
+      "severity": "medium",
+      "title": "Execution of external shell script via child_process.execFile",
+      "evidence": "electron/ipcHandlers.ts:4573",
+      "impact": "If whisper download script paths or target directories are manipulated, executing shell scripts or command files can lead to arbitrary code execution within main process privileges.",
+      "recommendation": "Ensure strict integrity checks and path normalization are enforced on candidate directories and script paths before invoking execFile.",
+      "confidence": "HIGH"
     },
     {
-      "severity": "LOW",
-      "title": "Static Source-Grep Tests for IPC Redaction Instead of Integration Tests",
-      "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs:15",
-      "impact": "Tests verify token redaction via regex string matching rather than behavioral integration testing, making them fragile against refactoring.",
-      "recommendation": "Supplement static source-grep tests with behavioral integration tests that execute compiled IPC handlers with mocked payloads.",
-      "confidence": 0.9
+      "severity": "low",
+      "title": "Stale Speechmatics credential response type in preload definition",
+      "evidence": "electron/preload.ts:77-85",
+      "impact": "TypeScript bridge contract is stale relative to the main process payload, causing renderer code to receive undefined for Speechmatics fields.",
+      "recommendation": "Update getStoredCredentials return type definitions in electron/preload.ts to align precisely with current credential handlers in electron/ipcHandlers.ts.",
+      "confidence": "HIGH"
     }
   ],
   "unresolved_gaps": [
-    {
-      "gap": "Runtime verification of duplicate IPC registrations across Electron ipcMain instances under high concurrency.",
-      "context": "EnterpriseArchitecture.ts registers multiple overlapping handlers; whether Electron throws warnings or silently overwrites them depends on runtime initialization order."
-    },
+    "Are all external input arguments across all 250+ IPC invoke channels strictly validated against explicit Zod schemas or only validated ad-hoc?",
     "The model did not verify every candidate file or one or more review evidence documents could not be parsed."
   ],
   "tests_not_run": [
-    "Dynamic fuzzing of IPC payload schemas against malformed inputs.",
-    "Runtime penetration testing of utilityProcess sidecar message passing boundaries."
+    "Dynamic runtime execution or penetration testing of IPC handlers against active malicious input payloads.",
+    "Cross-platform process execution behavior tests for child process script spawns."
   ],
   "evidence_limitations": [
-    "Static code review performed without live runtime state inspection or binary execution."
+    "Static source code review performed without runtime state inspection or network interception capability.",
+    "Evidence for two files (WebSpeechSTT.ts and GlobalErrorHandler.ts) encountered parsing issues in auxiliary metadata but semantic reviews were preserved."
   ],
   "reviewed_file_count": 20
 }
