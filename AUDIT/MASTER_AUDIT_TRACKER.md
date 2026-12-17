@@ -7,13 +7,13 @@
 - Hash-verified inventory coverage: 2922 / 2922
 - Last full inventory pass completed (UTC): 2026-12-17T05:11:30.545736+00:00
 - Current inventory pass type: REVALIDATION
-- Current pass cursor: 1600 / 2922 (54.8%)
+- Current pass cursor: 2000 / 2922 (68.4%)
 - Static-reviewed and hash-verified (cumulative status): 1807
 - Blocked from text scanning and hash-verified: 1115
 - Pending revalidation: 0
 - Not started: 0
-- Last batch: 1200–1600
-- Last run (UTC): 2026-12-17T06:31:56.377052+00:00
+- Last batch: 1600–2000
+- Last run (UTC): 2026-12-17T06:51:29.195287+00:00
 - Current inventory pass complete: False
 - Heuristic indicators: 0
 - Evidence-backed file dispositions: 229
@@ -77,7 +77,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Pending in this stage: 0
 - Heuristic indicators (unverified): 4491
 - Last batch processed: 0
-- Last run (UTC): 2026-12-17T06:31:57.080835+00:00
+- Last run (UTC): 2026-12-17T06:51:29.816246+00:00
 - This is expanded deterministic pattern triage, not semantic review; no file is marked AUDITED.
 
 ## Architecture evidence mapping
@@ -91,7 +91,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - IPC channels observed: 299
 - Possible duplicate IPC handler channels: 36
 - Last batch processed: 0
-- Last run (UTC): 2026-12-17T06:31:57.251652+00:00
+- Last run (UTC): 2026-12-17T06:51:29.979147+00:00
 - This is lexical evidence extraction, not semantic audit or file-level sign-off.
 
 
@@ -118,7 +118,7 @@ A completed inventory cycle does not mean the full source-code audit is complete
 - Invalid evidence records: 0
 - Semantic checkpoint completed count: 227
 - Gemini review completion is not human sign-off, runtime validation, or full audit-area certification.
-- Reconciliation timestamp (UTC): 2026-12-17T06:39:02.522173+00:00
+- Reconciliation timestamp (UTC): 2026-12-17T06:58:33.648409+00:00
 
 ## Review-area evidence coverage
 
