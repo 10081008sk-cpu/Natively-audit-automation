@@ -22,6 +22,8 @@ on:
       - "scripts/ai_semantic_review.py"
       - "scripts/reconcile_review_evidence.py"
       - "scripts/reconcile_file_completion.py"
+      - "scripts/targeted_review_completion.py"
+      - "tests/test_targeted_review_completion.py"
       - "scripts/deep_format_review.py"
       - "scripts/ast_architecture.cjs"
       - "scripts/review_area_matrix.py"
@@ -167,7 +169,7 @@ jobs:
 
       - name: Validate audit scripts compile and queue tests
         run: |
-          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/reconcile_file_completion.py scripts/deep_format_review.py scripts/review_area_matrix.py scripts/generate_audit_report.py scripts/ai_review_areas.py scripts/reconcile_historical_reviews.py tests/test_review_queue.py tests/test_ai_semantic_review.py tests/test_deep_format_review.py tests/test_historical_reconciliation.py tests/test_ai_review_areas.py
+          python -m py_compile scripts/audit_batch.py scripts/format_aware_inventory.py scripts/deep_static_review.py scripts/architecture_evidence.py scripts/audit_completion_gate.py scripts/build_review_queue.py scripts/ai_semantic_review.py scripts/reconcile_review_evidence.py scripts/reconcile_file_completion.py scripts/targeted_review_completion.py scripts/deep_format_review.py scripts/review_area_matrix.py scripts/generate_audit_report.py scripts/ai_review_areas.py scripts/reconcile_historical_reviews.py tests/test_review_queue.py tests/test_ai_semantic_review.py tests/test_deep_format_review.py tests/test_historical_reconciliation.py tests/test_ai_review_areas.py
           node --check scripts/ast_architecture.cjs
           python -m unittest discover -s tests
 
@@ -251,6 +253,16 @@ jobs:
           SEMANTIC_RETRY_BASE_SECONDS: "180"
         run: python scripts/ai_semantic_review.py
 
+      - name: Run targeted Gemini completion pass on existing incomplete reviews
+        env:
+          SOURCE_DIR: source/natively-source/Natively Source Code
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          TARGETED_COMPLETION_BATCH_SIZE: "12"
+          SEMANTIC_MAX_RETRIES: "4"
+        run: python scripts/targeted_review_completion.py
+
       - name: Reconcile file-review evidence and refresh canonical counts
         env:
           SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
@@ -318,6 +330,7 @@ jobs:
               python scripts/architecture_evidence.py
               node scripts/ast_architecture.cjs
               python scripts/ai_semantic_review.py
+              python scripts/targeted_review_completion.py
               python scripts/reconcile_review_evidence.py
               python scripts/reconcile_file_completion.py
               python scripts/review_area_matrix.py
