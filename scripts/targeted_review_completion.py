@@ -92,7 +92,8 @@ def main():
             if sha != row.get("sha256") or row.get("source_commit") != COMMIT: raise ValueError("Pinned source hash/commit mismatch")
             if b"\0" in raw: raise ValueError("Binary file is not eligible for text completion")
             src = raw.decode("utf-8")
-            previous_path = (ROOT / row["audit_evidence"].split("#", 1)[0]).resolve()
+            previous_evidence_path = row["audit_evidence"]
+            previous_path = (ROOT / previous_evidence_path.split("#", 1)[0]).resolve()
             if ROOT not in previous_path.parents or not previous_path.is_file(): raise ValueError("Existing Gemini evidence missing or outside repository")
             previous_content = previous_path.read_text(encoding="utf-8", errors="replace")
             previous = parse_structured(previous_content)
@@ -151,7 +152,7 @@ def main():
                         "audit_reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
                         "audit_reviewer": "Gemini " + MODEL + " targeted completion",
                         "audit_reviewed_at": stamp(), "audit_source_commit": COMMIT, "audit_sha256": sha})
-            rec.update({"status":"COMPLETE","evidence":row["audit_evidence"],"previous_evidence":row["audit_evidence"],
+            rec.update({"status":"COMPLETE","evidence":row["audit_evidence"],"previous_evidence":previous_evidence_path,
                         "completed_at":stamp(),"retry_at":None,"reason":""})
             results.append({"path":rel,"status":"COMPLETE","evidence":row["audit_evidence"]})
         except Exception as exc:
@@ -164,6 +165,10 @@ def main():
         else:
             rec["attempts"] = int(rec.get("attempts",0)) + 1
             rec["last_attempt_at"] = stamp()
+        # Durable per-file checkpoint: completed reviews survive later failures/cancellation.
+        with MANIFEST.open("w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(rows)
+        save_json(STATE, {"source_commit":COMMIT,"files":records,"last_run_at":stamp(),"last_batch":results})
     with MANIFEST.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(rows)
     save_json(STATE, {"source_commit":COMMIT,"files":records,"last_run_at":stamp(),"last_batch":results})
