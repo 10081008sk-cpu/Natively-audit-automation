@@ -2,22 +2,22 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T08:15:18.171556+00:00
+- Generated (UTC): 2026-12-17T08:23:21.727617+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5342
+- Remaining gate blockers: 5318
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 255
-- Evidence-backed AI file reviews: 257
+- Gemini successful semantic reviews: 267
+- Evidence-backed AI file reviews: 269
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 255
+- Parsed AI review documents: 267
 - AI-reported findings (unverified): 126
 - Static heuristic indicators (unverified): 4491
 
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 257
-- PENDING: 2665
+- AI_REVIEWED: 269
+- PENDING: 2653
 
 ## Binary and oversized-file inspection
 
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5292 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5268 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 
