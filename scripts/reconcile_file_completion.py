@@ -13,7 +13,7 @@ COMMIT = os.environ.get("SOURCE_COMMIT", "")
 
 EXTRA_FIELDS = [
     "file_completion_status", "file_completion_evidence", "file_completion_reason",
-    "human_verification_evidence", "audit_validation_evidence", "audit_signoff_evidence",
+    "user_acceptance_evidence", "human_verification_evidence", "audit_validation_evidence", "audit_signoff_evidence",
 ]
 
 def sha256_file(path: Path) -> str:
@@ -96,7 +96,7 @@ def main() -> None:
             fields.append(field)
 
     counts = {"STATIC_REVIEWED": 0, "AI_REVIEWED": 0, "FILE_REVIEW_COMPLETE": 0,
-              "HUMAN_VERIFIED": 0, "AUDITED": 0, "PENDING_OR_BLOCKED": 0,
+              "USER_ACCEPTED": 0, "HUMAN_VERIFIED": 0, "AUDITED": 0, "PENDING_OR_BLOCKED": 0,
               "INVALID_EVIDENCE": 0}
     records = []
     for row in rows:
@@ -170,7 +170,7 @@ def main() -> None:
               "rules": [
                   "AI_REVIEWED means a complete hash-bound automated semantic review exists.",
                   "FILE_REVIEW_COMPLETE additionally requires structured dependencies and callers plus contiguous reviewed line coverage.",
-                  "HUMAN_VERIFIED and AUDITED are never assigned automatically.",
+                  "USER_ACCEPTED records user acceptance of the automated report only; it does not imply independent human verification.",\n              "HUMAN_VERIFIED and AUDITED are never assigned automatically.",
                   "AUDITED requires explicit human verification, validation and sign-off evidence.",
                   "Static scans, metadata inspection and AI review alone do not constitute final audit sign-off."
               ]}
@@ -186,7 +186,7 @@ def main() -> None:
             "- STATIC_REVIEWED: " + str(counts["STATIC_REVIEWED"]),
             "- AI_REVIEWED with verified evidence: " + str(counts["AI_REVIEWED"]),
             "- FILE_REVIEW_COMPLETE: " + str(counts["FILE_REVIEW_COMPLETE"]),
-            "- HUMAN_VERIFIED: " + str(counts["HUMAN_VERIFIED"]),
+            "- USER_ACCEPTED: " + str(counts["USER_ACCEPTED"]),\n            "- HUMAN_VERIFIED: " + str(counts["HUMAN_VERIFIED"]),
             "- AUDITED: " + str(counts["AUDITED"]),
             "- Invalid evidence records: " + str(counts["INVALID_EVIDENCE"]),
             "- Pending or blocked: " + str(counts["PENDING_OR_BLOCKED"]),
