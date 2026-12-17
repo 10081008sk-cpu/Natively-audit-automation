@@ -342,7 +342,7 @@
       "impact": "The script reads arbitrary file paths provided in JSON requests from stdin and checks their existence using os.path.exists and os.path.getsize, potentially allowing local file existence probing if untrusted input is piped into the sidecar process.",
       "path": "electron/audio/whisper/faster_transcriber.py",
       "recommendation": "Ensure that the parent Electron application tightly controls what file paths are dispatched to this sidecar and validate that the paths reside within designated temporary directories.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__faster_transcriber.py.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__faster_transcriber.py.completion.md",
       "severity": "LOW",
       "title": "Unvalidated Input Path Processing"
     },
@@ -351,10 +351,10 @@
       "confidence": "HIGH",
       "evidence": "electron/audio/whisper/language_filter.py:18",
       "id": "LANG-01",
-      "impact": "The function validate_language unconditionally returns True after checking for 'hi' and 'en' (and even if text is non-empty), bypassing actual verification for other languages or script mismatch checks (such as using contains_devanagari).",
+      "impact": "The function validate_language unconditionally returns True after checking for 'hi' and 'en', bypassing actual verification for other languages or script mismatch checks (such as using contains_devanagari).",
       "path": "electron/audio/whisper/language_filter.py",
       "recommendation": "Implement proper checks utilizing contains_devanagari or enforce strict matching against expected languages instead of a permissive default return of True.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__language_filter.py.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__language_filter.py.completion.md",
       "severity": "LOW",
       "title": "Unimplemented Language Validation Logic"
     },
@@ -366,7 +366,7 @@
       "impact": "If the dynamic import of '@huggingface/transformers' fails, the catch block silently discards the error, which may make debugging cache configuration issues difficult if modules fail to load or initialize.",
       "path": "electron/audio/whisper/modelManager.ts",
       "recommendation": "Add a diagnostic log statement in the catch block to record why cache configuration failed.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelManager.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelManager.ts.completion.md",
       "severity": "LOW",
       "title": "Unhandled Rejection Swallow in configureTransformersCache"
     },
@@ -378,7 +378,7 @@
       "impact": "The branch checking `if text.startswith(previous): return text` and the subsequent fallback `return text` evaluate to the exact same return value, rendering the prefix check functionally inert regarding deduplication or correction.",
       "path": "electron/audio/whisper/transcript_stabilizer.py",
       "recommendation": "Revise the stabilization logic to perform meaningful prefix stripping, replacement, or deduplication instead of unconditionally returning `text` regardless of the prefix condition.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__transcript_stabilizer.py.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__transcript_stabilizer.py.completion.md",
       "severity": "LOW",
       "title": "Redundant Conditional Return Branch in TranscriptStabilizer.process"
     },
@@ -1726,10 +1726,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 414,
-    "PENDING": 2508
+    "AI_REVIEWED": 426,
+    "PENDING": 2496
   },
-  "blocker_count": 5028,
+  "blocker_count": 5004,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1738,7 +1738,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 414,
+  "evidence_backed_ai_file_reviews": 426,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1749,8 +1749,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 412,
-  "generated_at_utc": "2026-12-17T11:39:52.919860+00:00",
+  "gemini_successful_reviews": 424,
+  "generated_at_utc": "2026-12-17T12:03:51.158939+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1774,7 +1774,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 412,
+  "parsed_ai_review_documents": 424,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1782,12 +1782,12 @@
     "per_area": {
       "audio_stt_models_native_binaries": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 49,
-        "ai_pending_file_count": 31,
+        "ai_evidence_backed_file_count": 50,
+        "ai_pending_file_count": 30,
         "candidate_files": 80,
-        "coverage_percent": 61.25,
-        "evidence_backed_files": 49,
-        "pending_files": 31,
+        "coverage_percent": 62.5,
+        "evidence_backed_files": 50,
+        "pending_files": 30,
         "ready_for_area_assessment": false,
         "signed_off": false
       },

@@ -278,6 +278,122 @@
       "retry_at": null,
       "status": "COMPLETE"
     },
+    "electron/audio/whisper/confidence_filter.py": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:58:01.505572+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__confidence_filter.py.completion.md",
+      "last_attempt_at": "2026-12-17T11:58:01.505602+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__confidence_filter.py.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/faster_transcriber.py": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:01:40.005944+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__faster_transcriber.py.completion.md",
+      "last_attempt_at": "2026-12-17T12:01:40.005949+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__faster_transcriber.py.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/hallucinationFilter.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:01:44.419901+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucinationFilter.ts.completion.md",
+      "last_attempt_at": "2026-12-17T12:01:44.419906+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucinationFilter.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/hallucination_filter.py": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:01:41.930090+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucination_filter.py.completion.md",
+      "last_attempt_at": "2026-12-17T12:01:41.930095+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucination_filter.py.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/hardwareDetect.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:01:50.503000+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hardwareDetect.ts.completion.md",
+      "last_attempt_at": "2026-12-17T12:01:50.503005+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hardwareDetect.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/inferenceConfig.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:01:54.441122+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__inferenceConfig.ts.completion.md",
+      "last_attempt_at": "2026-12-17T12:01:54.441127+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__inferenceConfig.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/language_filter.py": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:01:56.220918+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__language_filter.py.completion.md",
+      "last_attempt_at": "2026-12-17T12:01:56.220924+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__language_filter.py.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/modelManager.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:01:59.021966+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelManager.ts.completion.md",
+      "last_attempt_at": "2026-12-17T12:01:59.021971+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelManager.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/modelPreloader.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:02:01.080364+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelPreloader.ts.completion.md",
+      "last_attempt_at": "2026-12-17T12:02:01.080369+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelPreloader.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/repetition_filter.py": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:02:03.239375+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__repetition_filter.py.completion.md",
+      "last_attempt_at": "2026-12-17T12:02:03.239380+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__repetition_filter.py.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/sentence_corrector.py": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T12:02:04.985724+00:00",
+      "reason": "Dependency/caller edge missing verification_status",
+      "status": "FAILED_PERMANENT"
+    },
+    "electron/audio/whisper/transcript_stabilizer.py": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T12:02:07.224072+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__transcript_stabilizer.py.completion.md",
+      "last_attempt_at": "2026-12-17T12:02:07.224077+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__transcript_stabilizer.py.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
     "electron/audio/whisper/vadProcessor.ts": {
       "attempts": 1,
       "completed_at": "2026-12-17T10:15:50.419761+00:00",
@@ -394,66 +510,66 @@
   },
   "last_batch": [
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.completion.md",
-      "path": "electron/audio/LocalWhisperSTT.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__confidence_filter.py.completion.md",
+      "path": "electron/audio/whisper/confidence_filter.py",
       "status": "COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NativelyProSTT.ts.completion.md",
-      "path": "electron/audio/NativelyProSTT.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__faster_transcriber.py.completion.md",
+      "path": "electron/audio/whisper/faster_transcriber.py",
       "status": "COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__nativeModuleLoader.ts.completion.md",
-      "path": "electron/audio/nativeModuleLoader.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucination_filter.py.completion.md",
+      "path": "electron/audio/whisper/hallucination_filter.py",
       "status": "COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__NodeWhisperSTT.ts.completion.md",
-      "path": "electron/audio/NodeWhisperSTT.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucinationFilter.ts.completion.md",
+      "path": "electron/audio/whisper/hallucinationFilter.ts",
       "status": "COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__noiseSuppressor.ts.completion.md",
-      "path": "electron/audio/noiseSuppressor.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hardwareDetect.ts.completion.md",
+      "path": "electron/audio/whisper/hardwareDetect.ts",
       "status": "COMPLETE"
     },
     {
-      "path": "electron/audio/OpenAIStreamingSTT.ts",
-      "reason": "Dependency/caller edge missing symbol_or_channel",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__inferenceConfig.ts.completion.md",
+      "path": "electron/audio/whisper/inferenceConfig.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__language_filter.py.completion.md",
+      "path": "electron/audio/whisper/language_filter.py",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelManager.ts.completion.md",
+      "path": "electron/audio/whisper/modelManager.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelPreloader.ts.completion.md",
+      "path": "electron/audio/whisper/modelPreloader.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__repetition_filter.py.completion.md",
+      "path": "electron/audio/whisper/repetition_filter.py",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "electron/audio/whisper/sentence_corrector.py",
+      "reason": "Dependency/caller edge missing verification_status",
       "status": "FAILED_PERMANENT"
     },
     {
-      "path": "electron/audio/RestSTT.ts",
-      "reason": "'bool' object is not iterable",
-      "status": "FAILED_PERMANENT"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SherpaSTT.ts.completion.md",
-      "path": "electron/audio/SherpaSTT.ts",
-      "status": "COMPLETE"
-    },
-    {
-      "path": "electron/audio/SonioxStreamingSTT.ts",
-      "reason": "dependencies_and_callers must be structured object",
-      "status": "FAILED_PERMANENT"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__SystemAudioCapture.ts.completion.md",
-      "path": "electron/audio/SystemAudioCapture.ts",
-      "status": "COMPLETE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__WebSpeechSTT.ts.completion.md",
-      "path": "electron/audio/WebSpeechSTT.ts",
-      "status": "COMPLETE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__audioResampler.ts.completion.md",
-      "path": "electron/audio/whisper/audioResampler.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__transcript_stabilizer.py.completion.md",
+      "path": "electron/audio/whisper/transcript_stabilizer.py",
       "status": "COMPLETE"
     }
   ],
-  "last_run_at": "2026-12-17T11:39:11.698053+00:00",
+  "last_run_at": "2026-12-17T12:02:07.264800+00:00",
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

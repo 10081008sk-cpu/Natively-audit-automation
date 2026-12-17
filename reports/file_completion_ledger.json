@@ -1,11 +1,11 @@
 {
   "counts": {
-    "AI_REVIEWED": 414,
+    "AI_REVIEWED": 426,
     "AUDITED": 0,
-    "FILE_REVIEW_COMPLETE": 172,
+    "FILE_REVIEW_COMPLETE": 178,
     "HUMAN_VERIFIED": 0,
     "INVALID_EVIDENCE": 0,
-    "PENDING_OR_BLOCKED": 2508,
+    "PENDING_OR_BLOCKED": 2496,
     "STATIC_REVIEWED": 1807
   },
   "files": [
@@ -722,31 +722,31 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__confidence_filter.py.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__confidence_filter.py.completion.md",
       "path": "electron/audio/whisper/confidence_filter.py",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "6374b3d0f3fdd16e5be8c9cb6c1fdde849febe478cfb9fde67b5fc2f40528c28",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "AI_REVIEWED"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__faster_transcriber.py.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__faster_transcriber.py.completion.md",
       "path": "electron/audio/whisper/faster_transcriber.py",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "544d3462da8f825bf29a39dbe6eab1537e57416368c8c94eace0508362590964",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "AI_REVIEWED"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucination_filter.py.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucination_filter.py.completion.md",
       "path": "electron/audio/whisper/hallucination_filter.py",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "d67ccb63e24609ee477c48291e292e5563750657136e993992ee322fde0a4534",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "AI_REVIEWED"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucinationFilter.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hallucinationFilter.ts.completion.md",
       "path": "electron/audio/whisper/hallucinationFilter.ts",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "08cf597e5f12380ae1dae87746d16b734d82054f95fc8ef77c353aee1f6cb8e0",
@@ -754,7 +754,7 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hardwareDetect.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__hardwareDetect.ts.completion.md",
       "path": "electron/audio/whisper/hardwareDetect.ts",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "a3a07dcad2b2fd08e845a0256b677f45ac2e004fe86db8a96ff3349dbc7c703a",
@@ -762,7 +762,7 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__inferenceConfig.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__inferenceConfig.ts.completion.md",
       "path": "electron/audio/whisper/inferenceConfig.ts",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "ca66d75fa096840f64190e849205d6d203f77901a1696632925b35e38c7d0865",
@@ -770,15 +770,15 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__language_filter.py.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__language_filter.py.completion.md",
       "path": "electron/audio/whisper/language_filter.py",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "4f74cf1b7c8046406fc8fec5f742f259e5bcf99d8d79953bdcbd7cfafd7ef950",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "AI_REVIEWED"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelManager.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelManager.ts.completion.md",
       "path": "electron/audio/whisper/modelManager.ts",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "0c7df14109309cbe56db33d89bd2b34e26a0a7c797e3a07a8b259fc77585a3d5",
@@ -786,7 +786,7 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelPreloader.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__modelPreloader.ts.completion.md",
       "path": "electron/audio/whisper/modelPreloader.ts",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "7b09b43b12ad25178f6d3ce830ca28c3456ff20f984afaddfbf6608273c1c11f",
@@ -794,12 +794,12 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__repetition_filter.py.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__repetition_filter.py.completion.md",
       "path": "electron/audio/whisper/repetition_filter.py",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "c98c4b500a21dd6efb7182776661ab288f7ef5813607f735374738fd3a0f9b32",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "AI_REVIEWED"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
       "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__sentence_corrector.py.md",
@@ -810,12 +810,12 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__transcript_stabilizer.py.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__transcript_stabilizer.py.completion.md",
       "path": "electron/audio/whisper/transcript_stabilizer.py",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: structured dependencies_and_callers, contiguous full-file line coverage",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "858260370641838a97bb198120da1e04472e685af0af72f647786b7c6eecfc34",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "AI_REVIEWED"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
       "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__types.ts.md",
@@ -15138,60 +15138,60 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http-4c02da32813d2f04.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http-4c02da32813d2f04.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "16f9bc742fcaca5dc4d30bb4c3909751393c1e5d7a79b515aea60ddbf9263ef4",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http-6c888b2d0ef363d1.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http-6c888b2d0ef363d1.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "033dface5adea3f996fb4ff66d1a4da1cec43a54fed5a3a6e0e36defc885b1eb",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http_body-9fbc3893d5a8bfed.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http_body-9fbc3893d5a8bfed.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "0a1c7a19a4fc17f16b326e978bdee729eaa3538b98fde09f01e179331cd055c7",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http_body-db8ddde5304a3faf.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http_body-db8ddde5304a3faf.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "bed40a4062704f2154777be559c3a6ba1b3dc43a69a68f621d3f3b8f95e16d6d",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http_body_util-351f4200294c1dad.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http_body_util-351f4200294c1dad.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "13ffe6d41f9e97bf6a7624dfb48a8732900a1e7af8e0dbd00db75e4b11e85117",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__http_body_util-3d878ffc9d6732a1.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/http_body_util-3d878ffc9d6732a1.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "e9e12ef95e68623bb5c43efcc4aae3d26b1b811e470897814e921d0934a160e2",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__httparse-d41595844b303e05.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/httparse-d41595844b303e05.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "d96d974e3f82fd72b5bb0e9945b73d26c15cd7dcd4c99ccdab38de2f9951c8d7",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -15338,20 +15338,20 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__icu_provider-191b2329be7bca0e.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/icu_provider-191b2329be7bca0e.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "490f0c96c5eb5696056356bbfe723a64871944d5ac082a2854259e506282b1d2",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__icu_provider-2bc988142c0a95ea.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/icu_provider-2bc988142c0a95ea.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "3d259ddf8a2755d2c062d23618d59deae6e438d8eed273f4f446ac76ec942f2d",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -18986,12 +18986,12 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__deps__natively_audio.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/natively_audio.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "998d6604ac47aa071174d5bdbd70576ee3f7e60255b313076bb4f4f5b6ac2d13",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -19930,12 +19930,12 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__natively_audio.d.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/natively_audio.d",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "0ea7f8bb72835a336cb1db5cba2fff7e0701e33887134a835929a9e5c4be05e3",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -20162,12 +20162,12 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/resources__models__sherpa-multilingual-auto__base-tokens.txt.md",
       "path": "resources/models/sherpa-multilingual-auto/base-tokens.txt",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "",
@@ -23386,7 +23386,7 @@
       "status": "PENDING"
     }
   ],
-  "generated_at_utc": "2026-12-17T11:39:11.946741+00:00",
+  "generated_at_utc": "2026-12-17T12:02:07.700668+00:00",
   "rules": [
     "AI_REVIEWED means a complete hash-bound automated semantic review exists.",
     "FILE_REVIEW_COMPLETE additionally requires structured dependencies and callers plus contiguous reviewed line coverage.",
