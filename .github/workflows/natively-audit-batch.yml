@@ -184,6 +184,7 @@ jobs:
         run: |
           python scripts/audit_batch.py
           python scripts/build_review_queue.py
+          python scripts/build_file_review_queues.py
 
       - name: Reconcile historical module evidence against approved source hashes
         env:
@@ -252,8 +253,6 @@ jobs:
           GEMINI_MODEL: gemini-3.5-flash-lite
           SEMANTIC_BATCH_SIZE: "12"
           SEMANTIC_WORKERS: "8"
-          TARGETED_COMPLETION_BATCH_SIZE: "20"
-          TARGETED_COMPLETION_WORKERS: "4"
           SEMANTIC_MAX_RETRIES: "4"
           SEMANTIC_RETRY_BASE_SECONDS: "180"
         run: python scripts/ai_semantic_review.py
@@ -314,6 +313,8 @@ jobs:
           GEMINI_MODEL: gemini-3.5-flash-lite
           SEMANTIC_BATCH_SIZE: "12"
           SEMANTIC_WORKERS: "8"
+          TARGETED_COMPLETION_BATCH_SIZE: "20"
+          TARGETED_COMPLETION_WORKERS: "4"
           SEMANTIC_MAX_RETRIES: "4"
           SEMANTIC_RETRY_BASE_SECONDS: "180"
         run: |
@@ -329,6 +330,7 @@ jobs:
               git reset --hard origin/main
               python scripts/audit_batch.py
               python scripts/build_review_queue.py
+              python scripts/build_file_review_queues.py
               python scripts/reconcile_historical_reviews.py
               python scripts/format_aware_inventory.py
               python scripts/deep_format_review.py
