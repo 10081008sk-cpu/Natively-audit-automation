@@ -1484,10 +1484,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 226,
-    "PENDING": 2696
+    "AI_REVIEWED": 227,
+    "PENDING": 2695
   },
-  "blocker_count": 5404,
+  "blocker_count": 5402,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1496,7 +1496,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 226,
+  "evidence_backed_ai_file_reviews": 227,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1507,8 +1507,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 224,
-  "generated_at_utc": "2026-12-17T00:58:43.001562+00:00",
+  "gemini_successful_reviews": 225,
+  "generated_at_utc": "2026-12-17T01:18:47.805130+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1532,7 +1532,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 224,
+  "parsed_ai_review_documents": 225,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1573,12 +1573,12 @@
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 225,
-        "ai_pending_file_count": 173,
+        "ai_evidence_backed_file_count": 226,
+        "ai_pending_file_count": 172,
         "candidate_files": 398,
-        "coverage_percent": 56.53,
-        "evidence_backed_files": 225,
-        "pending_files": 173,
+        "coverage_percent": 56.78,
+        "evidence_backed_files": 226,
+        "pending_files": 172,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1606,12 +1606,12 @@
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 99,
-        "ai_pending_file_count": 60,
+        "ai_evidence_backed_file_count": 100,
+        "ai_pending_file_count": 59,
         "candidate_files": 159,
-        "coverage_percent": 62.26,
-        "evidence_backed_files": 99,
-        "pending_files": 60,
+        "coverage_percent": 62.89,
+        "evidence_backed_files": 100,
+        "pending_files": 59,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1661,12 +1661,12 @@
       },
       "regression_validation": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 66,
-        "ai_pending_file_count": 100,
+        "ai_evidence_backed_file_count": 67,
+        "ai_pending_file_count": 99,
         "candidate_files": 166,
-        "coverage_percent": 39.76,
-        "evidence_backed_files": 66,
-        "pending_files": 100,
+        "coverage_percent": 40.36,
+        "evidence_backed_files": 67,
+        "pending_files": 99,
         "ready_for_area_assessment": false,
         "signed_off": false
       }

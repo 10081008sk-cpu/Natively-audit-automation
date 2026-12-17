@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 226,
-  "evidence_backed_file_reviews": 226,
-  "gemini_semantic_reviews": 224,
-  "generated_at_utc": "2026-12-17T00:58:40.741540+00:00",
+  "ai_file_reviews": 227,
+  "evidence_backed_file_reviews": 227,
+  "gemini_semantic_reviews": 225,
+  "generated_at_utc": "2026-12-17T01:18:46.068401+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1363,9 +1363,15 @@
       "path": "electron/test/memory-leak-long-session.test.ts",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/utils/__tests__/validateImagePath.test.mjs",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 224,
+  "semantic_state_completed": 225,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

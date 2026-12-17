@@ -1863,8 +1863,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 225,
-      "ai_pending_file_count": 173,
+      "ai_evidence_backed_file_count": 226,
+      "ai_pending_file_count": 172,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -4064,12 +4064,12 @@
           "sha256": "9ce379b980ae964fbe95209cc0542e9d793578a0b104f1af46c3b9753ff87c30"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/utils/__tests__/validateImagePath.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "3a8d0cd9aea8308dd5b2c1fd93311c1de7398f8486ef5ad4853ef2e0a958c4f9"
         },
         {
@@ -5450,14 +5450,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 56.53,
+      "coverage_percent": 56.78,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 225,
-        "PENDING": 173
+        "AI_REVIEWED": 226,
+        "PENDING": 172
       },
-      "evidence_backed_file_count": 225,
-      "pending_file_count": 173,
+      "evidence_backed_file_count": 226,
+      "pending_file_count": 172,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -6035,8 +6035,8 @@
     "filesystem_path_symlink_deletion": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 99,
-      "ai_pending_file_count": 60,
+      "ai_evidence_backed_file_count": 100,
+      "ai_pending_file_count": 59,
       "candidate_file_count": 159,
       "candidate_files": [
         {
@@ -7156,12 +7156,12 @@
           "sha256": "1dc2d4e8f47065e264e3a651ee9afe6697e565f0d98ccae9c174de8950949eef"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/utils/__tests__/validateImagePath.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "3a8d0cd9aea8308dd5b2c1fd93311c1de7398f8486ef5ad4853ef2e0a958c4f9"
         },
         {
@@ -7471,14 +7471,14 @@
           "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c"
         }
       ],
-      "coverage_percent": 62.26,
+      "coverage_percent": 62.89,
       "description": "Filesystem boundaries, path traversal, symlinks, deletion, screenshot and archive handling",
       "disposition_counts": {
-        "AI_REVIEWED": 99,
-        "PENDING": 60
+        "AI_REVIEWED": 100,
+        "PENDING": 59
       },
-      "evidence_backed_file_count": 99,
-      "pending_file_count": 60,
+      "evidence_backed_file_count": 100,
+      "pending_file_count": 59,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -9042,8 +9042,8 @@
     "regression_validation": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 66,
-      "ai_pending_file_count": 100,
+      "ai_evidence_backed_file_count": 67,
+      "ai_pending_file_count": 99,
       "candidate_file_count": 166,
       "candidate_files": [
         {
@@ -9722,12 +9722,12 @@
           "sha256": "e87f7261be89baef055b04351ff0708615968e1a953ad268a4ad48328613d259"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/utils/__tests__/validateImagePath.test.mjs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "3a8d0cd9aea8308dd5b2c1fd93311c1de7398f8486ef5ad4853ef2e0a958c4f9"
         },
         {
@@ -10541,14 +10541,14 @@
           "sha256": "808d8bb3c427e49f26f3c83333d6dbd030f2c8d779745f45493e71c672a761a7"
         }
       ],
-      "coverage_percent": 39.76,
+      "coverage_percent": 40.36,
       "description": "Unit/integration/e2e tests, regression fixtures, CI checks and validation evidence",
       "disposition_counts": {
-        "AI_REVIEWED": 66,
-        "PENDING": 100
+        "AI_REVIEWED": 67,
+        "PENDING": 99
       },
-      "evidence_backed_file_count": 66,
-      "pending_file_count": 100,
+      "evidence_backed_file_count": 67,
+      "pending_file_count": 99,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10557,7 +10557,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 0,
-  "generated_at_utc": "2026-12-17T00:58:41.256108+00:00",
+  "generated_at_utc": "2026-12-17T01:18:46.437369+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",
