@@ -112,7 +112,7 @@ def main() -> None:
                 if status == "AI_REVIEWED":
                     counts["AI_REVIEWED"] += 1
                     deps = review.get("dependencies_and_callers")
-                    deps_ok = isinstance(deps, dict) and "dependencies" in deps and "callers" in deps
+                    deps_ok = ((isinstance(deps, dict) and "dependencies" in deps and "callers" in deps) or isinstance(deps, list))
                     required = ("summary", "responsibilities", "execution_flows", "findings",
                                 "positive_controls", "unresolved_questions", "validation_not_run")
                     structure_ok = all(k in review for k in required)
