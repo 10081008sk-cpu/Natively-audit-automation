@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 217,
-  "evidence_backed_file_reviews": 217,
-  "gemini_semantic_reviews": 215,
-  "generated_at_utc": "2026-12-16T23:48:55.564752+00:00",
+  "ai_file_reviews": 219,
+  "evidence_backed_file_reviews": 219,
+  "gemini_semantic_reviews": 217,
+  "generated_at_utc": "2026-12-17T00:09:29.275249+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1309,9 +1309,21 @@
       "path": "electron/SilenceDetector.ts",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/SpeakerDiarization.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/test/erp-3hour-stress.test.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 215,
+  "semantic_state_completed": 217,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

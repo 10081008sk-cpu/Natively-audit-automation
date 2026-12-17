@@ -844,8 +844,8 @@
     "build_test_packaging_release": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 0,
-      "ai_pending_file_count": 111,
+      "ai_evidence_backed_file_count": 1,
+      "ai_pending_file_count": 110,
       "candidate_file_count": 111,
       "candidate_files": [
         {
@@ -876,12 +876,12 @@
           "sha256": "44e128324a545cd06e181ccc40d04466f82ad07b7ac6f0c03cc4ee84284f1d3f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__test__erp-3hour-stress.test.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/test/erp-3hour-stress.test.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "bee656531916948a71400a63051dd2d7f30c3febbc6cf6a81eda65a9a942e11a"
         },
         {
@@ -1848,13 +1848,14 @@
           "sha256": "b6da6d58cb141c1aca2825bbcfabbc28efca802653d1edc37e94a547707fdc9a"
         }
       ],
-      "coverage_percent": 0.0,
+      "coverage_percent": 0.9,
       "description": "Build configuration, packaging, signing, release workflows and distributable integrity",
       "disposition_counts": {
-        "PENDING": 111
+        "AI_REVIEWED": 1,
+        "PENDING": 110
       },
-      "evidence_backed_file_count": 0,
-      "pending_file_count": 111,
+      "evidence_backed_file_count": 1,
+      "pending_file_count": 110,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -1862,8 +1863,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 216,
-      "ai_pending_file_count": 182,
+      "ai_evidence_backed_file_count": 218,
+      "ai_pending_file_count": 180,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -3928,12 +3929,12 @@
           "sha256": "b8b17f6a37c4f7afffe8504496c753cd4e2c418f1cca3ba8773478417c6807cd"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__SpeakerDiarization.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/SpeakerDiarization.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "eace0ef70455581216166e5c6a552565cd0d19218ce0b03ef424966469748a90"
         },
         {
@@ -3964,12 +3965,12 @@
           "sha256": "44e128324a545cd06e181ccc40d04466f82ad07b7ac6f0c03cc4ee84284f1d3f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__test__erp-3hour-stress.test.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/test/erp-3hour-stress.test.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "bee656531916948a71400a63051dd2d7f30c3febbc6cf6a81eda65a9a942e11a"
         },
         {
@@ -5449,14 +5450,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 54.27,
+      "coverage_percent": 54.77,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 216,
-        "PENDING": 182
+        "AI_REVIEWED": 218,
+        "PENDING": 180
       },
-      "evidence_backed_file_count": 216,
-      "pending_file_count": 182,
+      "evidence_backed_file_count": 218,
+      "pending_file_count": 180,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -6034,8 +6035,8 @@
     "filesystem_path_symlink_deletion": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 93,
-      "ai_pending_file_count": 66,
+      "ai_evidence_backed_file_count": 94,
+      "ai_pending_file_count": 65,
       "candidate_file_count": 159,
       "candidate_files": [
         {
@@ -7074,12 +7075,12 @@
           "sha256": "44e128324a545cd06e181ccc40d04466f82ad07b7ac6f0c03cc4ee84284f1d3f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__test__erp-3hour-stress.test.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/test/erp-3hour-stress.test.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "bee656531916948a71400a63051dd2d7f30c3febbc6cf6a81eda65a9a942e11a"
         },
         {
@@ -7470,14 +7471,14 @@
           "sha256": "0f1343ef23fabcd873b619d21d4850811652fe72d9f9757a60f40c1bdf56ff9c"
         }
       ],
-      "coverage_percent": 58.49,
+      "coverage_percent": 59.12,
       "description": "Filesystem boundaries, path traversal, symlinks, deletion, screenshot and archive handling",
       "disposition_counts": {
-        "AI_REVIEWED": 93,
-        "PENDING": 66
+        "AI_REVIEWED": 94,
+        "PENDING": 65
       },
-      "evidence_backed_file_count": 93,
-      "pending_file_count": 66,
+      "evidence_backed_file_count": 94,
+      "pending_file_count": 65,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -9041,8 +9042,8 @@
     "regression_validation": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 61,
-      "ai_pending_file_count": 105,
+      "ai_evidence_backed_file_count": 62,
+      "ai_pending_file_count": 104,
       "candidate_file_count": 166,
       "candidate_files": [
         {
@@ -9640,12 +9641,12 @@
           "sha256": "44e128324a545cd06e181ccc40d04466f82ad07b7ac6f0c03cc4ee84284f1d3f"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__test__erp-3hour-stress.test.ts.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/test/erp-3hour-stress.test.ts",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "bee656531916948a71400a63051dd2d7f30c3febbc6cf6a81eda65a9a942e11a"
         },
         {
@@ -10540,14 +10541,14 @@
           "sha256": "808d8bb3c427e49f26f3c83333d6dbd030f2c8d779745f45493e71c672a761a7"
         }
       ],
-      "coverage_percent": 36.75,
+      "coverage_percent": 37.35,
       "description": "Unit/integration/e2e tests, regression fixtures, CI checks and validation evidence",
       "disposition_counts": {
-        "AI_REVIEWED": 61,
-        "PENDING": 105
+        "AI_REVIEWED": 62,
+        "PENDING": 104
       },
-      "evidence_backed_file_count": 61,
-      "pending_file_count": 105,
+      "evidence_backed_file_count": 62,
+      "pending_file_count": 104,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -10556,7 +10557,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 0,
-  "generated_at_utc": "2026-12-16T23:48:55.921940+00:00",
+  "generated_at_utc": "2026-12-17T00:09:29.726069+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",
