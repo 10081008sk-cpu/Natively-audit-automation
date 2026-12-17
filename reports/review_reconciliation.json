@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 219,
-  "evidence_backed_file_reviews": 219,
-  "gemini_semantic_reviews": 217,
-  "generated_at_utc": "2026-12-17T00:09:29.275249+00:00",
+  "ai_file_reviews": 225,
+  "evidence_backed_file_reviews": 225,
+  "gemini_semantic_reviews": 223,
+  "generated_at_utc": "2026-12-17T00:25:16.247377+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1270,6 +1270,12 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "electron/services/screen/VisionProviderFallbackChain.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "electron/services/screen/VisionProviderRegistry.ts",
       "reason": "evidence and source identity verified",
       "valid": true
@@ -1277,6 +1283,18 @@
     {
       "disposition": "AI_REVIEWED",
       "path": "electron/services/SettingsManager.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/services/StealthKeyboardManager.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/SessionTracker.ts",
       "reason": "evidence and source identity verified",
       "valid": true
     },
@@ -1321,9 +1339,27 @@
       "path": "electron/test/erp-3hour-stress.test.ts",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/test/erp-mode-stress.test.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/test/erp-mode-stress.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "electron/test/memory-leak-long-session.test.ts",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 217,
+  "semantic_state_completed": 223,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

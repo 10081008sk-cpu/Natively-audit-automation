@@ -1,10 +1,10 @@
 {
-  "ai_reported_finding_count": 121,
+  "ai_reported_finding_count": 122,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 2,
     "INFO": 3,
-    "LOW": 97,
+    "LOW": 98,
     "MEDIUM": 18
   },
   "ai_reported_findings": [
@@ -1459,6 +1459,18 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/electron__sidecar__OrchestrationSidecarWorker.ts.md",
       "severity": "INFO",
       "title": "Incomplete TF-IDF Calculation Stubs in NLPMatcher"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "electron/test/erp-mode-stress.ts:200",
+      "id": "FINDING-ERP-STRESS-001",
+      "impact": "Inconsistent module import style mixes ES import syntax with a dynamic require() statement, which can bypass static type-checking and code analysis checks.",
+      "path": "electron/test/erp-mode-stress.ts",
+      "recommendation": "Convert the dynamic require() import of ModesManager to a standard top-level ES module import statement.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__test__erp-mode-stress.ts.md",
+      "severity": "LOW",
+      "title": "Use of CommonJS require() in TypeScript Test File"
     }
   ],
   "architecture_evidence": {
@@ -1472,10 +1484,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 219,
-    "PENDING": 2703
+    "AI_REVIEWED": 225,
+    "PENDING": 2697
   },
-  "blocker_count": 5418,
+  "blocker_count": 5406,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1484,7 +1496,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 219,
+  "evidence_backed_ai_file_reviews": 225,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1495,8 +1507,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 217,
-  "generated_at_utc": "2026-12-17T00:09:31.170942+00:00",
+  "gemini_successful_reviews": 223,
+  "generated_at_utc": "2026-12-17T00:25:17.988815+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1520,7 +1532,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 217,
+  "parsed_ai_review_documents": 223,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1550,23 +1562,23 @@
       },
       "build_test_packaging_release": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 1,
-        "ai_pending_file_count": 110,
+        "ai_evidence_backed_file_count": 4,
+        "ai_pending_file_count": 107,
         "candidate_files": 111,
-        "coverage_percent": 0.9,
-        "evidence_backed_files": 1,
-        "pending_files": 110,
+        "coverage_percent": 3.6,
+        "evidence_backed_files": 4,
+        "pending_files": 107,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 218,
-        "ai_pending_file_count": 180,
+        "ai_evidence_backed_file_count": 224,
+        "ai_pending_file_count": 174,
         "candidate_files": 398,
-        "coverage_percent": 54.77,
-        "evidence_backed_files": 218,
-        "pending_files": 180,
+        "coverage_percent": 56.28,
+        "evidence_backed_files": 224,
+        "pending_files": 174,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1583,23 +1595,23 @@
       },
       "electron_main_preload_browserwindow": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 25,
-        "ai_pending_file_count": 13,
+        "ai_evidence_backed_file_count": 26,
+        "ai_pending_file_count": 12,
         "candidate_files": 38,
-        "coverage_percent": 65.79,
-        "evidence_backed_files": 25,
-        "pending_files": 13,
+        "coverage_percent": 68.42,
+        "evidence_backed_files": 26,
+        "pending_files": 12,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 94,
-        "ai_pending_file_count": 65,
+        "ai_evidence_backed_file_count": 98,
+        "ai_pending_file_count": 61,
         "candidate_files": 159,
-        "coverage_percent": 59.12,
-        "evidence_backed_files": 94,
-        "pending_files": 65,
+        "coverage_percent": 61.64,
+        "evidence_backed_files": 98,
+        "pending_files": 61,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1616,12 +1628,12 @@
       },
       "network_provider_ssrf_tls_secrets": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 65,
-        "ai_pending_file_count": 29,
+        "ai_evidence_backed_file_count": 66,
+        "ai_pending_file_count": 28,
         "candidate_files": 94,
-        "coverage_percent": 69.15,
-        "evidence_backed_files": 65,
-        "pending_files": 29,
+        "coverage_percent": 70.21,
+        "evidence_backed_files": 66,
+        "pending_files": 28,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1649,12 +1661,12 @@
       },
       "regression_validation": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 62,
-        "ai_pending_file_count": 104,
+        "ai_evidence_backed_file_count": 65,
+        "ai_pending_file_count": 101,
         "candidate_files": 166,
-        "coverage_percent": 37.35,
-        "evidence_backed_files": 62,
-        "pending_files": 104,
+        "coverage_percent": 39.16,
+        "evidence_backed_files": 65,
+        "pending_files": 101,
         "ready_for_area_assessment": false,
         "signed_off": false
       }
