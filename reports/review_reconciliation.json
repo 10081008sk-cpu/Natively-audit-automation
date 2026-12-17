@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 351,
-  "evidence_backed_file_reviews": 351,
-  "gemini_semantic_reviews": 349,
-  "generated_at_utc": "2026-12-17T09:35:32.052697+00:00",
+  "ai_file_reviews": 363,
+  "evidence_backed_file_reviews": 363,
+  "gemini_semantic_reviews": 361,
+  "generated_at_utc": "2026-12-17T09:39:05.711822+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -2113,9 +2113,81 @@
       "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_link-5d0a612312c5f9a6.d",
       "reason": "evidence and source identity verified",
       "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_registry-dbeaf5a78dec2052.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_result-1a844d6d0e532ed0.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_result-916fa07ba95e882b.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_strings-1df57d8ccaf5255e.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_sys-89a31d36ff3944c0.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_sys-9e9bb5f7a949d590.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_targets-3d6fc8c48b4d914b.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_targets-9fd172774a5e9b4b.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_targets-a90ac5022e3fb176.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_x86_64_msvc-124c0ed4283a91f7.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_x86_64_msvc-278fcf2aa2c07a6f.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/deps/windows_x86_64_msvc-a8211802db19347a.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
     }
   ],
-  "semantic_state_completed": 349,
+  "semantic_state_completed": 361,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }
