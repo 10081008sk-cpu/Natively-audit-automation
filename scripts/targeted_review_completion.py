@@ -186,6 +186,8 @@ def main():
             with MANIFEST.open("w", newline="", encoding="utf-8") as f:
                 writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(rows)
             save_json(STATE, {"source_commit":COMMIT,"files":records,"last_run_at":stamp(),"last_batch":results})
+    for row in batch:
+        records.setdefault(row["path"], {"attempts": 0})
     with ThreadPoolExecutor(max_workers=WORKERS, thread_name_prefix="targeted-review") as pool:
         list(pool.map(process, batch))
     with MANIFEST.open("w", newline="", encoding="utf-8") as f:
