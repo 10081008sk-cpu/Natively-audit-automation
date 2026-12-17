@@ -24,7 +24,7 @@ BATCH = max(1, min(int(os.environ.get("TARGETED_COMPLETION_BATCH_SIZE", "12")), 
 WORKERS = max(1, min(int(os.environ.get("TARGETED_COMPLETION_WORKERS", "4")), 8))
 MODEL = ai.MODEL
 
-SYSTEM = """You are performing a targeted evidence-completion pass on an existing source-code review, not writing a generic summary. Examine every supplied target-source line in this segment. Use the prior review only as a lead, never as proof. Correct unsupported claims and add missing evidence. Return JSON only with keys: review_status (COMPLETE or NEEDS_CONTEXT), summary, responsibilities (array), execution_flows (array), dependencies_and_callers (object with dependencies and callers arrays; each edge has path, symbol_or_channel, relationship, evidence with exact path:line, and verification_status VERIFIED or INFERRED), findings (array; each finding has id,severity,title,evidence exact path:line,impact,recommendation,confidence), positive_controls (array), unresolved_questions (array), validation_not_run (array), limitations (array). Explicitly state if no findings were found after examining the code. Do not invent symbols, callers, line numbers, tests, or runtime results. Distinguish verified source evidence from inferred relationships. A segment can be COMPLETE only when all supplied lines were examined. Do not claim whole-file completion; the controller aggregates all segments."""
+SYSTEM = """You are performing a targeted evidence-completion pass on an existing source-code review, not writing a generic summary. Examine every supplied target-source line in this segment. Use the prior review only as a lead, never as proof. Correct unsupported claims and add missing evidence. Return JSON only with keys: review_status (COMPLETE or NEEDS_CONTEXT), summary, responsibilities (array), execution_flows (array), dependencies_and_callers (object with dependencies and callers arrays; each edge has path, symbol_or_channel, relationship, evidence with exact path:line, and verification_status VERIFIED or INFERRED), findings (array; each finding has id,severity,title,evidence exact path:line,impact,recommendation,confidence), positive_controls (array), unresolved_questions (array), validation_not_run (array), limitations (array), change_guidance (object with safe_extension_points, invariants, removal_checks, tests_to_update, side_effects arrays; include exact path:line evidence or mark as unverified). Explicitly state if no findings were found after examining the code. Do not invent symbols, callers, line numbers, tests, or runtime results. Distinguish verified source evidence from inferred relationships. A segment can be COMPLETE only when all supplied lines were examined. Do not claim whole-file completion; the controller aggregates all segments."""
 
 def digest(data): return hashlib.sha256(data).hexdigest()
 def stamp(): return datetime.now(timezone.utc).isoformat()
@@ -50,9 +50,13 @@ def parse_structured(content):
 def validate_segment(part, rel, start, end):
     if part.get("review_status") != "COMPLETE": raise ValueError("Gemini did not complete source segment")
     for key in ("summary", "responsibilities", "execution_flows", "dependencies_and_callers",
-                "findings", "positive_controls", "unresolved_questions", "validation_not_run"):
+                "findings", "positive_controls", "unresolved_questions", "validation_not_run", "change_guidance"):
         if key not in part: raise ValueError("Missing required evidence section: " + key)
     if not isinstance(part["dependencies_and_callers"], dict): raise ValueError("dependencies_and_callers must be structured object")
+    guidance = part["change_guidance"]
+    if not isinstance(guidance, dict): raise ValueError("change_guidance must be a structured object")
+    for key in ("safe_extension_points", "invariants", "removal_checks", "tests_to_update", "side_effects"):
+        if not isinstance(guidance.get(key), list): raise ValueError("change_guidance missing list: " + key)
     for side in ("dependencies", "callers"):
         edges = part["dependencies_and_callers"].get(side)
         if not isinstance(edges, list): raise ValueError("Missing dependency/caller list: " + side)
@@ -125,7 +129,8 @@ def main():
             combined = {"summary": [], "responsibilities": [], "execution_flows": [],
                         "dependencies_and_callers": {"dependencies": [], "callers": []},
                         "findings": [], "positive_controls": [], "unresolved_questions": [],
-                        "validation_not_run": [], "limitations": []}
+                        "validation_not_run": [], "limitations": [],
+                        "change_guidance": {"safe_extension_points": [], "invariants": [], "removal_checks": [], "tests_to_update": [], "side_effects": []}}
             coverage = []
             for idx, (start, end, chunk) in enumerate(chunks, 1):
                 prompt = (
@@ -149,6 +154,8 @@ def main():
                 combined["summary"].append(part["summary"])
                 for key in ("responsibilities", "execution_flows", "findings", "positive_controls", "unresolved_questions", "validation_not_run", "limitations"):
                     combined[key].extend(part.get(key, []))
+                for key in ("safe_extension_points", "invariants", "removal_checks", "tests_to_update", "side_effects"):
+                    combined["change_guidance"][key].extend(part["change_guidance"][key])
                 for side in ("dependencies", "callers"):
                     combined["dependencies_and_callers"][side].extend(part["dependencies_and_callers"][side])
             combined["summary"] = "\n".join(combined["summary"])
