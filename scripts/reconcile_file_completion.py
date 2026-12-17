@@ -149,6 +149,9 @@ def main() -> None:
         row["file_completion_status"] = status
         row["file_completion_evidence"] = evidence
         row["file_completion_reason"] = reason
+        # User acceptance is tracked separately and never upgrades audit status.
+        if row.get("user_acceptance_evidence", "").strip():
+            counts["USER_ACCEPTED"] += 1
         # Never auto-promote human/final states. Require explicit evidence fields and an existing human disposition.
         if disposition == "HUMAN_VERIFIED" and row.get("human_verification_evidence", "").strip():
             counts["HUMAN_VERIFIED"] += 1
@@ -170,7 +173,8 @@ def main() -> None:
               "rules": [
                   "AI_REVIEWED means a complete hash-bound automated semantic review exists.",
                   "FILE_REVIEW_COMPLETE additionally requires structured dependencies and callers plus contiguous reviewed line coverage.",
-                  "USER_ACCEPTED records user acceptance of the automated report only; it does not imply independent human verification.",\n              "HUMAN_VERIFIED and AUDITED are never assigned automatically.",
+                  "USER_ACCEPTED records user acceptance of the automated report only; it does not imply independent human verification.",
+                  "HUMAN_VERIFIED and AUDITED are never assigned automatically.",
                   "AUDITED requires explicit human verification, validation and sign-off evidence.",
                   "Static scans, metadata inspection and AI review alone do not constitute final audit sign-off."
               ]}
@@ -186,7 +190,8 @@ def main() -> None:
             "- STATIC_REVIEWED: " + str(counts["STATIC_REVIEWED"]),
             "- AI_REVIEWED with verified evidence: " + str(counts["AI_REVIEWED"]),
             "- FILE_REVIEW_COMPLETE: " + str(counts["FILE_REVIEW_COMPLETE"]),
-            "- USER_ACCEPTED: " + str(counts["USER_ACCEPTED"]),\n            "- HUMAN_VERIFIED: " + str(counts["HUMAN_VERIFIED"]),
+            "- USER_ACCEPTED: " + str(counts["USER_ACCEPTED"]),
+            "- HUMAN_VERIFIED: " + str(counts["HUMAN_VERIFIED"]),
             "- AUDITED: " + str(counts["AUDITED"]),
             "- Invalid evidence records: " + str(counts["INVALID_EVIDENCE"]),
             "- Pending or blocked: " + str(counts["PENDING_OR_BLOCKED"]),
