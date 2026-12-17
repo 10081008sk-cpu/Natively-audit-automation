@@ -164,23 +164,26 @@ def main():
             ])
             evidence.parent.mkdir(parents=True, exist_ok=True)
             evidence.write_text(text, encoding="utf-8")
-            row.update({"audit_evidence": evidence.relative_to(ROOT).as_posix(),
-                        "audit_reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
-                        "audit_reviewer": "Gemini " + MODEL + " targeted completion",
-                        "audit_reviewed_at": stamp(), "audit_source_commit": COMMIT, "audit_sha256": sha})
-            rec.update({"status":"COMPLETE","evidence":row["audit_evidence"],"previous_evidence":previous_evidence_path,
-                        "completed_at":stamp(),"retry_at":None,"reason":""})
-            results.append({"path":rel,"status":"COMPLETE","evidence":row["audit_evidence"]})
+            with checkpoint_lock:
+                row.update({"audit_evidence": evidence.relative_to(ROOT).as_posix(),
+                            "audit_reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
+                            "audit_reviewer": "Gemini " + MODEL + " targeted completion",
+                            "audit_reviewed_at": stamp(), "audit_source_commit": COMMIT, "audit_sha256": sha})
+                rec.update({"status":"COMPLETE","evidence":row["audit_evidence"],"previous_evidence":previous_evidence_path,
+                            "completed_at":stamp(),"retry_at":None,"reason":""})
+                results.append({"path":rel,"status":"COMPLETE","evidence":row["audit_evidence"]})
         except Exception as exc:
             msg = str(exc)
             temporary = any(x in msg.lower() for x in ("http 408","http 409","http 425","http 429","http 500","http 502","http 503","http 504","transport failure","timed out","invalid json","temporarily unavailable"))
-            rec.update({"status":"FAILED_RETRYABLE" if temporary else "FAILED_PERMANENT",
-                        "attempts":int(rec.get("attempts",0))+1,"last_attempt_at":stamp(),"reason":msg})
-            if temporary: rec["retry_at"] = (datetime.now(timezone.utc) + timedelta(minutes=min(60, 5 * (2 ** min(rec["attempts"]-1,4))))).isoformat()
-            results.append({"path":rel,"status":rec["status"],"reason":msg})
+            with checkpoint_lock:
+                rec.update({"status":"FAILED_RETRYABLE" if temporary else "FAILED_PERMANENT",
+                            "attempts":int(rec.get("attempts",0))+1,"last_attempt_at":stamp(),"reason":msg})
+                if temporary: rec["retry_at"] = (datetime.now(timezone.utc) + timedelta(minutes=min(60, 5 * (2 ** min(rec["attempts"]-1,4))))).isoformat()
+                results.append({"path":rel,"status":rec["status"],"reason":msg})
         else:
-            rec["attempts"] = int(rec.get("attempts",0)) + 1
-            rec["last_attempt_at"] = stamp()
+            with checkpoint_lock:
+                rec["attempts"] = int(rec.get("attempts",0)) + 1
+                rec["last_attempt_at"] = stamp()
         # Durable per-file checkpoint: completed reviews survive later failures/cancellation.
         with checkpoint_lock:
             with MANIFEST.open("w", newline="", encoding="utf-8") as f:
