@@ -219,8 +219,7 @@ def main() -> None:
     if not baseline:
         baseline = create_baseline(SOURCE, source_commit, MANIFEST)
         BASELINE.parent.mkdir(parents=True, exist_ok=True)
-        BASELINE.write_text(json.dumps(baseline, indent=2, sort_keys=True) + "
-", encoding="utf-8")
+        BASELINE.write_text(json.dumps(baseline, indent=2, sort_keys=True) + "\n", encoding="utf-8")
         print("Created baseline candidate. It is NOT approved; explicit review is required.")
     attestations = load_json(ATTESTATIONS)
     result = evaluate(rows, baseline, attestations, SOURCE, source_commit, load_json(ARCHITECTURE_REPORT))
@@ -247,8 +246,7 @@ def main() -> None:
     }
     result["generated_at_utc"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()
     REPORT.parent.mkdir(parents=True, exist_ok=True)
-    REPORT.write_text(json.dumps(result, indent=2, sort_keys=True) + "
-", encoding="utf-8")
+    REPORT.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(f"AUDIT_GATE={result['status']} blockers={result['blocker_count']} "
           f"files_hash_verified={result['live_hashes_verified']}/{result['baseline_inventory_count']} "
           f"file_dispositions={result['file_dispositions_complete']} "
