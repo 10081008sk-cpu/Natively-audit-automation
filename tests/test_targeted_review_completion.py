@@ -10,7 +10,8 @@ class TargetedCompletionTests(unittest.TestCase):
     def test_requires_dependencies_and_callers(self):
         part = {"review_status":"COMPLETE","summary":"reviewed","responsibilities":[],"execution_flows":[],
                 "dependencies_and_callers":{"dependencies":[],"callers":[]},"findings":[],
-                "positive_controls":[],"unresolved_questions":[],"validation_not_run":[],\n                "change_guidance":{"safe_extension_points":[],"invariants":[],"removal_checks":[],"tests_to_update":[],"side_effects":[]}}
+                "positive_controls":[],"unresolved_questions":[],"validation_not_run":[],
+                "change_guidance":{"safe_extension_points":[],"invariants":[],"removal_checks":[],"tests_to_update":[],"side_effects":[]}}
         self.assertEqual(validate_segment(part,"x.ts",1,10)["source_lines"],"1-10")
         del part["dependencies_and_callers"]
         with self.assertRaises(ValueError): validate_segment(part,"x.ts",1,10)
