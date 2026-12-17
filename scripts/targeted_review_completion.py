@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Targeted second-pass completion for existing Gemini reviews; never edits source checkout."""
 from __future__ import annotations
-import csv, hashlib, json, os, re, time
+import csv, hashlib, json, os, re, time, threading
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 try:
@@ -19,7 +20,8 @@ LEDGER = ROOT / "reports/file_completion_ledger.json"
 REPORTS = ROOT / "AUDIT/FILE_REVIEWS"
 STATE = ROOT / "state/targeted_completion_state.json"
 METRICS = ROOT / "reports/targeted_completion_metrics.json"
-BATCH = max(1, min(int(os.environ.get("TARGETED_COMPLETION_BATCH_SIZE", "12")), 20))
+BATCH = max(1, min(int(os.environ.get("TARGETED_COMPLETION_BATCH_SIZE", "12")), 40))
+WORKERS = max(1, min(int(os.environ.get("TARGETED_COMPLETION_WORKERS", "4")), 8))
 MODEL = ai.MODEL
 
 SYSTEM = """You are performing a targeted evidence-completion pass on an existing source-code review, not writing a generic summary. Examine every supplied target-source line in this segment. Use the prior review only as a lead, never as proof. Correct unsupported claims and add missing evidence. Return JSON only with keys: review_status (COMPLETE or NEEDS_CONTEXT), summary, responsibilities (array), execution_flows (array), dependencies_and_callers (object with dependencies and callers arrays; each edge has path, symbol_or_channel, relationship, evidence with exact path:line, and verification_status VERIFIED or INFERRED), findings (array; each finding has id,severity,title,evidence exact path:line,impact,recommendation,confidence), positive_controls (array), unresolved_questions (array), validation_not_run (array), limitations (array). Explicitly state if no findings were found after examining the code. Do not invent symbols, callers, line numbers, tests, or runtime results. Distinguish verified source evidence from inferred relationships. A segment can be COMPLETE only when all supplied lines were examined. Do not claim whole-file completion; the controller aggregates all segments."""
@@ -94,7 +96,8 @@ def main():
     targets.sort(key=lambda r: (priority(r["path"]), r["path"].casefold()))
     batch = targets[:BATCH]
     results = []
-    for row in batch:
+    checkpoint_lock = threading.Lock()
+    def process(row):
         rel = row["path"]
         rec = records.setdefault(rel, {"attempts": 0})
         try:
@@ -161,32 +164,40 @@ def main():
             ])
             evidence.parent.mkdir(parents=True, exist_ok=True)
             evidence.write_text(text, encoding="utf-8")
-            row.update({"audit_evidence": evidence.relative_to(ROOT).as_posix(),
-                        "audit_reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
-                        "audit_reviewer": "Gemini " + MODEL + " targeted completion",
-                        "audit_reviewed_at": stamp(), "audit_source_commit": COMMIT, "audit_sha256": sha})
-            rec.update({"status":"COMPLETE","evidence":row["audit_evidence"],"previous_evidence":previous_evidence_path,
-                        "completed_at":stamp(),"retry_at":None,"reason":""})
-            results.append({"path":rel,"status":"COMPLETE","evidence":row["audit_evidence"]})
+            with checkpoint_lock:
+                row.update({"audit_evidence": evidence.relative_to(ROOT).as_posix(),
+                            "audit_reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
+                            "audit_reviewer": "Gemini " + MODEL + " targeted completion",
+                            "audit_reviewed_at": stamp(), "audit_source_commit": COMMIT, "audit_sha256": sha})
+                rec.update({"status":"COMPLETE","evidence":row["audit_evidence"],"previous_evidence":previous_evidence_path,
+                            "completed_at":stamp(),"retry_at":None,"reason":""})
+                results.append({"path":rel,"status":"COMPLETE","evidence":row["audit_evidence"]})
         except Exception as exc:
             msg = str(exc)
             temporary = any(x in msg.lower() for x in ("http 408","http 409","http 425","http 429","http 500","http 502","http 503","http 504","transport failure","timed out","invalid json","temporarily unavailable"))
-            rec.update({"status":"FAILED_RETRYABLE" if temporary else "FAILED_PERMANENT",
-                        "attempts":int(rec.get("attempts",0))+1,"last_attempt_at":stamp(),"reason":msg})
-            if temporary: rec["retry_at"] = (datetime.now(timezone.utc) + timedelta(minutes=min(60, 5 * (2 ** min(rec["attempts"]-1,4))))).isoformat()
-            results.append({"path":rel,"status":rec["status"],"reason":msg})
+            with checkpoint_lock:
+                rec.update({"status":"FAILED_RETRYABLE" if temporary else "FAILED_PERMANENT",
+                            "attempts":int(rec.get("attempts",0))+1,"last_attempt_at":stamp(),"reason":msg})
+                if temporary: rec["retry_at"] = (datetime.now(timezone.utc) + timedelta(minutes=min(60, 5 * (2 ** min(rec["attempts"]-1,4))))).isoformat()
+                results.append({"path":rel,"status":rec["status"],"reason":msg})
         else:
-            rec["attempts"] = int(rec.get("attempts",0)) + 1
-            rec["last_attempt_at"] = stamp()
+            with checkpoint_lock:
+                rec["attempts"] = int(rec.get("attempts",0)) + 1
+                rec["last_attempt_at"] = stamp()
         # Durable per-file checkpoint: completed reviews survive later failures/cancellation.
-        with MANIFEST.open("w", newline="", encoding="utf-8") as f:
-            writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(rows)
-        save_json(STATE, {"source_commit":COMMIT,"files":records,"last_run_at":stamp(),"last_batch":results})
+        with checkpoint_lock:
+            with MANIFEST.open("w", newline="", encoding="utf-8") as f:
+                writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(rows)
+            save_json(STATE, {"source_commit":COMMIT,"files":records,"last_run_at":stamp(),"last_batch":results})
+    for row in batch:
+        records.setdefault(row["path"], {"attempts": 0})
+    with ThreadPoolExecutor(max_workers=WORKERS, thread_name_prefix="targeted-review") as pool:
+        list(pool.map(process, batch))
     with MANIFEST.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(rows)
     save_json(STATE, {"source_commit":COMMIT,"files":records,"last_run_at":stamp(),"last_batch":results})
     metrics = {"updated_at":stamp(),"source_commit":COMMIT,"model":MODEL,"targeted_candidates_before_batch":len(targets),
-               "attempted_this_run":len(results),"successful_this_run":sum(x["status"]=="COMPLETE" for x in results),
+               "attempted_this_run":len(results),"workers":WORKERS,"successful_this_run":sum(x["status"]=="COMPLETE" for x in results),
                "retryable_failures":sum(x["status"]=="FAILED_RETRYABLE" for x in results),
                "permanent_failures":sum(x["status"]=="FAILED_PERMANENT" for x in results),
                "remaining_candidates_estimate":max(0,len(targets)-len(results))}
