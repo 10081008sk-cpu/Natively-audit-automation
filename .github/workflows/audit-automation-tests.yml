@@ -1,0 +1,35 @@
+name: Audit Automation Tests
+
+on:
+  pull_request:
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/**"
+  push:
+    branches:
+      - "audit/**"
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/**"
+
+permissions:
+  contents: read
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout automation repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile audit scripts
+        run: |
+          python -m py_compile scripts/*.py tests/*.py
+      - name: Run complete unit-test suite
+        run: python -m unittest discover -s tests -v
