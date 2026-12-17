@@ -8,7 +8,7 @@
 |---|---:|---:|---:|---:|---|---|
 | electron_main_preload_browserwindow | 38 | 32 | 32 | 6 | WAITING | NOT SIGNED |
 | ipc_authorization_validation | 20 | 20 | 20 | 0 | READY | NOT SIGNED |
-| filesystem_path_symlink_deletion | 159 | 118 | 118 | 41 | WAITING | NOT SIGNED |
+| filesystem_path_symlink_deletion | 159 | 119 | 119 | 40 | WAITING | NOT SIGNED |
 | process_execution_command_injection | 33 | 18 | 18 | 15 | WAITING | NOT SIGNED |
 | network_provider_ssrf_tls_secrets | 94 | 70 | 70 | 24 | WAITING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 2 | 7 | WAITING | NOT SIGNED |

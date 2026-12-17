@@ -36,6 +36,16 @@
       "retry_at": null,
       "status": "COMPLETE"
     },
+    "docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:08:29.491913+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md.completion.md",
+      "last_attempt_at": "2026-12-17T11:08:29.491917+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
     "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md": {
       "attempts": 1,
       "completed_at": "2026-12-17T10:15:45.530222+00:00",
@@ -88,6 +98,85 @@
       "retry_at": null,
       "status": "COMPLETE"
     },
+    "electron/audio/DeepgramStreamingSTT.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:10:06.464792+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:10:06.464796+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/ElevenLabsStreamingSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:15:19.194912+00:00",
+      "reason": "'bool' object is not iterable",
+      "status": "FAILED_PERMANENT"
+    },
+    "electron/audio/GoogleSTT.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:15:22.462839+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__GoogleSTT.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:15:22.462843+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__GoogleSTT.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/LocalWhisperSTT - Backup.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:16:57.968392+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:16:57.968396+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/LocalWhisperSTT - backup2.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:17:01.220533+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:17:01.220537+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/LocalWhisperSTT.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:20:37.053387+00:00",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-17T11:25:37.053408+00:00",
+      "status": "FAILED_RETRYABLE"
+    },
+    "electron/audio/MicrophoneCapture -Backup.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:24:13.477645+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture_-Backup.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:24:13.477649+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture_-Backup.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/MicrophoneCapture.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T11:24:47.299710+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture.ts.completion.md",
+      "last_attempt_at": "2026-12-17T11:24:47.299714+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/dnsHelpers.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T11:13:41.952062+00:00",
+      "reason": "Dependency/caller edge missing verification_status",
+      "status": "FAILED_PERMANENT"
+    },
     "electron/audio/whisper/vadProcessor.ts": {
       "attempts": 1,
       "completed_at": "2026-12-17T10:15:50.419761+00:00",
@@ -99,11 +188,11 @@
       "status": "COMPLETE"
     },
     "electron/ipcHandlers.ts": {
-      "attempts": 2,
-      "last_attempt_at": "2026-12-17T10:39:25.345033+00:00",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-17T11:06:54.223101+00:00",
+      "reason": "Dependency/caller edge missing verification_status",
       "retry_at": "2026-12-17T10:49:25.345050+00:00",
-      "status": "FAILED_RETRYABLE"
+      "status": "FAILED_PERMANENT"
     },
     "electron/llm/postProcessor.ts": {
       "attempts": 1,
@@ -182,11 +271,14 @@
       "status": "FAILED_PERMANENT"
     },
     "electron/utils/__tests__/validateImagePath.test.mjs": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-17T10:51:15.983569+00:00",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "retry_at": "2026-12-17T10:56:15.983586+00:00",
-      "status": "FAILED_RETRYABLE"
+      "attempts": 2,
+      "completed_at": "2026-12-17T11:08:32.216452+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.completion.md",
+      "last_attempt_at": "2026-12-17T11:08:32.216457+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
     },
     "electron/utils/curlUtils.ts": {
       "attempts": 1,
@@ -202,65 +294,65 @@
   "last_batch": [
     {
       "path": "electron/ipcHandlers.ts",
-      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "status": "FAILED_RETRYABLE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__main__SafeIPC.ts.completion.md",
-      "path": "electron/main/SafeIPC.ts",
-      "status": "COMPLETE"
-    },
-    {
-      "path": "electron/ProcessingHelper.ts",
-      "reason": "dependencies_and_callers must be structured object",
+      "reason": "Dependency/caller edge missing verification_status",
       "status": "FAILED_PERMANENT"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__rag__TranscriptPreprocessor.ts.completion.md",
-      "path": "electron/rag/TranscriptPreprocessor.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md.completion.md",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
       "status": "COMPLETE"
     },
     {
-      "path": "electron/ScreenshotHelper.ts",
-      "reason": "Dependency/caller edge lacks exact path:line evidence",
-      "status": "FAILED_PERMANENT"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____CredentialStorage.test.mjs.completion.md",
-      "path": "electron/services/__tests__/CredentialStorage.test.mjs",
-      "status": "COMPLETE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ProfileIntelligenceGate.test.mjs.completion.md",
-      "path": "electron/services/__tests__/ProfileIntelligenceGate.test.mjs",
-      "status": "COMPLETE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__services__CredentialsManager.ts.completion.md",
-      "path": "electron/services/CredentialsManager.ts",
-      "status": "COMPLETE"
-    },
-    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.completion.md",
       "path": "electron/utils/__tests__/validateImagePath.test.mjs",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.completion.md",
+      "path": "electron/audio/DeepgramStreamingSTT.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "electron/audio/dnsHelpers.ts",
+      "reason": "Dependency/caller edge missing verification_status",
+      "status": "FAILED_PERMANENT"
+    },
+    {
+      "path": "electron/audio/ElevenLabsStreamingSTT.ts",
+      "reason": "'bool' object is not iterable",
+      "status": "FAILED_PERMANENT"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__GoogleSTT.ts.completion.md",
+      "path": "electron/audio/GoogleSTT.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.completion.md",
+      "path": "electron/audio/LocalWhisperSTT - Backup.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.completion.md",
+      "path": "electron/audio/LocalWhisperSTT - backup2.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "electron/audio/LocalWhisperSTT.ts",
       "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
       "status": "FAILED_RETRYABLE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__utils__curlUtils.ts.completion.md",
-      "path": "electron/utils/curlUtils.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture_-Backup.ts.completion.md",
+      "path": "electron/audio/MicrophoneCapture -Backup.ts",
       "status": "COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/docs__sherpa-stt-reconnect-investigation-report.txt.completion.md",
-      "path": "docs/sherpa-stt-reconnect-investigation-report.txt",
-      "status": "COMPLETE"
-    },
-    {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__AudioDevices.ts.completion.md",
-      "path": "electron/audio/AudioDevices.ts",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture.ts.completion.md",
+      "path": "electron/audio/MicrophoneCapture.ts",
       "status": "COMPLETE"
     }
   ],
-  "last_run_at": "2026-12-17T10:54:28.702283+00:00",
+  "last_run_at": "2026-12-17T11:24:47.322969+00:00",
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

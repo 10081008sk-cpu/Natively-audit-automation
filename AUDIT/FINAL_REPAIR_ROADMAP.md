@@ -2,7 +2,7 @@
 
 - Source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Current gate: BLOCKED
-- Blockers: 5074
+- Blockers: 5050
 
 ## Priority 0 — security-critical validation
 
@@ -28,7 +28,7 @@
 - [ ] cross_file_architecture_call_graph: 248/398 candidate files evidence-backed; obtain independent sign-off.
 - [ ] dependencies_supply_chain: 0/21 candidate files evidence-backed; obtain independent sign-off.
 - [ ] electron_main_preload_browserwindow: 32/38 candidate files evidence-backed; obtain independent sign-off.
-- [ ] filesystem_path_symlink_deletion: 118/159 candidate files evidence-backed; obtain independent sign-off.
+- [ ] filesystem_path_symlink_deletion: 119/159 candidate files evidence-backed; obtain independent sign-off.
 - [ ] ipc_authorization_validation: 20/20 candidate files evidence-backed; obtain independent sign-off.
 - [ ] network_provider_ssrf_tls_secrets: 70/94 candidate files evidence-backed; obtain independent sign-off.
 - [ ] privacy_data_retention_logging: 8/17 candidate files evidence-backed; obtain independent sign-off.

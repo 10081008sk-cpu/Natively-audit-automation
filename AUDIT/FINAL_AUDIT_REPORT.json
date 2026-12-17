@@ -1,13 +1,13 @@
 {
-  "ai_reported_finding_count": 141,
+  "ai_reported_finding_count": 143,
   "ai_reported_finding_severity_counts": {
     "CRITICAL": 1,
     "HIGH": 6,
     "INFO": 3,
     "LOW": 107,
     "MEDIUM": 21,
-    "P0": 1,
-    "P1": 2
+    "P0": 2,
+    "P1": 3
   },
   "ai_reported_findings": [
     {
@@ -21,6 +21,30 @@
       "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.completion.md",
       "severity": "LOW",
       "title": "Potential Security Gap in Custom cURL Multimodal Mode"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md:52-80",
+      "id": "AUDIT-01",
+      "impact": "macOS user data paths starting with /Users/ are unconditionally rejected by prefix denylists before reaching allow-lists, causing OCR/vision features to fail completely.",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
+      "recommendation": "Replace prefix denylist with a positive path resolution check against the app user data directory.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md.completion.md",
+      "severity": "P0",
+      "title": "validateImagePath Denylist Blocks Legitimate macOS User Paths"
+    },
+    {
+      "classification": "AI_REPORTED_REQUIRES_VALIDATION",
+      "confidence": "HIGH",
+      "evidence": "docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md:104-108",
+      "id": "AUDIT-02",
+      "impact": "Risks of directory traversal via symlinks or accepting unintended file types without content-type or magic-byte checks.",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
+      "recommendation": "Implement fs.realpath checks and magic-byte validations at the IPC boundary.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md.completion.md",
+      "severity": "P1",
+      "title": "Missing Symlink and Extension Verification"
     },
     {
       "classification": "AI_REPORTED_REQUIRES_VALIDATION",
@@ -135,10 +159,10 @@
       "confidence": "HIGH",
       "evidence": "electron/audio/LocalWhisperSTT - Backup.ts:182",
       "id": "LW-01",
-      "impact": "Bypasses TypeScript type checking when cleaning up internal states during stop(), potentially hiding structural drifts.",
+      "impact": "Bypasses TypeScript type checking when cleaning up internal states during stop().",
       "path": "electron/audio/LocalWhisperSTT - Backup.ts",
       "recommendation": "Define explicit types or properties within the class rather than casting to 'any'.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.completion.md",
       "severity": "LOW",
       "title": "Use of 'any' type cast on audioBuffer property"
     },
@@ -150,7 +174,7 @@
       "impact": "Hardcoded Windows path ('E:/Project/resources/models') could cause runtime failures on other environments or operating systems if used as a fallback.",
       "path": "electron/audio/LocalWhisperSTT - Backup.ts",
       "recommendation": "Use dynamic path resolution based on app.getPath('userData') rather than hardcoded absolute drive letters.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.completion.md",
       "severity": "LOW",
       "title": "Hardcoded absolute cache path fallback in spawnWorker"
     },
@@ -159,10 +183,10 @@
       "confidence": "high",
       "evidence": "electron/audio/LocalWhisperSTT - backup2.ts:80",
       "id": "LW-01",
-      "impact": "If the child process PID somehow contains unexpected input (though normally numeric from Node.js child_process.pid), passing it directly into an unescaped string interpolation for `exec` could theoretically expose the application to command injection, especially on Windows where shell interpretation is invoked.",
+      "impact": "If the child process PID somehow contains unexpected input, passing it directly into an unescaped string interpolation for `exec` could expose the application to command injection on Windows.",
       "path": "electron/audio/LocalWhisperSTT - backup2.ts",
-      "recommendation": "Use child_process.execFile or safely ensure the PID is parsed as an integer (e.g., `Number(pid)`) or pass arguments cleanly without raw shell string concatenation.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.md",
+      "recommendation": "Use child_process.execFile or safely ensure the PID is parsed as an integer.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.completion.md",
       "severity": "MEDIUM",
       "title": "Command Injection Risk via Unescaped Process ID in Taskkill"
     },
@@ -171,10 +195,10 @@
       "confidence": "high",
       "evidence": "electron/audio/LocalWhisperSTT - backup2.ts:114",
       "id": "LW-02",
-      "impact": "Using `app.getPath('temp')` with predictable patterns like `live_chunk_${Date.now()}_${this.chunkCounter}.wav` can lead to insecure temporary file creation vulnerabilities (e.g., symlink attacks or predictable file overwrite race conditions in shared environments).",
+      "impact": "Using `app.getPath('temp')` with predictable patterns like `live_chunk_${Date.now()}_${this.chunkCounter}.wav` can lead to insecure temporary file creation vulnerabilities.",
       "path": "electron/audio/LocalWhisperSTT - backup2.ts",
-      "recommendation": "Use Node.js `fs.mkdtemp` or `fs.promises.mkdtemp` / crypto-secure random suffixes to create isolated temporary directories or files with secure permissions.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.md",
+      "recommendation": "Use fs.mkdtemp or crypto-secure random suffixes for isolated temporary files.",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.completion.md",
       "severity": "LOW",
       "title": "Insecure Temporary File Generation with Predictable Naming"
     },
@@ -1714,10 +1738,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 391,
-    "PENDING": 2531
+    "AI_REVIEWED": 403,
+    "PENDING": 2519
   },
-  "blocker_count": 5074,
+  "blocker_count": 5050,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1726,7 +1750,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 391,
+  "evidence_backed_ai_file_reviews": 403,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1737,8 +1761,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 389,
-  "generated_at_utc": "2026-12-17T10:54:34.556571+00:00",
+  "gemini_successful_reviews": 401,
+  "generated_at_utc": "2026-12-17T11:24:49.118908+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1762,7 +1786,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 389,
+  "parsed_ai_review_documents": 401,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1836,12 +1860,12 @@
       },
       "filesystem_path_symlink_deletion": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 118,
-        "ai_pending_file_count": 41,
+        "ai_evidence_backed_file_count": 119,
+        "ai_pending_file_count": 40,
         "candidate_files": 159,
-        "coverage_percent": 74.21,
-        "evidence_backed_files": 118,
-        "pending_files": 41,
+        "coverage_percent": 74.84,
+        "evidence_backed_files": 119,
+        "pending_files": 40,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1998,8 +2022,6 @@
     "Missing review evidence reference: docs/engineering/NATIVELY_CLUELY_PARITY_FIX_LOG.md",
     "Missing acceptable audit disposition: docs/engineering/NATIVELY_CLUELY_PARITY_ROADMAP.md",
     "Missing review evidence reference: docs/engineering/NATIVELY_CLUELY_PARITY_ROADMAP.md",
-    "Missing acceptable audit disposition: docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
-    "Missing review evidence reference: docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
     "Missing acceptable audit disposition: docs/engineering/SCREEN_UNDERSTANDING_IMPLEMENTATION_REPORT.md",
     "Missing review evidence reference: docs/engineering/SCREEN_UNDERSTANDING_IMPLEMENTATION_REPORT.md",
     "Missing acceptable audit disposition: docs/engineering/VISION_FIRST_PIVOT_REPORT.md",
@@ -2009,7 +2031,9 @@
     "Missing acceptable audit disposition: docs/testing/CLUEly_PARITY_E2E_RESULTS.md",
     "Missing review evidence reference: docs/testing/CLUEly_PARITY_E2E_RESULTS.md",
     "Missing acceptable audit disposition: docs/testing/CUSTOM_MODES_E2E_RESULTS.md",
-    "Missing review evidence reference: docs/testing/CUSTOM_MODES_E2E_RESULTS.md"
+    "Missing review evidence reference: docs/testing/CUSTOM_MODES_E2E_RESULTS.md",
+    "Missing acceptable audit disposition: docs/testing/MODES_PROFILE_INTELLIGENCE_BUGFIX_LOG.md",
+    "Missing review evidence reference: docs/testing/MODES_PROFILE_INTELLIGENCE_BUGFIX_LOG.md"
   ],
   "unparsed_or_missing_ai_review_documents": 2,
   "unverified_static_heuristic_indicators": 4491

@@ -1,11 +1,11 @@
 {
   "counts": {
-    "AI_REVIEWED": 391,
+    "AI_REVIEWED": 403,
     "AUDITED": 0,
-    "FILE_REVIEW_COMPLETE": 149,
+    "FILE_REVIEW_COMPLETE": 162,
     "HUMAN_VERIFIED": 0,
     "INVALID_EVIDENCE": 0,
-    "PENDING_OR_BLOCKED": 2531,
+    "PENDING_OR_BLOCKED": 2519,
     "STATIC_REVIEWED": 1807
   },
   "files": [
@@ -394,12 +394,12 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md.completion.md",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_SECURITY_AUDIT.md",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "5b3a75c994411a67d823f7644e73e449e30ec38068fc21c67aac650ddb1e31d3",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "AI_REVIEWED"
     },
     {
       "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.completion.md",
@@ -562,9 +562,9 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__DeepgramStreamingSTT.ts.completion.md",
       "path": "electron/audio/DeepgramStreamingSTT.ts",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: structured dependencies_and_callers, contiguous full-file line coverage",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "c88c95ec48597c9b185bd31c8b0348d141779b4877bf353ca2eec45b916a657e",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "AI_REVIEWED"
@@ -586,28 +586,28 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__GoogleSTT.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__GoogleSTT.ts.completion.md",
       "path": "electron/audio/GoogleSTT.ts",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: structured dependencies_and_callers, contiguous full-file line coverage",
+      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "a9349e2e66d62dd4dbcd4acda56ca442a86fec17bbc6f5ca93f3904224c7a856",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_Backup.ts.completion.md",
       "path": "electron/audio/LocalWhisperSTT - Backup.ts",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "7b94c5ad4aa8c25835c1d944798a196f95721dd13b03377f91bef6cb1a909a8c",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "AI_REVIEWED"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT_-_backup2.ts.completion.md",
       "path": "electron/audio/LocalWhisperSTT - backup2.ts",
-      "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "a9e3a8c76be140c0f4a5835e8f36550d797212df380b6d9d7038b1b7a0262d69",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "AI_REVIEWED"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
       "evidence": "AUDIT/FILE_REVIEWS/electron__audio__LocalWhisperSTT.ts.md",
@@ -618,7 +618,7 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture_-Backup.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture_-Backup.ts.completion.md",
       "path": "electron/audio/MicrophoneCapture -Backup.ts",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "5034e88bc5ec0b518516f779e79d6a0c05458787227625c35de3416dc9a1b198",
@@ -626,7 +626,7 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture.ts.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__MicrophoneCapture.ts.completion.md",
       "path": "electron/audio/MicrophoneCapture.ts",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "1d9dafac2f150ebe54f3b3308503e27d742ac9da5475a6642cd86ad43691d2f1",
@@ -2514,7 +2514,7 @@
       "status": "AI_REVIEWED"
     },
     {
-      "evidence": "AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.md",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__utils____tests____validateImagePath.test.mjs.completion.md",
       "path": "electron/utils/__tests__/validateImagePath.test.mjs",
       "reason": "AI_REVIEWED only; FILE_REVIEW_COMPLETE requirements missing: contiguous full-file line coverage",
       "sha256": "3a8d0cd9aea8308dd5b2c1fd93311c1de7398f8486ef5ad4853ef2e0a958c4f9",
@@ -9058,12 +9058,12 @@
       "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-db8ddde5304a3faf__lib-http_body.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-db8ddde5304a3faf/lib-http_body",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "85e0b5aa925383cbbbd866c5181edf1d580d8ae7762343657fe635d72b3563c2",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
       "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-db8ddde5304a3faf__lib-http_body.json.md",
@@ -9082,28 +9082,28 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-351f4200294c1dad__invoked.timestamp.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-351f4200294c1dad/invoked.timestamp",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-351f4200294c1dad__lib-http_body_util.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-351f4200294c1dad/lib-http_body_util",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "c30cf8df15c9bd767f666e706d8c702623d6935c5016a683595b58fd1a0149cb",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-351f4200294c1dad__lib-http_body_util.json.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-351f4200294c1dad/lib-http_body_util.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "1dc83172ffb91e2e35d450a9bf388160c136f84346c72aee7d2d92adebce0676",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
       "evidence": "",
@@ -9114,44 +9114,44 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-3d878ffc9d6732a1__invoked.timestamp.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-3d878ffc9d6732a1/invoked.timestamp",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-3d878ffc9d6732a1__lib-http_body_util.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-3d878ffc9d6732a1/lib-http_body_util",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "7e84c5d4a4a186e4abed5c5d91062c10628ebc9429db2a80f6bdd6680162e6dc",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__http-body-util-3d878ffc9d6732a1__lib-http_body_util.json.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-body-util-3d878ffc9d6732a1/lib-http_body_util.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "4eee2484e75220008d26fc4f0f32d66b692204ebd83b06891ca656277ee89c00",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-025a77b84acd5347__run-build-script-build-script-build.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-025a77b84acd5347/run-build-script-build-script-build",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "10f220bf00c94d81497072a383b892c09d23e1f239fc6949a25266d12d392dde",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-025a77b84acd5347__run-build-script-build-script-build.json.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-025a77b84acd5347/run-build-script-build-script-build.json",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "738a853e712edd5235458979ebf2153cd22508a302241d8e925a10292bd4d8eb",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
       "evidence": "",
@@ -9162,20 +9162,20 @@
       "status": "PENDING"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-d41595844b303e05__invoked.timestamp.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/invoked.timestamp",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
-      "evidence": "",
+      "evidence": "AUDIT/FILE_REVIEWS/native-module__target__x86_64-pc-windows-msvc__release__.fingerprint__httparse-d41595844b303e05__lib-httparse.md",
       "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/httparse-d41595844b303e05/lib-httparse",
-      "reason": "No complete hash-bound semantic review evidence.",
+      "reason": "Complete source review, structured dependency/caller assessment, and contiguous line coverage verified; runtime/human sign-off remains separate.",
       "sha256": "a6e9a483176399a14b83d48e868afebef82cdc1724279b7de2cdc6dd628e2af0",
       "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d",
-      "status": "PENDING"
+      "status": "FILE_REVIEW_COMPLETE"
     },
     {
       "evidence": "",
@@ -23386,7 +23386,7 @@
       "status": "PENDING"
     }
   ],
-  "generated_at_utc": "2026-12-17T10:54:29.036313+00:00",
+  "generated_at_utc": "2026-12-17T11:24:47.566636+00:00",
   "rules": [
     "AI_REVIEWED means a complete hash-bound automated semantic review exists.",
     "FILE_REVIEW_COMPLETE additionally requires structured dependencies and callers plus contiguous reviewed line coverage.",
