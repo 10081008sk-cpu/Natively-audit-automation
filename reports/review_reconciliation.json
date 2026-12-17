@@ -1,8 +1,8 @@
 {
-  "ai_file_reviews": 371,
-  "evidence_backed_file_reviews": 371,
-  "gemini_semantic_reviews": 369,
-  "generated_at_utc": "2026-12-17T09:55:26.028494+00:00",
+  "ai_file_reviews": 381,
+  "evidence_backed_file_reviews": 381,
+  "gemini_semantic_reviews": 379,
+  "generated_at_utc": "2026-12-17T10:16:24.485314+00:00",
   "historical_non_gemini_ai_reviews": 2,
   "interpretation": "AI semantic review completion is distinct from full audit-area sign-off and runtime/human validation.",
   "invalid_evidence_records": 0,
@@ -1540,7 +1540,37 @@
     },
     {
       "disposition": "AI_REVIEWED",
+      "path": "native-module/src/microphone.rs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
       "path": "native-module/src/speaker/windows.rs",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/napi-rs/natively-audio-e8be29cf/natively-audio",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/httparse-76b456a51729cf66/build-script-build-script-build",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/httparse-76b456a51729cf66/build-script-build-script-build.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/release/.fingerprint/httparse-76b456a51729cf66/invoked.timestamp",
       "reason": "evidence and source identity verified",
       "valid": true
     },
@@ -1691,6 +1721,36 @@
     {
       "disposition": "AI_REVIEWED",
       "path": "native-module/target/release/deps/windows_interface-eee02392a1aa05d5.d",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-executor-3a9bc9880259df89/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-executor-3a9bc9880259df89/lib-futures_executor",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/futures-executor-3a9bc9880259df89/lib-futures_executor.json",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-4c02da32813d2f04/invoked.timestamp",
+      "reason": "evidence and source identity verified",
+      "valid": true
+    },
+    {
+      "disposition": "AI_REVIEWED",
+      "path": "native-module/target/x86_64-pc-windows-msvc/release/.fingerprint/http-4c02da32813d2f04/lib-http",
       "reason": "evidence and source identity verified",
       "valid": true
     },
@@ -2235,7 +2295,7 @@
       "valid": true
     }
   ],
-  "semantic_state_completed": 369,
+  "semantic_state_completed": 379,
   "semantic_state_mismatches": [],
   "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
 }

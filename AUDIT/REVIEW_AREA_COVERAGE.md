@@ -12,9 +12,9 @@
 | process_execution_command_injection | 33 | 18 | 18 | 15 | WAITING | NOT SIGNED |
 | network_provider_ssrf_tls_secrets | 94 | 70 | 70 | 24 | WAITING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 2 | 7 | WAITING | NOT SIGNED |
-| audio_stt_models_native_binaries | 80 | 48 | 48 | 32 | WAITING | NOT SIGNED |
+| audio_stt_models_native_binaries | 80 | 49 | 49 | 31 | WAITING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 0 | 21 | WAITING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 246 | 246 | 152 | WAITING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 247 | 247 | 151 | WAITING | NOT SIGNED |
 | build_test_packaging_release | 111 | 12 | 12 | 99 | WAITING | NOT SIGNED |
 | privacy_data_retention_logging | 17 | 8 | 8 | 9 | WAITING | NOT SIGNED |
 | regression_validation | 166 | 73 | 73 | 93 | WAITING | NOT SIGNED |

@@ -2,22 +2,22 @@
 
 **Status: PROVISIONAL — AUDIT BLOCKED**
 
-- Generated (UTC): 2026-12-17T09:55:28.519981+00:00
+- Generated (UTC): 2026-12-17T10:17:03.545091+00:00
 - Source repository: 10081008sk-cpu/Natively-source-code-
 - Source branch: source-audit-NativelyTrial-1
 - Approved source commit: e28476ffbeb21698f44a8eaa726e90ba803cc84d
 - Source repository modified: No
 - Evidence-based final gate: BLOCKED
-- Remaining gate blockers: 5114
+- Remaining gate blockers: 5094
 
 ## Inventory and review counts
 
 - Inventory paths: 2922
-- Gemini successful semantic reviews: 369
-- Evidence-backed AI file reviews: 371
+- Gemini successful semantic reviews: 379
+- Evidence-backed AI file reviews: 381
 - Human-reviewed files: 0
 - Format-reviewed files: 0
-- Parsed AI review documents: 369
+- Parsed AI review documents: 379
 - AI-reported findings (unverified): 141
 - Static heuristic indicators (unverified): 4491
 
@@ -29,8 +29,8 @@
 
 ### Audit dispositions
 
-- AI_REVIEWED: 371
-- PENDING: 2551
+- AI_REVIEWED: 381
+- PENDING: 2541
 
 ## Binary and oversized-file inspection
 
@@ -56,10 +56,10 @@
 
 | Area | Candidate files | Evidence-backed | Pending | Coverage | Sign-off |
 |---|---:|---:|---:|---:|---|
-| audio_stt_models_native_binaries | 80 | 48 | 32 | 60.0% | PENDING | NOT SIGNED |
+| audio_stt_models_native_binaries | 80 | 49 | 31 | 61.25% | PENDING | NOT SIGNED |
 | authentication_licensing_entitlements | 9 | 2 | 7 | 22.22% | PENDING | NOT SIGNED |
 | build_test_packaging_release | 111 | 12 | 99 | 10.81% | PENDING | NOT SIGNED |
-| cross_file_architecture_call_graph | 398 | 246 | 152 | 61.81% | PENDING | NOT SIGNED |
+| cross_file_architecture_call_graph | 398 | 247 | 151 | 62.06% | PENDING | NOT SIGNED |
 | dependencies_supply_chain | 21 | 0 | 21 | 0.0% | PENDING | NOT SIGNED |
 | electron_main_preload_browserwindow | 38 | 32 | 6 | 84.21% | PENDING | NOT SIGNED |
 | filesystem_path_symlink_deletion | 159 | 118 | 41 | 74.21% | PENDING | NOT SIGNED |
@@ -224,7 +224,7 @@
 - Missing review evidence reference: assets/icon.icns
 - Missing acceptable audit disposition: assets/icon.png
 - Missing review evidence reference: assets/icon.png
-- 5064 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
+- 5044 additional blockers are listed in AUDIT/FINAL_AUDIT_GATE.json.
 
 ## Interpretation and limitations
 

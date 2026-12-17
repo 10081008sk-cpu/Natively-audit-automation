@@ -18,7 +18,7 @@
       "impact": "Custom cURL configuration bypasses standard data-scope assertions, potentially exfiltrating screenshots when the user disables screenshots for standard providers.",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md",
       "recommendation": "Ensure data-scope verification and restrictions apply consistently to custom cURL and user-defined endpoints.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.completion.md",
       "severity": "LOW",
       "title": "Potential Security Gap in Custom cURL Multimodal Mode"
     },
@@ -30,7 +30,7 @@
       "impact": "User accepts 'Answer from screen' expecting visual context, but the prompt executes with empty attachments leading to model hallucination.",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
       "recommendation": "When the dynamic action chip is accepted, invoke `take-screenshot` first and pass the resulting path into `generateWhatToSay`.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.completion.md",
       "severity": "P0",
       "title": "Dynamic Action 'Answer from screen' Fails to Capture Screen"
     },
@@ -39,10 +39,10 @@
       "confidence": "HIGH",
       "evidence": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md:79",
       "id": "UX-GAP-05",
-      "impact": "Users attach screenshots while using text-only models (e.g. Ollama text models) unaware that image data is silently stripped, leading to unexpected incorrect answers.",
+      "impact": "Users attach screenshots while using text-only models unaware that image data is silently stripped, leading to unexpected incorrect answers.",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
       "recommendation": "Disable or dim the screenshot attach button and display a warning toast when a vision-incapable provider is active.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.completion.md",
       "severity": "P1",
       "title": "Vision-Incapable Providers Silently Drop Attached Screenshots"
     },
@@ -54,7 +54,7 @@
       "impact": "Screen recording permission errors can trigger mismatched warning banners or fail to surface dedicated remediation UI.",
       "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
       "recommendation": "Wire `assertScreenRecordingPermission` errors to a dedicated `screen-permission-denied` IPC event with its own dedicated banner.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.completion.md",
       "severity": "P1",
       "title": "Screen-Permission Denied Banner Wired to Audio Warning State"
     },
@@ -90,7 +90,7 @@
       "impact": "Tests in ImagePathValidation.test.mjs use fs.readFileSync and regex matching rather than calling validateImagePath directly, creating false confidence and missing path ordering bugs.",
       "path": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
       "recommendation": "Replace source-grep assertions with direct functional unit tests importing and executing validateImagePath.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.completion.md",
       "severity": "HIGH",
       "title": "Source-Grep Test Masking Functional Path Validation"
     },
@@ -102,7 +102,7 @@
       "impact": "Frontend component NativelyInterface.tsx invokes handleWhatToSay with promptInstruction only, omitting imagePaths and resulting in missing screen context during action execution.",
       "path": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
       "recommendation": "Update dynamic action acceptance handling to include captured screen image paths in the intelligence engine request.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.completion.md",
       "severity": "HIGH",
       "title": "Dynamic Action 'Answer from screen' Missing Image Path Binding"
     },
@@ -750,7 +750,7 @@
       "impact": "Constructing dynamic RegExp instances inside a loop over untrusted or very long input strings containing repeated punctuation or filler phrases could lead to catastrophic backtracking.",
       "path": "electron/llm/postProcessor.ts",
       "recommendation": "Precompile regular expressions or avoid nested quantified repetition patterns (`[^.!?]*`) when matching trailing filler phrases.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.completion.md",
       "severity": "LOW",
       "title": "Potential ReDoS (Regular Expression Denial of Service) in stripFillerPhrases"
     },
@@ -759,10 +759,10 @@
       "confidence": "HIGH",
       "evidence": "electron/llm/postProcessor.ts:269",
       "id": "REV-02",
-      "impact": "Using `/[.!?]+[.!?]+/g` or `/[^.!?]+[.!?]+/g` for sentence splitting can misbehave with abbreviations (e.g., 'e.g.', 'Mr.'), decimals, or ellipses, leading to incorrect sentence counts and premature truncation.",
+      "impact": "Using `/[^.!?]+[.!?]+/g` for sentence splitting can misbehave with abbreviations (e.g., 'e.g.', 'Mr.'), decimals, or ellipses, leading to incorrect sentence counts and premature truncation.",
       "path": "electron/llm/postProcessor.ts",
       "recommendation": "Use a robust tokenizer or Intl.Segmenter for sentence boundary detection if precision is critical.",
-      "review_evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.md",
+      "review_evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.completion.md",
       "severity": "LOW",
       "title": "Fragile Sentence Boundary Detection via Regex"
     },
@@ -1714,10 +1714,10 @@
     "lexical_pending_files": 0
   },
   "audit_disposition_counts": {
-    "AI_REVIEWED": 371,
-    "PENDING": 2551
+    "AI_REVIEWED": 381,
+    "PENDING": 2541
   },
-  "blocker_count": 5114,
+  "blocker_count": 5094,
   "deep_format_inspection": {
     "eligible": 905,
     "inspected": 905,
@@ -1726,7 +1726,7 @@
       "DEEP_STATIC_METADATA_CAPTURED": 905
     }
   },
-  "evidence_backed_ai_file_reviews": 371,
+  "evidence_backed_ai_file_reviews": 381,
   "final_gate": "BLOCKED",
   "format_inspection": {
     "inspected": 1115,
@@ -1737,8 +1737,8 @@
     },
     "total_blocked": 1115
   },
-  "gemini_successful_reviews": 369,
-  "generated_at_utc": "2026-12-17T09:55:28.519981+00:00",
+  "gemini_successful_reviews": 379,
+  "generated_at_utc": "2026-12-17T10:17:03.545091+00:00",
   "historical_review_reconciliation": {
     "hash_matches_current_source": 10,
     "hash_mismatches_stale": 1,
@@ -1762,7 +1762,7 @@
     "BLOCKED_OVERSIZE": 114,
     "STATIC_REVIEWED": 1807
   },
-  "parsed_ai_review_documents": 369,
+  "parsed_ai_review_documents": 379,
   "review_area_coverage": {
     "areas_signed_off": 0,
     "areas_with_ai_assessments": 0,
@@ -1770,12 +1770,12 @@
     "per_area": {
       "audio_stt_models_native_binaries": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 48,
-        "ai_pending_file_count": 32,
+        "ai_evidence_backed_file_count": 49,
+        "ai_pending_file_count": 31,
         "candidate_files": 80,
-        "coverage_percent": 60.0,
-        "evidence_backed_files": 48,
-        "pending_files": 32,
+        "coverage_percent": 61.25,
+        "evidence_backed_files": 49,
+        "pending_files": 31,
         "ready_for_area_assessment": false,
         "signed_off": false
       },
@@ -1803,12 +1803,12 @@
       },
       "cross_file_architecture_call_graph": {
         "ai_area_assessment_complete": false,
-        "ai_evidence_backed_file_count": 246,
-        "ai_pending_file_count": 152,
+        "ai_evidence_backed_file_count": 247,
+        "ai_pending_file_count": 151,
         "candidate_files": 398,
-        "coverage_percent": 61.81,
-        "evidence_backed_files": 246,
-        "pending_files": 152,
+        "coverage_percent": 62.06,
+        "evidence_backed_files": 247,
+        "pending_files": 151,
         "ready_for_area_assessment": false,
         "signed_off": false
       },

@@ -3,8 +3,8 @@
     "audio_stt_models_native_binaries": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 48,
-      "ai_pending_file_count": 32,
+      "ai_evidence_backed_file_count": 49,
+      "ai_pending_file_count": 31,
       "candidate_file_count": 80,
       "candidate_files": [
         {
@@ -324,11 +324,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__vadProcessor.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__vadProcessor.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/whisper/vadProcessor.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "5f13f3f2c089b3292624aabd5a190495b7996ca0c64009ed9feaddf08bb5a845"
         },
         {
@@ -467,12 +467,12 @@
           "sha256": "68cd6e410fa09b06d8ab2bda4037917e15491942af9d424f213ac3f1064ca90b"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/native-module__src__microphone.rs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "native-module/src/microphone.rs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "a6e3da06af0656bf83e4669288378dd8294f9aa0d8468483a93487b94d901837"
         },
         {
@@ -728,14 +728,14 @@
           "sha256": "a710eafd385265116fcc95e7f16cb913a6b980438720ca0e18e2f57e91d466f3"
         }
       ],
-      "coverage_percent": 60.0,
+      "coverage_percent": 61.25,
       "description": "Audio capture, STT providers, local models, native modules, Rust and binary loading",
       "disposition_counts": {
-        "AI_REVIEWED": 48,
-        "PENDING": 32
+        "AI_REVIEWED": 49,
+        "PENDING": 31
       },
-      "evidence_backed_file_count": 48,
-      "pending_file_count": 32,
+      "evidence_backed_file_count": 49,
+      "pending_file_count": 31,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -1863,8 +1863,8 @@
     "cross_file_architecture_call_graph": {
       "ai_area_assessment_complete": false,
       "ai_area_assessment_evidence": "",
-      "ai_evidence_backed_file_count": 246,
-      "ai_pending_file_count": 152,
+      "ai_evidence_backed_file_count": 247,
+      "ai_pending_file_count": 151,
       "candidate_file_count": 398,
       "candidate_files": [
         {
@@ -2184,11 +2184,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__vadProcessor.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__vadProcessor.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/audio/whisper/vadProcessor.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "5f13f3f2c089b3292624aabd5a190495b7996ca0c64009ed9feaddf08bb5a845"
         },
         {
@@ -2625,11 +2625,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/llm/postProcessor.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "ed7250188a4d5ef7dbbc18ecbb7279860bfcd2bb1e8c782fad66cedd2425a99e"
         },
         {
@@ -3084,11 +3084,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "bf107dfb04a0d01f9b65229d4bbcc6feebd43c9db247561b6a90eaf5b80a9c70"
         },
         {
@@ -4190,12 +4190,12 @@
           "sha256": "68cd6e410fa09b06d8ab2bda4037917e15491942af9d424f213ac3f1064ca90b"
         },
         {
-          "disposition": "PENDING",
-          "evidence": "",
+          "disposition": "AI_REVIEWED",
+          "evidence": "AUDIT/FILE_REVIEWS/native-module__src__microphone.rs.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "native-module/src/microphone.rs",
-          "reason": "",
+          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
           "sha256": "a6e3da06af0656bf83e4669288378dd8294f9aa0d8468483a93487b94d901837"
         },
         {
@@ -5450,14 +5450,14 @@
           "sha256": "f6d1f9519e1c87ada41633573c40a345010f2619cefa685ceaa567eb451dd3cd"
         }
       ],
-      "coverage_percent": 61.81,
+      "coverage_percent": 62.06,
       "description": "Cross-file imports, call relationships, ownership boundaries and architecture coupling",
       "disposition_counts": {
-        "AI_REVIEWED": 246,
-        "PENDING": 152
+        "AI_REVIEWED": 247,
+        "PENDING": 151
       },
-      "evidence_backed_file_count": 246,
-      "pending_file_count": 152,
+      "evidence_backed_file_count": 247,
+      "pending_file_count": 151,
       "ready_for_ai_area_assessment": false,
       "ready_for_area_assessment": false,
       "signed_off": false
@@ -5688,11 +5688,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.md",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "f0837e75f3e2cc7093b49501f46dc7d8d5a4b96002df21e0adce1c4386d5401b"
         },
         {
@@ -6068,20 +6068,20 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.md",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "f0837e75f3e2cc7093b49501f46dc7d8d5a4b96002df21e0adce1c4386d5401b"
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md.md",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "811fa8298309b069fcacd14e411cbd01190b147666b0864eeb4f38749762c0a8"
         },
         {
@@ -6095,11 +6095,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.md",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "ee1c81e9c19fb02e577df165e48f8deb9394688af5c745ef6b314f37b198601b"
         },
         {
@@ -6113,11 +6113,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "b13f8ad9034e65f3329a1000c0731bc64aa1f28d542a1eea5ca55ab8337b5d6c"
         },
         {
@@ -6131,11 +6131,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.md",
+          "evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "5bf52d853a2a20a2ba5c4309ef5c1dbdad0129aa9b3137136c8bf74baba6942d"
         },
         {
@@ -6500,11 +6500,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "bf107dfb04a0d01f9b65229d4bbcc6feebd43c9db247561b6a90eaf5b80a9c70"
         },
         {
@@ -7618,11 +7618,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "bf107dfb04a0d01f9b65229d4bbcc6feebd43c9db247561b6a90eaf5b80a9c70"
         },
         {
@@ -8024,11 +8024,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/llm/postProcessor.ts",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "ed7250188a4d5ef7dbbc18ecbb7279860bfcd2bb1e8c782fad66cedd2425a99e"
         },
         {
@@ -9173,11 +9173,11 @@
         },
         {
           "disposition": "AI_REVIEWED",
-          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.md",
+          "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.completion.md",
           "file_status": "STATIC_REVIEWED",
           "format_status": "",
           "path": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
-          "reason": "Complete-file Gemini semantic review; runtime/human validation remains separate.",
+          "reason": "Targeted Gemini second-pass completion; source chunks, dependencies/callers and exact line coverage recorded.",
           "sha256": "bf107dfb04a0d01f9b65229d4bbcc6feebd43c9db247561b6a90eaf5b80a9c70"
         },
         {
@@ -10556,7 +10556,7 @@
   "areas_signed_off": 0,
   "areas_with_ai_assessments": 0,
   "areas_with_complete_file_evidence": 1,
-  "generated_at_utc": "2026-12-17T09:55:26.745957+00:00",
+  "generated_at_utc": "2026-12-17T10:17:01.792035+00:00",
   "limitations": [
     "Area membership is a conservative path/AST-marker heuristic and requires review.",
     "File-level AI review is not a human sign-off or runtime validation.",

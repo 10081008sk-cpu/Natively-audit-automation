@@ -1,0 +1,174 @@
+{
+  "files": {
+    "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T10:14:02.701608+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.completion.md",
+      "last_attempt_at": "2026-12-17T10:14:02.701614+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T10:14:05.707795+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md.completion.md",
+      "last_attempt_at": "2026-12-17T10:14:05.707800+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T10:14:08.956733+00:00",
+      "reason": "dependencies_and_callers must be structured object",
+      "status": "FAILED_PERMANENT"
+    },
+    "docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T10:15:42.530882+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.completion.md",
+      "last_attempt_at": "2026-12-17T10:15:42.530887+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T10:15:45.530222+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.completion.md",
+      "last_attempt_at": "2026-12-17T10:15:45.530227+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T10:15:48.254474+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.completion.md",
+      "last_attempt_at": "2026-12-17T10:15:48.254479+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/audio/whisper/vadProcessor.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T10:15:50.419761+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__vadProcessor.ts.completion.md",
+      "last_attempt_at": "2026-12-17T10:15:50.419765+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__vadProcessor.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/ipcHandlers.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T10:09:42.158844+00:00",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-17T10:14:42.158865+00:00",
+      "status": "FAILED_RETRYABLE"
+    },
+    "electron/llm/postProcessor.ts": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T10:16:24.292603+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.completion.md",
+      "last_attempt_at": "2026-12-17T10:16:24.292608+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/main/SafeIPC.ts": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T10:13:20.071956+00:00",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "retry_at": "2026-12-17T10:18:20.071975+00:00",
+      "status": "FAILED_RETRYABLE"
+    },
+    "electron/services/__tests__/ExternalUrlIpc.test.mjs": {
+      "attempts": 1,
+      "completed_at": "2026-12-17T10:13:56.869702+00:00",
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.completion.md",
+      "last_attempt_at": "2026-12-17T10:13:56.869707+00:00",
+      "previous_evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.md",
+      "reason": "",
+      "retry_at": null,
+      "status": "COMPLETE"
+    },
+    "electron/services/__tests__/TrialIpcRedaction.test.mjs": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T10:13:59.360130+00:00",
+      "reason": "Dependency/caller edge missing symbol_or_channel",
+      "status": "FAILED_PERMANENT"
+    }
+  },
+  "last_batch": [
+    {
+      "path": "electron/ipcHandlers.ts",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "status": "FAILED_RETRYABLE"
+    },
+    {
+      "path": "electron/main/SafeIPC.ts",
+      "reason": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "status": "FAILED_RETRYABLE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__services____tests____ExternalUrlIpc.test.mjs.completion.md",
+      "path": "electron/services/__tests__/ExternalUrlIpc.test.mjs",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "electron/services/__tests__/TrialIpcRedaction.test.mjs",
+      "reason": "Dependency/caller edge missing symbol_or_channel",
+      "status": "FAILED_PERMANENT"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CALL_GRAPH.md.completion.md",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_CALL_GRAPH.md",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md.completion.md",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_CURRENT_BEHAVIOR.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_FINAL_ASSESSMENT.md",
+      "reason": "dependencies_and_callers must be structured object",
+      "status": "FAILED_PERMANENT"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md.completion.md",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_PROVIDER_MATRIX.md",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/docs__engineering__SCREENSHOT_ANALYSIS_UX_AUDIT.md.completion.md",
+      "path": "docs/engineering/SCREENSHOT_ANALYSIS_UX_AUDIT.md",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/docs__testing__SCREENSHOT_ANALYSIS_TEST_COVERAGE.md.completion.md",
+      "path": "docs/testing/SCREENSHOT_ANALYSIS_TEST_COVERAGE.md",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__audio__whisper__vadProcessor.ts.completion.md",
+      "path": "electron/audio/whisper/vadProcessor.ts",
+      "status": "COMPLETE"
+    },
+    {
+      "evidence": "AUDIT/FILE_REVIEWS/electron__llm__postProcessor.ts.completion.md",
+      "path": "electron/llm/postProcessor.ts",
+      "status": "COMPLETE"
+    }
+  ],
+  "last_run_at": "2026-12-17T10:16:24.332545+00:00",
+  "source_commit": "e28476ffbeb21698f44a8eaa726e90ba803cc84d"
+}
